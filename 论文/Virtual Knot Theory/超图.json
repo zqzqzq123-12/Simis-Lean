@@ -1,0 +1,1400 @@
+{
+  "title": "Virtual Knot Theory",
+  "nodes": [
+    {
+      "id": "n0001",
+      "label": "平面 Gauss 码的偶交错条件",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "单分支码",
+      "source_text": "LEMMA 1. If g is a single component planar Gauss code, then g is evenly intersticed.\n",
+      "source_page": 5,
+      "source_statement": "LEMMA 1. If g is a single component planar Gauss code, then g is evenly intersticed.",
+      "canonical_statement": "LEMMA 1. If g is a single component planar Gauss code, then g is evenly intersticed.",
+      "mathematical_statement": "LEMMA 1. If g is a single component planar Gauss code, then g is evenly intersticed.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "单分支 Gauss 码；每个标签出现两次。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "proof",
+          "start_line": 32,
+          "end_line": 34,
+          "start_offset": 1386,
+          "end_offset": 1629,
+          "text": "PROOF. This follows directly from the Jordan curve theorem in the plane. 2\nEXAMPLE . The necessary condition for planarity in this Lemma is not sufﬁcient. The code\ng= 1234534125 is evenly intersticed but not planar as is evident from Figure 5."
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 31,
+          "end_line": 31,
+          "start_offset": 1301,
+          "end_offset": 1386,
+          "text": "LEMMA 1. If g is a single component planar Gauss code, then g is evenly intersticed.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0005",
+      "label": "标准符号平面码对应经典结",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "虚拟结",
+      "source_text": "THEOREM 2. If K is a virtual knot whose underlying Gauss code is planar and whose sign\nsequence is standard, then K is equivalent to a classical knot.\nThe fundamental problem in Gauss codes is to provide an algorithm for determining whether\na given code can be realized by a planar shadow.\nWe will explain the detection and reconstruction algorithms for single component codes.\nThe ﬁrst necessary condition for planarity for a single component code is that it be evenly\nintersticed, as we have already remarked in Lemma 1.\nIf a code g is planar, then a corresponding code for such an evenly paired Jordan curve can\nbe produced as follows: let the labels ing be 1, 2,..., n. Starting withi= 1, reverse the order\nof labels in between the two appearances of i. Do this successively using i= 1, 2,..., n. Let\ng∗ be the resulting code.\nIn Figure 7 we see that the crossings of a planar shadow E can be smoothed to obtain\na single Jordan curve in the plane. This Jordan curve can be seen as a circle with doubly\nrepeated labels around its circumference so that some labels are paired by arcs inside the\ncircle, and the remaining labels are paired by arcs outside the circle. The corresponding code\nis g∗ as deﬁned above. In this form of pairing, no two pairing arcs intersect one another.\nREMARK . In the case of multiple component codes, the algorithm for constructing g∗ is",
+      "source_page": 7,
+      "source_statement": "THEOREM 2. If K is a virtual knot whose underlying Gauss code is planar and whose sign\nsequence is standard, then K is equivalent to a classical knot.\nThe fundamental problem in Gauss codes is to provide an algorithm for determining whether\na given code can be realized by a planar shadow.\nWe will explain the detection and reconstruction algorithms for single component codes.\nThe ﬁrst necessary condition for planarity for a single component code is that it be evenly\nintersticed, as we have already remarked in Lemma 1.\nIf a code g is planar, then a corresponding code for such an evenly paired Jordan curve can\nbe produced as follows: let the labels ing be 1, 2,..., n. Starting withi= 1, reverse the order\nof labels in between the two appearances of i. Do this successively using i= 1, 2,..., n. Let\ng∗ be the resulting code.\nIn Figure 7 we see that the crossings of a planar shadow E can be smoothed to obtain\na single Jordan curve in the plane. This Jordan curve can be seen as a circle with doubly\nrepeated labels around its circumference so that some labels are paired by arcs inside the\ncircle, and the remaining labels are paired by arcs outside the circle. The corresponding code\nis g∗ as deﬁned above. In this form of pairing, no two pairing arcs intersect one another.\nREMARK . In the case of multiple component codes, the algorithm for constructing g∗ is",
+      "canonical_statement": "THEOREM 2. If K is a virtual knot whose underlying Gauss code is planar and whose sign\nsequence is standard, then K is equivalent to a classical knot.\nThe fundamental problem in Gauss codes is to provide an algorithm for determining whether\na given code can be realized by a planar shadow.\nWe will explain the detection and reconstruction algorithms for single component codes.\nThe ﬁrst necessary condition for planarity for a single component code is that it be evenly\nintersticed, as we have already remarked in Lemma 1.\nIf a code g is planar, then a corresponding code for such an evenly paired Jordan curve can\nbe produced as follows: let the labels ing be 1, 2,..., n. Starting withi= 1, reverse the order\nof labels in between the two appearances of i. Do this successively using i= 1, 2,..., n. Let\ng∗ be the resulting code.\nIn Figure 7 we see that the crossings of a planar shadow E can be smoothed to obtain\na single Jordan curve in the plane. This Jordan curve can be seen as a circle with doubly\nrepeated labels around its circumference so that some labels are paired by arcs inside the\ncircle, and the remaining labels are paired by arcs outside the circle. The corresponding code\nis g∗ as deﬁned above. In this form of pairing, no two pairing arcs intersect one another.\nREMARK . In the case of multiple component codes, the algorithm for constructing g∗ is",
+      "mathematical_statement": "THEOREM 2. If K is a virtual knot whose underlying Gauss code is planar and whose sign\nsequence is standard, then K is equivalent to a classical knot.\nThe fundamental problem in Gauss codes is to provide an algorithm for determining whether\na given code can be realized by a planar shadow.\nWe will explain the detection and reconstruction algorithms for single component codes.\nThe ﬁrst necessary condition for planarity for a single component code is that it be evenly\nintersticed, as we have already remarked in Lemma 1.\nIf a code g is planar, then a corresponding code for such an evenly paired Jordan curve can\nbe produced as follows: let the labels ing be 1, 2,..., n. Starting withi= 1, reverse the order\nof labels in between the two appearances of i. Do this successively using i= 1, 2,..., n. Let\ng∗ be the resulting code.\nIn Figure 7 we see that the crossings of a planar shadow E can be smoothed to obtain\na single Jordan curve in the plane. This Jordan curve can be seen as a circle with doubly\nrepeated labels around its circumference so that some labels are paired by arcs inside the\ncircle, and the remaining labels are paired by arcs outside the circle. The corresponding code\nis g∗ as deﬁned above. In this form of pairing, no two pairing arcs intersect one another.\nREMARK . In the case of multiple component codes, the algorithm for constructing g∗ is",
+      "dependencies": [
+        "n0001",
+        "n0003",
+        "n0004",
+        "n0026",
+        "n0023"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "K 为虚拟结；其底层 Gauss 码平面，符号序列标准。",
+      "source_spans": [
+        {
+          "page": 8,
+          "role": "proof",
+          "start_line": 33,
+          "end_line": 39,
+          "start_offset": 1920,
+          "end_offset": 2491,
+          "text": "In reconstructing a shadow from a Gauss code, there is a choice of local orientation of\nthe ﬁrst crossing in the code. From then on, the local orientations are determined by the\nreconstruction algorithm. See Figure 8 for an example of the procedure. Once we specify\nthe local orientations in the code, the corresponding signs of the crossings are determined by\nwhether there is an O or a U in the code. Thus up to these initial choices of orientation, the\nsigns in an O/U code are all determined if the code is planar. It is this result that gives the\nproof of Theorem 2."
+        },
+        {
+          "page": 9,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 25,
+          "start_offset": 177,
+          "end_offset": 1266,
+          "text": "PROOF OF THEOREM 2. Note that the reconstruction algorithm will give a planar embed-\nding for this code with the same local orientations as those speciﬁed in the virtual diagram. In\nfact, we can assume that the planar positions of the crossings in the embedded diagram and the\nvirtual diagram are identical (up to a global translation if comparison is desired). Now locate\nthose arcs in the original diagram that involve virtual crossings and move them one-by-one\ninto the positions indicated by the embedding. To accomplish this, start at the beginning of\nthe code. Say the code reads g= a1a2... aiai+1... an. In the virtual diagram, there may be a\nseries of virtual crossings between a1 and a2 but there will be no real crossings since the code\nis given by g. Therefore, the arc from a1 to a2 can be replaced (by virtual equivalence) to its\nposition in the embedded diagram. Continue this process sequentially for aiai+1 and the re-\nsult is an equivalence through the virtual category of the original diagram with the embedded\nclassical diagram. This completes the proof of Theorem 2. 2\n"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 25,
+          "end_line": 41,
+          "start_offset": 745,
+          "end_offset": 2114,
+          "text": "THEOREM 2. If K is a virtual knot whose underlying Gauss code is planar and whose sign\nsequence is standard, then K is equivalent to a classical knot.\nThe fundamental problem in Gauss codes is to provide an algorithm for determining whether\na given code can be realized by a planar shadow.\nWe will explain the detection and reconstruction algorithms for single component codes.\nThe ﬁrst necessary condition for planarity for a single component code is that it be evenly\nintersticed, as we have already remarked in Lemma 1.\nIf a code g is planar, then a corresponding code for such an evenly paired Jordan curve can\nbe produced as follows: let the labels ing be 1, 2,..., n. Starting withi= 1, reverse the order\nof labels in between the two appearances of i. Do this successively using i= 1, 2,..., n. Let\ng∗ be the resulting code.\nIn Figure 7 we see that the crossings of a planar shadow E can be smoothed to obtain\na single Jordan curve in the plane. This Jordan curve can be seen as a circle with doubly\nrepeated labels around its circumference so that some labels are paired by arcs inside the\ncircle, and the remaining labels are paired by arcs outside the circle. The corresponding code\nis g∗ as deﬁned above. In this form of pairing, no two pairing arcs intersect one another.\nREMARK . In the case of multiple component codes, the algorithm for constructing g∗ is"
+        }
+      ]
+    },
+    {
+      "id": "n0003",
+      "label": "平面 Gauss 码的重构码双配对",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "Gauss 码",
+      "source_text": "LEMMA 3. If g is a planar Gauss code, then g∗ is dually paired.\n",
+      "source_page": 8,
+      "source_statement": "LEMMA 3. If g is a planar Gauss code, then g∗ is dually paired.",
+      "canonical_statement": "LEMMA 3. If g is a planar Gauss code, then g∗ is dually paired.",
+      "mathematical_statement": "LEMMA 3. If g is a planar Gauss code, then g∗ is dually paired.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "g 为单分支平面 Gauss 码；g* 是第7页所述依次反转标签间顺序得到的码。",
+      "source_spans": [
+        {
+          "page": 8,
+          "role": "proof",
+          "start_line": 19,
+          "end_line": 23,
+          "start_offset": 1021,
+          "end_offset": 1324,
+          "text": "We have the Lemma below.\nLEMMA 3. If g is a planar Gauss code, then g∗ is dually paired.\nPROOF. The (easy) proof is omitted. See [3]. 2\nFigure 7 illustrates this situation and shows how the desired pairing can be written directly\non the code g∗ by pairing labels above and below the typographical line.\n"
+        },
+        {
+          "page": 8,
+          "role": "statement",
+          "start_line": 20,
+          "end_line": 20,
+          "start_offset": 1046,
+          "end_offset": 1110,
+          "text": "LEMMA 3. If g is a planar Gauss code, then g∗ is dually paired.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0004",
+      "label": "偶交错双配对码可重构为平面影图",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "Gauss 码",
+      "source_text": "LEMMA 4. If an evenly intersticed Gauss code g has g∗ dually paired, then g is the Gauss\ncode of a planar shadow.\n",
+      "source_page": 8,
+      "source_statement": "LEMMA 4. If an evenly intersticed Gauss code g has g∗ dually paired, then g is the Gauss\ncode of a planar shadow.",
+      "canonical_statement": "LEMMA 4. If an evenly intersticed Gauss code g has g∗ dually paired, then g is the Gauss\ncode of a planar shadow.",
+      "mathematical_statement": "LEMMA 4. If an evenly intersticed Gauss code g has g∗ dually paired, then g is the Gauss\ncode of a planar shadow.",
+      "dependencies": [
+        "n0003"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "g 为偶交错 Gauss 码，g* 为文中重构码。",
+      "source_spans": [
+        {
+          "page": 8,
+          "role": "proof",
+          "start_line": 26,
+          "end_line": 39,
+          "start_offset": 1438,
+          "end_offset": 2491,
+          "text": "PROOF. Figure 8 shows how to reconstruct a shadow from any g satisfying the hypotheses\nof the Lemma. 2\nThese lemmas form the essentials of the reconstruction theory for planar Gauss codes.\nDEFINITION . A Gauss code g is said to be prime if it cannot be written as the juxtaposition\nof two Gauss codes on disjoint collections of labels. A non-prime code is said to becomposite.\nFor example, 123123 is prime but 121234543 is composite since it is the juxtaposition of 1212\nand 34543.\nIn reconstructing a shadow from a Gauss code, there is a choice of local orientation of\nthe ﬁrst crossing in the code. From then on, the local orientations are determined by the\nreconstruction algorithm. See Figure 8 for an example of the procedure. Once we specify\nthe local orientations in the code, the corresponding signs of the crossings are determined by\nwhether there is an O or a U in the code. Thus up to these initial choices of orientation, the\nsigns in an O/U code are all determined if the code is planar. It is this result that gives the\nproof of Theorem 2."
+        },
+        {
+          "page": 9,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 25,
+          "start_offset": 0,
+          "end_offset": 1266,
+          "text": "Virtual knot theory 671\ng∗ =\n1\n11\n2\n22\n3\n33\nFIGURE 8. Reconstruction from a Gauss code.\nc = bab 1 c = b 1 ab\nbb\naa\nFIGURE 9. Generators and relations for the fundamental group.\nPROOF OF THEOREM 2. Note that the reconstruction algorithm will give a planar embed-\nding for this code with the same local orientations as those speciﬁed in the virtual diagram. In\nfact, we can assume that the planar positions of the crossings in the embedded diagram and the\nvirtual diagram are identical (up to a global translation if comparison is desired). Now locate\nthose arcs in the original diagram that involve virtual crossings and move them one-by-one\ninto the positions indicated by the embedding. To accomplish this, start at the beginning of\nthe code. Say the code reads g= a1a2... aiai+1... an. In the virtual diagram, there may be a\nseries of virtual crossings between a1 and a2 but there will be no real crossings since the code\nis given by g. Therefore, the arc from a1 to a2 can be replaced (by virtual equivalence) to its\nposition in the embedded diagram. Continue this process sequentially for aiai+1 and the re-\nsult is an equivalence through the virtual category of the original diagram with the embedded\nclassical diagram. This completes the proof of Theorem 2. 2\n"
+        },
+        {
+          "page": 8,
+          "role": "statement",
+          "start_line": 24,
+          "end_line": 25,
+          "start_offset": 1324,
+          "end_offset": 1438,
+          "text": "LEMMA 4. If an evenly intersticed Gauss code g has g∗ dually paired, then g is the Gauss\ncode of a planar shadow.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0006",
+      "label": "虚交叉夹住的交叉变换保持 involutory quandle",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "局部图变换",
+      "source_text": "LEMMA 5.\nI Q(Kvxv)= I Q(Kx),\nwhere x denotes a crossing in the diagram K , vxv denotes that x is ﬂanked by virtuals,\nand K x denotes the diagram obtained by smoothing the ﬂanking virtuals, and switching the\nintermediate crossing.\nIn other words, the I Q for a classical crossing ﬂanked by two virtual crossings is the same\nas the I Q of the diagram where the two virtual crossings are smoothed and the classical\ncrossing is switched.\n",
+      "source_page": 11,
+      "source_statement": "LEMMA 5.\nI Q(Kvxv)= I Q(Kx),\nwhere x denotes a crossing in the diagram K , vxv denotes that x is ﬂanked by virtuals,\nand K x denotes the diagram obtained by smoothing the ﬂanking virtuals, and switching the\nintermediate crossing.\nIn other words, the I Q for a classical crossing ﬂanked by two virtual crossings is the same\nas the I Q of the diagram where the two virtual crossings are smoothed and the classical\ncrossing is switched.",
+      "canonical_statement": "LEMMA 5.\nI Q(Kvxv)= I Q(Kx),\nwhere x denotes a crossing in the diagram K , vxv denotes that x is ﬂanked by virtuals,\nand K x denotes the diagram obtained by smoothing the ﬂanking virtuals, and switching the\nintermediate crossing.\nIn other words, the I Q for a classical crossing ﬂanked by two virtual crossings is the same\nas the I Q of the diagram where the two virtual crossings are smoothed and the classical\ncrossing is switched.",
+      "mathematical_statement": "LEMMA 5.\nI Q(Kvxv)= I Q(Kx),\nwhere x denotes a crossing in the diagram K , vxv denotes that x is ﬂanked by virtuals,\nand K x denotes the diagram obtained by smoothing the ﬂanking virtuals, and switching the\nintermediate crossing.\nIn other words, the I Q for a classical crossing ﬂanked by two virtual crossings is the same\nas the I Q of the diagram where the two virtual crossings are smoothed and the classical\ncrossing is switched.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "K 为虚结图，x 为经典交叉；Kvxv 表示 x 被两个虚交叉夹住，Kx 表示平滑两侧虚交叉并切换 x。IQ 按交叉关系及 involutory quandle 公理定义。\n原文沿用的对象：n0019",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "context",
+          "start_line": 2,
+          "end_line": 21,
+          "start_offset": 19,
+          "end_offset": 130,
+          "text": "=\na\na\na\nb\nb\nb\nb\nb\nIQ (\nIQ ( ) IQ( )\nK\nK\n) = IQ (T\nT\n)\nc = a ∗ b\na ∗ b\na ∗ b\nFIGURE 10. The involutory quandle.\n"
+        },
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 11,
+          "end_line": 38,
+          "start_offset": 514,
+          "end_offset": 1604,
+          "text": "PROOF. See Figure 10. 2\nREMARK . In Figure 10 we illustrate that I Q(K)= I Q(T) where K is the virtual knot\nalso shown in Figure 6 and T is the trefoil knot.\nFinally, we discuss the full quandle of a knot and its generalization to virtuals. For this\ndiscussion, the exponential notation of Fenn and Rourke [ 4] is convenient. Instead of a∗ b,\nwe write ab and assume that there is an operation of order two\na−→a,\nso that\na= a,\nand for all a and b\nab= ab.\nThis operation is well deﬁned for all a in the underlying set Q of the quandle.\nBy deﬁnition\nabc=(ab)c\nfor all a, b and c in Q.\nThe operation of exponentiation satisﬁes the axioms:\n(1) aa= a.\n(2) abb= a.\n(3) a(bc)= acbc.\nIt follows that the set of the quandle acts on itself by automorphisms\nx−→ xa.\nThis group of automorphisms is a representation of the fundamental group of the knot. Note\nthat if we deﬁne ab by the formula\nab= bab−1\nand\nb= b−1,\nthen we obtain the fundamental group itself as an example of a quandle. The rack [4] or crys-\ntal [5] is obtained by eliminating the ﬁrst axiom. This makes the rack/crystal an invariant of"
+        },
+        {
+          "page": 10,
+          "role": "context",
+          "start_line": 25,
+          "end_line": 36,
+          "start_offset": 395,
+          "end_offset": 1266,
+          "text": "A generalization of the fundamental group called the quandle, rack or crystal (depending\non notations and history) also assigns relations (in a different algebra) to each crossing. The\nquandle generalizes to the virtual category. We ﬁrst discuss the involutory quandle, I Q(K),\nfor a (virtual) knot or link K . The I Q(K) does not depend upon the local orientations of the\ndiagram and it assigns to each crossing the relation c= a∗ b as in Figure 10.\nThe operation a∗ b is a non-associative binary operation on the underlying set of the quan-\ndle, and it satisﬁes the following axioms:\n(1) a∗ a= a for all a.\n(2) (a∗ b)∗ b= a for all a and b.\n(3) (a∗ b)∗ c=(a∗ c)∗(b∗ c) for all a, b, c.\nThe algebra under these axioms with generators and relations as deﬁned above is called the\ninvolutory quandle, I Q(K). It is easy to see that the I Q(K) is well-deﬁned for K virtual.\n"
+        },
+        {
+          "page": 11,
+          "role": "context",
+          "start_line": 3,
+          "end_line": 11,
+          "start_offset": 80,
+          "end_offset": 538,
+          "text": "LEMMA 5.\nI Q(Kvxv)= I Q(Kx),\nwhere x denotes a crossing in the diagram K , vxv denotes that x is ﬂanked by virtuals,\nand K x denotes the diagram obtained by smoothing the ﬂanking virtuals, and switching the\nintermediate crossing.\nIn other words, the I Q for a classical crossing ﬂanked by two virtual crossings is the same\nas the I Q of the diagram where the two virtual crossings are smoothed and the classical\ncrossing is switched.\nPROOF. See Figure 10. 2\n"
+        },
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 3,
+          "end_line": 10,
+          "start_offset": 80,
+          "end_offset": 514,
+          "text": "LEMMA 5.\nI Q(Kvxv)= I Q(Kx),\nwhere x denotes a crossing in the diagram K , vxv denotes that x is ﬂanked by virtuals,\nand K x denotes the diagram obtained by smoothing the ﬂanking virtuals, and switching the\nintermediate crossing.\nIn other words, the I Q for a classical crossing ﬂanked by two virtual crossings is the same\nas the I Q of the diagram where the two virtual crossings are smoothed and the classical\ncrossing is switched.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0019",
+          "quote": "A generalization of the fundamental group called the quandle, rack or crystal (depending\non notations and history) also assigns relations (in a different algebra) to each crossing. The\nquandle generalizes to the virtual category. We ﬁrst discuss the involutory quandle, I Q(K),\nfor a (virtual) knot or link K . The I Q(K) does not depend upon the local orientations of the\ndiagram and it assigns to each crossing the relation c= a∗ b as in Figure 10.\nThe operation a∗ b is a non-associative binary operation on the underlying set of the quan-\ndle, and it satisﬁes the following axioms:\n(1) a∗ a= a for all a.\n(2) (a∗ b)∗ b= a for all a and b.\n(3) (a∗ b)∗ c=(a∗ c)∗(b∗ c) for all a, b, c.\nThe algebra under these axioms with generators and relations as deﬁned above is called the\ninvolutory quandle, I Q(K). It is easy to see that the I Q(K) is well-deﬁned for K virtual.",
+          "evidence": {
+            "page": 10,
+            "start_line": 25,
+            "end_line": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0007",
+      "label": "经典结的扩展虚拟等价判别",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "经典结图",
+      "source_text": "THEOREM 6. If K and K ′ are classical knot diagrams such that K and K ′ are equivalent\nunder extended virtual Reidemeister moves, then K and K ′ are equivalent under classical\nReidemeister moves.\n",
+      "source_page": 13,
+      "source_statement": "THEOREM 6. If K and K ′ are classical knot diagrams such that K and K ′ are equivalent\nunder extended virtual Reidemeister moves, then K and K ′ are equivalent under classical\nReidemeister moves.",
+      "canonical_statement": "THEOREM 6. If K and K ′ are classical knot diagrams such that K and K ′ are equivalent\nunder extended virtual Reidemeister moves, then K and K ′ are equivalent under classical\nReidemeister moves.",
+      "mathematical_statement": "THEOREM 6. If K and K ′ are classical knot diagrams such that K and K ′ are equivalent\nunder extended virtual Reidemeister moves, then K and K ′ are equivalent under classical\nReidemeister moves.",
+      "dependencies": [
+        "n0010",
+        "n0024"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "K、K′ 为经典结图；等价分别指扩展虚 Reidemeister 变换与经典 Reidemeister 变换。",
+      "source_spans": [
+        {
+          "page": 13,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 19,
+          "start_offset": 948,
+          "end_offset": 1429,
+          "text": "PROOF. Note that longitudes are preserved under virtual moves (adding virtual crossings\nto the diagram does not change the expression for a longitude). Thus, an isomorphism from\nQ(K) to Q(K′) induced by extended moves preserves longitudes. Since the isomorphism\nclass of the quandle plus longitudes classiﬁes classical knots, we conclude that K and K′ are\nclassically equivalent. This completes the proof. 2\nREMARK . We would like to see a purely combinatorial proof of Theorem 6.\n"
+        },
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 11,
+          "end_line": 13,
+          "start_offset": 752,
+          "end_offset": 948,
+          "text": "THEOREM 6. If K and K ′ are classical knot diagrams such that K and K ′ are equivalent\nunder extended virtual Reidemeister moves, then K and K ′ are equivalent under classical\nReidemeister moves.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0008",
+      "label": "虚交叉夹住时的括号等式",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "局部图变换",
+      "source_text": "LEMMA 7. ⟨Kvxv⟩=⟨ Kx⟩ where x denotes a crossing in the diagram K , vxv denotes\nthat x is ﬂanked by virtuals and K x denotes the diagram obtained by smoothing the ﬂanking\nvirtuals and leaving the crossing the same.\n",
+      "source_page": 16,
+      "source_statement": "LEMMA 7. ⟨Kvxv⟩=⟨ Kx⟩ where x denotes a crossing in the diagram K , vxv denotes\nthat x is ﬂanked by virtuals and K x denotes the diagram obtained by smoothing the ﬂanking\nvirtuals and leaving the crossing the same.",
+      "canonical_statement": "LEMMA 7. ⟨Kvxv⟩=⟨ Kx⟩ where x denotes a crossing in the diagram K , vxv denotes\nthat x is ﬂanked by virtuals and K x denotes the diagram obtained by smoothing the ﬂanking\nvirtuals and leaving the crossing the same.",
+      "mathematical_statement": "LEMMA 7. ⟨Kvxv⟩=⟨ Kx⟩ where x denotes a crossing in the diagram K , vxv denotes\nthat x is ﬂanked by virtuals and K x denotes the diagram obtained by smoothing the ﬂanking\nvirtuals and leaving the crossing the same.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "K 为虚拟图；x 为经典交叉，Kx 为平滑夹住它的两个虚交叉所得图。",
+      "source_spans": [
+        {
+          "page": 16,
+          "role": "proof",
+          "start_line": 17,
+          "end_line": 35,
+          "start_offset": 789,
+          "end_offset": 2344,
+          "text": "PROOF. The proof is shown in Figure 16. 2\nNote that this result has the opposite form from our corresponding lemma concerning the\ninvolutory quandle I Q(K). As a result we obtain an example of a virtual knot that is non-\ntrivial (via the I Q) but has fK= 1. Hence we have a virtual knot K with a Jones polynomial\nequal to 1. The example is shown in Figure 17. Note that in Figure 10 we illustrated that\nthis K has the same involutory quandle as the trefoil knot. We saw in Section 4 that K is not\nequivalent to a classical knot.\nWe now compute the bracket polynomial for our previous example with a trivial fun-\ndamental group and we ﬁnd that ⟨K′⟩ = A2+ 1− A−4 and fK′ = (−A3)−2⟨K′⟩ =\nA−4+ A−6− A−10. Thus K′ has a non-trivial Jones polynomial. See Figure 18.\nIn Figure 18, we also indicate the result of placing the tangle W , discussed in Figure 13,\ninto another knot or link. Since this is the same as taking a connected sum with K′, it has\nthe effect of multiplying the bracket polynomial by A2+ 1− A−4. Thus, if L is any knot\nor link and K′+ L denotes the connected sum of K′ along some component of L, then\n⟨K′+ L⟩= (A2+ 1− A−4)⟨L⟩ while Q(K′+ L)= Q(L) (as we veriﬁed in the last section).\nThus for any knot L, successive connected sums withK′ produces an inﬁnite family of distinct\nvirtual knots, all having the same quandle (hence the same fundamental group).\nFinally, we note that if the knot is given as embedded inSg× I for a surface of genus g, and\nif its virtual knot diagram K is obtained by projecting the diagram on Sg into the plane, then"
+        },
+        {
+          "page": 17,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 27,
+          "start_offset": 0,
+          "end_offset": 1797,
+          "text": "Virtual knot theory 679\n⟨K\nK\n⟩=⟨ U\nU\n⟩=− A3\nFIGURE 17. A knotted virtual with a trivial Jones polynomial.\n⟨K⟩ computes the value of the extension of the bracket to the knots in Sg× I where all the\nloops have the same value d=− A2− A−2. This is the ﬁrst-order bracket for link diagrams\non a surface.\nIn Figure 4 we illustrated the non-trivial knot K with a trivial Jones polynomial as embedded\nin S1× I . This knot in S1× I is actually not trivial as can be seen from the higher Jones\npolynomials that discriminate loops in different isotopy classes on the surface.\nIn Figure 19 is another example of a virtual knot E and a corresponding embedding in\nS1× I . In this case, E is a trivial virtual knot (as is shown in Figure 3), but the embedding of\nE in S1× I is non-trivial (even though it has a trivial fundamental group and trivial bracket\npolynomial). The non-triviality of this embedding is seen by simply observing that it carries a\nnon-trivial ﬁrst homology class in the thickened torus. In fact, if you expand the state sum for\nthe bracket polynomial and keep track of the isotopy classes of the curves in the states, then\nthe bracket calculation also shows this non-triviality by exhibiting as its value a single state\nwith a non-contractible curve.\nVirtual knot theory provides a convenient calculus for working with knots in Sg× I . The\nvirtuals carry many properties of knots in Sg× I that are independent of the choice of embed-\nding and genus. This completes our quick survey of the properties of the bracket polynomial\nand Jones polynomial for virtual knots and links. Just as uncolorable graphs appear when one\ngoes beyond the plane (for planar graph coloring problems), so knots of unit Jones polynomial\nappear as we leave the diagrammatic plane into the realm of the Gauss codes.\n"
+        },
+        {
+          "page": 16,
+          "role": "statement",
+          "start_line": 14,
+          "end_line": 16,
+          "start_offset": 574,
+          "end_offset": 789,
+          "text": "LEMMA 7. ⟨Kvxv⟩=⟨ Kx⟩ where x denotes a crossing in the diagram K , vxv denotes\nthat x is ﬂanked by virtuals and K x denotes the diagram obtained by smoothing the ﬂanking\nvirtuals and leaving the crossing the same.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0011",
+      "label": "经典量子模型给出括号多项式",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "经典结链",
+      "source_text": "THEOREM 8. With Z(K) deﬁned as above and K a classical knot or link, Z (K)= d⟨K⟩\nwhere d=− A2− A−2.\n",
+      "source_page": 19,
+      "source_statement": "THEOREM 8. With Z(K) deﬁned as above and K a classical knot or link, Z (K)= d⟨K⟩\nwhere d=− A2− A−2.",
+      "canonical_statement": "THEOREM 8. With Z(K) deﬁned as above and K a classical knot or link, Z (K)= d⟨K⟩\nwhere d=− A2− A−2.",
+      "mathematical_statement": "THEOREM 8. With Z(K) deﬁned as above and K a classical knot or link, Z (K)= d⟨K⟩\nwhere d=− A2− A−2.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "K 为经典结或链；采用第19页指定的指标集及 M、R 张量；d=−A²−A⁻²。",
+      "source_spans": [
+        {
+          "page": 19,
+          "role": "proof",
+          "start_line": 24,
+          "end_line": 29,
+          "start_offset": 1435,
+          "end_offset": 1912,
+          "text": "PROOF. See [5]. 2\nFor this extension of Z(K) to virtuals, there is a state summation similar to that of the\nbracket polynomial. For this, let C be a diagram in the plane that has only virtual crossings.\nView this diagram as an immersion of a circle in the plane. Let rot (C) denote the absolute\nvalue of the Whitney degree of C as a immersion in the plane. (Since C is unoriented, only\nthe absolute value of the Whitney degree is well-deﬁned.) The Whitney degree of an oriented"
+        },
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 22,
+          "end_line": 23,
+          "start_offset": 1335,
+          "end_offset": 1435,
+          "text": "THEOREM 8. With Z(K) deﬁned as above and K a classical knot or link, Z (K)= d⟨K⟩\nwhere d=− A2− A−2.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0009",
+      "label": "虚正则同痕量子不变量的状态和",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "虚拟正则同痕",
+      "source_text": "PROPOSITION 9. The invariant of virtual regular isotopy Z(K) is described by the follow-\ning state summation:\nZ(K)=\n∑\nS\n⟨K|S⟩\n∏\nC∈S\nd(C),\nwhere the terms in this formula are as deﬁned above. Note that Z(K) reduces to d⟨K⟩ when\nK is a classical diagram.\n",
+      "source_page": 20,
+      "source_statement": "PROPOSITION 9. The invariant of virtual regular isotopy Z(K) is described by the follow-\ning state summation:\nZ(K)=\n∑\nS\n⟨K|S⟩\n∏\nC∈S\nd(C),\nwhere the terms in this formula are as deﬁned above. Note that Z(K) reduces to d⟨K⟩ when\nK is a classical diagram.",
+      "canonical_statement": "PROPOSITION 9. The invariant of virtual regular isotopy Z(K) is described by the follow-\ning state summation:\nZ(K)=\n∑\nS\n⟨K|S⟩\n∏\nC∈S\nd(C),\nwhere the terms in this formula are as deﬁned above. Note that Z(K) reduces to d⟨K⟩ when\nK is a classical diagram.",
+      "mathematical_statement": "PROPOSITION 9. The invariant of virtual regular isotopy Z(K) is described by the follow-\ning state summation:\nZ(K)=\n∑\nS\n⟨K|S⟩\n∏\nC∈S\nd(C),\nwhere the terms in this formula are as deﬁned above. Note that Z(K) reduces to d⟨K⟩ when\nK is a classical diagram.",
+      "dependencies": [
+        "n0011"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "K 为虚拟图；状态由平滑所有经典交叉得到；d(C) 依曲线的绝对 Whitney 度定义。",
+      "source_spans": [
+        {
+          "page": 20,
+          "role": "proof",
+          "start_line": 64,
+          "end_line": 67,
+          "start_offset": 943,
+          "end_offset": 1249,
+          "text": "PROOF. The proof is a calculation based on the tensor model explained in this section. The\ndetails of this calculation are omitted. 2\nREMARK . The state sum in Proposition 9 generalizes to an invariant of virtual regular\nisotopy with an inﬁnite number of polynomial variables, one for each regular homotopy"
+        },
+        {
+          "page": 21,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 35,
+          "start_offset": 0,
+          "end_offset": 1494,
+          "text": "Virtual knot theory 683\nD\nE\nF\n1\n2\n3\n123132\nFIGURE 21. D has unit a Jones polynomial and trivial fundamental group.\nclass of unoriented curve immersed in the plane. To make this generalization, let An for\nn = 0, 1, 2, 3,... denote a denumerable set of commuting independent variables. If C is\nan immersed curve in the plane, deﬁne Var(C)= An where n= rot(C), the absolute value\nof the Whitney degree of C. We take A1=− A2− A−2 as before, but the other variables are\nindependent of each other and of A.\nNow deﬁne the generalization of Z(K), denoted Z(K), by the formula\nZ(K)=\n∑\nS\n⟨K|S⟩\n∏\nC∈S\nVar(C).\nIn this deﬁnition, we have replaced the evaluation d(C) by the corresponding variable\nVar(C). In Figure 20 we illustrate the result of calculating Z(K) for a knot K with a unit\nJones polynomial. The result is\nZ(K)=(−A−5)A1+(A− A−3)A20.\nSince the coefﬁcients of A1 and A0 are themselves invariants of virtual regular isotopy, it\nfollows, as we already knew, that K is a non-trivial virtual. This non-triviality is detected\nby our reﬁnement Z(K) of the bracket polynomial. A similar phenomenon of reﬁnement of\ninvariants happens with other quantum link invariants. This will be the subject of a separate\npaper.\nWe end this section with an application of Proposition 9. Let D be the virtual knot diagram\nshown in Figure 21.\nIt is easy to see that D has an f -polynomial equal to 1, and hence a Jones polynomial equal\nto 1. Use Lemma 7 to show that⟨D⟩=− A3. D also has a trivial fundamental group and"
+        },
+        {
+          "page": 20,
+          "role": "statement",
+          "start_line": 53,
+          "end_line": 63,
+          "start_offset": 690,
+          "end_offset": 943,
+          "text": "PROPOSITION 9. The invariant of virtual regular isotopy Z(K) is described by the follow-\ning state summation:\nZ(K)=\n∑\nS\n⟨K|S⟩\n∏\nC∈S\nd(C),\nwhere the terms in this formula are as deﬁned above. Note that Z(K) reduces to d⟨K⟩ when\nK is a classical diagram.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0021",
+      "label": "型数等于顶点数时换交叉不变",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "图形有限型",
+      "source_text": "PROPOSITION 11. Let G be a graph with n vertices so that N (G)= n, conﬁgured as\na virtual diagram in the plane. Let (G|+) denote the diagram G with a speciﬁc crossing of\npositive type and(G|−) the diagram identical to G except that the crossing has been switched\nto one of negative type. Let (G|∗) denote the result of replacing this crossing by a graphical\nvertex. Let v be a Vassiliev invariant of type n = N(G). Then v(G|+)= v(G|−). Thus, a\nVassiliev invariant of type n is independent of the settings of the crossings (plus or minus) in\na diagram for G.\n",
+      "source_page": 25,
+      "source_statement": "PROPOSITION 11. Let G be a graph with n vertices so that N (G)= n, conﬁgured as\na virtual diagram in the plane. Let (G|+) denote the diagram G with a speciﬁc crossing of\npositive type and(G|−) the diagram identical to G except that the crossing has been switched\nto one of negative type. Let (G|∗) denote the result of replacing this crossing by a graphical\nvertex. Let v be a Vassiliev invariant of type n = N(G). Then v(G|+)= v(G|−). Thus, a\nVassiliev invariant of type n is independent of the settings of the crossings (plus or minus) in\na diagram for G.",
+      "canonical_statement": "PROPOSITION 11. Let G be a graph with n vertices so that N (G)= n, conﬁgured as\na virtual diagram in the plane. Let (G|+) denote the diagram G with a speciﬁc crossing of\npositive type and(G|−) the diagram identical to G except that the crossing has been switched\nto one of negative type. Let (G|∗) denote the result of replacing this crossing by a graphical\nvertex. Let v be a Vassiliev invariant of type n = N(G). Then v(G|+)= v(G|−). Thus, a\nVassiliev invariant of type n is independent of the settings of the crossings (plus or minus) in\na diagram for G.",
+      "mathematical_statement": "PROPOSITION 11. Let G be a graph with n vertices so that N (G)= n, conﬁgured as\na virtual diagram in the plane. Let (G|+) denote the diagram G with a speciﬁc crossing of\npositive type and(G|−) the diagram identical to G except that the crossing has been switched\nto one of negative type. Let (G|∗) denote the result of replacing this crossing by a graphical\nvertex. Let v be a Vassiliev invariant of type n = N(G). Then v(G|+)= v(G|−). Thus, a\nVassiliev invariant of type n is independent of the settings of the crossings (plus or minus) in\na diagram for G.",
+      "dependencies": [
+        "n0025"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 是平面中的虚拟图示，N(G)=n；指定交叉的正、负版本及将其替换为图形顶点的版本按原文记号表示。",
+      "source_spans": [
+        {
+          "page": 25,
+          "role": "proof",
+          "start_line": 18,
+          "end_line": 19,
+          "start_offset": 908,
+          "end_offset": 1069,
+          "text": "PROOF. v(G|+)−v(G|−)=v(G|∗) by the deﬁnition of a Vassiliev invariant. Butv(G|∗)=\n0 since(G|∗) has(n+ 1) vertices andv is of type n. This completes the proof. 2\n"
+        },
+        {
+          "page": 25,
+          "role": "statement",
+          "start_line": 11,
+          "end_line": 17,
+          "start_offset": 350,
+          "end_offset": 908,
+          "text": "PROPOSITION 11. Let G be a graph with n vertices so that N (G)= n, conﬁgured as\na virtual diagram in the plane. Let (G|+) denote the diagram G with a speciﬁc crossing of\npositive type and(G|−) the diagram identical to G except that the crossing has been switched\nto one of negative type. Let (G|∗) denote the result of replacing this crossing by a graphical\nvertex. Let v be a Vassiliev invariant of type n = N(G). Then v(G|+)= v(G|−). Thus, a\nVassiliev invariant of type n is independent of the settings of the crossings (plus or minus) in\na diagram for G.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0022",
+      "label": "经典图的值不依赖所指示的经典嵌入",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "经典图",
+      "source_text": "COROLLARY 12. If G andv are as in Proposition11, and G is a classical diagram (free of\nvirtual crossings), thenv(G) does not depend upon the classical embedding of G in R 3 that\nis indicated by the diagram.\n",
+      "source_page": 25,
+      "source_statement": "COROLLARY 12. If G andv are as in Proposition11, and G is a classical diagram (free of\nvirtual crossings), thenv(G) does not depend upon the classical embedding of G in R 3 that\nis indicated by the diagram.",
+      "canonical_statement": "COROLLARY 12. If G andv are as in Proposition11, and G is a classical diagram (free of\nvirtual crossings), thenv(G) does not depend upon the classical embedding of G in R 3 that\nis indicated by the diagram.",
+      "mathematical_statement": "COROLLARY 12. If G andv are as in Proposition11, and G is a classical diagram (free of\nvirtual crossings), thenv(G) does not depend upon the classical embedding of G in R 3 that\nis indicated by the diagram.",
+      "dependencies": [
+        "n0021"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G、v 满足命题11条件，且 G 为无虚交叉的经典图。",
+      "source_spans": [
+        {
+          "page": 25,
+          "role": "proof",
+          "start_line": 23,
+          "end_line": 29,
+          "start_offset": 1276,
+          "end_offset": 1770,
+          "text": "PROOF. This follows directly from the switching independence shown in Proposition 11.\n2\nFor virtual Vassiliev invariants, one should not expect the analog of this corollary to hold,\nbut in fact it does hold for the virtual Vassiliev invariants induced from fK(A). That is, we\nshall show that the Vassiliev invariantsvn(G) in the series FK(x) depend only on the chord\ndiagram associated with G when G is a virtual diagram with n graphical nodes. This is the\nsubject of the following subsection.\n"
+        },
+        {
+          "page": 25,
+          "role": "statement",
+          "start_line": 20,
+          "end_line": 22,
+          "start_offset": 1069,
+          "end_offset": 1276,
+          "text": "COROLLARY 12. If G andv are as in Proposition11, and G is a classical diagram (free of\nvirtual crossings), thenv(G) does not depend upon the classical embedding of G in R 3 that\nis indicated by the diagram.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0013",
+      "label": "Vassiliev 不变量递推与零阶项",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "虚拟图及其平滑",
+      "source_text": "THEOREM 13. With notation as above, the following recursion formula holds for the Vas-\nsiliev invariantsvn(G).\nvn(G∗)=\nn−1∑\nk=0\ncn,k(vk(G0)+ 2n−kvk(G∞)),\nwhere\n(2n−k(1+(−1)n−k+1)/(n− k)!= cn,k.\nThe value ofv0(K) on a virtual diagram without graphical nodes depends only on the number\nof components in the diagram, and is independent of the conﬁguration of virtual crossings.\nSpeciﬁcally,\nv0(K)=(−2)µ(K)−1,\nwhereµ(K) denotes the number of link components in K .\n",
+      "source_page": 26,
+      "source_statement": "THEOREM 13. With notation as above, the following recursion formula holds for the Vas-\nsiliev invariantsvn(G).\nvn(G∗)=\nn−1∑\nk=0\ncn,k(vk(G0)+ 2n−kvk(G∞)),\nwhere\n(2n−k(1+(−1)n−k+1)/(n− k)!= cn,k.\nThe value ofv0(K) on a virtual diagram without graphical nodes depends only on the number\nof components in the diagram, and is independent of the conﬁguration of virtual crossings.\nSpeciﬁcally,\nv0(K)=(−2)µ(K)−1,\nwhereµ(K) denotes the number of link components in K .",
+      "canonical_statement": "THEOREM 13. With notation as above, the following recursion formula holds for the Vas-\nsiliev invariantsvn(G).\nvn(G∗)=\nn−1∑\nk=0\ncn,k(vk(G0)+ 2n−kvk(G∞)),\nwhere\n(2n−k(1+(−1)n−k+1)/(n− k)!= cn,k.\nThe value ofv0(K) on a virtual diagram without graphical nodes depends only on the number\nof components in the diagram, and is independent of the conﬁguration of virtual crossings.\nSpeciﬁcally,\nv0(K)=(−2)µ(K)−1,\nwhereµ(K) denotes the number of link components in K .",
+      "mathematical_statement": "THEOREM 13. With notation as above, the following recursion formula holds for the Vas-\nsiliev invariantsvn(G).\nvn(G∗)=\nn−1∑\nk=0\ncn,k(vk(G0)+ 2n−kvk(G∞)),\nwhere\n(2n−k(1+(−1)n−k+1)/(n− k)!= cn,k.\nThe value ofv0(K) on a virtual diagram without graphical nodes depends only on the number\nof components in the diagram, and is independent of the conﬁguration of virtual crossings.\nSpeciﬁcally,\nv0(K)=(−2)µ(K)−1,\nwhereµ(K) denotes the number of link components in K .",
+      "dependencies": [
+        "n0033",
+        "n0015",
+        "n0016",
+        "n0017"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用前文 f_K(A)、虚拟括号及 Vassiliev 系数 v_n(K) 的定义；G∗ 有一个图形顶点，G_0、G_∞ 为其两种平滑。",
+      "source_spans": [
+        {
+          "page": 27,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 44,
+          "start_offset": 24,
+          "end_offset": 1457,
+          "text": "PROOF OF THEOREM 13. Recall from Section 5 that\nfG+=− A−2 fG0− A−4 fG∞,\nfG−=− A+2 fG0− A+4 fG∞.\nHence,\nfG∗=(A2− A−2) fG0+(A4− A−4) fG∞.\nNow suppose that\nfG0=\n∑\ni\nai Ani\nand that\nfG∞=\n∑\ni\nbi Ami.\nThen,\nfG∗=\n∑\ni\nai Ani+2− ai Ani−2+ bi Ami+4− bi Ami−4.\nTherefore\nvn(G∗)=(1/n!)\n∑\ni\nai((ni+ 2)n−(ni− 2)n)+ bi((mi+ 4)n−(mi− 4)n).\nThe ﬁrst part of Theorem 13 follows from this formula by a direct application of the binomial\ntheorem. For the second part, note that\nv0(K)= fK(1)=(−1)w(K)⟨K⟩(1).\nFor A= 1, it is easy to see that the only effect of the matrix model of Section6 on the bracket\ncalculation is to multiply it by (−1)cv(K) where cv(K) is the number of virtual crossings in\nK . That is,\nd⟨K⟩(1)=(−1)cv(K)Z(K)(1),\nwhere Z(K)(1) is the matrix model of Section 6 evaluated at A= 1.\nIn this matrix model, there is no difference (at A= 1) between the crossings and the vir-\ntual crossings. They are both algebraically crossed Kronecker deltas. Consequently, Z(K)=\nZ(K′) where K′ is the same diagram as K with all the virtual crossings replaced by (ﬂat)\nclassical crossings. Then it follows from the regular isotopy invariance of Z that Z(K′)(1)=\n(−2)µ(K)(−1)c(K′) where c(K′) is the total number of crossings in K′. Note that the value of\nd=− 2 when A= 1. Hence\nv0(K)=(−1)w(K)(−1)cv(K)(−1)c(K′)(−2)µ(K)−1.\nNow we know thatw(K)+ cv(K) is congruent modulo 2 to c(K′). Therefore\nv0(K)=(−2)µ(K)−1.\nThis completes the proof of the theorem. 2"
+        },
+        {
+          "page": 26,
+          "role": "statement",
+          "start_line": 27,
+          "end_line": 39,
+          "start_offset": 1180,
+          "end_offset": 1641,
+          "text": "THEOREM 13. With notation as above, the following recursion formula holds for the Vas-\nsiliev invariantsvn(G).\nvn(G∗)=\nn−1∑\nk=0\ncn,k(vk(G0)+ 2n−kvk(G∞)),\nwhere\n(2n−k(1+(−1)n−k+1)/(n− k)!= cn,k.\nThe value ofv0(K) on a virtual diagram without graphical nodes depends only on the number\nof components in the diagram, and is independent of the conﬁguration of virtual crossings.\nSpeciﬁcally,\nv0(K)=(−2)µ(K)−1,\nwhereµ(K) denotes the number of link components in K .\n"
+        }
+      ]
+    },
+    {
+      "id": "n0014",
+      "label": "Jones 诱导权系统不依赖虚交叉",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "n 顶点虚拟图",
+      "source_text": "COROLLARY 14. The Vassiliev invariantsvn(G) in the series F K(x) depend only on the\nchord diagram associated with G when G is a virtual diagram with n graphical nodes. Hence,\nthe weight systems for the invariantsvn(G) do not depend upon virtual crossings.\n",
+      "source_page": 26,
+      "source_statement": "COROLLARY 14. The Vassiliev invariantsvn(G) in the series F K(x) depend only on the\nchord diagram associated with G when G is a virtual diagram with n graphical nodes. Hence,\nthe weight systems for the invariantsvn(G) do not depend upon virtual crossings.",
+      "canonical_statement": "COROLLARY 14. The Vassiliev invariantsvn(G) in the series F K(x) depend only on the\nchord diagram associated with G when G is a virtual diagram with n graphical nodes. Hence,\nthe weight systems for the invariantsvn(G) do not depend upon virtual crossings.",
+      "mathematical_statement": "COROLLARY 14. The Vassiliev invariantsvn(G) in the series F K(x) depend only on the\nchord diagram associated with G when G is a virtual diagram with n graphical nodes. Hence,\nthe weight systems for the invariantsvn(G) do not depend upon virtual crossings.",
+      "dependencies": [
+        "n0013"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 为有 n 个图形顶点的虚拟图；v_n 为 F_K(x) 的系数。",
+      "source_spans": [
+        {
+          "page": 26,
+          "role": "proof",
+          "start_line": 43,
+          "end_line": 46,
+          "start_offset": 1897,
+          "end_offset": 2182,
+          "text": "PROOF OF COROLLARY 14. This follows directly from Theorem 13 since the recursion\nformula in that theorem computesvn(G) for a graph G with n nodes in terms ofv0(K) for a\ncollection of virtual knots{K}. Sincev0 is independent of virtual crossings, so isvn(G). This\ncompletes the proof. 2"
+        },
+        {
+          "page": 27,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 44,
+          "start_offset": 0,
+          "end_offset": 1457,
+          "text": "Virtual knot theory 689\nPROOF OF THEOREM 13. Recall from Section 5 that\nfG+=− A−2 fG0− A−4 fG∞,\nfG−=− A+2 fG0− A+4 fG∞.\nHence,\nfG∗=(A2− A−2) fG0+(A4− A−4) fG∞.\nNow suppose that\nfG0=\n∑\ni\nai Ani\nand that\nfG∞=\n∑\ni\nbi Ami.\nThen,\nfG∗=\n∑\ni\nai Ani+2− ai Ani−2+ bi Ami+4− bi Ami−4.\nTherefore\nvn(G∗)=(1/n!)\n∑\ni\nai((ni+ 2)n−(ni− 2)n)+ bi((mi+ 4)n−(mi− 4)n).\nThe ﬁrst part of Theorem 13 follows from this formula by a direct application of the binomial\ntheorem. For the second part, note that\nv0(K)= fK(1)=(−1)w(K)⟨K⟩(1).\nFor A= 1, it is easy to see that the only effect of the matrix model of Section6 on the bracket\ncalculation is to multiply it by (−1)cv(K) where cv(K) is the number of virtual crossings in\nK . That is,\nd⟨K⟩(1)=(−1)cv(K)Z(K)(1),\nwhere Z(K)(1) is the matrix model of Section 6 evaluated at A= 1.\nIn this matrix model, there is no difference (at A= 1) between the crossings and the vir-\ntual crossings. They are both algebraically crossed Kronecker deltas. Consequently, Z(K)=\nZ(K′) where K′ is the same diagram as K with all the virtual crossings replaced by (ﬂat)\nclassical crossings. Then it follows from the regular isotopy invariance of Z that Z(K′)(1)=\n(−2)µ(K)(−1)c(K′) where c(K′) is the total number of crossings in K′. Note that the value of\nd=− 2 when A= 1. Hence\nv0(K)=(−1)w(K)(−1)cv(K)(−1)c(K′)(−2)µ(K)−1.\nNow we know thatw(K)+ cv(K) is congruent modulo 2 to c(K′). Therefore\nv0(K)=(−2)µ(K)−1.\nThis completes the proof of the theorem. 2"
+        },
+        {
+          "page": 26,
+          "role": "statement",
+          "start_line": 40,
+          "end_line": 42,
+          "start_offset": 1641,
+          "end_offset": 1897,
+          "text": "COROLLARY 14. The Vassiliev invariantsvn(G) in the series F K(x) depend only on the\nchord diagram associated with G when G is a virtual diagram with n graphical nodes. Hence,\nthe weight systems for the invariantsvn(G) do not depend upon virtual crossings.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0015",
+      "label": "零阶项的括号表达式",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "单个虚拟结图",
+      "source_text": "v0(K)= fK(1)=(−1)w(K)⟨K⟩(1).\n",
+      "source_page": 27,
+      "source_statement": "v0(K)= fK(1)=(−1)w(K)⟨K⟩(1).",
+      "canonical_statement": "v0(K)= fK(1)=(−1)w(K)⟨K⟩(1).",
+      "mathematical_statement": "v0(K)= fK(1)=(−1)w(K)⟨K⟩(1).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "K 为虚拟结图；f_K 为文中归一化多项式，w(K) 为绕数，\\langle K\\rangle 为括号多项式。",
+      "source_spans": [
+        {
+          "page": 27,
+          "role": "statement",
+          "start_line": 29,
+          "end_line": 29,
+          "start_offset": 482,
+          "end_offset": 511,
+          "text": "v0(K)= fK(1)=(−1)w(K)⟨K⟩(1).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0016",
+      "label": "零阶不变量仅依赖分支数",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "A=1 的虚拟图",
+      "source_text": "K . That is,\nd⟨K⟩(1)=(−1)cv(K)Z(K)(1),\n",
+      "source_page": 27,
+      "source_statement": "K . That is,\nd⟨K⟩(1)=(−1)cv(K)Z(K)(1),",
+      "canonical_statement": "K . That is,\nd⟨K⟩(1)=(−1)cv(K)Z(K)(1),",
+      "mathematical_statement": "K . That is,\nd⟨K⟩(1)=(−1)cv(K)Z(K)(1),",
+      "dependencies": [
+        "n0015",
+        "n0034",
+        "n0017"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "K为虚拟图；w(K)为 writhe，cv(K)为虚交叉数，μ(K)为分支数。",
+      "source_spans": [
+        {
+          "page": 27,
+          "role": "proof",
+          "start_line": 29,
+          "end_line": 43,
+          "start_offset": 482,
+          "end_offset": 1415,
+          "text": "v0(K)= fK(1)=(−1)w(K)⟨K⟩(1).\nFor A= 1, it is easy to see that the only effect of the matrix model of Section6 on the bracket\ncalculation is to multiply it by (−1)cv(K) where cv(K) is the number of virtual crossings in\nK . That is,\nd⟨K⟩(1)=(−1)cv(K)Z(K)(1),\nwhere Z(K)(1) is the matrix model of Section 6 evaluated at A= 1.\nIn this matrix model, there is no difference (at A= 1) between the crossings and the vir-\ntual crossings. They are both algebraically crossed Kronecker deltas. Consequently, Z(K)=\nZ(K′) where K′ is the same diagram as K with all the virtual crossings replaced by (ﬂat)\nclassical crossings. Then it follows from the regular isotopy invariance of Z that Z(K′)(1)=\n(−2)µ(K)(−1)c(K′) where c(K′) is the total number of crossings in K′. Note that the value of\nd=− 2 when A= 1. Hence\nv0(K)=(−1)w(K)(−1)cv(K)(−1)c(K′)(−2)µ(K)−1.\nNow we know thatw(K)+ cv(K) is congruent modulo 2 to c(K′). Therefore\nv0(K)=(−2)µ(K)−1.\n"
+        },
+        {
+          "page": 27,
+          "role": "statement",
+          "start_line": 32,
+          "end_line": 33,
+          "start_offset": 700,
+          "end_offset": 739,
+          "text": "K . That is,\nd⟨K⟩(1)=(−1)cv(K)Z(K)(1),\n"
+        }
+      ]
+    },
+    {
+      "id": "n0023",
+      "label": "虚拟交叉与虚拟图的等价约定",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "I shall deﬁne a virtual knot (or link) diagram. The deﬁnition of a virtual diagram is just\nthis: we allow a new sort of crossing, denoted as shown in Figure 1 as a 4-valent vertex with\na small circle around it. This sort of crossing is called virtual. It comes in only one ﬂavor.\nYou cannot switch over and under in a virtual crossing. However, the idea is not that a virtual\ncrossing is just an ordinary graphical vertex. Rather, the idea is that the virtual crossing is not\nreally there.\nIf I draw a non-planar graph in the plane, it necessarily acquires virtual crossings. These\ncrossings are not part of the structure of the graph itself. They are artifacts of the drawing of\nthe graph in the plane. The graph theorist often removes a crossing in the plane by making\nit into a knot theorist’s crossing, thereby indicating a particular embedding of the graph in\nthree-dimensional space. This is just what we do not do with our virtual knot crossings, for\nthen they would be indistinct from classical crossings. The virtual crossings are not there. We\nshall make sense of that property by the following axioms generalizing classical Reidemeister\nmoves. See Figure 2.\nThe moves fall into three types: (a) classical Reidemeister moves relating classical cross-\nings; (b) shadowed versions of Reidemeister moves relating only virtual crossings; and (c) a\ntriangle move that relates two virtual crossings and one classical crossing.\n",
+      "source_page": 2,
+      "source_statement": "I shall deﬁne a virtual knot (or link) diagram. The deﬁnition of a virtual diagram is just\nthis: we allow a new sort of crossing, denoted as shown in Figure 1 as a 4-valent vertex with\na small circle around it. This sort of crossing is called virtual. It comes in only one ﬂavor.\nYou cannot switch over and under in a virtual crossing. However, the idea is not that a virtual\ncrossing is just an ordinary graphical vertex. Rather, the idea is that the virtual crossing is not\nreally there.\nIf I draw a non-planar graph in the plane, it necessarily acquires virtual crossings. These\ncrossings are not part of the structure of the graph itself. They are artifacts of the drawing of\nthe graph in the plane. The graph theorist often removes a crossing in the plane by making\nit into a knot theorist’s crossing, thereby indicating a particular embedding of the graph in\nthree-dimensional space. This is just what we do not do with our virtual knot crossings, for\nthen they would be indistinct from classical crossings. The virtual crossings are not there. We\nshall make sense of that property by the following axioms generalizing classical Reidemeister\nmoves. See Figure 2.\nThe moves fall into three types: (a) classical Reidemeister moves relating classical cross-\nings; (b) shadowed versions of Reidemeister moves relating only virtual crossings; and (c) a\ntriangle move that relates two virtual crossings and one classical crossing.\nThe last move (type c) is the embodiment of our principle that the virtual crossings are not\nreally there. Suppose that an arc is free of classical crossings. Then that arc can be arbitrarily\nmoved (holding its endpoints ﬁxed) to any new location. The new location will reveal a new\nset of virtual crossings if the arc that is moved is placed transversally to the remaining part of\nthe diagram. See Figure 3 for illustrations of this process and for an example of unknotting of\na virtual diagram.\nThe theory of virtual knots is constructed on this combinatorial basis—in terms of the gen-\neralized Reidemeister moves. We will make invariants of virtual knots by ﬁnding functions\nwell deﬁned on virtual diagrams that are unchanged under the application of the virtual moves.",
+      "canonical_statement": "I shall deﬁne a virtual knot (or link) diagram. The deﬁnition of a virtual diagram is just\nthis: we allow a new sort of crossing, denoted as shown in Figure 1 as a 4-valent vertex with\na small circle around it. This sort of crossing is called virtual. It comes in only one ﬂavor.\nYou cannot switch over and under in a virtual crossing. However, the idea is not that a virtual\ncrossing is just an ordinary graphical vertex. Rather, the idea is that the virtual crossing is not\nreally there.\nIf I draw a non-planar graph in the plane, it necessarily acquires virtual crossings. These\ncrossings are not part of the structure of the graph itself. They are artifacts of the drawing of\nthe graph in the plane. The graph theorist often removes a crossing in the plane by making\nit into a knot theorist’s crossing, thereby indicating a particular embedding of the graph in\nthree-dimensional space. This is just what we do not do with our virtual knot crossings, for\nthen they would be indistinct from classical crossings. The virtual crossings are not there. We\nshall make sense of that property by the following axioms generalizing classical Reidemeister\nmoves. See Figure 2.\nThe moves fall into three types: (a) classical Reidemeister moves relating classical cross-\nings; (b) shadowed versions of Reidemeister moves relating only virtual crossings; and (c) a\ntriangle move that relates two virtual crossings and one classical crossing.\nThe last move (type c) is the embodiment of our principle that the virtual crossings are not\nreally there. Suppose that an arc is free of classical crossings. Then that arc can be arbitrarily\nmoved (holding its endpoints ﬁxed) to any new location. The new location will reveal a new\nset of virtual crossings if the arc that is moved is placed transversally to the remaining part of\nthe diagram. See Figure 3 for illustrations of this process and for an example of unknotting of\na virtual diagram.\nThe theory of virtual knots is constructed on this combinatorial basis—in terms of the gen-\neralized Reidemeister moves. We will make invariants of virtual knots by ﬁnding functions\nwell deﬁned on virtual diagrams that are unchanged under the application of the virtual moves.",
+      "mathematical_statement": "I shall deﬁne a virtual knot (or link) diagram. The deﬁnition of a virtual diagram is just\nthis: we allow a new sort of crossing, denoted as shown in Figure 1 as a 4-valent vertex with\na small circle around it. This sort of crossing is called virtual. It comes in only one ﬂavor.\nYou cannot switch over and under in a virtual crossing. However, the idea is not that a virtual\ncrossing is just an ordinary graphical vertex. Rather, the idea is that the virtual crossing is not\nreally there.\nIf I draw a non-planar graph in the plane, it necessarily acquires virtual crossings. These\ncrossings are not part of the structure of the graph itself. They are artifacts of the drawing of\nthe graph in the plane. The graph theorist often removes a crossing in the plane by making\nit into a knot theorist’s crossing, thereby indicating a particular embedding of the graph in\nthree-dimensional space. This is just what we do not do with our virtual knot crossings, for\nthen they would be indistinct from classical crossings. The virtual crossings are not there. We\nshall make sense of that property by the following axioms generalizing classical Reidemeister\nmoves. See Figure 2.\nThe moves fall into three types: (a) classical Reidemeister moves relating classical cross-\nings; (b) shadowed versions of Reidemeister moves relating only virtual crossings; and (c) a\ntriangle move that relates two virtual crossings and one classical crossing.\nThe last move (type c) is the embodiment of our principle that the virtual crossings are not\nreally there. Suppose that an arc is free of classical crossings. Then that arc can be arbitrarily\nmoved (holding its endpoints ﬁxed) to any new location. The new location will reveal a new\nset of virtual crossings if the arc that is moved is placed transversally to the remaining part of\nthe diagram. See Figure 3 for illustrations of this process and for an example of unknotting of\na virtual diagram.\nThe theory of virtual knots is constructed on this combinatorial basis—in terms of the gen-\neralized Reidemeister moves. We will make invariants of virtual knots by ﬁnding functions\nwell deﬁned on virtual diagrams that are unchanged under the application of the virtual moves.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "虚拟结图由经典交叉与虚交叉组成；虚拟交叉只有一种类型，不区分上下。",
+      "source_spans": [
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 6,
+          "end_line": 22,
+          "start_offset": 271,
+          "end_offset": 1702,
+          "text": "I shall deﬁne a virtual knot (or link) diagram. The deﬁnition of a virtual diagram is just\nthis: we allow a new sort of crossing, denoted as shown in Figure 1 as a 4-valent vertex with\na small circle around it. This sort of crossing is called virtual. It comes in only one ﬂavor.\nYou cannot switch over and under in a virtual crossing. However, the idea is not that a virtual\ncrossing is just an ordinary graphical vertex. Rather, the idea is that the virtual crossing is not\nreally there.\nIf I draw a non-planar graph in the plane, it necessarily acquires virtual crossings. These\ncrossings are not part of the structure of the graph itself. They are artifacts of the drawing of\nthe graph in the plane. The graph theorist often removes a crossing in the plane by making\nit into a knot theorist’s crossing, thereby indicating a particular embedding of the graph in\nthree-dimensional space. This is just what we do not do with our virtual knot crossings, for\nthen they would be indistinct from classical crossings. The virtual crossings are not there. We\nshall make sense of that property by the following axioms generalizing classical Reidemeister\nmoves. See Figure 2.\nThe moves fall into three types: (a) classical Reidemeister moves relating classical cross-\nings; (b) shadowed versions of Reidemeister moves relating only virtual crossings; and (c) a\ntriangle move that relates two virtual crossings and one classical crossing.\n"
+        },
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 31,
+          "start_offset": 1702,
+          "end_offset": 2476,
+          "text": "The last move (type c) is the embodiment of our principle that the virtual crossings are not\nreally there. Suppose that an arc is free of classical crossings. Then that arc can be arbitrarily\nmoved (holding its endpoints ﬁxed) to any new location. The new location will reveal a new\nset of virtual crossings if the arc that is moved is placed transversally to the remaining part of\nthe diagram. See Figure 3 for illustrations of this process and for an example of unknotting of\na virtual diagram.\nThe theory of virtual knots is constructed on this combinatorial basis—in terms of the gen-\neralized Reidemeister moves. We will make invariants of virtual knots by ﬁnding functions\nwell deﬁned on virtual diagrams that are unchanged under the application of the virtual moves.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0024",
+      "label": "经典结由 quandle 与 longitude 分类",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "经典结",
+      "source_text": "Q(K) to Q(K′) induced by extended moves preserves longitudes. Since the isomorphism\nclass of the quandle plus longitudes classiﬁes classical knots, we conclude that K and K′ are\n",
+      "source_page": 13,
+      "source_statement": "Q(K) to Q(K′) induced by extended moves preserves longitudes. Since the isomorphism\nclass of the quandle plus longitudes classiﬁes classical knots, we conclude that K and K′ are",
+      "canonical_statement": "Q(K) to Q(K′) induced by extended moves preserves longitudes. Since the isomorphism\nclass of the quandle plus longitudes classiﬁes classical knots, we conclude that K and K′ are",
+      "mathematical_statement": "Q(K) to Q(K′) induced by extended moves preserves longitudes. Since the isomorphism\nclass of the quandle plus longitudes classiﬁes classical knots, we conclude that K and K′ are",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "K、K′ 为经典结图；quandle 同构须保 longitude。",
+      "source_spans": [
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 16,
+          "end_line": 17,
+          "start_offset": 1126,
+          "end_offset": 1304,
+          "text": "Q(K) to Q(K′) induced by extended moves preserves longitudes. Since the isomorphism\nclass of the quandle plus longitudes classiﬁes classical knots, we conclude that K and K′ are\n"
+        }
+      ]
+    },
+    {
+      "id": "n0026",
+      "label": "平面 O/U 码确定交叉符号",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "平面 O/U 码",
+      "source_text": "In reconstructing a shadow from a Gauss code, there is a choice of local orientation of\nthe ﬁrst crossing in the code. From then on, the local orientations are determined by the\nreconstruction algorithm. See Figure 8 for an example of the procedure. Once we specify\nthe local orientations in the code, the corresponding signs of the crossings are determined by\nwhether there is an O or a U in the code. Thus up to these initial choices of orientation, the\nsigns in an O/U code are all determined if the code is planar. It is this result that gives the\nproof of Theorem 2.",
+      "source_page": 8,
+      "source_statement": "In reconstructing a shadow from a Gauss code, there is a choice of local orientation of\nthe ﬁrst crossing in the code. From then on, the local orientations are determined by the\nreconstruction algorithm. See Figure 8 for an example of the procedure. Once we specify\nthe local orientations in the code, the corresponding signs of the crossings are determined by\nwhether there is an O or a U in the code. Thus up to these initial choices of orientation, the\nsigns in an O/U code are all determined if the code is planar. It is this result that gives the\nproof of Theorem 2.",
+      "canonical_statement": "In reconstructing a shadow from a Gauss code, there is a choice of local orientation of\nthe ﬁrst crossing in the code. From then on, the local orientations are determined by the\nreconstruction algorithm. See Figure 8 for an example of the procedure. Once we specify\nthe local orientations in the code, the corresponding signs of the crossings are determined by\nwhether there is an O or a U in the code. Thus up to these initial choices of orientation, the\nsigns in an O/U code are all determined if the code is planar. It is this result that gives the\nproof of Theorem 2.",
+      "mathematical_statement": "In reconstructing a shadow from a Gauss code, there is a choice of local orientation of\nthe ﬁrst crossing in the code. From then on, the local orientations are determined by the\nreconstruction algorithm. See Figure 8 for an example of the procedure. Once we specify\nthe local orientations in the code, the corresponding signs of the crossings are determined by\nwhether there is an O or a U in the code. Thus up to these initial choices of orientation, the\nsigns in an O/U code are all determined if the code is planar. It is this result that gives the\nproof of Theorem 2.",
+      "dependencies": [
+        "n0003",
+        "n0004"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "平面 O/U 码及其重构算法；初始交叉局部取向可作选择。",
+      "source_spans": [
+        {
+          "page": 8,
+          "role": "statement",
+          "start_line": 33,
+          "end_line": 39,
+          "start_offset": 1920,
+          "end_offset": 2491,
+          "text": "In reconstructing a shadow from a Gauss code, there is a choice of local orientation of\nthe ﬁrst crossing in the code. From then on, the local orientations are determined by the\nreconstruction algorithm. See Figure 8 for an example of the procedure. Once we specify\nthe local orientations in the code, the corresponding signs of the crossings are determined by\nwhether there is an O or a U in the code. Thus up to these initial choices of orientation, the\nsigns in an O/U code are all determined if the code is planar. It is this result that gives the\nproof of Theorem 2."
+        }
+      ]
+    },
+    {
+      "id": "n0033",
+      "label": "图形顶点的括号交叉差",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "虚拟图及其平滑",
+      "source_text": "PROOF OF THEOREM 13. Recall from Section 5 that\nfG+=− A−2 fG0− A−4 fG∞,\nfG−=− A+2 fG0− A+4 fG∞.\nHence,\nfG∗=(A2− A−2) fG0+(A4− A−4) fG∞.\n",
+      "source_page": 27,
+      "source_statement": "PROOF OF THEOREM 13. Recall from Section 5 that\nfG+=− A−2 fG0− A−4 fG∞,\nfG−=− A+2 fG0− A+4 fG∞.\nHence,\nfG∗=(A2− A−2) fG0+(A4− A−4) fG∞.",
+      "canonical_statement": "PROOF OF THEOREM 13. Recall from Section 5 that\nfG+=− A−2 fG0− A−4 fG∞,\nfG−=− A+2 fG0− A+4 fG∞.\nHence,\nfG∗=(A2− A−2) fG0+(A4− A−4) fG∞.",
+      "mathematical_statement": "PROOF OF THEOREM 13. Recall from Section 5 that\nfG+=− A−2 fG0− A−4 fG∞,\nfG−=− A+2 fG0− A+4 fG∞.\nHence,\nfG∗=(A2− A−2) fG0+(A4− A−4) fG∞.",
+      "dependencies": [
+        "n0008"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "采用第5节的括号多项式记号；G*、G+、G−、G0、G∞按定理13的记号。",
+      "source_spans": [
+        {
+          "page": 27,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 6,
+          "start_offset": 24,
+          "end_offset": 160,
+          "text": "PROOF OF THEOREM 13. Recall from Section 5 that\nfG+=− A−2 fG0− A−4 fG∞,\nfG−=− A+2 fG0− A+4 fG∞.\nHence,\nfG∗=(A2− A−2) fG0+(A4− A−4) fG∞.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0034",
+      "label": "A=1 时括号与矩阵模型的关系",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "虚拟图的 A=1 矩阵模型",
+      "source_text": "For A= 1, it is easy to see that the only effect of the matrix model of Section6 on the bracket\ncalculation is to multiply it by (−1)cv(K) where cv(K) is the number of virtual crossings in\nK . That is,\nd⟨K⟩(1)=(−1)cv(K)Z(K)(1),\nwhere Z(K)(1) is the matrix model of Section 6 evaluated at A= 1.\n",
+      "source_page": 27,
+      "source_statement": "For A= 1, it is easy to see that the only effect of the matrix model of Section6 on the bracket\ncalculation is to multiply it by (−1)cv(K) where cv(K) is the number of virtual crossings in\nK . That is,\nd⟨K⟩(1)=(−1)cv(K)Z(K)(1),\nwhere Z(K)(1) is the matrix model of Section 6 evaluated at A= 1.",
+      "canonical_statement": "For A= 1, it is easy to see that the only effect of the matrix model of Section6 on the bracket\ncalculation is to multiply it by (−1)cv(K) where cv(K) is the number of virtual crossings in\nK . That is,\nd⟨K⟩(1)=(−1)cv(K)Z(K)(1),\nwhere Z(K)(1) is the matrix model of Section 6 evaluated at A= 1.",
+      "mathematical_statement": "For A= 1, it is easy to see that the only effect of the matrix model of Section6 on the bracket\ncalculation is to multiply it by (−1)cv(K) where cv(K) is the number of virtual crossings in\nK . That is,\nd⟨K⟩(1)=(−1)cv(K)Z(K)(1),\nwhere Z(K)(1) is the matrix model of Section 6 evaluated at A= 1.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "K 为虚拟结图；cv(K) 为其虚交叉数；A=1。",
+      "source_spans": [
+        {
+          "page": 27,
+          "role": "statement",
+          "start_line": 30,
+          "end_line": 34,
+          "start_offset": 511,
+          "end_offset": 805,
+          "text": "For A= 1, it is easy to see that the only effect of the matrix model of Section6 on the bracket\ncalculation is to multiply it by (−1)cv(K) where cv(K) is the number of virtual crossings in\nK . That is,\nd⟨K⟩(1)=(−1)cv(K)Z(K)(1),\nwhere Z(K)(1) is the matrix model of Section 6 evaluated at A= 1.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0002",
+      "label": "虚拟变换保持 longitude",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理 6 的经典结图",
+      "source_text": "PROOF. Note that longitudes are preserved under virtual moves (adding virtual crossings\nto the diagram does not change the expression for a longitude). Thus, an isomorphism from\n",
+      "source_page": 13,
+      "source_statement": "PROOF. Note that longitudes are preserved under virtual moves (adding virtual crossings\nto the diagram does not change the expression for a longitude). Thus, an isomorphism from",
+      "canonical_statement": "PROOF. Note that longitudes are preserved under virtual moves (adding virtual crossings\nto the diagram does not change the expression for a longitude). Thus, an isomorphism from",
+      "mathematical_statement": "PROOF. Note that longitudes are preserved under virtual moves (adding virtual crossings\nto the diagram does not change the expression for a longitude). Thus, an isomorphism from",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "定理 6 中，K、K′ 是经典结图，且在扩展虚拟 Reidemeister 移动下等价。\n原文沿用的对象：n0023",
+      "source_spans": [
+        {
+          "page": 13,
+          "role": "context",
+          "start_line": 14,
+          "end_line": 16,
+          "start_offset": 948,
+          "end_offset": 1210,
+          "text": "PROOF. Note that longitudes are preserved under virtual moves (adding virtual crossings\nto the diagram does not change the expression for a longitude). Thus, an isomorphism from\nQ(K) to Q(K′) induced by extended moves preserves longitudes. Since the isomorphism\n"
+        },
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 14,
+          "end_line": 15,
+          "start_offset": 948,
+          "end_offset": 1126,
+          "text": "PROOF. Note that longitudes are preserved under virtual moves (adding virtual crossings\nto the diagram does not change the expression for a longitude). Thus, an isomorphism from\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0023",
+          "quote": "PROOF. Note that longitudes are preserved under virtual moves (adding virtual crossings\nto the diagram does not change the expression for a longitude). Thus, an isomorphism from\nQ(K) to Q(K′) induced by extended moves preserves longitudes. Since the isomorphism",
+          "evidence": {
+            "page": 13,
+            "start_line": 14,
+            "end_line": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0010",
+      "label": "扩展变换诱导的同构保 longitude",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理 6 的经典结图",
+      "source_text": "to the diagram does not change the expression for a longitude). Thus, an isomorphism from\nQ(K) to Q(K′) induced by extended moves preserves longitudes. Since the isomorphism\n",
+      "source_page": 13,
+      "source_statement": "to the diagram does not change the expression for a longitude). Thus, an isomorphism from\nQ(K) to Q(K′) induced by extended moves preserves longitudes. Since the isomorphism",
+      "canonical_statement": "to the diagram does not change the expression for a longitude). Thus, an isomorphism from\nQ(K) to Q(K′) induced by extended moves preserves longitudes. Since the isomorphism",
+      "mathematical_statement": "to the diagram does not change the expression for a longitude). Thus, an isomorphism from\nQ(K) to Q(K′) induced by extended moves preserves longitudes. Since the isomorphism",
+      "dependencies": [
+        "n0002"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "K、K′ 为经典结图；Q(K) 与 Q(K′) 为其 quandle。",
+      "source_spans": [
+        {
+          "page": 13,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 16,
+          "start_offset": 948,
+          "end_offset": 1210,
+          "text": "PROOF. Note that longitudes are preserved under virtual moves (adding virtual crossings\nto the diagram does not change the expression for a longitude). Thus, an isomorphism from\nQ(K) to Q(K′) induced by extended moves preserves longitudes. Since the isomorphism\n"
+        },
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 15,
+          "end_line": 16,
+          "start_offset": 1036,
+          "end_offset": 1210,
+          "text": "to the diagram does not change the expression for a longitude). Thus, an isomorphism from\nQ(K) to Q(K′) induced by extended moves preserves longitudes. Since the isomorphism\n"
+        }
+      ]
+    },
+    {
+      "id": "n0017",
+      "label": "由平坦化图计算零阶项",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "单个虚拟结图",
+      "source_text": "In this matrix model, there is no difference (at A= 1) between the crossings and the vir-\ntual crossings. They are both algebraically crossed Kronecker deltas. Consequently, Z(K)=\nZ(K′) where K′ is the same diagram as K with all the virtual crossings replaced by (ﬂat)\nclassical crossings. Then it follows from the regular isotopy invariance of Z that Z(K′)(1)=\n(−2)µ(K)(−1)c(K′) where c(K′) is the total number of crossings in K′. Note that the value of\nd=− 2 when A= 1. Hence\nv0(K)=(−1)w(K)(−1)cv(K)(−1)c(K′)(−2)µ(K)−1.\nNow we know thatw(K)+ cv(K) is congruent modulo 2 to c(K′). Therefore\nv0(K)=(−2)µ(K)−1.\n",
+      "source_page": 27,
+      "source_statement": "In this matrix model, there is no difference (at A= 1) between the crossings and the vir-\ntual crossings. They are both algebraically crossed Kronecker deltas. Consequently, Z(K)=\nZ(K′) where K′ is the same diagram as K with all the virtual crossings replaced by (ﬂat)\nclassical crossings. Then it follows from the regular isotopy invariance of Z that Z(K′)(1)=\n(−2)µ(K)(−1)c(K′) where c(K′) is the total number of crossings in K′. Note that the value of\nd=− 2 when A= 1. Hence\nv0(K)=(−1)w(K)(−1)cv(K)(−1)c(K′)(−2)µ(K)−1.\nNow we know thatw(K)+ cv(K) is congruent modulo 2 to c(K′). Therefore\nv0(K)=(−2)µ(K)−1.",
+      "canonical_statement": "In this matrix model, there is no difference (at A= 1) between the crossings and the vir-\ntual crossings. They are both algebraically crossed Kronecker deltas. Consequently, Z(K)=\nZ(K′) where K′ is the same diagram as K with all the virtual crossings replaced by (ﬂat)\nclassical crossings. Then it follows from the regular isotopy invariance of Z that Z(K′)(1)=\n(−2)µ(K)(−1)c(K′) where c(K′) is the total number of crossings in K′. Note that the value of\nd=− 2 when A= 1. Hence\nv0(K)=(−1)w(K)(−1)cv(K)(−1)c(K′)(−2)µ(K)−1.\nNow we know thatw(K)+ cv(K) is congruent modulo 2 to c(K′). Therefore\nv0(K)=(−2)µ(K)−1.",
+      "mathematical_statement": "In this matrix model, there is no difference (at A= 1) between the crossings and the vir-\ntual crossings. They are both algebraically crossed Kronecker deltas. Consequently, Z(K)=\nZ(K′) where K′ is the same diagram as K with all the virtual crossings replaced by (ﬂat)\nclassical crossings. Then it follows from the regular isotopy invariance of Z that Z(K′)(1)=\n(−2)µ(K)(−1)c(K′) where c(K′) is the total number of crossings in K′. Note that the value of\nd=− 2 when A= 1. Hence\nv0(K)=(−1)w(K)(−1)cv(K)(−1)c(K′)(−2)µ(K)−1.\nNow we know thatw(K)+ cv(K) is congruent modulo 2 to c(K′). Therefore\nv0(K)=(−2)µ(K)−1.",
+      "dependencies": [
+        "n0015",
+        "n0034",
+        "n0018"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "令 K 为虚拟结图，K′ 为将 K 的全部虚交叉替换为平坦经典交叉所得图；\\(c(K′)\\) 为其总交叉数，\\(\\mu(K)\\) 为分支数。",
+      "source_spans": [
+        {
+          "page": 27,
+          "role": "statement",
+          "start_line": 35,
+          "end_line": 43,
+          "start_offset": 805,
+          "end_offset": 1415,
+          "text": "In this matrix model, there is no difference (at A= 1) between the crossings and the vir-\ntual crossings. They are both algebraically crossed Kronecker deltas. Consequently, Z(K)=\nZ(K′) where K′ is the same diagram as K with all the virtual crossings replaced by (ﬂat)\nclassical crossings. Then it follows from the regular isotopy invariance of Z that Z(K′)(1)=\n(−2)µ(K)(−1)c(K′) where c(K′) is the total number of crossings in K′. Note that the value of\nd=− 2 when A= 1. Hence\nv0(K)=(−1)w(K)(−1)cv(K)(−1)c(K′)(−2)µ(K)−1.\nNow we know thatw(K)+ cv(K) is congruent modulo 2 to c(K′). Therefore\nv0(K)=(−2)µ(K)−1.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0018",
+      "label": "A=1 时虚交叉可平坦化",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "单个虚拟结图",
+      "source_text": "In this matrix model, there is no difference (at A= 1) between the crossings and the vir-\ntual crossings. They are both algebraically crossed Kronecker deltas. Consequently, Z(K)=\nZ(K′) where K′ is the same diagram as K with all the virtual crossings replaced by (ﬂat)\nclassical crossings. Then it follows from the regular isotopy invariance of Z that Z(K′)(1)=\n",
+      "source_page": 27,
+      "source_statement": "In this matrix model, there is no difference (at A= 1) between the crossings and the vir-\ntual crossings. They are both algebraically crossed Kronecker deltas. Consequently, Z(K)=\nZ(K′) where K′ is the same diagram as K with all the virtual crossings replaced by (ﬂat)\nclassical crossings. Then it follows from the regular isotopy invariance of Z that Z(K′)(1)=",
+      "canonical_statement": "In this matrix model, there is no difference (at A= 1) between the crossings and the vir-\ntual crossings. They are both algebraically crossed Kronecker deltas. Consequently, Z(K)=\nZ(K′) where K′ is the same diagram as K with all the virtual crossings replaced by (ﬂat)\nclassical crossings. Then it follows from the regular isotopy invariance of Z that Z(K′)(1)=",
+      "mathematical_statement": "In this matrix model, there is no difference (at A= 1) between the crossings and the vir-\ntual crossings. They are both algebraically crossed Kronecker deltas. Consequently, Z(K)=\nZ(K′) where K′ is the same diagram as K with all the virtual crossings replaced by (ﬂat)\nclassical crossings. Then it follows from the regular isotopy invariance of Z that Z(K′)(1)=",
+      "dependencies": [
+        "n0034"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "K 为虚拟结图，K′ 为将 K 中所有虚交叉替换成平坦经典交叉所得图；Z 为第6节的矩阵模型，A=1。",
+      "source_spans": [
+        {
+          "page": 27,
+          "role": "statement",
+          "start_line": 35,
+          "end_line": 38,
+          "start_offset": 805,
+          "end_offset": 1167,
+          "text": "In this matrix model, there is no difference (at A= 1) between the crossings and the vir-\ntual crossings. They are both algebraically crossed Kronecker deltas. Consequently, Z(K)=\nZ(K′) where K′ is the same diagram as K with all the virtual crossings replaced by (ﬂat)\nclassical crossings. Then it follows from the regular isotopy invariance of Z that Z(K′)(1)=\n"
+        }
+      ]
+    },
+    {
+      "id": "n0019",
+      "label": "虚拟结的 involutory quandle",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "A generalization of the fundamental group called the quandle, rack or crystal (depending\non notations and history) also assigns relations (in a different algebra) to each crossing. The\nquandle generalizes to the virtual category. We ﬁrst discuss the involutory quandle, I Q(K),\nfor a (virtual) knot or link K . The I Q(K) does not depend upon the local orientations of the\ndiagram and it assigns to each crossing the relation c= a∗ b as in Figure 10.\nThe operation a∗ b is a non-associative binary operation on the underlying set of the quan-\ndle, and it satisﬁes the following axioms:\n(1) a∗ a= a for all a.\n(2) (a∗ b)∗ b= a for all a and b.\n(3) (a∗ b)∗ c=(a∗ c)∗(b∗ c) for all a, b, c.\nThe algebra under these axioms with generators and relations as deﬁned above is called the\ninvolutory quandle, I Q(K). It is easy to see that the I Q(K) is well-deﬁned for K virtual.\n",
+      "source_page": 10,
+      "source_statement": "A generalization of the fundamental group called the quandle, rack or crystal (depending\non notations and history) also assigns relations (in a different algebra) to each crossing. The\nquandle generalizes to the virtual category. We ﬁrst discuss the involutory quandle, I Q(K),\nfor a (virtual) knot or link K . The I Q(K) does not depend upon the local orientations of the\ndiagram and it assigns to each crossing the relation c= a∗ b as in Figure 10.\nThe operation a∗ b is a non-associative binary operation on the underlying set of the quan-\ndle, and it satisﬁes the following axioms:\n(1) a∗ a= a for all a.\n(2) (a∗ b)∗ b= a for all a and b.\n(3) (a∗ b)∗ c=(a∗ c)∗(b∗ c) for all a, b, c.\nThe algebra under these axioms with generators and relations as deﬁned above is called the\ninvolutory quandle, I Q(K). It is easy to see that the I Q(K) is well-deﬁned for K virtual.",
+      "canonical_statement": "A generalization of the fundamental group called the quandle, rack or crystal (depending\non notations and history) also assigns relations (in a different algebra) to each crossing. The\nquandle generalizes to the virtual category. We ﬁrst discuss the involutory quandle, I Q(K),\nfor a (virtual) knot or link K . The I Q(K) does not depend upon the local orientations of the\ndiagram and it assigns to each crossing the relation c= a∗ b as in Figure 10.\nThe operation a∗ b is a non-associative binary operation on the underlying set of the quan-\ndle, and it satisﬁes the following axioms:\n(1) a∗ a= a for all a.\n(2) (a∗ b)∗ b= a for all a and b.\n(3) (a∗ b)∗ c=(a∗ c)∗(b∗ c) for all a, b, c.\nThe algebra under these axioms with generators and relations as deﬁned above is called the\ninvolutory quandle, I Q(K). It is easy to see that the I Q(K) is well-deﬁned for K virtual.",
+      "mathematical_statement": "A generalization of the fundamental group called the quandle, rack or crystal (depending\non notations and history) also assigns relations (in a different algebra) to each crossing. The\nquandle generalizes to the virtual category. We ﬁrst discuss the involutory quandle, I Q(K),\nfor a (virtual) knot or link K . The I Q(K) does not depend upon the local orientations of the\ndiagram and it assigns to each crossing the relation c= a∗ b as in Figure 10.\nThe operation a∗ b is a non-associative binary operation on the underlying set of the quan-\ndle, and it satisﬁes the following axioms:\n(1) a∗ a= a for all a.\n(2) (a∗ b)∗ b= a for all a and b.\n(3) (a∗ b)∗ c=(a∗ c)∗(b∗ c) for all a, b, c.\nThe algebra under these axioms with generators and relations as deﬁned above is called the\ninvolutory quandle, I Q(K). It is easy to see that the I Q(K) is well-deﬁned for K virtual.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "K 为虚拟结或链；每个交叉赋予关系 c=a∗b，运算满足所列三条公理。",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 25,
+          "end_line": 36,
+          "start_offset": 395,
+          "end_offset": 1266,
+          "text": "A generalization of the fundamental group called the quandle, rack or crystal (depending\non notations and history) also assigns relations (in a different algebra) to each crossing. The\nquandle generalizes to the virtual category. We ﬁrst discuss the involutory quandle, I Q(K),\nfor a (virtual) knot or link K . The I Q(K) does not depend upon the local orientations of the\ndiagram and it assigns to each crossing the relation c= a∗ b as in Figure 10.\nThe operation a∗ b is a non-associative binary operation on the underlying set of the quan-\ndle, and it satisﬁes the following axioms:\n(1) a∗ a= a for all a.\n(2) (a∗ b)∗ b= a for all a and b.\n(3) (a∗ b)∗ c=(a∗ c)∗(b∗ c) for all a, b, c.\nThe algebra under these axioms with generators and relations as deﬁned above is called the\ninvolutory quandle, I Q(K). It is easy to see that the I Q(K) is well-deﬁned for K virtual.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0025",
+      "label": "图形有限型 Vassiliev 不变量的定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "ourselves to the generalization of Vassiliev invariants. A Vassiliev invariantv is an invariant\nof rigid vertex (virtual) 4-valent graphs that satisﬁes\nv(G|∗)=v(G|+)−v(G|−),\nwhere(G|∗) denotes an oriented graph G with a chosen vertex∗.(G|+) denotes the result of\nreplacing the vertex∗ with a positive crossing and (G|−) is the result of replacing it with a\nnegative crossing. See Figure 24. This is the traditional deﬁnition of a Vassiliev invariant and\nwe adopt it verbatim for virtuals.\nDEFINITION . Let N(G) denote the number of vertices in the 4-valent graphG. A Vassiliev\ninvariantv is said to be of graphical ﬁnite type n ifv(G)= 0 whenever N(G)> n. Note that\nthis deﬁnition says nothing about the number of virtual crossings in the graph G.\n",
+      "source_page": 24,
+      "source_statement": "ourselves to the generalization of Vassiliev invariants. A Vassiliev invariantv is an invariant\nof rigid vertex (virtual) 4-valent graphs that satisﬁes\nv(G|∗)=v(G|+)−v(G|−),\nwhere(G|∗) denotes an oriented graph G with a chosen vertex∗.(G|+) denotes the result of\nreplacing the vertex∗ with a positive crossing and (G|−) is the result of replacing it with a\nnegative crossing. See Figure 24. This is the traditional deﬁnition of a Vassiliev invariant and\nwe adopt it verbatim for virtuals.\nDEFINITION . Let N(G) denote the number of vertices in the 4-valent graphG. A Vassiliev\ninvariantv is said to be of graphical ﬁnite type n ifv(G)= 0 whenever N(G)> n. Note that\nthis deﬁnition says nothing about the number of virtual crossings in the graph G.",
+      "canonical_statement": "ourselves to the generalization of Vassiliev invariants. A Vassiliev invariantv is an invariant\nof rigid vertex (virtual) 4-valent graphs that satisﬁes\nv(G|∗)=v(G|+)−v(G|−),\nwhere(G|∗) denotes an oriented graph G with a chosen vertex∗.(G|+) denotes the result of\nreplacing the vertex∗ with a positive crossing and (G|−) is the result of replacing it with a\nnegative crossing. See Figure 24. This is the traditional deﬁnition of a Vassiliev invariant and\nwe adopt it verbatim for virtuals.\nDEFINITION . Let N(G) denote the number of vertices in the 4-valent graphG. A Vassiliev\ninvariantv is said to be of graphical ﬁnite type n ifv(G)= 0 whenever N(G)> n. Note that\nthis deﬁnition says nothing about the number of virtual crossings in the graph G.",
+      "mathematical_statement": "ourselves to the generalization of Vassiliev invariants. A Vassiliev invariantv is an invariant\nof rigid vertex (virtual) 4-valent graphs that satisﬁes\nv(G|∗)=v(G|+)−v(G|−),\nwhere(G|∗) denotes an oriented graph G with a chosen vertex∗.(G|+) denotes the result of\nreplacing the vertex∗ with a positive crossing and (G|−) is the result of replacing it with a\nnegative crossing. See Figure 24. This is the traditional deﬁnition of a Vassiliev invariant and\nwe adopt it verbatim for virtuals.\nDEFINITION . Let N(G) denote the number of vertices in the 4-valent graphG. A Vassiliev\ninvariantv is said to be of graphical ﬁnite type n ifv(G)= 0 whenever N(G)> n. Note that\nthis deﬁnition says nothing about the number of virtual crossings in the graph G.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 为带刚性顶点的虚拟四价图，N(G) 为其顶点数；v 为满足交叉差公式的 Vassiliev 不变量。\n原文沿用的对象：n0027",
+      "source_spans": [
+        {
+          "page": 24,
+          "role": "statement",
+          "start_line": 19,
+          "end_line": 28,
+          "start_offset": 493,
+          "end_offset": 1241,
+          "text": "ourselves to the generalization of Vassiliev invariants. A Vassiliev invariantv is an invariant\nof rigid vertex (virtual) 4-valent graphs that satisﬁes\nv(G|∗)=v(G|+)−v(G|−),\nwhere(G|∗) denotes an oriented graph G with a chosen vertex∗.(G|+) denotes the result of\nreplacing the vertex∗ with a positive crossing and (G|−) is the result of replacing it with a\nnegative crossing. See Figure 24. This is the traditional deﬁnition of a Vassiliev invariant and\nwe adopt it verbatim for virtuals.\nDEFINITION . Let N(G) denote the number of vertices in the 4-valent graphG. A Vassiliev\ninvariantv is said to be of graphical ﬁnite type n ifv(G)= 0 whenever N(G)> n. Note that\nthis deﬁnition says nothing about the number of virtual crossings in the graph G.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0027",
+          "quote": "ourselves to the generalization of Vassiliev invariants. A Vassiliev invariantv is an invariant\nof rigid vertex (virtual) 4-valent graphs that satisﬁes\nv(G|∗)=v(G|+)−v(G|−),\nwhere(G|∗) denotes an oriented graph G with a chosen vertex∗.(G|+) denotes the result of\nreplacing the vertex∗ with a positive crossing and (G|−) is the result of replacing it with a\nnegative crossing. See Figure 24. This is the traditional deﬁnition of a Vassiliev invariant and\nwe adopt it verbatim for virtuals.\nDEFINITION . Let N(G) denote the number of vertices in the 4-valent graphG. A Vassiliev\ninvariantv is said to be of graphical ﬁnite type n ifv(G)= 0 whenever N(G)> n. Note that\nthis deﬁnition says nothing about the number of virtual crossings in the graph G.",
+          "evidence": {
+            "page": 24,
+            "start_line": 19,
+            "end_line": 28
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0027",
+      "label": "虚拟四价图上的 Vassiliev 不变量定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "ourselves to the generalization of Vassiliev invariants. A Vassiliev invariantv is an invariant\nof rigid vertex (virtual) 4-valent graphs that satisﬁes\nv(G|∗)=v(G|+)−v(G|−),\nwhere(G|∗) denotes an oriented graph G with a chosen vertex∗.(G|+) denotes the result of\nreplacing the vertex∗ with a positive crossing and (G|−) is the result of replacing it with a\nnegative crossing. See Figure 24. This is the traditional deﬁnition of a Vassiliev invariant and\nwe adopt it verbatim for virtuals.\n",
+      "source_page": 24,
+      "source_statement": "ourselves to the generalization of Vassiliev invariants. A Vassiliev invariantv is an invariant\nof rigid vertex (virtual) 4-valent graphs that satisﬁes\nv(G|∗)=v(G|+)−v(G|−),\nwhere(G|∗) denotes an oriented graph G with a chosen vertex∗.(G|+) denotes the result of\nreplacing the vertex∗ with a positive crossing and (G|−) is the result of replacing it with a\nnegative crossing. See Figure 24. This is the traditional deﬁnition of a Vassiliev invariant and\nwe adopt it verbatim for virtuals.",
+      "canonical_statement": "ourselves to the generalization of Vassiliev invariants. A Vassiliev invariantv is an invariant\nof rigid vertex (virtual) 4-valent graphs that satisﬁes\nv(G|∗)=v(G|+)−v(G|−),\nwhere(G|∗) denotes an oriented graph G with a chosen vertex∗.(G|+) denotes the result of\nreplacing the vertex∗ with a positive crossing and (G|−) is the result of replacing it with a\nnegative crossing. See Figure 24. This is the traditional deﬁnition of a Vassiliev invariant and\nwe adopt it verbatim for virtuals.",
+      "mathematical_statement": "ourselves to the generalization of Vassiliev invariants. A Vassiliev invariantv is an invariant\nof rigid vertex (virtual) 4-valent graphs that satisﬁes\nv(G|∗)=v(G|+)−v(G|−),\nwhere(G|∗) denotes an oriented graph G with a chosen vertex∗.(G|+) denotes the result of\nreplacing the vertex∗ with a positive crossing and (G|−) is the result of replacing it with a\nnegative crossing. See Figure 24. This is the traditional deﬁnition of a Vassiliev invariant and\nwe adopt it verbatim for virtuals.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "对象为刚性顶点虚拟四价图；对带指定顶点的有向图，以正、负交叉替换定义交叉差关系。",
+      "source_spans": [
+        {
+          "page": 24,
+          "role": "statement",
+          "start_line": 19,
+          "end_line": 25,
+          "start_offset": 493,
+          "end_offset": 982,
+          "text": "ourselves to the generalization of Vassiliev invariants. A Vassiliev invariantv is an invariant\nof rigid vertex (virtual) 4-valent graphs that satisﬁes\nv(G|∗)=v(G|+)−v(G|−),\nwhere(G|∗) denotes an oriented graph G with a chosen vertex∗.(G|+) denotes the result of\nreplacing the vertex∗ with a positive crossing and (G|−) is the result of replacing it with a\nnegative crossing. See Figure 24. This is the traditional deﬁnition of a Vassiliev invariant and\nwe adopt it verbatim for virtuals.\n"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_n0001",
+      "inputs": [],
+      "outputs": [
+        "n0001"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0005",
+      "inputs": [
+        "n0001",
+        "n0003",
+        "n0004",
+        "n0026",
+        "n0023"
+      ],
+      "outputs": [
+        "n0005"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0003",
+      "inputs": [],
+      "outputs": [
+        "n0003"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 8
+    },
+    {
+      "id": "e_n0004",
+      "inputs": [
+        "n0003"
+      ],
+      "outputs": [
+        "n0004"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 8
+    },
+    {
+      "id": "e_n0006",
+      "inputs": [],
+      "outputs": [
+        "n0006"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 11
+    },
+    {
+      "id": "e_n0007",
+      "inputs": [
+        "n0010",
+        "n0024"
+      ],
+      "outputs": [
+        "n0007"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 13
+    },
+    {
+      "id": "e_n0008",
+      "inputs": [],
+      "outputs": [
+        "n0008"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 16
+    },
+    {
+      "id": "e_n0011",
+      "inputs": [],
+      "outputs": [
+        "n0011"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 19
+    },
+    {
+      "id": "e_n0009",
+      "inputs": [
+        "n0011"
+      ],
+      "outputs": [
+        "n0009"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 20
+    },
+    {
+      "id": "e_n0021",
+      "inputs": [
+        "n0025"
+      ],
+      "outputs": [
+        "n0021"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 25
+    },
+    {
+      "id": "e_n0022",
+      "inputs": [
+        "n0021"
+      ],
+      "outputs": [
+        "n0022"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 25
+    },
+    {
+      "id": "e_n0013",
+      "inputs": [
+        "n0033",
+        "n0015",
+        "n0016",
+        "n0017"
+      ],
+      "outputs": [
+        "n0013"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 26
+    },
+    {
+      "id": "e_n0014",
+      "inputs": [
+        "n0013"
+      ],
+      "outputs": [
+        "n0014"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 26
+    },
+    {
+      "id": "e_n0015",
+      "inputs": [],
+      "outputs": [
+        "n0015"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 27
+    },
+    {
+      "id": "e_n0016",
+      "inputs": [
+        "n0015",
+        "n0034",
+        "n0017"
+      ],
+      "outputs": [
+        "n0016"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 27
+    },
+    {
+      "id": "e_n0023",
+      "inputs": [],
+      "outputs": [
+        "n0023"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 2
+    },
+    {
+      "id": "e_n0024",
+      "inputs": [],
+      "outputs": [
+        "n0024"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 13
+    },
+    {
+      "id": "e_n0026",
+      "inputs": [
+        "n0003",
+        "n0004"
+      ],
+      "outputs": [
+        "n0026"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 8
+    },
+    {
+      "id": "e_n0033",
+      "inputs": [
+        "n0008"
+      ],
+      "outputs": [
+        "n0033"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 27
+    },
+    {
+      "id": "e_n0034",
+      "inputs": [],
+      "outputs": [
+        "n0034"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 27
+    },
+    {
+      "id": "e_n0002",
+      "inputs": [],
+      "outputs": [
+        "n0002"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 13
+    },
+    {
+      "id": "e_n0010",
+      "inputs": [
+        "n0002"
+      ],
+      "outputs": [
+        "n0010"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 13
+    },
+    {
+      "id": "e_n0017",
+      "inputs": [
+        "n0015",
+        "n0034",
+        "n0018"
+      ],
+      "outputs": [
+        "n0017"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 27
+    },
+    {
+      "id": "e_n0018",
+      "inputs": [
+        "n0034"
+      ],
+      "outputs": [
+        "n0018"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 27
+    },
+    {
+      "id": "e_n0019",
+      "inputs": [],
+      "outputs": [
+        "n0019"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0025",
+      "inputs": [],
+      "outputs": [
+        "n0025"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 24
+    },
+    {
+      "id": "e_n0027",
+      "inputs": [],
+      "outputs": [
+        "n0027"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 24
+    }
+  ]
+}

@@ -1,0 +1,990 @@
+{
+  "title": "Permutations, Matrices, and Generalized Young Tableaux",
+  "nodes": [
+    {
+      "id": "n0001",
+      "label": "连续插入的序关系",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "插入算法",
+      "source_text": "THEOREM 1 . L e t x , x' b e positive i n t e g e r s . I f I N S E RT (x), de t e r  \nmining s a n d t , i s i m m e d i a t e l y f o l l o w e d b y I N S E RT ( x ' ) , d e t e r m i n i n g\ns' a n d V , t h e n\nx < xr i f a n d o n l y i f s > s '(2.8) ~ if a n d o n l y i f f > t .\n",
+      "source_page": 7,
+      "source_statement": "THEOREM 1 . L e t x , x' b e positive i n t e g e r s . I f I N S E RT (x), de t e r  \nmining s a n d t , i s i m m e d i a t e l y f o l l o w e d b y I N S E RT ( x ' ) , d e t e r m i n i n g\ns' a n d V , t h e n\nx < xr i f a n d o n l y i f s > s '(2.8) ~ if a n d o n l y i f f > t .",
+      "canonical_statement": "THEOREM 1 . L e t x , x' b e positive i n t e g e r s . I f I N S E RT (x), de t e r  \nmining s a n d t , i s i m m e d i a t e l y f o l l o w e d b y I N S E RT ( x ' ) , d e t e r m i n i n g\ns' a n d V , t h e n\nx < xr i f a n d o n l y i f s > s '(2.8) ~ if a n d o n l y i f f > t .",
+      "mathematical_statement": "THEOREM 1 . L e t x , x' b e positive i n t e g e r s . I f I N S E RT (x), de t e r  \nmining s a n d t , i s i m m e d i a t e l y f o l l o w e d b y I N S E RT ( x ' ) , d e t e r m i n i n g\ns' a n d V , t h e n\nx < xr i f a n d o n l y i f s > s '(2.8) ~ if a n d o n l y i f f > t .",
+      "dependencies": [
+        "n0012",
+        "n0013"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "广义杨表采用正文的边界约定；INSERT(x) 产生终止位置 (s,t)，紧接着 INSERT(x') 产生 (s',t')。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 10,
+          "end_line": 35,
+          "start_offset": 693,
+          "end_offset": 2705,
+          "text": "Proof, ( a) We p r o ve f i r st t h at\n(2.9) x  ^ x ' i m p l i es s ^ s' a nd V > t.\nLet t he s e q u e n c es ( 2 . 5) be d e n o t ed by xi9 rt (1 ^ i ^ s ) a nd x \\ , r\\ (1 ^\ni <£ s') w h en a? and a ;' a re respectively i n s e r t e d. A s s u me by i n d u c t i on\nthat s ^ ί a nd s' ^ ί a nd xζ ^ #' ( t h is h o l ds i n i t i a l ly f or ί = 1 ). C o n \nsider t he state of a f f a i rs at t he b e g i n n i ng of s t ep 1 3, w h en x \\ is a b o ut\nto be i n s e r t e d. We h a ve x{ — yi3 f or j = ri9 h e n ce jf — r[> j it\nfollows t h at xi+1 ^ yi{j+ι) ^ y ^ , = ^'+1. If s' = i t h en s ^ s' a nd ί' =\nj' > j ^ t , so ( 2 . 9) h o l d s. On t he o t h er h a nd if s ' > i t h en x'i+1 Φ O O,\nhence xί+1 ^ o o, so s > i a nd t he i n d u c t i ve h y p o t h e s is is v a l id f or i\nreplaced by i + 1.\n(b) T he t h e o r em n ow f o l l o ws if we c an p r o ve t h at\n(2.10) x f < x i m p l i es s ' > s a nd t ^ t ' .\nThe p r o of is l i ke p a rt ( a ), b ut j u st d i f f e r e nt e n o u gh to r e q u i re\ncare. A s s u me by i n d u c t i on t h at s ^ i a nd s ' * z i a nd x \\ < x{ ( t h is\nholds i n i t i a l ly f or ί — 1). C o n s i d er the state of a f f a i rs w h en x \\ is a b o ut\nto be i n s e r t e d, as in p a rt ( a ); we h a ve j ^ r = j ', he nce x 'ι+1 = T /^ , ^\naji < £ ci+ 1. In p a r t i c u l a r, x 'i+ί Φ OO , so s' > ΐ. If s = i t h en t = j * z\njr ^ ί ', so ( 2 . 1 0) hol ds. If s > ΐ t h en t he i n d u c t i on h y p o t h e s is is v a l id\nfor i r e p l a c ed by i + 1.\n3* A o n e  t o  o ne c o r r e s p o nd e nc e* We a re n ow r e a dy to g i ve a\nfairly d i r e ct c or r e s p onde nce between t w o  l i ne arrays of p o s i t i ve i n t e g e rs\nluγ u2 u(3.1)\nwhere t he p a i rs ( uk, vk) a re a r r a n g ed in n o n d e c r e a s i ng l e x i c o g r a p h ic\norder f r om l e ft to r i g h t, a nd o r d e r ed p a i rs ( P, Q) of g e ne r a l i z ed Y o u ng\ntableaux hav i ng the same shape, where the elements of P are v19 v2, ,  vN"
+        },
+        {
+          "page": 8,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 38,
+          "start_offset": 0,
+          "end_offset": 2521,
+          "text": "PERMUTATIONS, M A T R I C E S, A ND GENERA L IZED YOUNG TA B LEA UX 7 15\nand the e l e m e n ts of Q are u19 u21 , uN.\nThe p r o c e d u r e, w h i ch we w i ll c a ll c o n s t r u c t i on A , s t a r ts w i th\n*\" e m p ty \" t a b l e a ux :\nCO\nCO\nPoo = P o j = P i o = 0, p^ =\n(3.2) q 00 = qQj = gi0 = 0, g^ =\nfor a ll i,i^l .\nThen we do t he f o l l o w i ng s t e ps f or k = 1, 2, , iV (in t h is o r d e r ):\nAl. I N S E RT (vk) i n to t a b l e au P, determining v alues sk, tk in st ep\n15.\nA2. S et qSktk «  uk.\nThe r e a d er m ay v e r i f y, f or e x a m p l e, t h at t h is p r o c e d u re t a k es\nthe t w o  l i ne a r r ay ( 1 . 4) i n to t he tableaux of Fi g u re 1. It is cl ear\nfrom t he c o n s t r u c t i on that P and Q ha ve t he same s h a p e, s i n ce t he\ninsertion p r o c e d u re r e m o v es t he ©o from r ow s a nd c o l u mn t of the\ntableau. F u r t h e r m o r e, sin ce uv <; u2 <^ ^ uN, a nd s ince step A2 i ns erts\nan e l e m e nt on the ' periphery ' of ζ ), it is c l e ar t h at Q will be a\ngeneralized Y o u ng t a b l e au if we can v e r i fy t h at no equal el ements f a ll\ninto t he s a me c o l u mn of Q. T he l a t t er p r o p e r ty f o l l o ws i m m e d i a t e ly\nfrom T h e o r em 1, for uk = uk+1 i m p l i es t h at vk ^ vk+1, hence tk+ί > tk.\nThe i n v e r se c o n s t r u c t i o n, which we w i ll c a ll c o n s t r u c t i on B, starts\nwith t wo gen er a lized Y o u ng t a b l e a u x, P and Q, of shape ( pL, p2, •••,\npm); l et N — pi + p2 + + pm be t he t o t al nu mb er of elem en t s. We\n•do t he f o l l o w i ng s t e ps f or k — N , , 2, 1 (in t h is o r d e r ):\nBl. F i nd skf tk s u ch t h at qSktk is the l a r g e st p o s i t i ve i n t e g er ele \nment of Q , w here tk is as large as possible. S et uk <— qSktk a nd t hen\nset q .ktk^oo.\nB2. D E L E TE ( sk, tk) from t a b l e au P, det erm ing a value x in s t ep\nD5 s et vk +— x.\nThe a l g o r i t hm c l e a r ly r e v e r s es c o n s t r u c t i on A . C o n v e r s e l y, if we\napply c o ns t r u c t i on B to a ny g i v en p a ir of generalized Y o u ng t a b l e a ux\nhaving t he s a me s h a p e, we can s ee by Theorem 1 that the p a i rs (uί9\n^i), { w2, v2), , ( uN9 vN) are in l e x i c o g r a p h ic o r d e r, i . e ., that uλ < ^\n^2 ^ ^  U > N a nd that uk = uk+1 i m p l i es vk ^ vk+1. It follows r e a d i ly\nthat c o n s t r u c t i on A r e v e r s es c o n s t r u c t i on B , h e n ce t he o n e t o  o ne\n€o r r e s p o n d e n ce is e s t a b l i s h e d.\n"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 6,
+          "end_line": 9,
+          "start_offset": 404,
+          "end_offset": 693,
+          "text": "THEOREM 1 . L e t x , x' b e positive i n t e g e r s . I f I N S E RT (x), de t e r  \nmining s a n d t , i s i m m e d i a t e l y f o l l o w e d b y I N S E RT ( x ' ) , d e t e r m i n i n g\ns' a n d V , t h e n\nx < xr i f a n d o n l y i f s > s '(2.8) ~ if a n d o n l y i f f > t .\n"
+        }
+      ]
+    },
+    {
+      "id": "n0002",
+      "label": "矩阵与广义杨表对的双射",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "一般非负整数矩阵对应",
+      "source_text": "THEOREM 2. Constructions A and B, which are inverses of\neach other, establish a one-to-one correspondence between two-line\narrays and generalized Young tableaux having the properties stated\nabove.",
+      "source_page": 8,
+      "source_statement": "THEOREM 2. Constructions A and B, which are inverses of\neach other, establish a one-to-one correspondence between two-line\narrays and generalized Young tableaux having the properties stated\nabove.",
+      "canonical_statement": "THEOREM 2. Constructions A and B, which are inverses of\neach other, establish a one-to-one correspondence between two-line\narrays and generalized Young tableaux having the properties stated\nabove.",
+      "mathematical_statement": "THEOREM 2. Constructions A and B, which are inverses of\neach other, establish a one-to-one correspondence between two-line\narrays and generalized Young tableaux having the properties stated\nabove.",
+      "dependencies": [
+        "n0001"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "正整数二行数组，其列按字典序排列；P、Q 为同形广义杨表，P 的元素为下行输入，Q 的元素为上行输入。",
+      "source_spans": [
+        {
+          "page": 8,
+          "role": "proof",
+          "start_line": 10,
+          "end_line": 42,
+          "start_offset": 330,
+          "end_offset": 2717,
+          "text": "Then we do t he f o l l o w i ng s t e ps f or k = 1, 2, , iV (in t h is o r d e r ):\nAl. I N S E RT (vk) i n to t a b l e au P, determining v alues sk, tk in st ep\n15.\nA2. S et qSktk «  uk.\nThe r e a d er m ay v e r i f y, f or e x a m p l e, t h at t h is p r o c e d u re t a k es\nthe t w o  l i ne a r r ay ( 1 . 4) i n to t he tableaux of Fi g u re 1. It is cl ear\nfrom t he c o n s t r u c t i on that P and Q ha ve t he same s h a p e, s i n ce t he\ninsertion p r o c e d u re r e m o v es t he ©o from r ow s a nd c o l u mn t of the\ntableau. F u r t h e r m o r e, sin ce uv <; u2 <^ ^ uN, a nd s ince step A2 i ns erts\nan e l e m e nt on the ' periphery ' of ζ ), it is c l e ar t h at Q will be a\ngeneralized Y o u ng t a b l e au if we can v e r i fy t h at no equal el ements f a ll\ninto t he s a me c o l u mn of Q. T he l a t t er p r o p e r ty f o l l o ws i m m e d i a t e ly\nfrom T h e o r em 1, for uk = uk+1 i m p l i es t h at vk ^ vk+1, hence tk+ί > tk.\nThe i n v e r se c o n s t r u c t i o n, which we w i ll c a ll c o n s t r u c t i on B, starts\nwith t wo gen er a lized Y o u ng t a b l e a u x, P and Q, of shape ( pL, p2, •••,\npm); l et N — pi + p2 + + pm be t he t o t al nu mb er of elem en t s. We\n•do t he f o l l o w i ng s t e ps f or k — N , , 2, 1 (in t h is o r d e r ):\nBl. F i nd skf tk s u ch t h at qSktk is the l a r g e st p o s i t i ve i n t e g er ele \nment of Q , w here tk is as large as possible. S et uk <— qSktk a nd t hen\nset q .ktk^oo.\nB2. D E L E TE ( sk, tk) from t a b l e au P, det erm ing a value x in s t ep\nD5 s et vk +— x.\nThe a l g o r i t hm c l e a r ly r e v e r s es c o n s t r u c t i on A . C o n v e r s e l y, if we\napply c o ns t r u c t i on B to a ny g i v en p a ir of generalized Y o u ng t a b l e a ux\nhaving t he s a me s h a p e, we can s ee by Theorem 1 that the p a i rs (uί9\n^i), { w2, v2), , ( uN9 vN) are in l e x i c o g r a p h ic o r d e r, i . e ., that uλ < ^\n^2 ^ ^  U > N a nd that uk = uk+1 i m p l i es vk ^ vk+1. It follows r e a d i ly\nthat c o n s t r u c t i on A r e v e r s es c o n s t r u c t i on B , h e n ce t he o n e t o  o ne\n€o r r e s p o n d e n ce is e s t a b l i s h e d.\nTHEOREM 2. Constructions A and B, which are inverses of\neach other, establish a one-to-one correspondence between two-line\narrays and generalized Young tableaux having the properties stated\nabove."
+        },
+        {
+          "page": 9,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 4,
+          "start_offset": 24,
+          "end_offset": 250,
+          "text": "By the previously m e n t i o n ed correspondence bet ween two line arrays\nand m a t r i c es of n o n n e g a t i ve i n t e g e r s, we h a ve t h e r e f o re v e r i f i ed t he\nfirst r e s u lt a d v e r t i s ed in § 1.\n"
+        },
+        {
+          "page": 8,
+          "role": "statement",
+          "start_line": 39,
+          "end_line": 42,
+          "start_offset": 2521,
+          "end_offset": 2717,
+          "text": "THEOREM 2. Constructions A and B, which are inverses of\neach other, establish a one-to-one correspondence between two-line\narrays and generalized Young tableaux having the properties stated\nabove."
+        }
+      ]
+    },
+    {
+      "id": "n0003",
+      "label": "反演图首行刻画",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "逐层反演图",
+      "source_text": "LEMMA 1. T h e digraph  γ constructed a b o v e h a s t h e f o l l o w i n g\nrelation t o the correspondence d e f i n e d i n § 3: I f t h e n o n e m p t y v e r t e x\nclasses a r e C  , • • •, Cd, t h e f i r s t r o w o f P a t t h e e nd of t h e c o n s t r u c  \ntion i s\n(4.6) v lnχ, v2n?J • • •, vdnd\n(in t h e n o t a t i o n o f ( 4 . 5 ) ), a n d t he f i r s t r o w o f Q i s\n(4.7) u 119 u2l, •••, udί.\nMoreover i f w e d e n o t e t h e t w o s e q u e n c e s ( 2 . 5) o b t ai ne d d u r i n g t h e\noperation I N S E RT (vk) by\niA o x V k  = ί c *i < xk2 < <  xkSk,\n(4.o)\nrkι ^ rk2 ^ ^  rkSk = tk ,\nί/ ^βn t h e p a i r ( uk, vk) o f ( 3 . 1) belongs t o class Cx if a n d only i f I — rkι.\n",
+      "source_page": 11,
+      "source_statement": "LEMMA 1. T h e digraph  γ constructed a b o v e h a s t h e f o l l o w i n g\nrelation t o the correspondence d e f i n e d i n § 3: I f t h e n o n e m p t y v e r t e x\nclasses a r e C  , • • •, Cd, t h e f i r s t r o w o f P a t t h e e nd of t h e c o n s t r u c  \ntion i s\n(4.6) v lnχ, v2n?J • • •, vdnd\n(in t h e n o t a t i o n o f ( 4 . 5 ) ), a n d t he f i r s t r o w o f Q i s\n(4.7) u 119 u2l, •••, udί.\nMoreover i f w e d e n o t e t h e t w o s e q u e n c e s ( 2 . 5) o b t ai ne d d u r i n g t h e\noperation I N S E RT (vk) by\niA o x V k  = ί c *i < xk2 < <  xkSk,\n(4.o)\nrkι ^ rk2 ^ ^  rkSk = tk ,\nί/ ^βn t h e p a i r ( uk, vk) o f ( 3 . 1) belongs t o class Cx if a n d only i f I — rkι.",
+      "canonical_statement": "LEMMA 1. T h e digraph  γ constructed a b o v e h a s t h e f o l l o w i n g\nrelation t o the correspondence d e f i n e d i n § 3: I f t h e n o n e m p t y v e r t e x\nclasses a r e C  , • • •, Cd, t h e f i r s t r o w o f P a t t h e e nd of t h e c o n s t r u c  \ntion i s\n(4.6) v lnχ, v2n?J • • •, vdnd\n(in t h e n o t a t i o n o f ( 4 . 5 ) ), a n d t he f i r s t r o w o f Q i s\n(4.7) u 119 u2l, •••, udί.\nMoreover i f w e d e n o t e t h e t w o s e q u e n c e s ( 2 . 5) o b t ai ne d d u r i n g t h e\noperation I N S E RT (vk) by\niA o x V k  = ί c *i < xk2 < <  xkSk,\n(4.o)\nrkι ^ rk2 ^ ^  rkSk = tk ,\nί/ ^βn t h e p a i r ( uk, vk) o f ( 3 . 1) belongs t o class Cx if a n d only i f I — rkι.",
+      "mathematical_statement": "LEMMA 1. T h e digraph  γ constructed a b o v e h a s t h e f o l l o w i n g\nrelation t o the correspondence d e f i n e d i n § 3: I f t h e n o n e m p t y v e r t e x\nclasses a r e C  , • • •, Cd, t h e f i r s t r o w o f P a t t h e e nd of t h e c o n s t r u c  \ntion i s\n(4.6) v lnχ, v2n?J • • •, vdnd\n(in t h e n o t a t i o n o f ( 4 . 5 ) ), a n d t he f i r s t r o w o f Q i s\n(4.7) u 119 u2l, •••, udί.\nMoreover i f w e d e n o t e t h e t w o s e q u e n c e s ( 2 . 5) o b t ai ne d d u r i n g t h e\noperation I N S E RT (vk) by\niA o x V k  = ί c *i < xk2 < <  xkSk,\n(4.o)\nrkι ^ rk2 ^ ^  rkSk = tk ,\nί/ ^βn t h e p a i r ( uk, vk) o f ( 3 . 1) belongs t o class Cx if a n d only i f I — rkι.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "按第3节对应关系构造广义杨表对；反演图顶点及其分层类按第4节定义。\n原文沿用的对象：n0013、n0012",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 15,
+          "end_line": 37,
+          "start_offset": 735,
+          "end_offset": 2562,
+          "text": "Proof. We w ant to s how t h at t he vertices of c l a ss I a re t h o se\npairs (uk, vk) which a f f e ct t he Z th element of the first r ow of P d u r i ng\nthe i n s e r t i on p r o c e s s. T he proof is e a s i ly c a r r i ed o ut by i nd u c t i on on\nN; f or if we add a new vertex ( uN+1, vN+1) w h i ch is l e x i c o g r a p h i c a l ly\ngreater t h an all other vertices of Dly no n ew a r cs l e a d f r om t h is v e r t e x,\nwhile t h e re are arcs l e a d i ng f r om a v e r t ex of c l a ss Cz to t h is new\nvertex if a nd only if vlnι < vN+ί.\nCOROLLARY ( S c h e n s t e d ) . T h e n u m b e r o f c o l u m n s i n t h e g e n e r a l i z  \ned Y o u n g t a b l e a u x P , Q c o r r e s p o n d i n g t o ( 3 . 1) is t h e l e n g t h o f t h e\nlongest n o n d e c r e a s i n g s u b s e q u e n c e o f t h e s e q ue nc e vί9 v2, * 9vN.\nProof. We have o b s e r v ed t h at Cd is nonempty if and o n ly if there\nis a p a th of l e n g th d — 1 in D^ s u ch a p a th c o r r e s p o n ds to a n o n \ndecreasing s u b s e q u e n ce of l e n g th d .\nWe n ow have c h a r a c t e r i z ed t he first r o ws of P a nd Q in t e r ms\nof the labelled d i g r a ph Dx. S i n ce S c h e n s t e d 's c o n s t r u c t i on b e h a v es on\nrow ( i + 1) in es s entially t he same w ay as it d o es on row ί ( i n s e r t i ng\nelements t h at w e re b u m p ed d o wn f r om r ow i ) , we can see how to\ncharacterize t he remaining r o ws of P and Q. A s s u m i ng t h at the i th\norder i nv e r s i on d i g r a ph  { has been d e f i n e d, we w ill c o n s t r u ct Di+1 by\nleaving o ut one ve r t ex of e a ch c l a ss a nd by c h a ng i ng t he l a b e l s. If\nclass C ι of D i is g i v en by ( 4 . 4) and (4.5), we i ncl ude nx — 1 v e r t i c es\nlabelled\n(4.9) ( u l2, vu), (uιz, vl2), , (ulnι, v l{nι_ύ)"
+        },
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 13,
+          "start_offset": 0,
+          "end_offset": 992,
+          "text": "PERMUTATIONS, M A T R I C E S, A ND GENERA LIZED Y O U NG T A B L E A UX 7 19\nin Di+1. A f t er t he vertices of Di+1 h a ve b e en d e t e r m i n ed in t h is wa y,\nfrom a ll c l a s s es of Di9 t he arcs of Di+ι a re defined in precisely the\nsame m a n n er of we have d e f i n ed t he arcs of D{.\nThe v e r t ex l a b e ls of Di+1 c o r r e s p o nd to a t w o  l i ne a r r a y. A few\nmoments' r e f l e c t i on w i ll s h ow t h a t, in view of Lemma 1, construction\nA in § 3 builds r o ws 2, 3, of P and Q in precisely t he s a me w ay\nas it w o u ld b u i ld r o ws 1, 2, if it w e re g i v en t he two line a r r ay\ncorresponding to D2 instead of the original t w o  l i ne a r r a y. H e n ce the\nsecond r o ws of P and Q are respectively g i v en by (4 .6) a nd (4.7) c o r \nresponding to D2, and in general t h e d i g r a p h D{ c o r r e s p o n d s t o the\ni th r o w s o f P a n d Q a s Dλ corresponds to their f i r s t r o w s . T h is\nleads to the following r e s u l t.\n"
+        },
+        {
+          "page": 11,
+          "role": "context",
+          "start_line": 2,
+          "end_line": 21,
+          "start_offset": 25,
+          "end_offset": 1297,
+          "text": "LEMMA 1. T h e digraph  γ constructed a b o v e h a s t h e f o l l o w i n g\nrelation t o the correspondence d e f i n e d i n § 3: I f t h e n o n e m p t y v e r t e x\nclasses a r e C  , • • •, Cd, t h e f i r s t r o w o f P a t t h e e nd of t h e c o n s t r u c  \ntion i s\n(4.6) v lnχ, v2n?J • • •, vdnd\n(in t h e n o t a t i o n o f ( 4 . 5 ) ), a n d t he f i r s t r o w o f Q i s\n(4.7) u 119 u2l, •••, udί.\nMoreover i f w e d e n o t e t h e t w o s e q u e n c e s ( 2 . 5) o b t ai ne d d u r i n g t h e\noperation I N S E RT (vk) by\niA o x V k  = ί c *i < xk2 < <  xkSk,\n(4.o)\nrkι ^ rk2 ^ ^  rkSk = tk ,\nί/ ^βn t h e p a i r ( uk, vk) o f ( 3 . 1) belongs t o class Cx if a n d only i f I — rkι.\nProof. We w ant to s how t h at t he vertices of c l a ss I a re t h o se\npairs (uk, vk) which a f f e ct t he Z th element of the first r ow of P d u r i ng\nthe i n s e r t i on p r o c e s s. T he proof is e a s i ly c a r r i ed o ut by i nd u c t i on on\nN; f or if we add a new vertex ( uN+1, vN+1) w h i ch is l e x i c o g r a p h i c a l ly\ngreater t h an all other vertices of Dly no n ew a r cs l e a d f r om t h is v e r t e x,\nwhile t h e re are arcs l e a d i ng f r om a v e r t ex of c l a ss Cz to t h is new\nvertex if a nd only if vlnι < vN+ί.\n"
+        },
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 14,
+          "start_offset": 25,
+          "end_offset": 735,
+          "text": "LEMMA 1. T h e digraph  γ constructed a b o v e h a s t h e f o l l o w i n g\nrelation t o the correspondence d e f i n e d i n § 3: I f t h e n o n e m p t y v e r t e x\nclasses a r e C  , • • •, Cd, t h e f i r s t r o w o f P a t t h e e nd of t h e c o n s t r u c  \ntion i s\n(4.6) v lnχ, v2n?J • • •, vdnd\n(in t h e n o t a t i o n o f ( 4 . 5 ) ), a n d t he f i r s t r o w o f Q i s\n(4.7) u 119 u2l, •••, udί.\nMoreover i f w e d e n o t e t h e t w o s e q u e n c e s ( 2 . 5) o b t ai ne d d u r i n g t h e\noperation I N S E RT (vk) by\niA o x V k  = ί c *i < xk2 < <  xkSk,\n(4.o)\nrkι ^ rk2 ^ ^  rkSk = tk ,\nί/ ^βn t h e p a i r ( uk, vk) o f ( 3 . 1) belongs t o class Cx if a n d only i f I — rkι.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0013",
+          "quote": "LEMMA 1. T h e digraph  γ constructed a b o v e h a s t h e f o l l o w i n g\nrelation t o the correspondence d e f i n e d i n § 3: I f t h e n o n e m p t y v e r t e x\nclasses a r e C  , • • •, Cd, t h e f i r s t r o w o f P a t t h e e nd of t h e c o n s t r u c  \ntion i s\n(4.6) v lnχ, v2n?J • • •, vdnd\n(in t h e n o t a t i o n o f ( 4 . 5 ) ), a n d t he f i r s t r o w o f Q i s\n(4.7) u 119 u2l, •••, udί.\nMoreover i f w e d e n o t e t h e t w o s e q u e n c e s ( 2 . 5) o b t ai ne d d u r i n g t h e\noperation I N S E RT (vk) by\niA o x V k  = ί c *i < xk2 < <  xkSk,\n(4.o)\nrkι ^ rk2 ^ ^  rkSk = tk ,\nί/ ^βn t h e p a i r ( uk, vk) o f ( 3 . 1) belongs t o class Cx if a n d only i f I — rkι.",
+          "evidence": {
+            "page": 11,
+            "start_line": 2,
+            "end_line": 14
+          }
+        },
+        {
+          "id": "n0012",
+          "quote": "LEMMA 1. T h e digraph  γ constructed a b o v e h a s t h e f o l l o w i n g\nrelation t o the correspondence d e f i n e d i n § 3: I f t h e n o n e m p t y v e r t e x\nclasses a r e C  , • • •, Cd, t h e f i r s t r o w o f P a t t h e e nd of t h e c o n s t r u c  \ntion i s\n(4.6) v lnχ, v2n?J • • •, vdnd\n(in t h e n o t a t i o n o f ( 4 . 5 ) ), a n d t he f i r s t r o w o f Q i s\n(4.7) u 119 u2l, •••, udί.\nMoreover i f w e d e n o t e t h e t w o s e q u e n c e s ( 2 . 5) o b t ai ne d d u r i n g t h e\noperation I N S E RT (vk) by\niA o x V k  = ί c *i < xk2 < <  xkSk,\n(4.o)\nrkι ^ rk2 ^ ^  rkSk = tk ,\nί/ ^βn t h e p a i r ( uk, vk) o f ( 3 . 1) belongs t o class Cx if a n d only i f I — rkι.",
+          "evidence": {
+            "page": 11,
+            "start_line": 2,
+            "end_line": 14
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0004",
+      "label": "矩阵转置交换杨表",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "一般非负整数矩阵对应",
+      "source_text": "THEOREM 3. I f t h e nonnegative i nt e g e r m a t r i x A c o r r e s p o n d s t o\nthe g eneralized Young t a b l e a u x ( P, Q), t h e n t h e transposed matr ix Aτ\ncorresponds to ( Q, P).\n",
+      "source_page": 12,
+      "source_statement": "THEOREM 3. I f t h e nonnegative i nt e g e r m a t r i x A c o r r e s p o n d s t o\nthe g eneralized Young t a b l e a u x ( P, Q), t h e n t h e transposed matr ix Aτ\ncorresponds to ( Q, P).",
+      "canonical_statement": "THEOREM 3. I f t h e nonnegative i nt e g e r m a t r i x A c o r r e s p o n d s t o\nthe g eneralized Young t a b l e a u x ( P, Q), t h e n t h e transposed matr ix Aτ\ncorresponds to ( Q, P).",
+      "mathematical_statement": "THEOREM 3. I f t h e nonnegative i nt e g e r m a t r i x A c o r r e s p o n d s t o\nthe g eneralized Young t a b l e a u x ( P, Q), t h e n t h e transposed matr ix Aτ\ncorresponds to ( Q, P).",
+      "dependencies": [
+        "n0003"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "A 为非负整数矩阵，(P,Q) 为 §3 构造的对应广义杨表对。",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 17,
+          "end_line": 26,
+          "start_offset": 1186,
+          "end_offset": 1926,
+          "text": "Proof. T he t wo  line a r r ay c o r r e s p o n d i ng to Aτ is o b t a i n ed f r om\n(3.1) by i n t e r c h a n g i ng t he two lines a nd rearran ging t he columns in\nlexicographic o r d e r . ( C f. (4.3).) We have o b s e r v ed t h at the resulting\ngraph  \\ is isomorphic to D^ this i s o m o r p h i sm a s s o c i a t es v e r t ex ( v , u)\nof  \\ w i th v e r t ex ( u , v) of Dλ. T he construction of Di+1 f r om Df\nshows that the s ame i s o m o r p h i sm r e l a t es D J to Dif h e n ce the t h e o r em\nfollows f r om L e m ma 1.\nFor t he special c a se of permutati on ma tr i c e s, R o b i n s on [5, p. 7 5 5]\nessentially s t a t ed T h e o r em 3 w i t h o ut p r o o f; a p r o of w as g i v en by\nSchiitzenberger [8].\n"
+        },
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 14,
+          "end_line": 16,
+          "start_offset": 992,
+          "end_offset": 1186,
+          "text": "THEOREM 3. I f t h e nonnegative i nt e g e r m a t r i x A c o r r e s p o n d s t o\nthe g eneralized Young t a b l e a u x ( P, Q), t h e n t h e transposed matr ix Aτ\ncorresponds to ( Q, P).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0005",
+      "label": "对称矩阵与奇长度列",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "对称非负整数矩阵",
+      "source_text": "THEOREM 4. T h e c o n s t r u c t i o n o f § 3 yi e l ds a o n e  t o  o n e c o r r e  \nspondence between s y m m e t r i c m a t r i c e s A o f n o n n e g a t i v e i n t e g e r s ,\nhaving r e s p e c t i v e co lumn s u m s ( cίy c2, « , cΛ), a n d generalized Young\ntableaux P, h a v i n g c{ o c c u r r e n c e s of t h e i n t e g e r i . I n t h i s co r r e \nspondence the number o f c o l u m n s o f P having a n o dd length i s t he\ntrace o f A .\n",
+      "source_page": 12,
+      "source_statement": "THEOREM 4. T h e c o n s t r u c t i o n o f § 3 yi e l ds a o n e  t o  o n e c o r r e  \nspondence between s y m m e t r i c m a t r i c e s A o f n o n n e g a t i v e i n t e g e r s ,\nhaving r e s p e c t i v e co lumn s u m s ( cίy c2, « , cΛ), a n d generalized Young\ntableaux P, h a v i n g c{ o c c u r r e n c e s of t h e i n t e g e r i . I n t h i s co r r e \nspondence the number o f c o l u m n s o f P having a n o dd length i s t he\ntrace o f A .",
+      "canonical_statement": "THEOREM 4. T h e c o n s t r u c t i o n o f § 3 yi e l ds a o n e  t o  o n e c o r r e  \nspondence between s y m m e t r i c m a t r i c e s A o f n o n n e g a t i v e i n t e g e r s ,\nhaving r e s p e c t i v e co lumn s u m s ( cίy c2, « , cΛ), a n d generalized Young\ntableaux P, h a v i n g c{ o c c u r r e n c e s of t h e i n t e g e r i . I n t h i s co r r e \nspondence the number o f c o l u m n s o f P having a n o dd length i s t he\ntrace o f A .",
+      "mathematical_statement": "THEOREM 4. T h e c o n s t r u c t i o n o f § 3 yi e l ds a o n e  t o  o n e c o r r e  \nspondence between s y m m e t r i c m a t r i c e s A o f n o n n e g a t i v e i n t e g e r s ,\nhaving r e s p e c t i v e co lumn s u m s ( cίy c2, « , cΛ), a n d generalized Young\ntableaux P, h a v i n g c{ o c c u r r e n c e s of t h e i n t e g e r i . I n t h i s co r r e \nspondence the number o f c o l u m n s o f P having a n o dd length i s t he\ntrace o f A .",
+      "dependencies": [
+        "n0004",
+        "n0024"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "A 为对称非负整数矩阵，列和为 (c_1,...,c_n)；P 中整数 i 出现 c_i 次。",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 33,
+          "end_line": 39,
+          "start_offset": 2390,
+          "end_offset": 2907,
+          "text": "Proof. S i n ce A is s y mme tri c, A = Aτ, h e n ce by The or em 3 P =\nQ in t he c o r r e s p o nd e nc e. It r e m a i ns o n ly to verify t he c o n n e c t i on\n(suggested by S c h i i t z e n b e r g e r) b e t w e en o d d  l e n g th c o l u m ns a nd t he\ntrace of A.\nWhen A = Aτ, t h e re is a c o r r e s p o nd i ng s y m m e t ry in the digraph\nD, s i n ce t he v ertex ( u , v) occurs as of ten as the vertex ( v , u ) . The\nautomorphism ( u , v) < > (v, u ) shows t h at e a ch c l a ss Cx has the form"
+        },
+        {
+          "page": 13,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 13,
+          "start_offset": 28,
+          "end_offset": 906,
+          "text": ", . . U ι  = ( Ull9 Ulnι), ( ul2, W ί (Wl i ) ), ,  { Uln\nutι<ul2< <  ulnι.\n(Cf. ( 4 . 5 ) .) H e n ce Cz c o n t a i ns 0 or 1 e l e me nts of t he f o rm ( u , u) a c \ncording as nt is e v en or o d d; a nd so t r a ce ( A ) is t he n u m b er of\nclasses in w h i ch nt is o d d. F u r t h e r m o re t he g r a ph D2 c o n t a i ns as\nmany vertices of t he f o rm ( u , u) as t he n u m b er of c l a s s es in w h i ch nx\nis e v en ( c f. ( 4 . 9) a nd ( 4 . 1 0 ) ); h e n ce it c o r r e s p o n ds to a s y m m e t r ic\nmatrix A2 s u ch t h at t r a ce ( A ) + trace (A2) = d — n u m b er of nonempty\nclasses of Dx = number of c o l u m ns of P. L et P2 be P w i th i ts f i r st\nrow r e m o v e d; by i n d u c t i on on the n u m b er of r o ws of P, we k now that\nP2 has trace ( A2) o dd c o l u m n s, h e n ce P h as d — t race ( A2) = trace ( A )\nodd c o l u mn s.\n"
+        },
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 27,
+          "end_line": 32,
+          "start_offset": 1926,
+          "end_offset": 2390,
+          "text": "THEOREM 4. T h e c o n s t r u c t i o n o f § 3 yi e l ds a o n e  t o  o n e c o r r e  \nspondence between s y m m e t r i c m a t r i c e s A o f n o n n e g a t i v e i n t e g e r s ,\nhaving r e s p e c t i v e co lumn s u m s ( cίy c2, « , cΛ), a n d generalized Young\ntableaux P, h a v i n g c{ o c c u r r e n c e s of t h e i n t e g e r i . I n t h i s co r r e \nspondence the number o f c o l u m n s o f P having a n o dd length i s t he\ntrace o f A .\n"
+        }
+      ]
+    },
+    {
+      "id": "n0006",
+      "label": "对偶连续插入的序关系",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "对偶插入算法",
+      "source_text": "THEOREM 1 *. L e t x , x' be positive integers. I f I N S E R T* ( x ) , d e t e r  \nmining s and t , is i m m e d i a t e l y fo l l o w e d by INSERT* (#'), de te r mining\ns' a n d t ' , t h e n\nx < xf i f a n d o n l y i f s ^ s'\n%j a n a o n l y % j t• > t.\n",
+      "source_page": 13,
+      "source_statement": "THEOREM 1 *. L e t x , x' be positive integers. I f I N S E R T* ( x ) , d e t e r  \nmining s and t , is i m m e d i a t e l y fo l l o w e d by INSERT* (#'), de te r mining\ns' a n d t ' , t h e n\nx < xf i f a n d o n l y i f s ^ s'\n%j a n a o n l y % j t• > t.",
+      "canonical_statement": "THEOREM 1 *. L e t x , x' be positive integers. I f I N S E R T* ( x ) , d e t e r  \nmining s and t , is i m m e d i a t e l y fo l l o w e d by INSERT* (#'), de te r mining\ns' a n d t ' , t h e n\nx < xf i f a n d o n l y i f s ^ s'\n%j a n a o n l y % j t• > t.",
+      "mathematical_statement": "THEOREM 1 *. L e t x , x' be positive integers. I f I N S E R T* ( x ) , d e t e r  \nmining s and t , is i m m e d i a t e l y fo l l o w e d by INSERT* (#'), de te r mining\ns' a n d t ' , t h e n\nx < xf i f a n d o n l y i f s ^ s'\n%j a n a o n l y % j t• > t.",
+      "dependencies": [
+        "n0001"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "x、x'为正整数；INSERT*为对偶插入，s、t及s'、t'为相应算法确定的指标。\n原文沿用的对象：n0013",
+      "source_spans": [
+        {
+          "page": 13,
+          "role": "proof",
+          "start_line": 34,
+          "end_line": 39,
+          "start_offset": 2463,
+          "end_offset": 2981,
+          "text": "Proof. In the p r o of of T h e o r em 1, c h a n ge t he s y m b ol < to ^\nwherever it appears; and c h a n ge ^ to <, e x c e pt in t he t wo i n s t a n c es\n\" V uί+1) ^ yiS,\" a nd \" yid, ^ X ι\" w h e re t he ^ is to be r e t a i n e d. ( Do\nnot c h a n ge t he s y m b o ls > a nd ^, w h i ch h a ve b e en u s ed c o n s i s t e n t ly\nfor i n d i c es i n s t e ad of e l e m e n t s .) T he r e s ult is a p r o of of T h e o r em 1*.\nNow c o n s i d er a t w o  l i ne a r r ay of p o s i t i ve i n t e g e rs"
+        },
+        {
+          "page": 14,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 33,
+          "start_offset": 0,
+          "end_offset": 2444,
+          "text": "PERMUTATIONS, M A T R I C E S, A ND GENERALIZED Y O U NG T A B L E A UX 7 21\nU2 U N)\n(5.2)\nwhere t he p a i rs ( uk, vk) a re a ll d i s t i n c t a nd a r r a n g ed in increasing\nlexicographic o r d e r. ( S u ch a r r a ys c o r r e s p o nd to m a t r i c es A of z e r os\nand o n e s .) S t a r t i ng w i th e m p ty t a b l e a ux P a nd Q as in ( 3 . 2 ), we\nperform t he f o l l o w i ng s t e ps f or k = 1, 2, ,  N ( in t h is o r d e r ):\nAl*. I N S E R T* ( vk) i n to the d u al t a b l e au P, d e t e r m i n i ng v a l u es\nsk, tk in s t ep 1 5 *.\nA2*. S et q8ktk+~uh.\nBy T h e o r em 1* a nd an a r g u m e nt l i ke t h at of § 3, t h is m a k es Q\na g e n e r a l i z ed Y o u ng t a b l e a u, w h i le P is a d u al t a b l e a u. T he i n v e r se\nprocedure c o n s i s ts of t he f o l l o w i ng s t e ps f or k — N , ,  2 ,1 ( in t h is\norder):\nBl*. F i nd sk9 tk s u ch t h at qSJctk is t he l a r g e st p o s i t i ve i n t e g er\nelement of Q , where tk is as l a r ge as p o s s i b l e. S et uk <— qSkt]c a nd then\nB2*. D E L E T E* (sk9 tk) f r om t a b l e au P, d e t e r m i n i ng a v a l ue x in\nstep D 5 *; set vk* ~ x .\nBy T h e o r em 1* t h is p r o c e d u re w i ll p r o d u ce a t w o  l i ne a r r ay ( 5 . 2)\nof d i s ti nct pairs in increasing l e x i c og r a phic o r d e r, w h en g i v en a ny d u al\ntableau P t o g e t h er w i th a g e n e r a l i z ed Y o u ng t a b l e au Q of t he s a me\nshape. T h e r e f o re we h a ve a c o r r e s p o n d e n ce b e t w e en s u ch p a i rs of\ntableaux a nd z e r o  o ne ma tr i ce s.\nThe g r a p h  t h e o r e t ic e q u i v a l e nt of t h is c o n s t r u c t i o n, c o r r e s p o n d i ng\nto § 4, is o b t a i n ed by c h a n g i ng ( 4 . 2) to\n(5.3) u ^ u '  a nd v < vr.\nThis l a ck of s y m m e t ry m a k es it i m p o s s i b le to find a s i m p le r e l a t i on\nbetween t he t a b l e a ux c o r r e s p o n d i ng to a m a t r ix a nd i ts t r a n s p o s e; in\ngeneral t he l a t t er t wo p a i rs of t a b l e a ux c an be q u i te d i f f e r e n t.\n6* F u r t h er p r o p e r t i e s* L et us n ow c o n c e n t r a te mome ntari ly on\nthe P t a b l e a u, i n d e p e n d e n t ly of Q . By v a r y i ng Q , we w i ll in g e n e r al\nfind many a r r a ys A c o r r e s p o n d i ng to t he s a me P t a b l e a u, a nd it is of\ninterest to l o ok f or c h a r a c t e r i s t ic p r o p e r t i es of s u ch a r r a y s.\n"
+        },
+        {
+          "page": 7,
+          "role": "context",
+          "start_line": 6,
+          "end_line": 29,
+          "start_offset": 404,
+          "end_offset": 2227,
+          "text": "THEOREM 1 . L e t x , x' b e positive i n t e g e r s . I f I N S E RT (x), de t e r  \nmining s a n d t , i s i m m e d i a t e l y f o l l o w e d b y I N S E RT ( x ' ) , d e t e r m i n i n g\ns' a n d V , t h e n\nx < xr i f a n d o n l y i f s > s '(2.8) ~ if a n d o n l y i f f > t .\nProof, ( a) We p r o ve f i r st t h at\n(2.9) x  ^ x ' i m p l i es s ^ s' a nd V > t.\nLet t he s e q u e n c es ( 2 . 5) be d e n o t ed by xi9 rt (1 ^ i ^ s ) a nd x \\ , r\\ (1 ^\ni <£ s') w h en a? and a ;' a re respectively i n s e r t e d. A s s u me by i n d u c t i on\nthat s ^ ί a nd s' ^ ί a nd xζ ^ #' ( t h is h o l ds i n i t i a l ly f or ί = 1 ). C o n \nsider t he state of a f f a i rs at t he b e g i n n i ng of s t ep 1 3, w h en x \\ is a b o ut\nto be i n s e r t e d. We h a ve x{ — yi3 f or j = ri9 h e n ce jf — r[> j it\nfollows t h at xi+1 ^ yi{j+ι) ^ y ^ , = ^'+1. If s' = i t h en s ^ s' a nd ί' =\nj' > j ^ t , so ( 2 . 9) h o l d s. On t he o t h er h a nd if s ' > i t h en x'i+1 Φ O O,\nhence xί+1 ^ o o, so s > i a nd t he i n d u c t i ve h y p o t h e s is is v a l id f or i\nreplaced by i + 1.\n(b) T he t h e o r em n ow f o l l o ws if we c an p r o ve t h at\n(2.10) x f < x i m p l i es s ' > s a nd t ^ t ' .\nThe p r o of is l i ke p a rt ( a ), b ut j u st d i f f e r e nt e n o u gh to r e q u i re\ncare. A s s u me by i n d u c t i on t h at s ^ i a nd s ' * z i a nd x \\ < x{ ( t h is\nholds i n i t i a l ly f or ί — 1). C o n s i d er the state of a f f a i rs w h en x \\ is a b o ut\nto be i n s e r t e d, as in p a rt ( a ); we h a ve j ^ r = j ', he nce x 'ι+1 = T /^ , ^\naji < £ ci+ 1. In p a r t i c u l a r, x 'i+ί Φ OO , so s' > ΐ. If s = i t h en t = j * z\njr ^ ί ', so ( 2 . 1 0) hol ds. If s > ΐ t h en t he i n d u c t i on h y p o t h e s is is v a l id\nfor i r e p l a c ed by i + 1.\n"
+        },
+        {
+          "page": 13,
+          "role": "context",
+          "start_line": 34,
+          "end_line": 38,
+          "start_offset": 2463,
+          "end_offset": 2905,
+          "text": "Proof. In the p r o of of T h e o r em 1, c h a n ge t he s y m b ol < to ^\nwherever it appears; and c h a n ge ^ to <, e x c e pt in t he t wo i n s t a n c es\n\" V uί+1) ^ yiS,\" a nd \" yid, ^ X ι\" w h e re t he ^ is to be r e t a i n e d. ( Do\nnot c h a n ge t he s y m b o ls > a nd ^, w h i ch h a ve b e en u s ed c o n s i s t e n t ly\nfor i n d i c es i n s t e ad of e l e m e n t s .) T he r e s ult is a p r o of of T h e o r em 1*.\n"
+        },
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 29,
+          "end_line": 33,
+          "start_offset": 2201,
+          "end_offset": 2463,
+          "text": "THEOREM 1 *. L e t x , x' be positive integers. I f I N S E R T* ( x ) , d e t e r  \nmining s and t , is i m m e d i a t e l y fo l l o w e d by INSERT* (#'), de te r mining\ns' a n d t ' , t h e n\nx < xf i f a n d o n l y i f s ^ s'\n%j a n a o n l y % j t• > t.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0013",
+          "quote": "Proof. In the p r o of of T h e o r em 1, c h a n ge t he s y m b ol < to ^\nwherever it appears; and c h a n ge ^ to <, e x c e pt in t he t wo i n s t a n c es\n\" V uί+1) ^ yiS,\" a nd \" yid, ^ X ι\" w h e re t he ^ is to be r e t a i n e d. ( Do\nnot c h a n ge t he s y m b o ls > a nd ^, w h i ch h a ve b e en u s ed c o n s i s t e n t ly\nfor i n d i c es i n s t e ad of e l e m e n t s .) T he r e s ult is a p r o of of T h e o r em 1*.",
+          "evidence": {
+            "page": 13,
+            "start_line": 34,
+            "end_line": 38
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0007",
+      "label": "局部插入交换",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "广义杨表插入",
+      "source_text": "THEOREM 5. L e t x , xf, x\" b e p o s i t i v e i n t e g e r s a n d l e t Y b e a\ngeneralized Y o u n g t a b l e a u . I f x ^ xf < x \" t h e s e q u e n c e of o p e r a t i o n s\n(6.1) I N S E R T (x\" ), INSERT (x ), I N S E RT {x')\nhas t h e s a m e e f f e c t o n Y a s t h e sequence\n(6.2) I N S E R T (x ), I N S E RT (α \" ), I N S E RT (otf).",
+      "source_page": 14,
+      "source_statement": "THEOREM 5. L e t x , xf, x\" b e p o s i t i v e i n t e g e r s a n d l e t Y b e a\ngeneralized Y o u n g t a b l e a u . I f x ^ xf < x \" t h e s e q u e n c e of o p e r a t i o n s\n(6.1) I N S E R T (x\" ), INSERT (x ), I N S E RT {x')\nhas t h e s a m e e f f e c t o n Y a s t h e sequence\n(6.2) I N S E R T (x ), I N S E RT (α \" ), I N S E RT (otf).\n(6.3) I N S E R T ( & ' ), I N SE RT ( . τ ), I N SE RT ( x \" )\nhas t h e s a m e e f f e c t a s\n(6.4) I N S E R T ( a ? ' ), I N S E RT ( α \" ), I N S E RT ( x ).",
+      "canonical_statement": "THEOREM 5. L e t x , xf, x\" b e p o s i t i v e i n t e g e r s a n d l e t Y b e a\ngeneralized Y o u n g t a b l e a u . I f x ^ xf < x \" t h e s e q u e n c e of o p e r a t i o n s\n(6.1) I N S E R T (x\" ), INSERT (x ), I N S E RT {x')\nhas t h e s a m e e f f e c t o n Y a s t h e sequence\n(6.2) I N S E R T (x ), I N S E RT (α \" ), I N S E RT (otf).\n(6.3) I N S E R T ( & ' ), I N SE RT ( . τ ), I N SE RT ( x \" )\nhas t h e s a m e e f f e c t a s\n(6.4) I N S E R T ( a ? ' ), I N S E RT ( α \" ), I N S E RT ( x ).",
+      "mathematical_statement": "THEOREM 5. L e t x , xf, x\" b e p o s i t i v e i n t e g e r s a n d l e t Y b e a\ngeneralized Y o u n g t a b l e a u . I f x ^ xf < x \" t h e s e q u e n c e of o p e r a t i o n s\n(6.1) I N S E R T (x\" ), INSERT (x ), I N S E RT {x')\nhas t h e s a m e e f f e c t o n Y a s t h e sequence\n(6.2) I N S E R T (x ), I N S E RT (α \" ), I N S E RT (otf).\n(6.3) I N S E R T ( & ' ), I N SE RT ( . τ ), I N SE RT ( x \" )\nhas t h e s a m e e f f e c t a s\n(6.4) I N S E R T ( a ? ' ), I N S E RT ( α \" ), I N S E RT ( x ).",
+      "dependencies": [
+        "n0012",
+        "n0013",
+        "n0001"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "正整数输入；\\(Y\\) 为广义杨表；INSERT 为正文定义的插入操作。",
+      "source_spans": [
+        {
+          "page": 15,
+          "role": "proof",
+          "start_line": 6,
+          "end_line": 29,
+          "start_offset": 233,
+          "end_offset": 1746,
+          "text": "Proof. U s i ng n o t a t i on l i ke t h at in t he p r o of of T h e o r em 1, we\nwill s h ow t h at t he s e q u e n c es in q u e s t i on h a ve t he s a me e f f e ct on\nthe f i r st r ow of Y , a nd t h at t he c o r r e s p o n d i ng e l e m e n ts x2, x2, x\" w i ll\n(by i n d u c t i o n) yield t he s a me r e s u l ts on t he r e m a i n d er of Y . By c o n \nvention l et us s ay t h at I N S E RT ( o o) is t he n u ll o p e r a t i o n; when x \" =\noo t he t h e o r em h o l ds t r i v i a l l y.\nIt is n ot d i f f i c u lt to v e r i fy t h at if x d o es n ot d i s p l a ce x \" in (6.1),\nthen t he e l e m e n ts x2,x'2, x2 a re i d e n t i c al f or s e q u e n c es ( 6 . 2) a nd ( 6 . 1 ),\nand x2 ^ x2 < x \" . On the o t h er h a nd if x d o es d i s p l a ce x \" in ( 6 . 1)\nthen t he f i r st r ow of Y in i ts o r i g i n al s t a te h ad t he f o rm\n• y yr y \"\nwhere y ^ x <g x' < x \" < y ' ^ y \" . A f t er ( 6 . 1 ), the first row of Y b e c o m es\n• y x xf\nand x \" = yr, x2 = x \" , x [ — y\". If i n s t e ad we u se ( 6 . 2 ), t he first r ow\nbecomes\n• y x %'\nand x2 = y ' , x2 — y\", x '2 = x \" . By i n d u c t i on ( u s i ng t he f a ct t h at ( 6 . 3)\nis e q u i v a l e nt to (6.4)),\nINSERT ( y ), INSERT (α \" ), I N S E RT ( y \" )\nhas t he s a me e f f e ct as\nINSERT ( y ' )9 INSERT ( y \" ) , INSERT { x \" ) ,\nhence ( 6 . 1) is e q u i v a l e nt to ( 6 . 2 ).\nA s i m i l ar b ut s o me w hat s i m p l er p r o of s h o ws t h at ( 6 . 3) is e q u i v a l e nt\nto ( 6 . 4 ).\n"
+        },
+        {
+          "page": 14,
+          "role": "statement",
+          "start_line": 34,
+          "end_line": 38,
+          "start_offset": 2444,
+          "end_offset": 2797,
+          "text": "THEOREM 5. L e t x , xf, x\" b e p o s i t i v e i n t e g e r s a n d l e t Y b e a\ngeneralized Y o u n g t a b l e a u . I f x ^ xf < x \" t h e s e q u e n c e of o p e r a t i o n s\n(6.1) I N S E R T (x\" ), INSERT (x ), I N S E RT {x')\nhas t h e s a m e e f f e c t o n Y a s t h e sequence\n(6.2) I N S E R T (x ), I N S E RT (α \" ), I N S E RT (otf)."
+        },
+        {
+          "page": 15,
+          "role": "statement",
+          "start_line": 3,
+          "end_line": 5,
+          "start_offset": 68,
+          "end_offset": 233,
+          "text": "(6.3) I N S E R T ( & ' ), I N SE RT ( . τ ), I N SE RT ( x \" )\nhas t h e s a m e e f f e c t a s\n(6.4) I N S E R T ( a ? ' ), I N S E RT ( α \" ), I N S E RT ( x ).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0008",
+      "label": "插入序列的基本变换",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "插入序列等价",
+      "source_text": "vention l et us s ay t h at I N S E RT ( o o) is t he n u ll o p e r a t i o n; when x \" =\noo t he t h e o r em h o l ds t r i v i a l l y.\nIt is n ot d i f f i c u lt to v e r i fy t h at if x d o es n ot d i s p l a ce x \" in (6.1),\n",
+      "source_page": 15,
+      "source_statement": "vention l et us s ay t h at I N S E RT ( o o) is t he n u ll o p e r a t i o n; when x \" =\noo t he t h e o r em h o l ds t r i v i a l l y.\nIt is n ot d i f f i c u lt to v e r i fy t h at if x d o es n ot d i s p l a ce x \" in (6.1),",
+      "canonical_statement": "vention l et us s ay t h at I N S E RT ( o o) is t he n u ll o p e r a t i o n; when x \" =\noo t he t h e o r em h o l ds t r i v i a l l y.\nIt is n ot d i f f i c u lt to v e r i fy t h at if x d o es n ot d i s p l a ce x \" in (6.1),",
+      "mathematical_statement": "vention l et us s ay t h at I N S E RT ( o o) is t he n u ll o p e r a t i o n; when x \" =\noo t he t h e o r em h o l ds t r i v i a l l y.\nIt is n ot d i f f i c u lt to v e r i fy t h at if x d o es n ot d i s p l a ce x \" in (6.1),",
+      "dependencies": [
+        "n0007"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "正整数序列；P(v_1,...,v_n) 表示依次插入序列元素所得广义杨表。",
+      "source_spans": [
+        {
+          "page": 16,
+          "role": "proof",
+          "start_line": 7,
+          "end_line": 12,
+          "start_offset": 284,
+          "end_offset": 516,
+          "text": "According to T h e o r em 5,\n(V i, ,  Vn) = ( v19 ,  Vk_l9 Vk+ ι, Vk, Vk+ 2, , Vn)\nif\n(6.6) v k ^ vk+2 < ^+1 or vk < v^ ^ vfc41 .\nSymbolically, if a < b < c, we h a ve\n(6.7) α c b = cα 6, 6 αc = b c a , aba = b a a , b o b = b b a.\n"
+        },
+        {
+          "page": 15,
+          "role": "statement",
+          "start_line": 10,
+          "end_line": 12,
+          "start_offset": 605,
+          "end_offset": 840,
+          "text": "vention l et us s ay t h at I N S E RT ( o o) is t he n u ll o p e r a t i o n; when x \" =\noo t he t h e o r em h o l ds t r i v i a l l y.\nIt is n ot d i f f i c u lt to v e r i fy t h at if x d o es n ot d i s p l a ce x \" in (6.1),\n"
+        }
+      ]
+    },
+    {
+      "id": "n0009",
+      "label": "插入杨表相等的变换刻画",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "一般正整数序列",
+      "source_text": "THEOREM 6. P ( v19 ,  vn) — P ( wλ, ,  ιvn) i f a n d o n l y ί f ( vL, ,  vn)\ncan b e t r a n s f o r m e d i n t o ( wlt ,  wn) b y a s e q u e n c e o f t h e e l e m e n t a r y\ntransformations ( 6 . 6 ).\n",
+      "source_page": 16,
+      "source_statement": "THEOREM 6. P ( v19 ,  vn) — P ( wλ, ,  ιvn) i f a n d o n l y ί f ( vL, ,  vn)\ncan b e t r a n s f o r m e d i n t o ( wlt ,  wn) b y a s e q u e n c e o f t h e e l e m e n t a r y\ntransformations ( 6 . 6 ).",
+      "canonical_statement": "THEOREM 6. P ( v19 ,  vn) — P ( wλ, ,  ιvn) i f a n d o n l y ί f ( vL, ,  vn)\ncan b e t r a n s f o r m e d i n t o ( wlt ,  wn) b y a s e q u e n c e o f t h e e l e m e n t a r y\ntransformations ( 6 . 6 ).",
+      "mathematical_statement": "THEOREM 6. P ( v19 ,  vn) — P ( wλ, ,  ιvn) i f a n d o n l y ί f ( vL, ,  vn)\ncan b e t r a n s f o r m e d i n t o ( wlt ,  wn) b y a s e q u e n c e o f t h e e l e m e n t a r y\ntransformations ( 6 . 6 ).",
+      "dependencies": [
+        "n0008"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "正整数序列及其逐项插入所得广义杨表 P；基本变换为式 (6.6)。",
+      "source_spans": [
+        {
+          "page": 16,
+          "role": "proof",
+          "start_line": 25,
+          "end_line": 35,
+          "start_offset": 1349,
+          "end_offset": 2347,
+          "text": "Proof. L et P ( vL, •• ,^) be a g e n e r a l i z ed Y o u ng t a b l e au Y of\nshape ( p19 ,  pm); a nd l et ( uί9 ,  un) = ( yml, ,  ymPm, ,  y2L, ,\nVzP2, Vn, '  > V I P ) It is e a sy to show that P ( vlt ,  vn) = P ( u19 ,  1^Λ);\nhence in v i ew of T h e o r em 5 it s u f f i c es to p r o ve t h at ( vί9 • •, ι ;w) c an\nbe t r a n s f o r m ed i n to t he \" canonical\" s e q u e n ce ( uL9 ,  un) f or t he\ntableau F u s i ng o n ly the operations ( 6 . 6 ). By i n d u c t i on on n , we n e ed\nonly p r o ve t he f ol l ow i ng s t a t e m e n t: I f x i s a p o s i t i v e i n t e g e r , i f\n(u19 • • 9un) i s t h e c a n o n i c a l s e q u e n c e f o r a g e n e r a l i z e d Y o u n g t a b l e a u\nY, a n d i f ( u [9 ,  vfn9 u 'n+1) i s t h e c a n o n i c a l s e q u e n c e f o r Y a f t e r t h e\noperation I N S E RT ( x ) h a s b e e n p e r f o r m e d , t h e n ( u19 •• 9un9x) c a n b e\ntransformed i n t o ( u [ , « , ^+1) u s i n g t h e o p e r a t i o n s ( 6 . 6 )."
+        },
+        {
+          "page": 17,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 7,
+          "start_offset": 25,
+          "end_offset": 378,
+          "text": "This n e c e s s a ry c o n d i t i on is e a s i ly p r o v e d, f or if we a s s u me t h at\nyι ^ ^  y ά _, ^ x < y5 ^ y j+ 1 ^ . .. ^y ky l^ j ^ k ,\nwe h a ve\n(Vi, ,  2 /Λ, #) = =  ( l / i, ,  2/y i, Vj, V , Vj+i, ' , 2 / A)\nby r u l es ( 6 . 6 ); h e n ce we c an s i m u l a te t he i n s e r t i on a l g o r i t hm ( s i n ce\nyj = x2, e t c . ).\n"
+        },
+        {
+          "page": 16,
+          "role": "statement",
+          "start_line": 22,
+          "end_line": 24,
+          "start_offset": 1140,
+          "end_offset": 1349,
+          "text": "THEOREM 6. P ( v19 ,  vn) — P ( wλ, ,  ιvn) i f a n d o n l y ί f ( vL, ,  vn)\ncan b e t r a n s f o r m e d i n t o ( wlt ,  wn) b y a s e q u e n c e o f t h e e l e m e n t a r y\ntransformations ( 6 . 6 ).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0010",
+      "label": "序列拼接的杨表保持",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "序列拼接",
+      "source_text": "Theorem 2 ).\nThe c o r o l l a ry c an a l so be u s ed to d e f i ne an a s s o c i a t i ve b i n a ry\noperation on g e ne r a l i z ed Y o u ng t a b l e a ux if we l et\nP(^i» ,  vm)P(vm,19 ,  vn) = P ( vlf ,  vn).\nSome v ery s p e c i al c a s es of t h is a s s o c i a t i ve o p e r a t i on w e re d i s c o v e r ed\nby S c h e n s t ed in his original paper [5 ]. P e r h a ps some further p r o p e r t i es\nof t he c o r r e s p o n d e n ce c an be d e d u c ed f r om a d e e p er s t u dy of t h is\n\" t a b l e au a l g e b r a .\"\nSimilar p r o p e r t i es c an be d e v e l o p ed f or t he d u al c o r r e s p o n d e n ce\nof § 4. If we interchange < a nd < in T h e o r em 5 a nd c h a n ge I N S E RT\nto I N S E R T *, we o b t a in T h e o r em 5 *, w h i ch l e a ds to a c o r r e s p o n d i ng\n",
+      "source_page": 17,
+      "source_statement": "Theorem 2 ).\nThe c o r o l l a ry c an a l so be u s ed to d e f i ne an a s s o c i a t i ve b i n a ry\noperation on g e ne r a l i z ed Y o u ng t a b l e a ux if we l et\nP(^i» ,  vm)P(vm,19 ,  vn) = P ( vlf ,  vn).\nSome v ery s p e c i al c a s es of t h is a s s o c i a t i ve o p e r a t i on w e re d i s c o v e r ed\nby S c h e n s t ed in his original paper [5 ]. P e r h a ps some further p r o p e r t i es\nof t he c o r r e s p o n d e n ce c an be d e d u c ed f r om a d e e p er s t u dy of t h is\n\" t a b l e au a l g e b r a .\"\nSimilar p r o p e r t i es c an be d e v e l o p ed f or t he d u al c o r r e s p o n d e n ce\nof § 4. If we interchange < a nd < in T h e o r em 5 a nd c h a n ge I N S E RT\nto I N S E R T *, we o b t a in T h e o r em 5 *, w h i ch l e a ds to a c o r r e s p o n d i ng",
+      "canonical_statement": "Theorem 2 ).\nThe c o r o l l a ry c an a l so be u s ed to d e f i ne an a s s o c i a t i ve b i n a ry\noperation on g e ne r a l i z ed Y o u ng t a b l e a ux if we l et\nP(^i» ,  vm)P(vm,19 ,  vn) = P ( vlf ,  vn).\nSome v ery s p e c i al c a s es of t h is a s s o c i a t i ve o p e r a t i on w e re d i s c o v e r ed\nby S c h e n s t ed in his original paper [5 ]. P e r h a ps some further p r o p e r t i es\nof t he c o r r e s p o n d e n ce c an be d e d u c ed f r om a d e e p er s t u dy of t h is\n\" t a b l e au a l g e b r a .\"\nSimilar p r o p e r t i es c an be d e v e l o p ed f or t he d u al c o r r e s p o n d e n ce\nof § 4. If we interchange < a nd < in T h e o r em 5 a nd c h a n ge I N S E RT\nto I N S E R T *, we o b t a in T h e o r em 5 *, w h i ch l e a ds to a c o r r e s p o n d i ng",
+      "mathematical_statement": "Theorem 2 ).\nThe c o r o l l a ry c an a l so be u s ed to d e f i ne an a s s o c i a t i ve b i n a ry\noperation on g e ne r a l i z ed Y o u ng t a b l e a ux if we l et\nP(^i» ,  vm)P(vm,19 ,  vn) = P ( vlf ,  vn).\nSome v ery s p e c i al c a s es of t h is a s s o c i a t i ve o p e r a t i on w e re d i s c o v e r ed\nby S c h e n s t ed in his original paper [5 ]. P e r h a ps some further p r o p e r t i es\nof t he c o r r e s p o n d e n ce c an be d e d u c ed f r om a d e e p er s t u dy of t h is\n\" t a b l e au a l g e b r a .\"\nSimilar p r o p e r t i es c an be d e v e l o p ed f or t he d u al c o r r e s p o n d e n ce\nof § 4. If we interchange < a nd < in T h e o r em 5 a nd c h a n ge I N S E RT\nto I N S E R T *, we o b t a in T h e o r em 5 *, w h i ch l e a ds to a c o r r e s p o n d i ng",
+      "dependencies": [
+        "n0009"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "序列插入映射 P；矩阵表达中按行块拼接输入。",
+      "source_spans": [
+        {
+          "page": 17,
+          "role": "proof",
+          "start_line": 8,
+          "end_line": 15,
+          "start_offset": 378,
+          "end_offset": 968,
+          "text": "COROLLARY. If P (vlf ,  vn) = P(w19 « , ww) α wd P ( vm+1,\nJ°(^l, ' * ' , VM, ^a i, ,  VΛ) = P ( W !, ,  Wm, Wm + 1, ,  Wn) .\nThis c o r o l l a ry c an be e x p r e s s ed in t e r ms of m a t r i c es as f o l l o w s:\nWe d e n o te the P t a b l e au c o r r e s p o n d i ng to ma t r ix A by P { A ) . L et\nbe t w o ( mL 4  m2) x w matrices p a r t i t i o n e d i n t o m1 x n a n d m2 x n\nsubmatrices. I f P ( At) = P(S2) α w rf P ( A2) = P(B2), ί ^ βπ P ( A) = P(B).\nA s i m i l ar s t a t e m e nt h o l ds f or t he Q t a b l e a u, by tak i ng tr a ns pos es ( c f.\nTheorem 2 ).\n"
+        },
+        {
+          "page": 17,
+          "role": "statement",
+          "start_line": 15,
+          "end_line": 25,
+          "start_offset": 955,
+          "end_offset": 1774,
+          "text": "Theorem 2 ).\nThe c o r o l l a ry c an a l so be u s ed to d e f i ne an a s s o c i a t i ve b i n a ry\noperation on g e ne r a l i z ed Y o u ng t a b l e a ux if we l et\nP(^i» ,  vm)P(vm,19 ,  vn) = P ( vlf ,  vn).\nSome v ery s p e c i al c a s es of t h is a s s o c i a t i ve o p e r a t i on w e re d i s c o v e r ed\nby S c h e n s t ed in his original paper [5 ]. P e r h a ps some further p r o p e r t i es\nof t he c o r r e s p o n d e n ce c an be d e d u c ed f r om a d e e p er s t u dy of t h is\n\" t a b l e au a l g e b r a .\"\nSimilar p r o p e r t i es c an be d e v e l o p ed f or t he d u al c o r r e s p o n d e n ce\nof § 4. If we interchange < a nd < in T h e o r em 5 a nd c h a n ge I N S E RT\nto I N S E R T *, we o b t a in T h e o r em 5 *, w h i ch l e a ds to a c o r r e s p o n d i ng\n"
+        }
+      ]
+    },
+    {
+      "id": "n0011",
+      "label": "行和置换下的矩阵双射",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "固定列数的矩阵集合",
+      "source_text": "Theorem 6* and its c o r o l l a ry in an analogous w a y. We c an a l so s h ow\nthat t he e l e m e n t a ry t r a n s f o r m a t i o ns ( 6 . 6) a l l ow us to b u i ld t he d u al\ntableau P* of a sequence by w or k i ng on columns instead of r o ws d u r i ng\nthe i n s e r t i on a l g o r i t h m, a nd inserting the elements in the order vn, ,\nv2, vγ. T h e r e f o re P ( vn, • • ,v1) i s t h e t r a n s p o s e o f P * ( v19 ,  vn); t h is\ninterestin g r e l a t i on i m p l i es t h at t h e n u m b e r o f r o w s o f P ( v19 • • • , ^0\nis t h e l e n g t h o f t h e l o n g e s t s t r i c t l y d e c r e a s i n g s u b s e q u e n c e o f  ( v19 •••,\nvn). ( T he latter r e s u lt is d ue to S c h e n s t ed [ 7 ] .) T he details unde rl y",
+      "source_page": 17,
+      "source_statement": "Theorem 6* and its c o r o l l a ry in an analogous w a y. We c an a l so s h ow\nthat t he e l e m e n t a ry t r a n s f o r m a t i o ns ( 6 . 6) a l l ow us to b u i ld t he d u al\ntableau P* of a sequence by w or k i ng on columns instead of r o ws d u r i ng\nthe i n s e r t i on a l g o r i t h m, a nd inserting the elements in the order vn, ,\nv2, vγ. T h e r e f o re P ( vn, • • ,v1) i s t h e t r a n s p o s e o f P * ( v19 ,  vn); t h is\ninterestin g r e l a t i on i m p l i es t h at t h e n u m b e r o f r o w s o f P ( v19 • • • , ^0\nis t h e l e n g t h o f t h e l o n g e s t s t r i c t l y d e c r e a s i n g s u b s e q u e n c e o f  ( v19 •••,\nvn). ( T he latter r e s u lt is d ue to S c h e n s t ed [ 7 ] .) T he details unde rl y\nPERMUTATIONS, M A T R I C E S, A ND GENERALIZED Y O U NG T A B L E A UX 7 25\ning t h e se o b s e r v a t i o ns a re s t r a i g h t f o r w a rd a nd l e ft to t he r e a d e r.\nLet us c o n c l u de o ur r e m a r ks by d e r i v i ng a f u r t h er c o n s e q u e n ce\nof T h e o r em 6:",
+      "canonical_statement": "Theorem 6* and its c o r o l l a ry in an analogous w a y. We c an a l so s h ow\nthat t he e l e m e n t a ry t r a n s f o r m a t i o ns ( 6 . 6) a l l ow us to b u i ld t he d u al\ntableau P* of a sequence by w or k i ng on columns instead of r o ws d u r i ng\nthe i n s e r t i on a l g o r i t h m, a nd inserting the elements in the order vn, ,\nv2, vγ. T h e r e f o re P ( vn, • • ,v1) i s t h e t r a n s p o s e o f P * ( v19 ,  vn); t h is\ninterestin g r e l a t i on i m p l i es t h at t h e n u m b e r o f r o w s o f P ( v19 • • • , ^0\nis t h e l e n g t h o f t h e l o n g e s t s t r i c t l y d e c r e a s i n g s u b s e q u e n c e o f  ( v19 •••,\nvn). ( T he latter r e s u lt is d ue to S c h e n s t ed [ 7 ] .) T he details unde rl y\nPERMUTATIONS, M A T R I C E S, A ND GENERALIZED Y O U NG T A B L E A UX 7 25\ning t h e se o b s e r v a t i o ns a re s t r a i g h t f o r w a rd a nd l e ft to t he r e a d e r.\nLet us c o n c l u de o ur r e m a r ks by d e r i v i ng a f u r t h er c o n s e q u e n ce\nof T h e o r em 6:",
+      "mathematical_statement": "Theorem 6* and its c o r o l l a ry in an analogous w a y. We c an a l so s h ow\nthat t he e l e m e n t a ry t r a n s f o r m a t i o ns ( 6 . 6) a l l ow us to b u i ld t he d u al\ntableau P* of a sequence by w or k i ng on columns instead of r o ws d u r i ng\nthe i n s e r t i on a l g o r i t h m, a nd inserting the elements in the order vn, ,\nv2, vγ. T h e r e f o re P ( vn, • • ,v1) i s t h e t r a n s p o s e o f P * ( v19 ,  vn); t h is\ninterestin g r e l a t i on i m p l i es t h at t h e n u m b e r o f r o w s o f P ( v19 • • • , ^0\nis t h e l e n g t h o f t h e l o n g e s t s t r i c t l y d e c r e a s i n g s u b s e q u e n c e o f  ( v19 •••,\nvn). ( T he latter r e s u lt is d ue to S c h e n s t ed [ 7 ] .) T he details unde rl y\nPERMUTATIONS, M A T R I C E S, A ND GENERALIZED Y O U NG T A B L E A UX 7 25\ning t h e se o b s e r v a t i o ns a re s t r a i g h t f o r w a rd a nd l e ft to t he r e a d e r.\nLet us c o n c l u de o ur r e m a r ks by d e r i v i ng a f u r t h er c o n s e q u e n ce\nof T h e o r em 6:",
+      "dependencies": [
+        "n0010",
+        "n0025"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "m×n 非负整数矩阵；原行和与置换后的行和按定理陈述对应。",
+      "source_spans": [
+        {
+          "page": 18,
+          "role": "proof",
+          "start_line": 10,
+          "end_line": 22,
+          "start_offset": 741,
+          "end_offset": 1787,
+          "text": "Proof. S i n ce a ny p e r m u t a t i on is a p r o d u ct of a d j a c e nt t r a n s p o s i \ntions, we m ay a s s u me w i t h o ut l o ss of g e n e r a l i ty t h at π m e r e ly i n t e r \nchanges k a nd k + 1. L et us p a r t i t i on\nwhere A1 h as k — 1 r o w s, A2 h as 2 r o w s, a nd A3 has m — k — 1 row s*\nLet t he row s u ms of k be ( r, s); it s u f f i c es to c o n s t r u ct a 2 x n m a t r ix\nB2 s u ch t h at P ( A2) = P(52) a nd s u ch that the row s u ms of B2 a re ( s , r ) ,\nsince t he c o r o l l a ry to T h e o r em 6 t e l ls us t h at P ( A ) = P (B ) w h en\nThe t a b l e au Q ( A2) h as r Γs a nd ( s — £) 2's in i ts first r o w, a nd\nit has t 2?s in i ts s e c o nd r o w, f or s o me t <; m in (r, s). We n ow d e f i ne\nβ2 by s a y i ng t h at P ( B2) = P (A2) a nd Q ( B2) h as s Γs a nd ( r   t ) 2 's\nin i ts first r o w, t 2 's in i ts s e c o nd r o w. T he c o r r e s p o n d e n ce of § 3\ndetermines a u n i q ue B2 w i th t h is p r o p e r t y, so t he m a p p i ng A2< ^B2\nis r e v e r s i b l e.\n"
+        },
+        {
+          "page": 17,
+          "role": "statement",
+          "start_line": 26,
+          "end_line": 33,
+          "start_offset": 1774,
+          "end_offset": 2533,
+          "text": "Theorem 6* and its c o r o l l a ry in an analogous w a y. We c an a l so s h ow\nthat t he e l e m e n t a ry t r a n s f o r m a t i o ns ( 6 . 6) a l l ow us to b u i ld t he d u al\ntableau P* of a sequence by w or k i ng on columns instead of r o ws d u r i ng\nthe i n s e r t i on a l g o r i t h m, a nd inserting the elements in the order vn, ,\nv2, vγ. T h e r e f o re P ( vn, • • ,v1) i s t h e t r a n s p o s e o f P * ( v19 ,  vn); t h is\ninterestin g r e l a t i on i m p l i es t h at t h e n u m b e r o f r o w s o f P ( v19 • • • , ^0\nis t h e l e n g t h o f t h e l o n g e s t s t r i c t l y d e c r e a s i n g s u b s e q u e n c e o f  ( v19 •••,\nvn). ( T he latter r e s u lt is d ue to S c h e n s t ed [ 7 ] .) T he details unde rl y"
+        },
+        {
+          "page": 18,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 4,
+          "start_offset": 0,
+          "end_offset": 293,
+          "text": "PERMUTATIONS, M A T R I C E S, A ND GENERALIZED Y O U NG T A B L E A UX 7 25\ning t h e se o b s e r v a t i o ns a re s t r a i g h t f o r w a rd a nd l e ft to t he r e a d e r.\nLet us c o n c l u de o ur r e m a r ks by d e r i v i ng a f u r t h er c o n s e q u e n ce\nof T h e o r em 6:\n"
+        }
+      ]
+    },
+    {
+      "id": "n0023",
+      "label": "给定形状的字母重标双射",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "固定形状广义杨表",
+      "source_text": "THEOREM 7. L e t τ r ( l ), •••, π { m ) b e a p e r m u t a t i o n o f t h e i n t e g e r s\n{1, 2, ,  m}. T h e r e i s a co ns tr uctive o n e  t o  o n e c o r r e s p o n d e n c e b e t w e e n\nthe s e t o f a l l n o n n e g a t i v e i n t e g e r m x n m a t r i c e s w i t h r o w s u m s\nOv ••> ? % ») c m d t h o s e w i t h r o w s u m s ( rπ(1), •• , rjr(m)) s u c h t h a tf i f A\ncorresponds t o J 5, w e h a v e P ( A ) — P (B).\n",
+      "source_page": 18,
+      "source_statement": "THEOREM 7. L e t τ r ( l ), •••, π { m ) b e a p e r m u t a t i o n o f t h e i n t e g e r s\n{1, 2, ,  m}. T h e r e i s a co ns tr uctive o n e  t o  o n e c o r r e s p o n d e n c e b e t w e e n\nthe s e t o f a l l n o n n e g a t i v e i n t e g e r m x n m a t r i c e s w i t h r o w s u m s\nOv ••> ? % ») c m d t h o s e w i t h r o w s u m s ( rπ(1), •• , rjr(m)) s u c h t h a tf i f A\ncorresponds t o J 5, w e h a v e P ( A ) — P (B).",
+      "canonical_statement": "THEOREM 7. L e t τ r ( l ), •••, π { m ) b e a p e r m u t a t i o n o f t h e i n t e g e r s\n{1, 2, ,  m}. T h e r e i s a co ns tr uctive o n e  t o  o n e c o r r e s p o n d e n c e b e t w e e n\nthe s e t o f a l l n o n n e g a t i v e i n t e g e r m x n m a t r i c e s w i t h r o w s u m s\nOv ••> ? % ») c m d t h o s e w i t h r o w s u m s ( rπ(1), •• , rjr(m)) s u c h t h a tf i f A\ncorresponds t o J 5, w e h a v e P ( A ) — P (B).",
+      "mathematical_statement": "THEOREM 7. L e t τ r ( l ), •••, π { m ) b e a p e r m u t a t i o n o f t h e i n t e g e r s\n{1, 2, ,  m}. T h e r e i s a co ns tr uctive o n e  t o  o n e c o r r e s p o n d e n c e b e t w e e n\nthe s e t o f a l l n o n n e g a t i v e i n t e g e r m x n m a t r i c e s w i t h r o w s u m s\nOv ••> ? % ») c m d t h o s e w i t h r o w s u m s ( rπ(1), •• , rjr(m)) s u c h t h a tf i f A\ncorresponds t o J 5, w e h a v e P ( A ) — P (B).",
+      "dependencies": [
+        "n0011"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "广义杨表形状固定，正整数字母出现次数为给定正整数 r_i；按置换重排这些次数。",
+      "source_spans": [
+        {
+          "page": 18,
+          "role": "proof",
+          "start_line": 10,
+          "end_line": 31,
+          "start_offset": 741,
+          "end_offset": 2543,
+          "text": "Proof. S i n ce a ny p e r m u t a t i on is a p r o d u ct of a d j a c e nt t r a n s p o s i \ntions, we m ay a s s u me w i t h o ut l o ss of g e n e r a l i ty t h at π m e r e ly i n t e r \nchanges k a nd k + 1. L et us p a r t i t i on\nwhere A1 h as k — 1 r o w s, A2 h as 2 r o w s, a nd A3 has m — k — 1 row s*\nLet t he row s u ms of k be ( r, s); it s u f f i c es to c o n s t r u ct a 2 x n m a t r ix\nB2 s u ch t h at P ( A2) = P(52) a nd s u ch that the row s u ms of B2 a re ( s , r ) ,\nsince t he c o r o l l a ry to T h e o r em 6 t e l ls us t h at P ( A ) = P (B ) w h en\nThe t a b l e au Q ( A2) h as r Γs a nd ( s — £) 2's in i ts first r o w, a nd\nit has t 2?s in i ts s e c o nd r o w, f or s o me t <; m in (r, s). We n ow d e f i ne\nβ2 by s a y i ng t h at P ( B2) = P (A2) a nd Q ( B2) h as s Γs a nd ( r   t ) 2 's\nin i ts first r o w, t 2 's in i ts s e c o nd r o w. T he c o r r e s p o n d e n ce of § 3\ndetermines a u n i q ue B2 w i th t h is p r o p e r t y, so t he m a p p i ng A2< ^B2\nis r e v e r s i b l e.\nCOROLLARY. L e t px^> p2^> ^  pm ^ 1, a mi #i + V z + +  Pm =\nN = 7\\ + ? ^2 + +  rw, w h e r e rly r2, α ? ^ β p o s i t i v e i n t e g e r s . L e t\nτr(l), ,  τr(m) 6s α p e r m u t a t i o n o f t h e i n t e g e r s { 1, 2, ,  m}. Γ / ^ β re\nis α co ns tr uctive o n e  t o  o n e c o r r e s p o n d e n c e b e t w e e n t h e s e t o f a l l g e n e  \nralized Y o u n g t a b l e a u x o f s h a p e ( ply « , ί ?m) h a v i n g r1 Y s r2 27s, • • •,\nrm m ' s , a n d t h o s e t a b l e a u x o f t h e s a m e s h a p e h a v i n g rΓ(1) V s , rπ(2).\n2's, • • •, rrΛ m) m ' s .\nProof. L et P be a ny fixed g e n e r a l i z ed Y o u ng t a b l e au of s h a pe\n(Pu •> ί>w)> a n (i c o n s i d er the correspondence of T h e o r em 7 as Q v a r i es"
+        },
+        {
+          "page": 19,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 5,
+          "start_offset": 28,
+          "end_offset": 343,
+          "text": "over a ll t a b l e a ux of t he same shape, having rt o c c u r r e n c es of el ement i .\nIn o t h er w o r d s, t he n u m b er of w a ys to fill a s ha pe with s p e c i f i ed\nnumbers of e l e m e n ts of d i f f e r e nt k i n ds is a c t u a l ly i n d e p e n d e nt of t he\norder of t h o se e l e me nts.\n"
+        },
+        {
+          "page": 18,
+          "role": "statement",
+          "start_line": 5,
+          "end_line": 9,
+          "start_offset": 293,
+          "end_offset": 741,
+          "text": "THEOREM 7. L e t τ r ( l ), •••, π { m ) b e a p e r m u t a t i o n o f t h e i n t e g e r s\n{1, 2, ,  m}. T h e r e i s a co ns tr uctive o n e  t o  o n e c o r r e s p o n d e n c e b e t w e e n\nthe s e t o f a l l n o n n e g a t i v e i n t e g e r m x n m a t r i c e s w i t h r o w s u m s\nOv ••> ? % ») c m d t h o s e w i t h r o w s u m s ( rπ(1), •• , rjr(m)) s u c h t h a tf i f A\ncorresponds t o J 5, w e h a v e P ( A ) — P (B).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0024",
+      "label": "由图的对称性推出奇列迹公式",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "对称非负整数矩阵的对应构造",
+      "source_text": "When A = Aτ, t h e re is a c o r r e s p o nd i ng s y m m e t ry in the digraph\nD, s i n ce t he v ertex ( u , v) occurs as of ten as the vertex ( v , u ) . The\nautomorphism ( u , v) < > (v, u ) shows t h at e a ch c l a ss Cx has the form",
+      "source_page": 12,
+      "source_statement": "When A = Aτ, t h e re is a c o r r e s p o nd i ng s y m m e t ry in the digraph\nD, s i n ce t he v ertex ( u , v) occurs as of ten as the vertex ( v , u ) . The\nautomorphism ( u , v) < > (v, u ) shows t h at e a ch c l a ss Cx has the form\n, . . U ι  = ( Ull9 Ulnι), ( ul2, W ί (Wl i ) ), ,  { Uln\nutι<ul2< <  ulnι.\n(Cf. ( 4 . 5 ) .) H e n ce Cz c o n t a i ns 0 or 1 e l e me nts of t he f o rm ( u , u) a c \ncording as nt is e v en or o d d; a nd so t r a ce ( A ) is t he n u m b er of\nclasses in w h i ch nt is o d d. F u r t h e r m o re t he g r a ph D2 c o n t a i ns as\nmany vertices of t he f o rm ( u , u) as t he n u m b er of c l a s s es in w h i ch nx\nis e v en ( c f. ( 4 . 9) a nd ( 4 . 1 0 ) ); h e n ce it c o r r e s p o n ds to a s y m m e t r ic\nmatrix A2 s u ch t h at t r a ce ( A ) + trace (A2) = d — n u m b er of nonempty\nclasses of Dx = number of c o l u m ns of P. L et P2 be P w i th i ts f i r st\nrow r e m o v e d; by i n d u c t i on on the n u m b er of r o ws of P, we k now that\nP2 has trace ( A2) o dd c o l u m n s, h e n ce P h as d — t race ( A2) = trace ( A )",
+      "canonical_statement": "When A = Aτ, t h e re is a c o r r e s p o nd i ng s y m m e t ry in the digraph\nD, s i n ce t he v ertex ( u , v) occurs as of ten as the vertex ( v , u ) . The\nautomorphism ( u , v) < > (v, u ) shows t h at e a ch c l a ss Cx has the form\n, . . U ι  = ( Ull9 Ulnι), ( ul2, W ί (Wl i ) ), ,  { Uln\nutι<ul2< <  ulnι.\n(Cf. ( 4 . 5 ) .) H e n ce Cz c o n t a i ns 0 or 1 e l e me nts of t he f o rm ( u , u) a c \ncording as nt is e v en or o d d; a nd so t r a ce ( A ) is t he n u m b er of\nclasses in w h i ch nt is o d d. F u r t h e r m o re t he g r a ph D2 c o n t a i ns as\nmany vertices of t he f o rm ( u , u) as t he n u m b er of c l a s s es in w h i ch nx\nis e v en ( c f. ( 4 . 9) a nd ( 4 . 1 0 ) ); h e n ce it c o r r e s p o n ds to a s y m m e t r ic\nmatrix A2 s u ch t h at t r a ce ( A ) + trace (A2) = d — n u m b er of nonempty\nclasses of Dx = number of c o l u m ns of P. L et P2 be P w i th i ts f i r st\nrow r e m o v e d; by i n d u c t i on on the n u m b er of r o ws of P, we k now that\nP2 has trace ( A2) o dd c o l u m n s, h e n ce P h as d — t race ( A2) = trace ( A )",
+      "mathematical_statement": "When A = Aτ, t h e re is a c o r r e s p o nd i ng s y m m e t ry in the digraph\nD, s i n ce t he v ertex ( u , v) occurs as of ten as the vertex ( v , u ) . The\nautomorphism ( u , v) < > (v, u ) shows t h at e a ch c l a ss Cx has the form\n, . . U ι  = ( Ull9 Ulnι), ( ul2, W ί (Wl i ) ), ,  { Uln\nutι<ul2< <  ulnι.\n(Cf. ( 4 . 5 ) .) H e n ce Cz c o n t a i ns 0 or 1 e l e me nts of t he f o rm ( u , u) a c \ncording as nt is e v en or o d d; a nd so t r a ce ( A ) is t he n u m b er of\nclasses in w h i ch nt is o d d. F u r t h e r m o re t he g r a ph D2 c o n t a i ns as\nmany vertices of t he f o rm ( u , u) as t he n u m b er of c l a s s es in w h i ch nx\nis e v en ( c f. ( 4 . 9) a nd ( 4 . 1 0 ) ); h e n ce it c o r r e s p o n ds to a s y m m e t r ic\nmatrix A2 s u ch t h at t r a ce ( A ) + trace (A2) = d — n u m b er of nonempty\nclasses of Dx = number of c o l u m ns of P. L et P2 be P w i th i ts f i r st\nrow r e m o v e d; by i n d u c t i on on the n u m b er of r o ws of P, we k now that\nP2 has trace ( A2) o dd c o l u m n s, h e n ce P h as d — t race ( A2) = trace ( A )",
+      "dependencies": [
+        "n0002"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用第3节的矩阵—广义杨表对应及第4节的图、等价类和删行构造。",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 37,
+          "end_line": 39,
+          "start_offset": 2667,
+          "end_offset": 2907,
+          "text": "When A = Aτ, t h e re is a c o r r e s p o nd i ng s y m m e t ry in the digraph\nD, s i n ce t he v ertex ( u , v) occurs as of ten as the vertex ( v , u ) . The\nautomorphism ( u , v) < > (v, u ) shows t h at e a ch c l a ss Cx has the form"
+        },
+        {
+          "page": 13,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 13,
+          "start_offset": 28,
+          "end_offset": 906,
+          "text": ", . . U ι  = ( Ull9 Ulnι), ( ul2, W ί (Wl i ) ), ,  { Uln\nutι<ul2< <  ulnι.\n(Cf. ( 4 . 5 ) .) H e n ce Cz c o n t a i ns 0 or 1 e l e me nts of t he f o rm ( u , u) a c \ncording as nt is e v en or o d d; a nd so t r a ce ( A ) is t he n u m b er of\nclasses in w h i ch nt is o d d. F u r t h e r m o re t he g r a ph D2 c o n t a i ns as\nmany vertices of t he f o rm ( u , u) as t he n u m b er of c l a s s es in w h i ch nx\nis e v en ( c f. ( 4 . 9) a nd ( 4 . 1 0 ) ); h e n ce it c o r r e s p o n ds to a s y m m e t r ic\nmatrix A2 s u ch t h at t r a ce ( A ) + trace (A2) = d — n u m b er of nonempty\nclasses of Dx = number of c o l u m ns of P. L et P2 be P w i th i ts f i r st\nrow r e m o v e d; by i n d u c t i on on the n u m b er of r o ws of P, we k now that\nP2 has trace ( A2) o dd c o l u m n s, h e n ce P h as d — t race ( A2) = trace ( A )\nodd c o l u mn s.\n"
+        },
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 12,
+          "start_offset": 28,
+          "end_offset": 888,
+          "text": ", . . U ι  = ( Ull9 Ulnι), ( ul2, W ί (Wl i ) ), ,  { Uln\nutι<ul2< <  ulnι.\n(Cf. ( 4 . 5 ) .) H e n ce Cz c o n t a i ns 0 or 1 e l e me nts of t he f o rm ( u , u) a c \ncording as nt is e v en or o d d; a nd so t r a ce ( A ) is t he n u m b er of\nclasses in w h i ch nt is o d d. F u r t h e r m o re t he g r a ph D2 c o n t a i ns as\nmany vertices of t he f o rm ( u , u) as t he n u m b er of c l a s s es in w h i ch nx\nis e v en ( c f. ( 4 . 9) a nd ( 4 . 1 0 ) ); h e n ce it c o r r e s p o n ds to a s y m m e t r ic\nmatrix A2 s u ch t h at t r a ce ( A ) + trace (A2) = d — n u m b er of nonempty\nclasses of Dx = number of c o l u m ns of P. L et P2 be P w i th i ts f i r st\nrow r e m o v e d; by i n d u c t i on on the n u m b er of r o ws of P, we k now that\nP2 has trace ( A2) o dd c o l u m n s, h e n ce P h as d — t race ( A2) = trace ( A )\n"
+        }
+      ]
+    },
+    {
+      "id": "n0025",
+      "label": "分块矩阵重构保持插入表",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "矩阵按行分块",
+      "source_text": "Let t he row s u ms of k be ( r, s); it s u f f i c es to c o n s t r u ct a 2 x n m a t r ix\nB2 s u ch t h at P ( A2) = P(52) a nd s u ch that the row s u ms of B2 a re ( s , r ) ,\nsince t he c o r o l l a ry to T h e o r em 6 t e l ls us t h at P ( A ) = P (B ) w h en\nThe t a b l e au Q ( A2) h as r Γs a nd ( s — £) 2's in i ts first r o w, a nd\nit has t 2?s in i ts s e c o nd r o w, f or s o me t <; m in (r, s). We n ow d e f i ne\nβ2 by s a y i ng t h at P ( B2) = P (A2) a nd Q ( B2) h as s Γs a nd ( r   t ) 2 's\nin i ts first r o w, t 2 's in i ts s e c o nd r o w. T he c o r r e s p o n d e n ce of § 3\ndetermines a u n i q ue B2 w i th t h is p r o p e r t y, so t he m a p p i ng A2< ^B2\nis r e v e r s i b l e.\n",
+      "source_page": 18,
+      "source_statement": "Let t he row s u ms of k be ( r, s); it s u f f i c es to c o n s t r u ct a 2 x n m a t r ix\nB2 s u ch t h at P ( A2) = P(52) a nd s u ch that the row s u ms of B2 a re ( s , r ) ,\nsince t he c o r o l l a ry to T h e o r em 6 t e l ls us t h at P ( A ) = P (B ) w h en\nThe t a b l e au Q ( A2) h as r Γs a nd ( s — £) 2's in i ts first r o w, a nd\nit has t 2?s in i ts s e c o nd r o w, f or s o me t <; m in (r, s). We n ow d e f i ne\nβ2 by s a y i ng t h at P ( B2) = P (A2) a nd Q ( B2) h as s Γs a nd ( r   t ) 2 's\nin i ts first r o w, t 2 's in i ts s e c o nd r o w. T he c o r r e s p o n d e n ce of § 3\ndetermines a u n i q ue B2 w i th t h is p r o p e r t y, so t he m a p p i ng A2< ^B2\nis r e v e r s i b l e.",
+      "canonical_statement": "Let t he row s u ms of k be ( r, s); it s u f f i c es to c o n s t r u ct a 2 x n m a t r ix\nB2 s u ch t h at P ( A2) = P(52) a nd s u ch that the row s u ms of B2 a re ( s , r ) ,\nsince t he c o r o l l a ry to T h e o r em 6 t e l ls us t h at P ( A ) = P (B ) w h en\nThe t a b l e au Q ( A2) h as r Γs a nd ( s — £) 2's in i ts first r o w, a nd\nit has t 2?s in i ts s e c o nd r o w, f or s o me t <; m in (r, s). We n ow d e f i ne\nβ2 by s a y i ng t h at P ( B2) = P (A2) a nd Q ( B2) h as s Γs a nd ( r   t ) 2 's\nin i ts first r o w, t 2 's in i ts s e c o nd r o w. T he c o r r e s p o n d e n ce of § 3\ndetermines a u n i q ue B2 w i th t h is p r o p e r t y, so t he m a p p i ng A2< ^B2\nis r e v e r s i b l e.",
+      "mathematical_statement": "Let t he row s u ms of k be ( r, s); it s u f f i c es to c o n s t r u ct a 2 x n m a t r ix\nB2 s u ch t h at P ( A2) = P(52) a nd s u ch that the row s u ms of B2 a re ( s , r ) ,\nsince t he c o r o l l a ry to T h e o r em 6 t e l ls us t h at P ( A ) = P (B ) w h en\nThe t a b l e au Q ( A2) h as r Γs a nd ( s — £) 2's in i ts first r o w, a nd\nit has t 2?s in i ts s e c o nd r o w, f or s o me t <; m in (r, s). We n ow d e f i ne\nβ2 by s a y i ng t h at P ( B2) = P (A2) a nd Q ( B2) h as s Γs a nd ( r   t ) 2 's\nin i ts first r o w, t 2 's in i ts s e c o nd r o w. T he c o r r e s p o n d e n ce of § 3\ndetermines a u n i q ue B2 w i th t h is p r o p e r t y, so t he m a p p i ng A2< ^B2\nis r e v e r s i b l e.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "P(A) 表示矩阵 A 对应的插入表；矩阵按行分块。",
+      "source_spans": [
+        {
+          "page": 18,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 16,
+          "start_offset": 1061,
+          "end_offset": 1332,
+          "text": "Let t he row s u ms of k be ( r, s); it s u f f i c es to c o n s t r u ct a 2 x n m a t r ix\nB2 s u ch t h at P ( A2) = P(52) a nd s u ch that the row s u ms of B2 a re ( s , r ) ,\nsince t he c o r o l l a ry to T h e o r em 6 t e l ls us t h at P ( A ) = P (B ) w h en\n"
+        },
+        {
+          "page": 18,
+          "role": "statement",
+          "start_line": 14,
+          "end_line": 22,
+          "start_offset": 1061,
+          "end_offset": 1787,
+          "text": "Let t he row s u ms of k be ( r, s); it s u f f i c es to c o n s t r u ct a 2 x n m a t r ix\nB2 s u ch t h at P ( A2) = P(52) a nd s u ch that the row s u ms of B2 a re ( s , r ) ,\nsince t he c o r o l l a ry to T h e o r em 6 t e l ls us t h at P ( A ) = P (B ) w h en\nThe t a b l e au Q ( A2) h as r Γs a nd ( s — £) 2's in i ts first r o w, a nd\nit has t 2?s in i ts s e c o nd r o w, f or s o me t <; m in (r, s). We n ow d e f i ne\nβ2 by s a y i ng t h at P ( B2) = P (A2) a nd Q ( B2) h as s Γs a nd ( r   t ) 2 's\nin i ts first r o w, t 2 's in i ts s e c o nd r o w. T he c o r r e s p o n d e n ce of § 3\ndetermines a u n i q ue B2 w i th t h is p r o p e r t y, so t he m a p p i ng A2< ^B2\nis r e v e r s i b l e.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0012",
+      "label": "广义杨表的数组表示与边界约定",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "to r e g a rd a g e n e r a l i z ed Y o u ng t a b l e au of s h a pe ( p19 p2, « , pm) as a\ndoubly infinite a r r ay\n(2.1) Y  =\nwith ϊ j i j — 0 if i or j is z e r o, yi5 = co if ΐ > m or j < p%, a nd 0 <\nyiό φ co w h en 1 ^ i ^ m , 1 ^ j ^ p ^ We s i m p ly b o r d er t he t a b l e au\nwith z e r os at t he t op a nd l e f t, a nd we p ut co s y m b o ls e l s e w h e r e.\nUs ing t he f u r t h er c o n v e n t i on\n(2.2) C O < CO ,\nthis d o u b l y  i n f i n i te a r r ay s a t i s f i es t he i n e q u a l i t i es\n",
+      "source_page": 4,
+      "source_statement": "to r e g a rd a g e n e r a l i z ed Y o u ng t a b l e au of s h a pe ( p19 p2, « , pm) as a\ndoubly infinite a r r ay\n(2.1) Y  =\nwith ϊ j i j — 0 if i or j is z e r o, yi5 = co if ΐ > m or j < p%, a nd 0 <\nyiό φ co w h en 1 ^ i ^ m , 1 ^ j ^ p ^ We s i m p ly b o r d er t he t a b l e au\nwith z e r os at t he t op a nd l e f t, a nd we p ut co s y m b o ls e l s e w h e r e.\nUs ing t he f u r t h er c o n v e n t i on\n(2.2) C O < CO ,\nthis d o u b l y  i n f i n i te a r r ay s a t i s f i es t he i n e q u a l i t i es\n2/oo\n2/lO\n2/20\nVoi\nVn\n1/21\n2/02\n2/l2\n2/22\n2/03 * * *\n2/l3 * ' '\n2/23 * *\n/o o\\ y ^  — ViU + D ' V i a < V u + D j 9\nfor a ll i, i ^ 0 .\nConvention ( 2 . 2) m ay a p p e ar s o m e w h at s t r a n g e, b ut it d o es n ot make\nthe t r a n s i t i ve l aw i n v a l i d, a nd it is a d e c i d ed c o n v e n i e n ce in w h at\nfollows b e c a u se of t he u n i f o rm c o n d i t i o ns (2 .3 ).",
+      "canonical_statement": "to r e g a rd a g e n e r a l i z ed Y o u ng t a b l e au of s h a pe ( p19 p2, « , pm) as a\ndoubly infinite a r r ay\n(2.1) Y  =\nwith ϊ j i j — 0 if i or j is z e r o, yi5 = co if ΐ > m or j < p%, a nd 0 <\nyiό φ co w h en 1 ^ i ^ m , 1 ^ j ^ p ^ We s i m p ly b o r d er t he t a b l e au\nwith z e r os at t he t op a nd l e f t, a nd we p ut co s y m b o ls e l s e w h e r e.\nUs ing t he f u r t h er c o n v e n t i on\n(2.2) C O < CO ,\nthis d o u b l y  i n f i n i te a r r ay s a t i s f i es t he i n e q u a l i t i es\n2/oo\n2/lO\n2/20\nVoi\nVn\n1/21\n2/02\n2/l2\n2/22\n2/03 * * *\n2/l3 * ' '\n2/23 * *\n/o o\\ y ^  — ViU + D ' V i a < V u + D j 9\nfor a ll i, i ^ 0 .\nConvention ( 2 . 2) m ay a p p e ar s o m e w h at s t r a n g e, b ut it d o es n ot make\nthe t r a n s i t i ve l aw i n v a l i d, a nd it is a d e c i d ed c o n v e n i e n ce in w h at\nfollows b e c a u se of t he u n i f o rm c o n d i t i o ns (2 .3 ).",
+      "mathematical_statement": "to r e g a rd a g e n e r a l i z ed Y o u ng t a b l e au of s h a pe ( p19 p2, « , pm) as a\ndoubly infinite a r r ay\n(2.1) Y  =\nwith ϊ j i j — 0 if i or j is z e r o, yi5 = co if ΐ > m or j < p%, a nd 0 <\nyiό φ co w h en 1 ^ i ^ m , 1 ^ j ^ p ^ We s i m p ly b o r d er t he t a b l e au\nwith z e r os at t he t op a nd l e f t, a nd we p ut co s y m b o ls e l s e w h e r e.\nUs ing t he f u r t h er c o n v e n t i on\n(2.2) C O < CO ,\nthis d o u b l y  i n f i n i te a r r ay s a t i s f i es t he i n e q u a l i t i es\n2/oo\n2/lO\n2/20\nVoi\nVn\n1/21\n2/02\n2/l2\n2/22\n2/03 * * *\n2/l3 * ' '\n2/23 * *\n/o o\\ y ^  — ViU + D ' V i a < V u + D j 9\nfor a ll i, i ^ 0 .\nConvention ( 2 . 2) m ay a p p e ar s o m e w h at s t r a n g e, b ut it d o es n ot make\nthe t r a n s i t i ve l aw i n v a l i d, a nd it is a d e c i d ed c o n v e n i e n ce in w h at\nfollows b e c a u se of t he u n i f o rm c o n d i t i o ns (2 .3 ).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "形状为 \\((p_1,\\ldots,p_m)\\) 的广义杨表；数组元素及边界取值遵循文中的约定。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 31,
+          "end_line": 39,
+          "start_offset": 2626,
+          "end_offset": 3153,
+          "text": "to r e g a rd a g e n e r a l i z ed Y o u ng t a b l e au of s h a pe ( p19 p2, « , pm) as a\ndoubly infinite a r r ay\n(2.1) Y  =\nwith ϊ j i j — 0 if i or j is z e r o, yi5 = co if ΐ > m or j < p%, a nd 0 <\nyiό φ co w h en 1 ^ i ^ m , 1 ^ j ^ p ^ We s i m p ly b o r d er t he t a b l e au\nwith z e r os at t he t op a nd l e f t, a nd we p ut co s y m b o ls e l s e w h e r e.\nUs ing t he f u r t h er c o n v e n t i on\n(2.2) C O < CO ,\nthis d o u b l y  i n f i n i te a r r ay s a t i s f i es t he i n e q u a l i t i es\n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 40,
+          "end_line": 51,
+          "start_offset": 3153,
+          "end_offset": 3225,
+          "text": "2/oo\n2/lO\n2/20\nVoi\nVn\n1/21\n2/02\n2/l2\n2/22\n2/03 * * *\n2/l3 * ' '\n2/23 * *"
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 6,
+          "start_offset": 28,
+          "end_offset": 352,
+          "text": "/o o\\ y ^  — ViU + D ' V i a < V u + D j 9\nfor a ll i, i ^ 0 .\nConvention ( 2 . 2) m ay a p p e ar s o m e w h at s t r a n g e, b ut it d o es n ot make\nthe t r a n s i t i ve l aw i n v a l i d, a nd it is a d e c i d ed c o n v e n i e n ce in w h at\nfollows b e c a u se of t he u n i f o rm c o n d i t i o ns (2 .3 ).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0013",
+      "label": "插入与删除算法",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "插入算法",
+      "source_text": "We c an n ow d e s c r i be S c h e n s t e d 's p r o c e d u re f or i n s e r t i ng a n ew\npositive i nt e g er x i n to a g e n e r a l i z ed Y o u ng t a b l e au Y . T he f o l l o w i ng\nalgorithm c o n t a i ns p a r e nthe s i z ed \" assertions \" a b o ut t he p r e s e nt state\nof a f f a i r s, e a ch of w h i ch is e a s i ly v e r i f i ed f r om p r e v i o u s ly v e r i f i ed\nassertions h e n ce we a re p r e s e n t i ng a p r o of of t he v a l i d i ty of t he\nalgorithm at the s ame t i me as t he a l g o r i t hm i t s e lf is b e i ng p r e s e n t e d.\n(Cf. [ 2, p p. 2  3, 1 5  1 6 ] .)\nINSERT (x):\n11. S et i «— 1, s et xλ <— x , a nd s et j to s o me v a l ue s u ch t h at\nVis = ° °.\n12. ( N ow y{i_ι)ό < X i < yij9 a nd x{ Φ o o .) If x. < yiU_1)9 d e c r e a se\nj by 1 a nd r e p e at t h is s t e p. O t h e r w i se s et xi+ί<—yi3' a nd s et rf <— i.\n13. ( N ow yi{i ^ ^ x{< x i+ί = yi3 ^ yiU+1)9 y{i 1)3  < X ι < x i+1 = yi3 <\nVa+Dj  Ti = j , a nd xt Φ o o .) S et yi3+ Xi.\n14. ( N ow yi{j_1} ^ yi5 = x{ < xi+1 ^ yiu+1), y(i 1)3 < yi3 = x{ < xi+1 <\nVa+Djy Vi = 3, a nd ^ Φ o o .) If a ;ί+1 ^ ° o, i n c r e a se i by 1 a nd return\nto s t ep 1 2.\n15. S et s < — i a nd t *  ~j , a nd t e r m i n a te the alg orithm. ( N ow the\nconditions\n(2.4) y st φ o o, χs+1 = y8{i+1) =  y{8+1)f =  oc\nhold.)\nThe parenthesized a s s e r t i o ns in s t e ps 13 a nd 14 s e r ve to v e r i fy\nthat Y remai ns a g eneralized Y o u ng t a b l e au t h r o u g h o ut t he a l g o r i t h m.\n",
+      "source_page": 5,
+      "source_statement": "We c an n ow d e s c r i be S c h e n s t e d 's p r o c e d u re f or i n s e r t i ng a n ew\npositive i nt e g er x i n to a g e n e r a l i z ed Y o u ng t a b l e au Y . T he f o l l o w i ng\nalgorithm c o n t a i ns p a r e nthe s i z ed \" assertions \" a b o ut t he p r e s e nt state\nof a f f a i r s, e a ch of w h i ch is e a s i ly v e r i f i ed f r om p r e v i o u s ly v e r i f i ed\nassertions h e n ce we a re p r e s e n t i ng a p r o of of t he v a l i d i ty of t he\nalgorithm at the s ame t i me as t he a l g o r i t hm i t s e lf is b e i ng p r e s e n t e d.\n(Cf. [ 2, p p. 2  3, 1 5  1 6 ] .)\nINSERT (x):\n11. S et i «— 1, s et xλ <— x , a nd s et j to s o me v a l ue s u ch t h at\nVis = ° °.\n12. ( N ow y{i_ι)ό < X i < yij9 a nd x{ Φ o o .) If x. < yiU_1)9 d e c r e a se\nj by 1 a nd r e p e at t h is s t e p. O t h e r w i se s et xi+ί<—yi3' a nd s et rf <— i.\n13. ( N ow yi{i ^ ^ x{< x i+ί = yi3 ^ yiU+1)9 y{i 1)3  < X ι < x i+1 = yi3 <\nVa+Dj  Ti = j , a nd xt Φ o o .) S et yi3+ Xi.\n14. ( N ow yi{j_1} ^ yi5 = x{ < xi+1 ^ yiu+1), y(i 1)3 < yi3 = x{ < xi+1 <\nVa+Djy Vi = 3, a nd ^ Φ o o .) If a ;ί+1 ^ ° o, i n c r e a se i by 1 a nd return\nto s t ep 1 2.\n15. S et s < — i a nd t *  ~j , a nd t e r m i n a te the alg orithm. ( N ow the\nconditions\n(2.4) y st φ o o, χs+1 = y8{i+1) =  y{8+1)f =  oc\nhold.)\nThe parenthesized a s s e r t i o ns in s t e ps 13 a nd 14 s e r ve to v e r i fy\nthat Y remai ns a g eneralized Y o u ng t a b l e au t h r o u g h o ut t he a l g o r i t h m.\nThe a l g o r i t hm a l w a ys t e r m i n a t es in finitely m a ny s t e p s, s i n ce Y c o n \ntains o n ly finitely m a ny p o s i t i ve i n t e g e r s. T he p r o c e d u re n ot o n ly\ninserts x i n to t he t a b l e a u, it a l so c o n s t r u c ts t wo s e q u e n c es of p o s i t i ve\nintegers\nx = x1 < χ2 < <  %s\n(Z.o)\nrι ^ r2 ;> ^ > rs = t,\nwhere s a nd t a re t he q u a n t i t i es s p e c i f i ed in t he l a st s t ep of t he\nalgorithm.",
+      "canonical_statement": "We c an n ow d e s c r i be S c h e n s t e d 's p r o c e d u re f or i n s e r t i ng a n ew\npositive i nt e g er x i n to a g e n e r a l i z ed Y o u ng t a b l e au Y . T he f o l l o w i ng\nalgorithm c o n t a i ns p a r e nthe s i z ed \" assertions \" a b o ut t he p r e s e nt state\nof a f f a i r s, e a ch of w h i ch is e a s i ly v e r i f i ed f r om p r e v i o u s ly v e r i f i ed\nassertions h e n ce we a re p r e s e n t i ng a p r o of of t he v a l i d i ty of t he\nalgorithm at the s ame t i me as t he a l g o r i t hm i t s e lf is b e i ng p r e s e n t e d.\n(Cf. [ 2, p p. 2  3, 1 5  1 6 ] .)\nINSERT (x):\n11. S et i «— 1, s et xλ <— x , a nd s et j to s o me v a l ue s u ch t h at\nVis = ° °.\n12. ( N ow y{i_ι)ό < X i < yij9 a nd x{ Φ o o .) If x. < yiU_1)9 d e c r e a se\nj by 1 a nd r e p e at t h is s t e p. O t h e r w i se s et xi+ί<—yi3' a nd s et rf <— i.\n13. ( N ow yi{i ^ ^ x{< x i+ί = yi3 ^ yiU+1)9 y{i 1)3  < X ι < x i+1 = yi3 <\nVa+Dj  Ti = j , a nd xt Φ o o .) S et yi3+ Xi.\n14. ( N ow yi{j_1} ^ yi5 = x{ < xi+1 ^ yiu+1), y(i 1)3 < yi3 = x{ < xi+1 <\nVa+Djy Vi = 3, a nd ^ Φ o o .) If a ;ί+1 ^ ° o, i n c r e a se i by 1 a nd return\nto s t ep 1 2.\n15. S et s < — i a nd t *  ~j , a nd t e r m i n a te the alg orithm. ( N ow the\nconditions\n(2.4) y st φ o o, χs+1 = y8{i+1) =  y{8+1)f =  oc\nhold.)\nThe parenthesized a s s e r t i o ns in s t e ps 13 a nd 14 s e r ve to v e r i fy\nthat Y remai ns a g eneralized Y o u ng t a b l e au t h r o u g h o ut t he a l g o r i t h m.\nThe a l g o r i t hm a l w a ys t e r m i n a t es in finitely m a ny s t e p s, s i n ce Y c o n \ntains o n ly finitely m a ny p o s i t i ve i n t e g e r s. T he p r o c e d u re n ot o n ly\ninserts x i n to t he t a b l e a u, it a l so c o n s t r u c ts t wo s e q u e n c es of p o s i t i ve\nintegers\nx = x1 < χ2 < <  %s\n(Z.o)\nrι ^ r2 ;> ^ > rs = t,\nwhere s a nd t a re t he q u a n t i t i es s p e c i f i ed in t he l a st s t ep of t he\nalgorithm.",
+      "mathematical_statement": "We c an n ow d e s c r i be S c h e n s t e d 's p r o c e d u re f or i n s e r t i ng a n ew\npositive i nt e g er x i n to a g e n e r a l i z ed Y o u ng t a b l e au Y . T he f o l l o w i ng\nalgorithm c o n t a i ns p a r e nthe s i z ed \" assertions \" a b o ut t he p r e s e nt state\nof a f f a i r s, e a ch of w h i ch is e a s i ly v e r i f i ed f r om p r e v i o u s ly v e r i f i ed\nassertions h e n ce we a re p r e s e n t i ng a p r o of of t he v a l i d i ty of t he\nalgorithm at the s ame t i me as t he a l g o r i t hm i t s e lf is b e i ng p r e s e n t e d.\n(Cf. [ 2, p p. 2  3, 1 5  1 6 ] .)\nINSERT (x):\n11. S et i «— 1, s et xλ <— x , a nd s et j to s o me v a l ue s u ch t h at\nVis = ° °.\n12. ( N ow y{i_ι)ό < X i < yij9 a nd x{ Φ o o .) If x. < yiU_1)9 d e c r e a se\nj by 1 a nd r e p e at t h is s t e p. O t h e r w i se s et xi+ί<—yi3' a nd s et rf <— i.\n13. ( N ow yi{i ^ ^ x{< x i+ί = yi3 ^ yiU+1)9 y{i 1)3  < X ι < x i+1 = yi3 <\nVa+Dj  Ti = j , a nd xt Φ o o .) S et yi3+ Xi.\n14. ( N ow yi{j_1} ^ yi5 = x{ < xi+1 ^ yiu+1), y(i 1)3 < yi3 = x{ < xi+1 <\nVa+Djy Vi = 3, a nd ^ Φ o o .) If a ;ί+1 ^ ° o, i n c r e a se i by 1 a nd return\nto s t ep 1 2.\n15. S et s < — i a nd t *  ~j , a nd t e r m i n a te the alg orithm. ( N ow the\nconditions\n(2.4) y st φ o o, χs+1 = y8{i+1) =  y{8+1)f =  oc\nhold.)\nThe parenthesized a s s e r t i o ns in s t e ps 13 a nd 14 s e r ve to v e r i fy\nthat Y remai ns a g eneralized Y o u ng t a b l e au t h r o u g h o ut t he a l g o r i t h m.\nThe a l g o r i t hm a l w a ys t e r m i n a t es in finitely m a ny s t e p s, s i n ce Y c o n \ntains o n ly finitely m a ny p o s i t i ve i n t e g e r s. T he p r o c e d u re n ot o n ly\ninserts x i n to t he t a b l e a u, it a l so c o n s t r u c ts t wo s e q u e n c es of p o s i t i ve\nintegers\nx = x1 < χ2 < <  %s\n(Z.o)\nrι ^ r2 ;> ^ > rs = t,\nwhere s a nd t a re t he q u a n t i t i es s p e c i f i ed in t he l a st s t ep of t he\nalgorithm.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "输入为正整数；表为广义杨表，算法按步骤维护行列条件。插入输出行列位置 \\((s,t)\\)，删除以满足条件的 \\((s,t)\\) 为输入。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 7,
+          "end_line": 29,
+          "start_offset": 352,
+          "end_offset": 1866,
+          "text": "We c an n ow d e s c r i be S c h e n s t e d 's p r o c e d u re f or i n s e r t i ng a n ew\npositive i nt e g er x i n to a g e n e r a l i z ed Y o u ng t a b l e au Y . T he f o l l o w i ng\nalgorithm c o n t a i ns p a r e nthe s i z ed \" assertions \" a b o ut t he p r e s e nt state\nof a f f a i r s, e a ch of w h i ch is e a s i ly v e r i f i ed f r om p r e v i o u s ly v e r i f i ed\nassertions h e n ce we a re p r e s e n t i ng a p r o of of t he v a l i d i ty of t he\nalgorithm at the s ame t i me as t he a l g o r i t hm i t s e lf is b e i ng p r e s e n t e d.\n(Cf. [ 2, p p. 2  3, 1 5  1 6 ] .)\nINSERT (x):\n11. S et i «— 1, s et xλ <— x , a nd s et j to s o me v a l ue s u ch t h at\nVis = ° °.\n12. ( N ow y{i_ι)ό < X i < yij9 a nd x{ Φ o o .) If x. < yiU_1)9 d e c r e a se\nj by 1 a nd r e p e at t h is s t e p. O t h e r w i se s et xi+ί<—yi3' a nd s et rf <— i.\n13. ( N ow yi{i ^ ^ x{< x i+ί = yi3 ^ yiU+1)9 y{i 1)3  < X ι < x i+1 = yi3 <\nVa+Dj  Ti = j , a nd xt Φ o o .) S et yi3+ Xi.\n14. ( N ow yi{j_1} ^ yi5 = x{ < xi+1 ^ yiu+1), y(i 1)3 < yi3 = x{ < xi+1 <\nVa+Djy Vi = 3, a nd ^ Φ o o .) If a ;ί+1 ^ ° o, i n c r e a se i by 1 a nd return\nto s t ep 1 2.\n15. S et s < — i a nd t *  ~j , a nd t e r m i n a te the alg orithm. ( N ow the\nconditions\n(2.4) y st φ o o, χs+1 = y8{i+1) =  y{8+1)f =  oc\nhold.)\nThe parenthesized a s s e r t i o ns in s t e ps 13 a nd 14 s e r ve to v e r i fy\nthat Y remai ns a g eneralized Y o u ng t a b l e au t h r o u g h o ut t he a l g o r i t h m.\n"
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 30,
+          "end_line": 38,
+          "start_offset": 1866,
+          "end_offset": 2326,
+          "text": "The a l g o r i t hm a l w a ys t e r m i n a t es in finitely m a ny s t e p s, s i n ce Y c o n \ntains o n ly finitely m a ny p o s i t i ve i n t e g e r s. T he p r o c e d u re n ot o n ly\ninserts x i n to t he t a b l e a u, it a l so c o n s t r u c ts t wo s e q u e n c es of p o s i t i ve\nintegers\nx = x1 < χ2 < <  %s\n(Z.o)\nrι ^ r2 ;> ^ > rs = t,\nwhere s a nd t a re t he q u a n t i t i es s p e c i f i ed in t he l a st s t ep of t he\nalgorithm.\n"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_n0001",
+      "inputs": [
+        "n0012",
+        "n0013"
+      ],
+      "outputs": [
+        "n0001"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0002",
+      "inputs": [
+        "n0001"
+      ],
+      "outputs": [
+        "n0002"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 8
+    },
+    {
+      "id": "e_n0003",
+      "inputs": [],
+      "outputs": [
+        "n0003"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 11
+    },
+    {
+      "id": "e_n0004",
+      "inputs": [
+        "n0003"
+      ],
+      "outputs": [
+        "n0004"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 12
+    },
+    {
+      "id": "e_n0005",
+      "inputs": [
+        "n0004",
+        "n0024"
+      ],
+      "outputs": [
+        "n0005"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 12
+    },
+    {
+      "id": "e_n0006",
+      "inputs": [
+        "n0001"
+      ],
+      "outputs": [
+        "n0006"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 13
+    },
+    {
+      "id": "e_n0007",
+      "inputs": [
+        "n0012",
+        "n0013",
+        "n0001"
+      ],
+      "outputs": [
+        "n0007"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 14
+    },
+    {
+      "id": "e_n0008",
+      "inputs": [
+        "n0007"
+      ],
+      "outputs": [
+        "n0008"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 15
+    },
+    {
+      "id": "e_n0009",
+      "inputs": [
+        "n0008"
+      ],
+      "outputs": [
+        "n0009"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 16
+    },
+    {
+      "id": "e_n0010",
+      "inputs": [
+        "n0009"
+      ],
+      "outputs": [
+        "n0010"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 17
+    },
+    {
+      "id": "e_n0011",
+      "inputs": [
+        "n0010",
+        "n0025"
+      ],
+      "outputs": [
+        "n0011"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 17
+    },
+    {
+      "id": "e_n0023",
+      "inputs": [
+        "n0011"
+      ],
+      "outputs": [
+        "n0023"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 18
+    },
+    {
+      "id": "e_n0024",
+      "inputs": [
+        "n0002"
+      ],
+      "outputs": [
+        "n0024"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 12
+    },
+    {
+      "id": "e_n0025",
+      "inputs": [],
+      "outputs": [
+        "n0025"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 18
+    },
+    {
+      "id": "e_n0012",
+      "inputs": [],
+      "outputs": [
+        "n0012"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0013",
+      "inputs": [],
+      "outputs": [
+        "n0013"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    }
+  ]
+}

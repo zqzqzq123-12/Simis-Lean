@@ -1,0 +1,1004 @@
+{
+  "title": "Quantum Geometry of Bosonic Strings",
+  "nodes": [
+    {
+      "id": "n0004",
+      "label": "Polyakov作用量",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局作用量",
+      "source_text": "functional: \nw=l f x/ggab3aXu~bX~ d2~ , (6) \n",
+      "source_page": 2,
+      "source_statement": "functional: \nw=l f x/ggab3aXu~bX~ d2~ , (6)",
+      "canonical_statement": "functional: \nw=l f x/ggab3aXu~bX~ d2~ , (6)",
+      "mathematical_statement": "functional: \nw=l f x/ggab3aXu~bX~ d2~ , (6)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "二维参数域；g_ab为辅助世界面度量。",
+      "source_spans": [
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 18,
+          "end_line": 19,
+          "start_offset": 815,
+          "end_offset": 860,
+          "text": "functional: \nw=l f x/ggab3aXu~bX~ d2~ , (6) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0006",
+      "label": "共形坐标方程",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "共形规范",
+      "source_text": "Oa f = ieaa,X/~ ga'b Obf . (8) \n",
+      "source_page": 2,
+      "source_statement": "Oa f = ieaa,X/~ ga'b Obf . (8)",
+      "canonical_statement": "Oa f = ieaa,X/~ ga'b Obf . (8)",
+      "mathematical_statement": "Oa f = ieaa,X/~ ga'b Obf . (8)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "二维度量；f=f_1+if_2。",
+      "source_spans": [
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 33,
+          "end_line": 33,
+          "start_offset": 1368,
+          "end_offset": 1400,
+          "text": "Oa f = ieaa,X/~ ga'b Obf . (8) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0008",
+      "label": "固定边界条件",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "固定边界问题",
+      "source_text": "xu(~(s)) = xu(s), (10) \n",
+      "source_page": 2,
+      "source_statement": "xu(~(s)) = xu(s), (10)",
+      "canonical_statement": "xu(~(s)) = xu(s), (10)",
+      "mathematical_statement": "xu(~(s)) = xu(s), (10)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "σ(s)为参数域边界，x^μ(s)为给定边界曲线。",
+      "source_spans": [
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 42,
+          "end_line": 42,
+          "start_offset": 1752,
+          "end_offset": 1776,
+          "text": "xu(~(s)) = xu(s), (10) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0011",
+      "label": "度量变分分解",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "共形规范测度",
+      "source_text": "In order to find the measure of integration we use the \nfollowing decomposition of the metric variation: \n6gab(~) = 6~°(~)gab(~) + Vaeb + Vbea (17) \nand substitute it into the expression for the norm in \n",
+      "source_page": 3,
+      "source_statement": "In order to find the measure of integration we use the \nfollowing decomposition of the metric variation: \n6gab(~) = 6~°(~)gab(~) + Vaeb + Vbea (17) \nand substitute it into the expression for the norm in",
+      "canonical_statement": "In order to find the measure of integration we use the \nfollowing decomposition of the metric variation: \n6gab(~) = 6~°(~)gab(~) + Vaeb + Vbea (17) \nand substitute it into the expression for the norm in",
+      "mathematical_statement": "In order to find the measure of integration we use the \nfollowing decomposition of the metric variation: \n6gab(~) = 6~°(~)gab(~) + Vaeb + Vbea (17) \nand substitute it into the expression for the norm in",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "度量场上的变分；指标按正文约定求和。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 38,
+          "end_line": 41,
+          "start_offset": 1680,
+          "end_offset": 1884,
+          "text": "In order to find the measure of integration we use the \nfollowing decomposition of the metric variation: \n6gab(~) = 6~°(~)gab(~) + Vaeb + Vbea (17) \nand substitute it into the expression for the norm in \n"
+        }
+      ]
+    },
+    {
+      "id": "n0012",
+      "label": "度量变分范数的分解",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "共形规范测度",
+      "source_text": "(18) we get \n]If gab II 2 = (1 + 2C) f(5~o + VceC) 2 d2~ x/g \n+f 2 ba d ~ ~/g-~ba ~bb , (19) \n",
+      "source_page": 3,
+      "source_statement": "(18) we get \n]If gab II 2 = (1 + 2C) f(5~o + VceC) 2 d2~ x/g \n+f 2 ba d ~ ~/g-~ba ~bb , (19)",
+      "canonical_statement": "(18) we get \n]If gab II 2 = (1 + 2C) f(5~o + VceC) 2 d2~ x/g \n+f 2 ba d ~ ~/g-~ba ~bb , (19)",
+      "mathematical_statement": "(18) we get \n]If gab II 2 = (1 + 2C) f(5~o + VceC) 2 d2~ x/g \n+f 2 ba d ~ ~/g-~ba ~bb , (19)",
+      "dependencies": [
+        "n0011",
+        "n0025"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "共形规范下的度量积分；式（18）中的C为任意常数。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "proof",
+          "start_line": 39,
+          "end_line": 51,
+          "start_offset": 1736,
+          "end_offset": 2258,
+          "text": "following decomposition of the metric variation: \n6gab(~) = 6~°(~)gab(~) + Vaeb + Vbea (17) \nand substitute it into the expression for the norm in \nthe functional space of possible metrics: \nII ~ gab l[ 2 \n= fd2~[g(~)] 1/2(gaa'gbb'+ cgabga'b')6gabfga,b, , \n(18) \nwhere C is an arbitrary constant which will drop out \nof the final answer. The expression (18)is the only \npossible local covariant formula. Substituting (17) into \n(18) we get \n]If gab II 2 = (1 + 2C) f(5~o + VceC) 2 d2~ x/g \n+f 2 ba d ~ ~/g-~ba ~bb , (19) \n"
+        },
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 49,
+          "end_line": 51,
+          "start_offset": 2164,
+          "end_offset": 2258,
+          "text": "(18) we get \n]If gab II 2 = (1 + 2C) f(5~o + VceC) 2 d2~ x/g \n+f 2 ba d ~ ~/g-~ba ~bb , (19) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0013",
+      "label": "度量积分测度",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "共形规范测度",
+      "source_text": "dIa (ga b) = D~o (~)De a (~) (de t 1 / 2 £), (20) \n",
+      "source_page": 3,
+      "source_statement": "dIa (ga b) = D~o (~)De a (~) (de t 1 / 2 £), (20)",
+      "canonical_statement": "dIa (ga b) = D~o (~)De a (~) (de t 1 / 2 £), (20)",
+      "mathematical_statement": "dIa (ga b) = D~o (~)De a (~) (de t 1 / 2 £), (20)",
+      "dependencies": [
+        "n0012"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "L由向量变分部分定义；采用共形规范。\n原文沿用的对象：n0014",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "proof",
+          "start_line": 53,
+          "end_line": 58,
+          "start_offset": 2292,
+          "end_offset": 2559,
+          "text": "From (19)we derive the expression for the integration \nmeasure in the space of all metrics: \ndIa (ga b) = D~o (~)De a (~) (de t 1 / 2 £), (20) \nin which the operator £ is obtained from the last term \nof (19) and given by \n(£e)a = 7b(Vaeb + 7be a -- gab Vcee) . (21) \n"
+        },
+        {
+          "page": 3,
+          "role": "context",
+          "start_line": 49,
+          "end_line": 58,
+          "start_offset": 2164,
+          "end_offset": 2559,
+          "text": "(18) we get \n]If gab II 2 = (1 + 2C) f(5~o + VceC) 2 d2~ x/g \n+f 2 ba d ~ ~/g-~ba ~bb , (19) \ndPa b = VaC b + VbC a gabVce c . \nFrom (19)we derive the expression for the integration \nmeasure in the space of all metrics: \ndIa (ga b) = D~o (~)De a (~) (de t 1 / 2 £), (20) \nin which the operator £ is obtained from the last term \nof (19) and given by \n(£e)a = 7b(Vaeb + 7be a -- gab Vcee) . (21) \n"
+        },
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 55,
+          "end_line": 55,
+          "start_offset": 2385,
+          "end_offset": 2436,
+          "text": "dIa (ga b) = D~o (~)De a (~) (de t 1 / 2 £), (20) \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0014",
+          "quote": "(18) we get \n]If gab II 2 = (1 + 2C) f(5~o + VceC) 2 d2~ x/g \n+f 2 ba d ~ ~/g-~ba ~bb , (19) \ndPa b = VaC b + VbC a gabVce c . \nFrom (19)we derive the expression for the integration \nmeasure in the space of all metrics: \ndIa (ga b) = D~o (~)De a (~) (de t 1 / 2 £), (20) \nin which the operator £ is obtained from the last term \nof (19) and given by \n(£e)a = 7b(Vaeb + 7be a -- gab Vcee) . (21) ",
+          "evidence": {
+            "page": 3,
+            "start_line": 49,
+            "end_line": 58
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0014",
+      "label": "向量规范算子L",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "共形规范测度",
+      "source_text": "(£e)a = 7b(Vaeb + 7be a -- gab Vcee) . (21) \n",
+      "source_page": 3,
+      "source_statement": "(£e)a = 7b(Vaeb + 7be a -- gab Vcee) . (21)",
+      "canonical_statement": "(£e)a = 7b(Vaeb + 7be a -- gab Vcee) . (21)",
+      "mathematical_statement": "(£e)a = 7b(Vaeb + 7be a -- gab Vcee) . (21)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "二维共形度量g_ab=φδ_ab。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 58,
+          "end_line": 58,
+          "start_offset": 2514,
+          "end_offset": 2559,
+          "text": "(£e)a = 7b(Vaeb + 7be a -- gab Vcee) . (21) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0015",
+      "label": "共形规范下的算子本征值方程",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "共形异常",
+      "source_text": "p-2(~/~Z) (pO~n/3Z) = -Xnt~ n ,z = ~1 + i~2 • (22) \n",
+      "source_page": 3,
+      "source_statement": "p-2(~/~Z) (pO~n/3Z) = -Xnt~ n ,z = ~1 + i~2 • (22)",
+      "canonical_statement": "p-2(~/~Z) (pO~n/3Z) = -Xnt~ n ,z = ~1 + i~2 • (22)",
+      "mathematical_statement": "p-2(~/~Z) (pO~n/3Z) = -Xnt~ n ,z = ~1 + i~2 • (22)",
+      "dependencies": [
+        "n0014",
+        "n0012",
+        "n0025"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "二维共形欧氏度量g_{ab}=ρδ_{ab}，复坐标z=ξ₁+iξ₂，L由式（21）定义。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "proof",
+          "start_line": 60,
+          "end_line": 66,
+          "start_offset": 2616,
+          "end_offset": 2964,
+          "text": "coincide with it. In two dimensions and in conformally \neuclidean metric gab = O6a b eigenvalues of £ are deter- \nmined from the equation \np-2(~/~Z) (pO~n/3Z) = -Xnt~ n ,z = ~1 + i~2 • (22) \nSince the operator at the left-hand side of (22) is a \nproduct of two conformally covariant operators. \ndet £ is again determined by the conformal anomaly, \n"
+        },
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 63,
+          "end_line": 63,
+          "start_offset": 2755,
+          "end_offset": 2807,
+          "text": "p-2(~/~Z) (pO~n/3Z) = -Xnt~ n ,z = ~1 + i~2 • (22) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0016",
+      "label": "行列式共形异常",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "共形异常",
+      "source_text": "- ½ log det £ =A f [~(Ou~) 2 + u2e 1 d2~, \n~0 = log p. (23) \n",
+      "source_page": 3,
+      "source_statement": "- ½ log det £ =A f [~(Ou~) 2 + u2e 1 d2~, \n~0 = log p. (23)",
+      "canonical_statement": "- ½ log det £ =A f [~(Ou~) 2 + u2e 1 d2~, \n~0 = log p. (23)",
+      "mathematical_statement": "- ½ log det £ =A f [~(Ou~) 2 + u2e 1 d2~, \n~0 = log p. (23)",
+      "dependencies": [
+        "n0015"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "φ=logρ；A待由微扰匹配确定。\n原文沿用的对象：n0014",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "proof",
+          "start_line": 66,
+          "end_line": 71,
+          "start_offset": 2911,
+          "end_offset": 3155,
+          "text": "det £ is again determined by the conformal anomaly, \nand has the form \n- ½ log det £ =A f [~(Ou~) 2 + u2e 1 d2~, \n~0 = log p. (23) \nThe constant A is most easily determined by matching \n(23) with perturbation theory for small ~0 and is found \n"
+        },
+        {
+          "page": 3,
+          "role": "context",
+          "start_line": 59,
+          "end_line": 69,
+          "start_offset": 2559,
+          "end_offset": 3044,
+          "text": "It resembles the ordinary vector laplacian but does not \ncoincide with it. In two dimensions and in conformally \neuclidean metric gab = O6a b eigenvalues of £ are deter- \nmined from the equation \np-2(~/~Z) (pO~n/3Z) = -Xnt~ n ,z = ~1 + i~2 • (22) \nSince the operator at the left-hand side of (22) is a \nproduct of two conformally covariant operators. \ndet £ is again determined by the conformal anomaly, \nand has the form \n- ½ log det £ =A f [~(Ou~) 2 + u2e 1 d2~, \n~0 = log p. (23) \n"
+        },
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 68,
+          "end_line": 69,
+          "start_offset": 2982,
+          "end_offset": 3044,
+          "text": "- ½ log det £ =A f [~(Ou~) 2 + u2e 1 d2~, \n~0 = log p. (23) \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0014",
+          "quote": "It resembles the ordinary vector laplacian but does not \ncoincide with it. In two dimensions and in conformally \neuclidean metric gab = O6a b eigenvalues of £ are deter- \nmined from the equation \np-2(~/~Z) (pO~n/3Z) = -Xnt~ n ,z = ~1 + i~2 • (22) \nSince the operator at the left-hand side of (22) is a \nproduct of two conformally covariant operators. \ndet £ is again determined by the conformal anomaly, \nand has the form \n- ½ log det £ =A f [~(Ou~) 2 + u2e 1 d2~, \n~0 = log p. (23) ",
+          "evidence": {
+            "page": 3,
+            "start_line": 59,
+            "end_line": 69
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0017",
+      "label": "行列式异常系数",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "共形异常",
+      "source_text": "to be equal to \nA = 13/247r. (24) \n",
+      "source_page": 3,
+      "source_statement": "to be equal to \nA = 13/247r. (24)",
+      "canonical_statement": "to be equal to \nA = 13/247r. (24)",
+      "mathematical_statement": "to be equal to \nA = 13/247r. (24)",
+      "dependencies": [
+        "n0016"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "小共形因子微扰展开。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "proof",
+          "start_line": 70,
+          "end_line": 73,
+          "start_offset": 3044,
+          "end_offset": 3190,
+          "text": "The constant A is most easily determined by matching \n(23) with perturbation theory for small ~0 and is found \nto be equal to \nA = 13/247r. (24) \n"
+        },
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 72,
+          "end_line": 73,
+          "start_offset": 3155,
+          "end_offset": 3190,
+          "text": "to be equal to \nA = 13/247r. (24) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0018",
+      "label": "Liouville分区函数",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局闭曲面",
+      "source_text": "A (Pl... PN) \n=(~ f d2~/[g(~/)]l/2exp[ip/x(~/)]) . (26) \n",
+      "source_page": 4,
+      "source_statement": "A (Pl... PN) \n=(~ f d2~/[g(~/)]l/2exp[ip/x(~/)]) . (26)",
+      "canonical_statement": "A (Pl... PN) \n=(~ f d2~/[g(~/)]l/2exp[ip/x(~/)]) . (26)",
+      "mathematical_statement": "A (Pl... PN) \n=(~ f d2~/[g(~/)]l/2exp[ip/x(~/)]) . (26)",
+      "dependencies": [
+        "n0022",
+        "n0024",
+        "n0016",
+        "n0017"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "共形规范；忽略Euler示性数边界项；D为目标空间维数。\n原文沿用的对象：n0006",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "context",
+          "start_line": 74,
+          "end_line": 76,
+          "start_offset": 3190,
+          "end_offset": 3279,
+          "text": "Combining (23) and (15) we obtain the partition func- \ntion for the closed surfaces: \n209"
+        },
+        {
+          "page": 4,
+          "role": "context",
+          "start_line": 2,
+          "end_line": 14,
+          "start_offset": 52,
+          "end_offset": 780,
+          "text": "Z= f D~o(~)exp( -26-D f [½(ilu~°)2+/-~2e~°])( 48. ~ 25) \nThis expression shows very dearly the origin of the com- \nmonly known critical dimension 26 in the string theory: \nat this value of the dimension one could quantize the \ntheory without bothering about the conformal anomaly, \nas has been done in dual models.However, for D < 26 \nin order to get proper quantization we must examine \nthe quantum Liouville theory described by the lagran- \ngian (25). This theory is two-dimensional, renormaliza- \nble, and completely integrable. All that means that it is \nexactly solvable, just as sine-Gordon theory, and thus \nit must be possible to evaluate explicitly the partition \nfunction of closed surfaces. This work is in progress \n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 25,
+          "end_line": 26,
+          "start_offset": 1311,
+          "end_offset": 1368,
+          "text": "A (Pl... PN) \n=(~ f d2~/[g(~/)]l/2exp[ip/x(~/)]) . (26) \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0006",
+          "quote": "Combining (23) and (15) we obtain the partition func- \ntion for the closed surfaces: \n209",
+          "evidence": {
+            "page": 3,
+            "start_line": 74,
+            "end_line": 76
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0021",
+      "label": "等面积曲面的等权测度原则",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "量子测度",
+      "source_text": "must count all surfaces of a given area with the same \nweight. That means that if we have transformation g~ \nwhich maps a surface S c (C is a boundary of it) onto an- \nother surface S~ in such a way that A (S~) = A (Sc) \nwe must have for any functional ¢)[Sc] \nfdu(S) ~(Sc) = fdu(S) ~(SO\" 03) \nCondition (13) leads to the following expression for \n",
+      "source_page": 2,
+      "source_statement": "must count all surfaces of a given area with the same \nweight. That means that if we have transformation g~ \nwhich maps a surface S c (C is a boundary of it) onto an- \nother surface S~ in such a way that A (S~) = A (Sc) \nwe must have for any functional ¢)[Sc] \nfdu(S) ~(Sc) = fdu(S) ~(SO\" 03) \nCondition (13) leads to the following expression for",
+      "canonical_statement": "must count all surfaces of a given area with the same \nweight. That means that if we have transformation g~ \nwhich maps a surface S c (C is a boundary of it) onto an- \nother surface S~ in such a way that A (S~) = A (Sc) \nwe must have for any functional ¢)[Sc] \nfdu(S) ~(Sc) = fdu(S) ~(SO\" 03) \nCondition (13) leads to the following expression for",
+      "mathematical_statement": "must count all surfaces of a given area with the same \nweight. That means that if we have transformation g~ \nwhich maps a surface S c (C is a boundary of it) onto an- \nother surface S~ in such a way that A (S~) = A (Sc) \nwe must have for any functional ¢)[Sc] \nfdu(S) ~(Sc) = fdu(S) ~(SO\" 03) \nCondition (13) leads to the following expression for",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "量子随机曲面；变换将曲面映至另一曲面且保持面积，函数泛函任意。",
+      "source_spans": [
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 55,
+          "end_line": 61,
+          "start_offset": 2231,
+          "end_offset": 2579,
+          "text": "must count all surfaces of a given area with the same \nweight. That means that if we have transformation g~ \nwhich maps a surface S c (C is a boundary of it) onto an- \nother surface S~ in such a way that A (S~) = A (Sc) \nwe must have for any functional ¢)[Sc] \nfdu(S) ~(Sc) = fdu(S) ~(SO\" 03) \nCondition (13) leads to the following expression for \n"
+        }
+      ]
+    },
+    {
+      "id": "n0022",
+      "label": "随机曲面的量子测度表达式",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局随机曲面量子测度",
+      "source_text": "Condition (13) leads to the following expression for \nthe measure (we are not giving the derivation here): \nfdu(S) ~(S) \n= f [Dgab(~)]exp(-Xfx/gd2~) \nX fDx(~)[exp(-lfDX/ggabbaxuObX,d20] \nX ¢[x(~)] , (14) \nwhere X is an arbitrary parameter, D is a unit disc in \nthe ~-plane, [Dgab] is an integration measure over all \npossible metrics, the same as in general relativity, with \nsome gauge condition applied (the gauge will be spe- \ncified later). This expression may be regarded as a \nquantum counterpart of the action (6). The role of \ngab in the classical limit is that of a Lagrange multiplier, \n",
+      "source_page": 2,
+      "source_statement": "Condition (13) leads to the following expression for \nthe measure (we are not giving the derivation here): \nfdu(S) ~(S) \n= f [Dgab(~)]exp(-Xfx/gd2~) \nX fDx(~)[exp(-lfDX/ggabbaxuObX,d20] \nX ¢[x(~)] , (14) \nwhere X is an arbitrary parameter, D is a unit disc in \nthe ~-plane, [Dgab] is an integration measure over all \npossible metrics, the same as in general relativity, with \nsome gauge condition applied (the gauge will be spe- \ncified later). This expression may be regarded as a \nquantum counterpart of the action (6). The role of \ngab in the classical limit is that of a Lagrange multiplier,\nVolume 103B, number 3 PHYSICS LETTERS 23 July 1981 \nensuring us that Tab ; 0. We omitted in (14) the bound- \nary terms associated with Euler characteristics. The in- \ntegration is performed with the condition xu(~(s)) \n=x.(s).",
+      "canonical_statement": "Condition (13) leads to the following expression for \nthe measure (we are not giving the derivation here): \nfdu(S) ~(S) \n= f [Dgab(~)]exp(-Xfx/gd2~) \nX fDx(~)[exp(-lfDX/ggabbaxuObX,d20] \nX ¢[x(~)] , (14) \nwhere X is an arbitrary parameter, D is a unit disc in \nthe ~-plane, [Dgab] is an integration measure over all \npossible metrics, the same as in general relativity, with \nsome gauge condition applied (the gauge will be spe- \ncified later). This expression may be regarded as a \nquantum counterpart of the action (6). The role of \ngab in the classical limit is that of a Lagrange multiplier,\nVolume 103B, number 3 PHYSICS LETTERS 23 July 1981 \nensuring us that Tab ; 0. We omitted in (14) the bound- \nary terms associated with Euler characteristics. The in- \ntegration is performed with the condition xu(~(s)) \n=x.(s).",
+      "mathematical_statement": "Condition (13) leads to the following expression for \nthe measure (we are not giving the derivation here): \nfdu(S) ~(S) \n= f [Dgab(~)]exp(-Xfx/gd2~) \nX fDx(~)[exp(-lfDX/ggabbaxuObX,d20] \nX ¢[x(~)] , (14) \nwhere X is an arbitrary parameter, D is a unit disc in \nthe ~-plane, [Dgab] is an integration measure over all \npossible metrics, the same as in general relativity, with \nsome gauge condition applied (the gauge will be spe- \ncified later). This expression may be regarded as a \nquantum counterpart of the action (6). The role of \ngab in the classical limit is that of a Lagrange multiplier,\nVolume 103B, number 3 PHYSICS LETTERS 23 July 1981 \nensuring us that Tab ; 0. We omitted in (14) the bound- \nary terms associated with Euler characteristics. The in- \ntegration is performed with the condition xu(~(s)) \n=x.(s).",
+      "dependencies": [
+        "n0021",
+        "n0004",
+        "n0008"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "量子曲面求和；积分在单位圆盘上，度量积分施加规范条件，边界满足固定嵌入条件。",
+      "source_spans": [
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 61,
+          "end_line": 73,
+          "start_offset": 2525,
+          "end_offset": 3122,
+          "text": "Condition (13) leads to the following expression for \nthe measure (we are not giving the derivation here): \nfdu(S) ~(S) \n= f [Dgab(~)]exp(-Xfx/gd2~) \nX fDx(~)[exp(-lfDX/ggabbaxuObX,d20] \nX ¢[x(~)] , (14) \nwhere X is an arbitrary parameter, D is a unit disc in \nthe ~-plane, [Dgab] is an integration measure over all \npossible metrics, the same as in general relativity, with \nsome gauge condition applied (the gauge will be spe- \ncified later). This expression may be regarded as a \nquantum counterpart of the action (6). The role of \ngab in the classical limit is that of a Lagrange multiplier, \n"
+        },
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 5,
+          "start_offset": 0,
+          "end_offset": 228,
+          "text": "Volume 103B, number 3 PHYSICS LETTERS 23 July 1981 \nensuring us that Tab ; 0. We omitted in (14) the bound- \nary terms associated with Euler characteristics. The in- \ntegration is performed with the condition xu(~(s)) \n=x.(s). \n"
+        }
+      ]
+    },
+    {
+      "id": "n0023",
+      "label": "迹反常关系",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "X场路径积分的共形因子计算",
+      "source_text": "In such a situation one can use a well-known trick [5] \nin order to find the p (~)-dependence. Namely, one has \nto use the relation \n1 ab fDx(~)exp(-~f x/gg ~aXu~bXu)=exp(-F), \ngab6F/6gab =gab(Tab) = (D/24g) [R(~) + const] \n(15) \n(here R is the scalar curvature, and the second equa- \ntion (15) is the well known trace anomaly relation). In- \nserting (15) in the gauge gab(~) = P6ab;R = P -1 ~2 log o \n",
+      "source_page": 3,
+      "source_statement": "In such a situation one can use a well-known trick [5] \nin order to find the p (~)-dependence. Namely, one has \nto use the relation \n1 ab fDx(~)exp(-~f x/gg ~aXu~bXu)=exp(-F), \ngab6F/6gab =gab(Tab) = (D/24g) [R(~) + const] \n(15) \n(here R is the scalar curvature, and the second equa- \ntion (15) is the well known trace anomaly relation). In- \nserting (15) in the gauge gab(~) = P6ab;R = P -1 ~2 log o",
+      "canonical_statement": "In such a situation one can use a well-known trick [5] \nin order to find the p (~)-dependence. Namely, one has \nto use the relation \n1 ab fDx(~)exp(-~f x/gg ~aXu~bXu)=exp(-F), \ngab6F/6gab =gab(Tab) = (D/24g) [R(~) + const] \n(15) \n(here R is the scalar curvature, and the second equa- \ntion (15) is the well known trace anomaly relation). In- \nserting (15) in the gauge gab(~) = P6ab;R = P -1 ~2 log o",
+      "mathematical_statement": "In such a situation one can use a well-known trick [5] \nin order to find the p (~)-dependence. Namely, one has \nto use the relation \n1 ab fDx(~)exp(-~f x/gg ~aXu~bXu)=exp(-F), \ngab6F/6gab =gab(Tab) = (D/24g) [R(~) + const] \n(15) \n(here R is the scalar curvature, and the second equa- \ntion (15) is the well known trace anomaly relation). In- \nserting (15) in the gauge gab(~) = P6ab;R = P -1 ~2 log o",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "D维X场路径积分；R为标量曲率，T^{ab}为能动张量。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 15,
+          "end_line": 23,
+          "start_offset": 718,
+          "end_offset": 1120,
+          "text": "In such a situation one can use a well-known trick [5] \nin order to find the p (~)-dependence. Namely, one has \nto use the relation \n1 ab fDx(~)exp(-~f x/gg ~aXu~bXu)=exp(-F), \ngab6F/6gab =gab(Tab) = (D/24g) [R(~) + const] \n(15) \n(here R is the scalar curvature, and the second equa- \ntion (15) is the well known trace anomaly relation). In- \nserting (15) in the gauge gab(~) = P6ab;R = P -1 ~2 log o \n"
+        }
+      ]
+    },
+    {
+      "id": "n0024",
+      "label": "共形规范下的X场积分",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "随机曲面路径积分中的共形规范计算",
+      "source_text": "serting (15) in the gauge gab(~) = P6ab;R = P -1 ~2 log o \none obtains \nD fd2~ [~(0 a logo) 2 +,2p l F - 487r \nand in arbitrary coordinates: \nF- D fd2~ d2~,gl/2(~)gl/2(~,)R(~)R(~, ) 48~ \nt + \nXK(~,~ ) constfx/~d2~ (16) \n(here K is a Green's function for the laplacian: \naa(VtggabOb)K(~,~')=6(~ ~'), \n//2 is a quadratically divergent renormalization of the \ncosmological constant). The next step must be the in- \n",
+      "source_page": 3,
+      "source_statement": "serting (15) in the gauge gab(~) = P6ab;R = P -1 ~2 log o \none obtains \nD fd2~ [~(0 a logo) 2 +,2p l F - 487r \nand in arbitrary coordinates: \nF- D fd2~ d2~,gl/2(~)gl/2(~,)R(~)R(~, ) 48~ \nt + \nXK(~,~ ) constfx/~d2~ (16) \n(here K is a Green's function for the laplacian: \naa(VtggabOb)K(~,~')=6(~ ~'), \n//2 is a quadratically divergent renormalization of the \ncosmological constant). The next step must be the in-",
+      "canonical_statement": "serting (15) in the gauge gab(~) = P6ab;R = P -1 ~2 log o \none obtains \nD fd2~ [~(0 a logo) 2 +,2p l F - 487r \nand in arbitrary coordinates: \nF- D fd2~ d2~,gl/2(~)gl/2(~,)R(~)R(~, ) 48~ \nt + \nXK(~,~ ) constfx/~d2~ (16) \n(here K is a Green's function for the laplacian: \naa(VtggabOb)K(~,~')=6(~ ~'), \n//2 is a quadratically divergent renormalization of the \ncosmological constant). The next step must be the in-",
+      "mathematical_statement": "serting (15) in the gauge gab(~) = P6ab;R = P -1 ~2 log o \none obtains \nD fd2~ [~(0 a logo) 2 +,2p l F - 487r \nand in arbitrary coordinates: \nF- D fd2~ d2~,gl/2(~)gl/2(~,)R(~)R(~, ) 48~ \nt + \nXK(~,~ ) constfx/~d2~ (16) \n(here K is a Green's function for the laplacian: \naa(VtggabOb)K(~,~')=6(~ ~'), \n//2 is a quadratically divergent renormalization of the \ncosmological constant). The next step must be the in-",
+      "dependencies": [
+        "n0023",
+        "n0022",
+        "n0006"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "在式(14)的随机曲面测度中积分X场；D为空间维数，R为标量曲率，K为文中定义的拉普拉斯算子Green函数。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "proof",
+          "start_line": 17,
+          "end_line": 33,
+          "start_offset": 830,
+          "end_offset": 1473,
+          "text": "to use the relation \n1 ab fDx(~)exp(-~f x/gg ~aXu~bXu)=exp(-F), \ngab6F/6gab =gab(Tab) = (D/24g) [R(~) + const] \n(15) \n(here R is the scalar curvature, and the second equa- \ntion (15) is the well known trace anomaly relation). In- \nserting (15) in the gauge gab(~) = P6ab;R = P -1 ~2 log o \none obtains \nD fd2~ [~(0 a logo) 2 +,2p l F - 487r \nand in arbitrary coordinates: \nF- D fd2~ d2~,gl/2(~)gl/2(~,)R(~)R(~, ) 48~ \nt + \nXK(~,~ ) constfx/~d2~ (16) \n(here K is a Green's function for the laplacian: \naa(VtggabOb)K(~,~')=6(~ ~'), \n//2 is a quadratically divergent renormalization of the \ncosmological constant). The next step must be the in- \n"
+        },
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 33,
+          "start_offset": 1061,
+          "end_offset": 1473,
+          "text": "serting (15) in the gauge gab(~) = P6ab;R = P -1 ~2 log o \none obtains \nD fd2~ [~(0 a logo) 2 +,2p l F - 487r \nand in arbitrary coordinates: \nF- D fd2~ d2~,gl/2(~)gl/2(~,)R(~)R(~, ) 48~ \nt + \nXK(~,~ ) constfx/~d2~ (16) \n(here K is a Green's function for the laplacian: \naa(VtggabOb)K(~,~')=6(~ ~'), \n//2 is a quadratically divergent renormalization of the \ncosmological constant). The next step must be the in- \n"
+        }
+      ]
+    },
+    {
+      "id": "n0025",
+      "label": "度量空间中的范数",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "共形规范测度",
+      "source_text": "6gab(~) = 6~°(~)gab(~) + Vaeb + Vbea (17) \nand substitute it into the expression for the norm in \nthe functional space of possible metrics: \nII ~ gab l[ 2 \n= fd2~[g(~)] 1/2(gaa'gbb'+ cgabga'b')6gabfga,b, , \n(18) \nwhere C is an arbitrary constant which will drop out \nof the final answer. The expression (18)is the only \npossible local covariant formula. Substituting (17) into \n",
+      "source_page": 3,
+      "source_statement": "6gab(~) = 6~°(~)gab(~) + Vaeb + Vbea (17) \nand substitute it into the expression for the norm in \nthe functional space of possible metrics: \nII ~ gab l[ 2 \n= fd2~[g(~)] 1/2(gaa'gbb'+ cgabga'b')6gabfga,b, , \n(18) \nwhere C is an arbitrary constant which will drop out \nof the final answer. The expression (18)is the only \npossible local covariant formula. Substituting (17) into",
+      "canonical_statement": "6gab(~) = 6~°(~)gab(~) + Vaeb + Vbea (17) \nand substitute it into the expression for the norm in \nthe functional space of possible metrics: \nII ~ gab l[ 2 \n= fd2~[g(~)] 1/2(gaa'gbb'+ cgabga'b')6gabfga,b, , \n(18) \nwhere C is an arbitrary constant which will drop out \nof the final answer. The expression (18)is the only \npossible local covariant formula. Substituting (17) into",
+      "mathematical_statement": "6gab(~) = 6~°(~)gab(~) + Vaeb + Vbea (17) \nand substitute it into the expression for the norm in \nthe functional space of possible metrics: \nII ~ gab l[ 2 \n= fd2~[g(~)] 1/2(gaa'gbb'+ cgabga'b')6gabfga,b, , \n(18) \nwhere C is an arbitrary constant which will drop out \nof the final answer. The expression (18)is the only \npossible local covariant formula. Substituting (17) into",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "度量变分为\\(\\delta g_{ab}\\)；积分使用度量\\(g_{ab}\\)及其诱导体积元，\\(C\\)为任意常数。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 40,
+          "end_line": 48,
+          "start_offset": 1786,
+          "end_offset": 2164,
+          "text": "6gab(~) = 6~°(~)gab(~) + Vaeb + Vbea (17) \nand substitute it into the expression for the norm in \nthe functional space of possible metrics: \nII ~ gab l[ 2 \n= fd2~[g(~)] 1/2(gaa'gbb'+ cgabga'b')6gabfga,b, , \n(18) \nwhere C is an arbitrary constant which will drop out \nof the final answer. The expression (18)is the only \npossible local covariant formula. Substituting (17) into \n"
+        }
+      ]
+    },
+    {
+      "id": "n0026",
+      "label": "闭曲面的Liouville分区函数",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局闭曲面",
+      "source_text": "Volume 103B, number 3 PHYSICS LETTERS 23 July 1981 \nZ= f D~o(~)exp( -26-D f [½(ilu~°)2+/-~2e~°])( 48. ~ 25) \nThis expression shows very dearly the origin of the com- \nmonly known critical dimension 26 in the string theory: \nat this value of the dimension one could quantize the \ntheory without bothering about the conformal anomaly, \nas has been done in dual models.However, for D < 26 \nin order to get proper quantization we must examine \nthe quantum Liouville theory described by the lagran- \ngian (25). This theory is two-dimensional, renormaliza- \nble, and completely integrable. All that means that it is \nexactly solvable, just as sine-Gordon theory, and thus \nit must be possible to evaluate explicitly the partition \nfunction of closed surfaces. This work is in progress \n",
+      "source_page": 4,
+      "source_statement": "Volume 103B, number 3 PHYSICS LETTERS 23 July 1981 \nZ= f D~o(~)exp( -26-D f [½(ilu~°)2+/-~2e~°])( 48. ~ 25) \nThis expression shows very dearly the origin of the com- \nmonly known critical dimension 26 in the string theory: \nat this value of the dimension one could quantize the \ntheory without bothering about the conformal anomaly, \nas has been done in dual models.However, for D < 26 \nin order to get proper quantization we must examine \nthe quantum Liouville theory described by the lagran- \ngian (25). This theory is two-dimensional, renormaliza- \nble, and completely integrable. All that means that it is \nexactly solvable, just as sine-Gordon theory, and thus \nit must be possible to evaluate explicitly the partition \nfunction of closed surfaces. This work is in progress",
+      "canonical_statement": "Volume 103B, number 3 PHYSICS LETTERS 23 July 1981 \nZ= f D~o(~)exp( -26-D f [½(ilu~°)2+/-~2e~°])( 48. ~ 25) \nThis expression shows very dearly the origin of the com- \nmonly known critical dimension 26 in the string theory: \nat this value of the dimension one could quantize the \ntheory without bothering about the conformal anomaly, \nas has been done in dual models.However, for D < 26 \nin order to get proper quantization we must examine \nthe quantum Liouville theory described by the lagran- \ngian (25). This theory is two-dimensional, renormaliza- \nble, and completely integrable. All that means that it is \nexactly solvable, just as sine-Gordon theory, and thus \nit must be possible to evaluate explicitly the partition \nfunction of closed surfaces. This work is in progress",
+      "mathematical_statement": "Volume 103B, number 3 PHYSICS LETTERS 23 July 1981 \nZ= f D~o(~)exp( -26-D f [½(ilu~°)2+/-~2e~°])( 48. ~ 25) \nThis expression shows very dearly the origin of the com- \nmonly known critical dimension 26 in the string theory: \nat this value of the dimension one could quantize the \ntheory without bothering about the conformal anomaly, \nas has been done in dual models.However, for D < 26 \nin order to get proper quantization we must examine \nthe quantum Liouville theory described by the lagran- \ngian (25). This theory is two-dimensional, renormaliza- \nble, and completely integrable. All that means that it is \nexactly solvable, just as sine-Gordon theory, and thus \nit must be possible to evaluate explicitly the partition \nfunction of closed surfaces. This work is in progress",
+      "dependencies": [
+        "n0016",
+        "n0017",
+        "n0013"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "随机曲面量子测度(14)，采用共形规范；D为空间维数，闭曲面路径积分。\n原文沿用的对象：n0006",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "context",
+          "start_line": 38,
+          "end_line": 76,
+          "start_offset": 1680,
+          "end_offset": 3279,
+          "text": "In order to find the measure of integration we use the \nfollowing decomposition of the metric variation: \n6gab(~) = 6~°(~)gab(~) + Vaeb + Vbea (17) \nand substitute it into the expression for the norm in \nthe functional space of possible metrics: \nII ~ gab l[ 2 \n= fd2~[g(~)] 1/2(gaa'gbb'+ cgabga'b')6gabfga,b, , \n(18) \nwhere C is an arbitrary constant which will drop out \nof the final answer. The expression (18)is the only \npossible local covariant formula. Substituting (17) into \n(18) we get \n]If gab II 2 = (1 + 2C) f(5~o + VceC) 2 d2~ x/g \n+f 2 ba d ~ ~/g-~ba ~bb , (19) \ndPa b = VaC b + VbC a gabVce c . \nFrom (19)we derive the expression for the integration \nmeasure in the space of all metrics: \ndIa (ga b) = D~o (~)De a (~) (de t 1 / 2 £), (20) \nin which the operator £ is obtained from the last term \nof (19) and given by \n(£e)a = 7b(Vaeb + 7be a -- gab Vcee) . (21) \nIt resembles the ordinary vector laplacian but does not \ncoincide with it. In two dimensions and in conformally \neuclidean metric gab = O6a b eigenvalues of £ are deter- \nmined from the equation \np-2(~/~Z) (pO~n/3Z) = -Xnt~ n ,z = ~1 + i~2 • (22) \nSince the operator at the left-hand side of (22) is a \nproduct of two conformally covariant operators. \ndet £ is again determined by the conformal anomaly, \nand has the form \n- ½ log det £ =A f [~(Ou~) 2 + u2e 1 d2~, \n~0 = log p. (23) \nThe constant A is most easily determined by matching \n(23) with perturbation theory for small ~0 and is found \nto be equal to \nA = 13/247r. (24) \nCombining (23) and (15) we obtain the partition func- \ntion for the closed surfaces: \n209"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 14,
+          "start_offset": 0,
+          "end_offset": 780,
+          "text": "Volume 103B, number 3 PHYSICS LETTERS 23 July 1981 \nZ= f D~o(~)exp( -26-D f [½(ilu~°)2+/-~2e~°])( 48. ~ 25) \nThis expression shows very dearly the origin of the com- \nmonly known critical dimension 26 in the string theory: \nat this value of the dimension one could quantize the \ntheory without bothering about the conformal anomaly, \nas has been done in dual models.However, for D < 26 \nin order to get proper quantization we must examine \nthe quantum Liouville theory described by the lagran- \ngian (25). This theory is two-dimensional, renormaliza- \nble, and completely integrable. All that means that it is \nexactly solvable, just as sine-Gordon theory, and thus \nit must be possible to evaluate explicitly the partition \nfunction of closed surfaces. This work is in progress \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0006",
+          "quote": "In order to find the measure of integration we use the \nfollowing decomposition of the metric variation: \n6gab(~) = 6~°(~)gab(~) + Vaeb + Vbea (17) \nand substitute it into the expression for the norm in \nthe functional space of possible metrics: \nII ~ gab l[ 2 \n= fd2~[g(~)] 1/2(gaa'gbb'+ cgabga'b')6gabfga,b, , \n(18) \nwhere C is an arbitrary constant which will drop out \nof the final answer. The expression (18)is the only \npossible local covariant formula. Substituting (17) into \n(18) we get \n]If gab II 2 = (1 + 2C) f(5~o + VceC) 2 d2~ x/g \n+f 2 ba d ~ ~/g-~ba ~bb , (19) \ndPa b = VaC b + VbC a gabVce c . \nFrom (19)we derive the expression for the integration \nmeasure in the space of all metrics: \ndIa (ga b) = D~o (~)De a (~) (de t 1 / 2 £), (20) \nin which the operator £ is obtained from the last term \nof (19) and given by \n(£e)a = 7b(Vaeb + 7be a -- gab Vcee) . (21) \nIt resembles the ordinary vector laplacian but does not \ncoincide with it. In two dimensions and in conformally \neuclidean metric gab = O6a b eigenvalues of £ are deter- \nmined from the equation \np-2(~/~Z) (pO~n/3Z) = -Xnt~ n ,z = ~1 + i~2 • (22) \nSince the operator at the left-hand side of (22) is a \nproduct of two conformally covariant operators. \ndet £ is again determined by the conformal anomaly, \nand has the form \n- ½ log det £ =A f [~(Ou~) 2 + u2e 1 d2~, \n~0 = log p. (23) \nThe constant A is most easily determined by matching \n(23) with perturbation theory for small ~0 and is found \nto be equal to \nA = 13/247r. (24) ",
+          "evidence": {
+            "page": 3,
+            "start_line": 38,
+            "end_line": 73
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0027",
+      "label": "插入点振幅的Liouville表示",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "带插入点振幅",
+      "source_text": "A(Pl...pN) = fD~0(~)exp( 26-Df2~ d d2~ \nX [~(3utp)2 +/aZe~]) \nX ;exp(/~. ~(~,))/[I d2~/• \n",
+      "source_page": 4,
+      "source_statement": "A(Pl...pN) = fD~0(~)exp( 26-Df2~ d d2~ \nX [~(3utp)2 +/aZe~]) \nX ;exp(/~. ~(~,))/[I d2~/•",
+      "canonical_statement": "A(Pl...pN) = fD~0(~)exp( 26-Df2~ d d2~ \nX [~(3utp)2 +/aZe~]) \nX ;exp(/~. ~(~,))/[I d2~/•",
+      "mathematical_statement": "A(Pl...pN) = fD~0(~)exp( 26-Df2~ d d2~ \nX [~(3utp)2 +/aZe~]) \nX ;exp(/~. ~(~,))/[I d2~/•",
+      "dependencies": [
+        "n0022",
+        "n0026"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "在式(14)定义的随机曲面测度下，插入点为\\(x_i\\)，相应动量为\\(p_i\\)；\\(D\\)为靶空间维数。\n原文沿用的对象：n0028",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "context",
+          "start_line": 27,
+          "end_line": 32,
+          "start_offset": 1368,
+          "end_offset": 1599,
+          "text": "The average in (26)is understood in the sense of (14). \nAll functional integrals being gaussian, they are easily \nevaluated with the result \nA(Pl...pN) = fD~0(~)exp( 26-Df2~ d d2~ \nX [~(3utp)2 +/aZe~]) \nX ;exp(/~. ~(~,))/[I d2~/• \n"
+        },
+        {
+          "page": 4,
+          "role": "context",
+          "start_line": 37,
+          "end_line": 42,
+          "start_offset": 1784,
+          "end_offset": 2087,
+          "text": "However, when ~ is close to ~' extra care is needed. We \nhave to recall about the cutoff built in our theory. The \nproper definition of K is given by \nK(~, ~') = ~ [Xn(~)Xn(~')/Xnl exp(-EXn) , (29) n \nwhere X n are eigenvalues, Xn are eigenfunctions of the \nlaplacian and E is the proper time cut-off. \n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 30,
+          "end_line": 32,
+          "start_offset": 1509,
+          "end_offset": 1599,
+          "text": "A(Pl...pN) = fD~0(~)exp( 26-Df2~ d d2~ \nX [~(3utp)2 +/aZe~]) \nX ;exp(/~. ~(~,))/[I d2~/• \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0028",
+          "quote": "The average in (26)is understood in the sense of (14). \nAll functional integrals being gaussian, they are easily \nevaluated with the result \nA(Pl...pN) = fD~0(~)exp( 26-Df2~ d d2~ \nX [~(3utp)2 +/aZe~]) \nX ;exp(/~. ~(~,))/[I d2~/• ",
+          "evidence": {
+            "page": 4,
+            "start_line": 27,
+            "end_line": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0028",
+      "label": "正则化Green函数定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "带插入点振幅中的共形规范",
+      "source_text": "However, when ~ is close to ~' extra care is needed. We \nhave to recall about the cutoff built in our theory. The \nproper definition of K is given by \nK(~, ~') = ~ [Xn(~)Xn(~')/Xnl exp(-EXn) , (29) n \nwhere X n are eigenvalues, Xn are eigenfunctions of the \nlaplacian and E is the proper time cut-off. \n",
+      "source_page": 4,
+      "source_statement": "However, when ~ is close to ~' extra care is needed. We \nhave to recall about the cutoff built in our theory. The \nproper definition of K is given by \nK(~, ~') = ~ [Xn(~)Xn(~')/Xnl exp(-EXn) , (29) n \nwhere X n are eigenvalues, Xn are eigenfunctions of the \nlaplacian and E is the proper time cut-off.",
+      "canonical_statement": "However, when ~ is close to ~' extra care is needed. We \nhave to recall about the cutoff built in our theory. The \nproper definition of K is given by \nK(~, ~') = ~ [Xn(~)Xn(~')/Xnl exp(-EXn) , (29) n \nwhere X n are eigenvalues, Xn are eigenfunctions of the \nlaplacian and E is the proper time cut-off.",
+      "mathematical_statement": "However, when ~ is close to ~' extra care is needed. We \nhave to recall about the cutoff built in our theory. The \nproper definition of K is given by \nK(~, ~') = ~ [Xn(~)Xn(~')/Xnl exp(-EXn) , (29) n \nwhere X n are eigenvalues, Xn are eigenfunctions of the \nlaplacian and E is the proper time cut-off.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "共形规范度量g_ab=e^φδ_ab；X_n为拉普拉斯算子的本征函数，χ_n为相应本征值，ε为固有时间截断。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "proof",
+          "start_line": 37,
+          "end_line": 45,
+          "start_offset": 1784,
+          "end_offset": 2213,
+          "text": "However, when ~ is close to ~' extra care is needed. We \nhave to recall about the cutoff built in our theory. The \nproper definition of K is given by \nK(~, ~') = ~ [Xn(~)Xn(~')/Xnl exp(-EXn) , (29) n \nwhere X n are eigenvalues, Xn are eigenfunctions of the \nlaplacian and E is the proper time cut-off. \nUsing (29) one shows that \nK(~, ~P)= -(4.)- llog(1/E)I+ (4.),- 1~(~) (30) \nand in this way A functions are determined by the \n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 37,
+          "end_line": 42,
+          "start_offset": 1784,
+          "end_offset": 2087,
+          "text": "However, when ~ is close to ~' extra care is needed. We \nhave to recall about the cutoff built in our theory. The \nproper definition of K is given by \nK(~, ~') = ~ [Xn(~)Xn(~')/Xnl exp(-EXn) , (29) n \nwhere X n are eigenvalues, Xn are eigenfunctions of the \nlaplacian and E is the proper time cut-off. \n"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_n0004",
+      "inputs": [],
+      "outputs": [
+        "n0004"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 2
+    },
+    {
+      "id": "e_n0006",
+      "inputs": [],
+      "outputs": [
+        "n0006"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 2
+    },
+    {
+      "id": "e_n0008",
+      "inputs": [],
+      "outputs": [
+        "n0008"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 2
+    },
+    {
+      "id": "e_n0011",
+      "inputs": [],
+      "outputs": [
+        "n0011"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0012",
+      "inputs": [
+        "n0011",
+        "n0025"
+      ],
+      "outputs": [
+        "n0012"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0013",
+      "inputs": [
+        "n0012"
+      ],
+      "outputs": [
+        "n0013"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0014",
+      "inputs": [],
+      "outputs": [
+        "n0014"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0015",
+      "inputs": [
+        "n0014",
+        "n0012",
+        "n0025"
+      ],
+      "outputs": [
+        "n0015"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0016",
+      "inputs": [
+        "n0015"
+      ],
+      "outputs": [
+        "n0016"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0017",
+      "inputs": [
+        "n0016"
+      ],
+      "outputs": [
+        "n0017"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0018",
+      "inputs": [
+        "n0022",
+        "n0024",
+        "n0016",
+        "n0017"
+      ],
+      "outputs": [
+        "n0018"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0021",
+      "inputs": [],
+      "outputs": [
+        "n0021"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 2
+    },
+    {
+      "id": "e_n0022",
+      "inputs": [
+        "n0021",
+        "n0004",
+        "n0008"
+      ],
+      "outputs": [
+        "n0022"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 2
+    },
+    {
+      "id": "e_n0023",
+      "inputs": [],
+      "outputs": [
+        "n0023"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0024",
+      "inputs": [
+        "n0023",
+        "n0022",
+        "n0006"
+      ],
+      "outputs": [
+        "n0024"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0025",
+      "inputs": [],
+      "outputs": [
+        "n0025"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0026",
+      "inputs": [
+        "n0016",
+        "n0017",
+        "n0013"
+      ],
+      "outputs": [
+        "n0026"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0027",
+      "inputs": [
+        "n0022",
+        "n0026"
+      ],
+      "outputs": [
+        "n0027"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0028",
+      "inputs": [],
+      "outputs": [
+        "n0028"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4
+    }
+  ]
+}

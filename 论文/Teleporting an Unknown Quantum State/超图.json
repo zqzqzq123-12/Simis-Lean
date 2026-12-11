@@ -1,0 +1,550 @@
+{
+  "title": "Teleporting an Unknown Quantum State",
+  "nodes": [
+    {
+      "id": "n0001",
+      "label": "贝尔基展开与测量后状态",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "自旋二能级系统",
+      "source_text": "I+i~3) = g [l@xa'& (—~l T3) —l lls&) + l@gg') (—~l T3) + l l13)) + IC'ig'& (&I ls) + l I T3)) + IC'i~') (aIL3& —l I T3&)]\n(, 0) IA), (, D) lda).\n(6)\n",
+      "source_page": 2,
+      "source_statement": "I+i~3) = g [l@xa'& (—~l T3) —l lls&) + l@gg') (—~l T3) + l l13)) + IC'ig'& (&I ls) + l I T3)) + IC'i~') (aIL3& —l I T3&)]\n(, 0) IA), (, D) lda).\n(6)",
+      "canonical_statement": "I+i~3) = g [l@xa'& (—~l T3) —l lls&) + l@gg') (—~l T3) + l l13)) + IC'ig'& (&I ls) + l I T3)) + IC'i~') (aIL3& —l I T3&)]\n(, 0) IA), (, D) lda).\n(6)",
+      "mathematical_statement": "I+i~3) = g [l@xa'& (—~l T3) —l lls&) + l@gg') (—~l T3) + l l13)) + IC'ig'& (&I ls) + l I T3)) + IC'i~') (aIL3& —l I T3&)]\n(, 0) IA), (, D) lda).\n(6)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "未知自旋态为 \\(|i\\rangle=a|T_1\\rangle+b|l_1\\rangle\\)，粒子2、3预先处于EPR单态；Alice在粒子1、2上作贝尔基测量。",
+      "source_spans": [
+        {
+          "page": 2,
+          "role": "proof",
+          "start_line": 68,
+          "end_line": 83,
+          "start_offset": 3281,
+          "end_offset": 4085,
+          "text": "(I Ti) T~) I ls) — Ti) I l~) I T3) &\n+ (I li) I T2) I L3) I ll) l2& I T3))\nspin. In this equation, each direct product\nI i)l 3) can be ex-\nne EPR particle (particle 2) is given to Alice, while pressed in terms of the Bell operator basis vectors IC&z )(+)and I@i~ ), and we obtain\nI+i~3) = g [l@xa'& (—~l T3) —l lls&) + l@gg') (—~l T3) + l l13)) + IC'ig'& (&I ls) + l I T3)) + IC'i~') (aIL3& —l I T3&)]\n(, 0) IA), (, D) lda).\n(6)\nIt follows that, regardless of the unknown state I/i), the\nfour measurement outcomes are equally likely, each oc-\ncurring with probability 1/4. Furthermore, after Alice s\nmeasurement, Bob's particle 3 will have been projected\ninto one of the four pure states superposed in Eq. (5),\naccording to the measurement outcome. These are, re-\nspectively,\n—lds) —= —(t,), ( ~,) its),\n"
+        },
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 73,
+          "end_line": 75,
+          "start_offset": 3561,
+          "end_offset": 3710,
+          "text": "I+i~3) = g [l@xa'& (—~l T3) —l lls&) + l@gg') (—~l T3) + l l13)) + IC'ig'& (&I ls) + l I T3)) + IC'i~') (aIL3& —l I T3&)]\n(, 0) IA), (, D) lda).\n(6)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0016",
+      "label": "高维贝尔型测量基定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "N维系统",
+      "source_text": "lg„~) = ) e \"'~\" j) S I(j + m) mod N) /~¹\n(lu2) I») + I») lqs)) (9)\n",
+      "source_page": 3,
+      "source_statement": "lg„~) = ) e \"'~\" j) S I(j + m) mod N) /~¹\n(lu2) I») + I») lqs)) (9)",
+      "canonical_statement": "lg„~) = ) e \"'~\" j) S I(j + m) mod N) /~¹\n(lu2) I») + I») lqs)) (9)",
+      "mathematical_statement": "lg„~) = ) e \"'~\" j) S I(j + m) mod N) /~¹\n(lu2) I») + I») lqs)) (9)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "N≥2；每个N态系统取一组正交基。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 43,
+          "end_line": 44,
+          "start_offset": 2079,
+          "end_offset": 2147,
+          "text": "lg„~) = ) e \"'~\" j) S I(j + m) mod N) /~¹\n(lu2) I») + I») lqs)) (9)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0021",
+      "label": "自旋态的精确传送",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "三粒子自旋二能级传送方案",
+      "source_text": "wave plates will perform these unitary operations. ) Thus\nan accurate teleportation can be achieved in all cases by\nhaving Alice tell Bob the classical outcome of her mea-\nsurement, after which Bob applies the required rotation\nto transform the state of his particle into a replica of IP).\n",
+      "source_page": 3,
+      "source_statement": "To couple the first particle with the EPR pair, Alice\nperforms a complete measurement of the von Neumann\ntype on the joint system consisting of particle 1 and parti-\ncle 2 (her EPR particle). This measurement is performed\nin the Bell operator basis [ll] consisting of I@i& ) and\n1@~3 ) =(—) 2 3 2 3 with Ial + Ibl = 1. The complete state of the three\nparticles before Alice's measurement is thus\n(I Ti) T~) I ls) — Ti) I l~) I T3) &\n+ (I li) I T2) I L3) I ll) l2& I T3))\nspin. In this equation, each direct product\nI i)l 3) can be ex-\nne EPR particle (particle 2) is given to Alice, while pressed in terms of the Bell operator basis vectors IC&z )(+)and I@i~ ), and we obtain\nI+i~3) = g [l@xa'& (—~l T3) —l lls&) + l@gg') (—~l T3) + l l13)) + IC'ig'& (&I ls) + l I T3)) + IC'i~') (aIL3& —l I T3&)]\n(, 0) IA), (, D) lda).\n(6)\nIt follows that, regardless of the unknown state I/i), the\nfour measurement outcomes are equally likely, each oc-\ncurring with probability 1/4. Furthermore, after Alice s\nmeasurement, Bob's particle 3 will have been projected\ninto one of the four pure states superposed in Eq. (5),\n—lds) —= —(t,), ( ~,) its),\nEach of these possible resultant states for Bob's EPR\nparticle is related in a simple way to the original state\nIP) which Alice sought to teleport. In the case of the first\n(singlet) outcome, Bob's state is the same except for an\nirrelevant phase factor, so Bob need do nothing further to\nproduce a replica of Alice's spin. In the three other cases,\nBob must apply one of the unitary operators in Eq. (6),\ncorresponding, respectively, to 180' rotations around the\nz, x, and y axes, in order to convert his EPR particle into\na replica of Alice's original state IP). (If IP) represents a\nwave plates will perform these unitary operations. ) Thus\nan accurate teleportation can be achieved in all cases by\nhaving Alice tell Bob the classical outcome of her mea-\nsurement, after which Bob applies the required rotation\nto transform the state of his particle into a replica of IP).",
+      "canonical_statement": "To couple the first particle with the EPR pair, Alice\nperforms a complete measurement of the von Neumann\ntype on the joint system consisting of particle 1 and parti-\ncle 2 (her EPR particle). This measurement is performed\nin the Bell operator basis [ll] consisting of I@i& ) and\n1@~3 ) =(—) 2 3 2 3 with Ial + Ibl = 1. The complete state of the three\nparticles before Alice's measurement is thus\n(I Ti) T~) I ls) — Ti) I l~) I T3) &\n+ (I li) I T2) I L3) I ll) l2& I T3))\nspin. In this equation, each direct product\nI i)l 3) can be ex-\nne EPR particle (particle 2) is given to Alice, while pressed in terms of the Bell operator basis vectors IC&z )(+)and I@i~ ), and we obtain\nI+i~3) = g [l@xa'& (—~l T3) —l lls&) + l@gg') (—~l T3) + l l13)) + IC'ig'& (&I ls) + l I T3)) + IC'i~') (aIL3& —l I T3&)]\n(, 0) IA), (, D) lda).\n(6)\nIt follows that, regardless of the unknown state I/i), the\nfour measurement outcomes are equally likely, each oc-\ncurring with probability 1/4. Furthermore, after Alice s\nmeasurement, Bob's particle 3 will have been projected\ninto one of the four pure states superposed in Eq. (5),\n—lds) —= —(t,), ( ~,) its),\nEach of these possible resultant states for Bob's EPR\nparticle is related in a simple way to the original state\nIP) which Alice sought to teleport. In the case of the first\n(singlet) outcome, Bob's state is the same except for an\nirrelevant phase factor, so Bob need do nothing further to\nproduce a replica of Alice's spin. In the three other cases,\nBob must apply one of the unitary operators in Eq. (6),\ncorresponding, respectively, to 180' rotations around the\nz, x, and y axes, in order to convert his EPR particle into\na replica of Alice's original state IP). (If IP) represents a\nwave plates will perform these unitary operations. ) Thus\nan accurate teleportation can be achieved in all cases by\nhaving Alice tell Bob the classical outcome of her mea-\nsurement, after which Bob applies the required rotation\nto transform the state of his particle into a replica of IP).",
+      "mathematical_statement": "To couple the first particle with the EPR pair, Alice\nperforms a complete measurement of the von Neumann\ntype on the joint system consisting of particle 1 and parti-\ncle 2 (her EPR particle). This measurement is performed\nin the Bell operator basis [ll] consisting of I@i& ) and\n1@~3 ) =(—) 2 3 2 3 with Ial + Ibl = 1. The complete state of the three\nparticles before Alice's measurement is thus\n(I Ti) T~) I ls) — Ti) I l~) I T3) &\n+ (I li) I T2) I L3) I ll) l2& I T3))\nspin. In this equation, each direct product\nI i)l 3) can be ex-\nne EPR particle (particle 2) is given to Alice, while pressed in terms of the Bell operator basis vectors IC&z )(+)and I@i~ ), and we obtain\nI+i~3) = g [l@xa'& (—~l T3) —l lls&) + l@gg') (—~l T3) + l l13)) + IC'ig'& (&I ls) + l I T3)) + IC'i~') (aIL3& —l I T3&)]\n(, 0) IA), (, D) lda).\n(6)\nIt follows that, regardless of the unknown state I/i), the\nfour measurement outcomes are equally likely, each oc-\ncurring with probability 1/4. Furthermore, after Alice s\nmeasurement, Bob's particle 3 will have been projected\ninto one of the four pure states superposed in Eq. (5),\n—lds) —= —(t,), ( ~,) its),\nEach of these possible resultant states for Bob's EPR\nparticle is related in a simple way to the original state\nIP) which Alice sought to teleport. In the case of the first\n(singlet) outcome, Bob's state is the same except for an\nirrelevant phase factor, so Bob need do nothing further to\nproduce a replica of Alice's spin. In the three other cases,\nBob must apply one of the unitary operators in Eq. (6),\ncorresponding, respectively, to 180' rotations around the\nz, x, and y axes, in order to convert his EPR particle into\na replica of Alice's original state IP). (If IP) represents a\nwave plates will perform these unitary operations. ) Thus\nan accurate teleportation can be achieved in all cases by\nhaving Alice tell Bob the classical outcome of her mea-\nsurement, after which Bob applies the required rotation\nto transform the state of his particle into a replica of IP).",
+      "dependencies": [
+        "n0001"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "三个自旋二能级粒子；粒子 1 处于未知纯态，粒子 2、3 预先处于 EPR 单态，Alice 持有 1、2，Bob 持有 3。",
+      "source_spans": [
+        {
+          "page": 2,
+          "role": "proof",
+          "start_line": 76,
+          "end_line": 93,
+          "start_offset": 3710,
+          "end_offset": 4671,
+          "text": "It follows that, regardless of the unknown state I/i), the\nfour measurement outcomes are equally likely, each oc-\ncurring with probability 1/4. Furthermore, after Alice s\nmeasurement, Bob's particle 3 will have been projected\ninto one of the four pure states superposed in Eq. (5),\naccording to the measurement outcome. These are, re-\nspectively,\n—lds) —= —(t,), ( ~,) its),\nEach of these possible resultant states for Bob's EPR\nparticle is related in a simple way to the original state\nIP) which Alice sought to teleport. In the case of the first\n(singlet) outcome, Bob's state is the same except for an\nirrelevant phase factor, so Bob need do nothing further to\nproduce a replica of Alice's spin. In the three other cases,\nBob must apply one of the unitary operators in Eq. (6),\ncorresponding, respectively, to 180' rotations around the\nz, x, and y axes, in order to convert his EPR particle into\na replica of Alice's original state IP). (If IP) represents a\n"
+        },
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 6,
+          "start_offset": 59,
+          "end_offset": 349,
+          "text": "wave plates will perform these unitary operations. ) Thus\nan accurate teleportation can be achieved in all cases by\nhaving Alice tell Bob the classical outcome of her mea-\nsurement, after which Bob applies the required rotation\nto transform the state of his particle into a replica of IP).\n"
+        },
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 53,
+          "end_line": 59,
+          "start_offset": 2542,
+          "end_offset": 2938,
+          "text": "To couple the first particle with the EPR pair, Alice\nperforms a complete measurement of the von Neumann\ntype on the joint system consisting of particle 1 and parti-\ncle 2 (her EPR particle). This measurement is performed\nin the Bell operator basis [ll] consisting of I@i& ) and\n1@~3 ) =(—) 2 3 2 3 with Ial + Ibl = 1. The complete state of the three\nparticles before Alice's measurement is thus\n"
+        },
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 68,
+          "end_line": 80,
+          "start_offset": 3281,
+          "end_offset": 3992,
+          "text": "(I Ti) T~) I ls) — Ti) I l~) I T3) &\n+ (I li) I T2) I L3) I ll) l2& I T3))\nspin. In this equation, each direct product\nI i)l 3) can be ex-\nne EPR particle (particle 2) is given to Alice, while pressed in terms of the Bell operator basis vectors IC&z )(+)and I@i~ ), and we obtain\nI+i~3) = g [l@xa'& (—~l T3) —l lls&) + l@gg') (—~l T3) + l l13)) + IC'ig'& (&I ls) + l I T3)) + IC'i~') (aIL3& —l I T3&)]\n(, 0) IA), (, D) lda).\n(6)\nIt follows that, regardless of the unknown state I/i), the\nfour measurement outcomes are equally likely, each oc-\ncurring with probability 1/4. Furthermore, after Alice s\nmeasurement, Bob's particle 3 will have been projected\ninto one of the four pure states superposed in Eq. (5),\n"
+        },
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 83,
+          "end_line": 93,
+          "start_offset": 4057,
+          "end_offset": 4671,
+          "text": "—lds) —= —(t,), ( ~,) its),\nEach of these possible resultant states for Bob's EPR\nparticle is related in a simple way to the original state\nIP) which Alice sought to teleport. In the case of the first\n(singlet) outcome, Bob's state is the same except for an\nirrelevant phase factor, so Bob need do nothing further to\nproduce a replica of Alice's spin. In the three other cases,\nBob must apply one of the unitary operators in Eq. (6),\ncorresponding, respectively, to 180' rotations around the\nz, x, and y axes, in order to convert his EPR particle into\na replica of Alice's original state IP). (If IP) represents a\n"
+        }
+      ]
+    },
+    {
+      "id": "n0022",
+      "label": "可靠量子态传送的经典容量下界",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "可靠传送及图2方案",
+      "source_text": "One may still inquire whether accurate teleportation\nof a two-state particle requires a full two bits of classical\ninformation. Could it be done, for example, using only\ntwo or three distinct classical messages instead of four,\nor four messages of unequal probability? Later we show\nthat a full two bits of classical channel capacity are neces-\nsary. Accurate teleportation using a classical channel of\nany lesser capacity would allow Bob to send superlumi-\nnal messages through the teleported particle, by guessing\nthe classical message before it arrived (cf. Fig. 2).\n",
+      "source_page": 3,
+      "source_statement": "One may still inquire whether accurate teleportation\nof a two-state particle requires a full two bits of classical\ninformation. Could it be done, for example, using only\ntwo or three distinct classical messages instead of four,\nor four messages of unequal probability? Later we show\nthat a full two bits of classical channel capacity are neces-\nsary. Accurate teleportation using a classical channel of\nany lesser capacity would allow Bob to send superlumi-\nnal messages through the teleported particle, by guessing\nthe classical message before it arrived (cf. Fig. 2).\nFIG. 2. Spacetime diagram of a more complex 4-way cod-\ning scheme in which the modulated EPR particle (wavy line)\nis teleported rather than being transmitted directly. This dia-\ngram can be used to prove that a classical channel of two bits\nof capacity is necessary for teleportation. To do so, assume\non the contrary that the teleportation from A' to B' uses an\ninternal classical channel of capacity C ( 2 bits, but is still\nable to transmit the wavy particle's state accurately from A'\nto B', and therefore still transmit the external two-bit mes-\nsage accurately from B to A. The assumed lower capacity\n( 2 of the internal channel means that if B' were to guess\nthe internal classical message superluminally instead of wait-\ning for it to arrive, his probability 2 of guessing correctly\nwould exceed 1/4, resulting in a probability greater than 1/4\nfor successful superluminal transmission of the external two-\nbit message from B to A. This in turn entails the existence\nof two distinct external two-bit messages, r and s, such that\nP(r]s), the probability of superluminally receiving r if s was\nsent, is less than 1/4, while P(r]r), the probability of super-\nluminally receiving r if r was sent, is greater than 1/4. By\nredundant coding, even this statistical difkrence between 7-\nand 8 could be used to send reliable superluminal messages;\ntherefore reliable teleportation of a two-state particle cannot\nbe achieved with a classical channel of less than two bits of\ncapacity. By the same argument, reliable teleportation of an\n¹tate particle requires a classical channel of 21og~(AI') bits\ncapacity.",
+      "canonical_statement": "One may still inquire whether accurate teleportation\nof a two-state particle requires a full two bits of classical\ninformation. Could it be done, for example, using only\ntwo or three distinct classical messages instead of four,\nor four messages of unequal probability? Later we show\nthat a full two bits of classical channel capacity are neces-\nsary. Accurate teleportation using a classical channel of\nany lesser capacity would allow Bob to send superlumi-\nnal messages through the teleported particle, by guessing\nthe classical message before it arrived (cf. Fig. 2).\nFIG. 2. Spacetime diagram of a more complex 4-way cod-\ning scheme in which the modulated EPR particle (wavy line)\nis teleported rather than being transmitted directly. This dia-\ngram can be used to prove that a classical channel of two bits\nof capacity is necessary for teleportation. To do so, assume\non the contrary that the teleportation from A' to B' uses an\ninternal classical channel of capacity C ( 2 bits, but is still\nable to transmit the wavy particle's state accurately from A'\nto B', and therefore still transmit the external two-bit mes-\nsage accurately from B to A. The assumed lower capacity\n( 2 of the internal channel means that if B' were to guess\nthe internal classical message superluminally instead of wait-\ning for it to arrive, his probability 2 of guessing correctly\nwould exceed 1/4, resulting in a probability greater than 1/4\nfor successful superluminal transmission of the external two-\nbit message from B to A. This in turn entails the existence\nof two distinct external two-bit messages, r and s, such that\nP(r]s), the probability of superluminally receiving r if s was\nsent, is less than 1/4, while P(r]r), the probability of super-\nluminally receiving r if r was sent, is greater than 1/4. By\nredundant coding, even this statistical difkrence between 7-\nand 8 could be used to send reliable superluminal messages;\ntherefore reliable teleportation of a two-state particle cannot\nbe achieved with a classical channel of less than two bits of\ncapacity. By the same argument, reliable teleportation of an\n¹tate particle requires a classical channel of 21og~(AI') bits\ncapacity.",
+      "mathematical_statement": "One may still inquire whether accurate teleportation\nof a two-state particle requires a full two bits of classical\ninformation. Could it be done, for example, using only\ntwo or three distinct classical messages instead of four,\nor four messages of unequal probability? Later we show\nthat a full two bits of classical channel capacity are neces-\nsary. Accurate teleportation using a classical channel of\nany lesser capacity would allow Bob to send superlumi-\nnal messages through the teleported particle, by guessing\nthe classical message before it arrived (cf. Fig. 2).\nFIG. 2. Spacetime diagram of a more complex 4-way cod-\ning scheme in which the modulated EPR particle (wavy line)\nis teleported rather than being transmitted directly. This dia-\ngram can be used to prove that a classical channel of two bits\nof capacity is necessary for teleportation. To do so, assume\non the contrary that the teleportation from A' to B' uses an\ninternal classical channel of capacity C ( 2 bits, but is still\nable to transmit the wavy particle's state accurately from A'\nto B', and therefore still transmit the external two-bit mes-\nsage accurately from B to A. The assumed lower capacity\n( 2 of the internal channel means that if B' were to guess\nthe internal classical message superluminally instead of wait-\ning for it to arrive, his probability 2 of guessing correctly\nwould exceed 1/4, resulting in a probability greater than 1/4\nfor successful superluminal transmission of the external two-\nbit message from B to A. This in turn entails the existence\nof two distinct external two-bit messages, r and s, such that\nP(r]s), the probability of superluminally receiving r if s was\nsent, is less than 1/4, while P(r]r), the probability of super-\nluminally receiving r if r was sent, is greater than 1/4. By\nredundant coding, even this statistical difkrence between 7-\nand 8 could be used to send reliable superluminal messages;\ntherefore reliable teleportation of a two-state particle cannot\nbe achieved with a classical channel of less than two bits of\ncapacity. By the same argument, reliable teleportation of an\n¹tate particle requires a classical channel of 21og~(AI') bits\ncapacity.",
+      "dependencies": [
+        "n0004",
+        "n0005",
+        "n0002",
+        "n0003"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "假定传送准确可靠；内部经典信道容量低于二比特，且可嵌入图2的四路编码方案。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 62,
+          "end_line": 71,
+          "start_offset": 3115,
+          "end_offset": 3685,
+          "text": "One may still inquire whether accurate teleportation\nof a two-state particle requires a full two bits of classical\ninformation. Could it be done, for example, using only\ntwo or three distinct classical messages instead of four,\nor four messages of unequal probability? Later we show\nthat a full two bits of classical channel capacity are neces-\nsary. Accurate teleportation using a classical channel of\nany lesser capacity would allow Bob to send superlumi-\nnal messages through the teleported particle, by guessing\nthe classical message before it arrived (cf. Fig. 2).\n"
+        },
+        {
+          "page": 4,
+          "role": "proof",
+          "start_line": 6,
+          "end_line": 28,
+          "start_offset": 301,
+          "end_offset": 1666,
+          "text": "of capacity is necessary for teleportation. To do so, assume\non the contrary that the teleportation from A' to B' uses an\ninternal classical channel of capacity C ( 2 bits, but is still\nable to transmit the wavy particle's state accurately from A'\nto B', and therefore still transmit the external two-bit mes-\nsage accurately from B to A. The assumed lower capacity\n( 2 of the internal channel means that if B' were to guess\nthe internal classical message superluminally instead of wait-\ning for it to arrive, his probability 2 of guessing correctly\nwould exceed 1/4, resulting in a probability greater than 1/4\nfor successful superluminal transmission of the external two-\nbit message from B to A. This in turn entails the existence\nof two distinct external two-bit messages, r and s, such that\nP(r]s), the probability of superluminally receiving r if s was\nsent, is less than 1/4, while P(r]r), the probability of super-\nluminally receiving r if r was sent, is greater than 1/4. By\nredundant coding, even this statistical difkrence between 7-\nand 8 could be used to send reliable superluminal messages;\ntherefore reliable teleportation of a two-state particle cannot\nbe achieved with a classical channel of less than two bits of\ncapacity. By the same argument, reliable teleportation of an\n¹tate particle requires a classical channel of 21og~(AI') bits\ncapacity.\n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 28,
+          "start_offset": 60,
+          "end_offset": 1666,
+          "text": "FIG. 2. Spacetime diagram of a more complex 4-way cod-\ning scheme in which the modulated EPR particle (wavy line)\nis teleported rather than being transmitted directly. This dia-\ngram can be used to prove that a classical channel of two bits\nof capacity is necessary for teleportation. To do so, assume\non the contrary that the teleportation from A' to B' uses an\ninternal classical channel of capacity C ( 2 bits, but is still\nable to transmit the wavy particle's state accurately from A'\nto B', and therefore still transmit the external two-bit mes-\nsage accurately from B to A. The assumed lower capacity\n( 2 of the internal channel means that if B' were to guess\nthe internal classical message superluminally instead of wait-\ning for it to arrive, his probability 2 of guessing correctly\nwould exceed 1/4, resulting in a probability greater than 1/4\nfor successful superluminal transmission of the external two-\nbit message from B to A. This in turn entails the existence\nof two distinct external two-bit messages, r and s, such that\nP(r]s), the probability of superluminally receiving r if s was\nsent, is less than 1/4, while P(r]r), the probability of super-\nluminally receiving r if r was sent, is greater than 1/4. By\nredundant coding, even this statistical difkrence between 7-\nand 8 could be used to send reliable superluminal messages;\ntherefore reliable teleportation of a two-state particle cannot\nbe achieved with a classical channel of less than two bits of\ncapacity. By the same argument, reliable teleportation of an\n¹tate particle requires a classical channel of 21og~(AI') bits\ncapacity.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0023",
+      "label": "高维量子隐形传态方案",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "N维系统",
+      "source_text": "Once Bob learns from Alice that she has obtained the re-\nsult nm, he performs on his previously entangled particle\n(particle 3) the unitary transformation\nTwo bits Two bits\nU„=) e '\"\"~ A;) ((k+ m) modNI.\nk EPR pair Two bits EPR pair\nThis transformation brings Bob s particle to the origi-\nnal state of Alice's particle 1, and the teleportation is\ncomplete.\n",
+      "source_page": 3,
+      "source_statement": "All of what we have said above can be generalized\nto systems having N & 2 orthogonal states. In place\nof an EPR spin pair in the singlet state, Alice would\nuse a pair of N-state particles in a completely entangled\nstate. For definiteness let us write this entangled state as\nP . Ij) Ij ) /~N, where j = 0, 1, . . . , N —1 labels the N\nelements of an orthonormal basis for each of the N-state\nsystems. As before, Alice performs a joint measurement\non particles 1 and 2. One such measurement that has\nthe desired effect is the one whose eigenstates are lg„),\ndefined by\nlg„~) = ) e \"'~\" j) S I(j + m) mod N) /~¹\nwhere (Iu), lv)) and (Ip), Iq)) are any two pairs of or-\nthonormal states. These are maximally entangled states\n[ll], having maximally random marginal statistics for\nmeasurements on either particle separately. States which\nare less entangled reduce the fidelity of teleportation,\nand/or the range of states lg) that can be accurately tele-\nported. The states in Eq. (9) are also precisely those ob-\ntainable from the EPR singlet by a local one-particle uni-\ntary operation [12]. Their use for the nonclassical channel\nis entirely equivalent to that of the singlet (1). Maximal\nentanglement is necessary and suKcient for faithful tele-\nOnce Bob learns from Alice that she has obtained the re-\nsult nm, he performs on his previously entangled particle\n(particle 3) the unitary transformation\nTwo bits Two bits\nU„=) e '\"\"~ A;) ((k+ m) modNI.\nk EPR pair Two bits EPR pair\nThis transformation brings Bob s particle to the origi-\nnal state of Alice's particle 1, and the teleportation is\ncomplete.",
+      "canonical_statement": "All of what we have said above can be generalized\nto systems having N & 2 orthogonal states. In place\nof an EPR spin pair in the singlet state, Alice would\nuse a pair of N-state particles in a completely entangled\nstate. For definiteness let us write this entangled state as\nP . Ij) Ij ) /~N, where j = 0, 1, . . . , N —1 labels the N\nelements of an orthonormal basis for each of the N-state\nsystems. As before, Alice performs a joint measurement\non particles 1 and 2. One such measurement that has\nthe desired effect is the one whose eigenstates are lg„),\ndefined by\nlg„~) = ) e \"'~\" j) S I(j + m) mod N) /~¹\nwhere (Iu), lv)) and (Ip), Iq)) are any two pairs of or-\nthonormal states. These are maximally entangled states\n[ll], having maximally random marginal statistics for\nmeasurements on either particle separately. States which\nare less entangled reduce the fidelity of teleportation,\nand/or the range of states lg) that can be accurately tele-\nported. The states in Eq. (9) are also precisely those ob-\ntainable from the EPR singlet by a local one-particle uni-\ntary operation [12]. Their use for the nonclassical channel\nis entirely equivalent to that of the singlet (1). Maximal\nentanglement is necessary and suKcient for faithful tele-\nOnce Bob learns from Alice that she has obtained the re-\nsult nm, he performs on his previously entangled particle\n(particle 3) the unitary transformation\nTwo bits Two bits\nU„=) e '\"\"~ A;) ((k+ m) modNI.\nk EPR pair Two bits EPR pair\nThis transformation brings Bob s particle to the origi-\nnal state of Alice's particle 1, and the teleportation is\ncomplete.",
+      "mathematical_statement": "All of what we have said above can be generalized\nto systems having N & 2 orthogonal states. In place\nof an EPR spin pair in the singlet state, Alice would\nuse a pair of N-state particles in a completely entangled\nstate. For definiteness let us write this entangled state as\nP . Ij) Ij ) /~N, where j = 0, 1, . . . , N —1 labels the N\nelements of an orthonormal basis for each of the N-state\nsystems. As before, Alice performs a joint measurement\non particles 1 and 2. One such measurement that has\nthe desired effect is the one whose eigenstates are lg„),\ndefined by\nlg„~) = ) e \"'~\" j) S I(j + m) mod N) /~¹\nwhere (Iu), lv)) and (Ip), Iq)) are any two pairs of or-\nthonormal states. These are maximally entangled states\n[ll], having maximally random marginal statistics for\nmeasurements on either particle separately. States which\nare less entangled reduce the fidelity of teleportation,\nand/or the range of states lg) that can be accurately tele-\nported. The states in Eq. (9) are also precisely those ob-\ntainable from the EPR singlet by a local one-particle uni-\ntary operation [12]. Their use for the nonclassical channel\nis entirely equivalent to that of the singlet (1). Maximal\nentanglement is necessary and suKcient for faithful tele-\nOnce Bob learns from Alice that she has obtained the re-\nsult nm, he performs on his previously entangled particle\n(particle 3) the unitary transformation\nTwo bits Two bits\nU„=) e '\"\"~ A;) ((k+ m) modNI.\nk EPR pair Two bits EPR pair\nThis transformation brings Bob s particle to the origi-\nnal state of Alice's particle 1, and the teleportation is\ncomplete.",
+      "dependencies": [
+        "n0016"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "N个正交态构成的系统；粒子1为未知输入，粒子2、3预共享完全纠缠态；j取0至N−1，测量结果记为n,m。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "proof",
+          "start_line": 39,
+          "end_line": 55,
+          "start_offset": 1903,
+          "end_offset": 2782,
+          "text": "systems. As before, Alice performs a joint measurement\non particles 1 and 2. One such measurement that has\nthe desired effect is the one whose eigenstates are lg„),\ndefined by\nlg„~) = ) e \"'~\" j) S I(j + m) mod N) /~¹\n(lu2) I») + I») lqs)) (9)\nwhere (Iu), lv)) and (Ip), Iq)) are any two pairs of or-\nthonormal states. These are maximally entangled states\n[ll], having maximally random marginal statistics for\nmeasurements on either particle separately. States which\nare less entangled reduce the fidelity of teleportation,\nand/or the range of states lg) that can be accurately tele-\nported. The states in Eq. (9) are also precisely those ob-\ntainable from the EPR singlet by a local one-particle uni-\ntary operation [12]. Their use for the nonclassical channel\nis entirely equivalent to that of the singlet (1). Maximal\nentanglement is necessary and suKcient for faithful tele-\n"
+        },
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 82,
+          "end_line": 90,
+          "start_offset": 4214,
+          "end_offset": 4571,
+          "text": "Once Bob learns from Alice that she has obtained the re-\nsult nm, he performs on his previously entangled particle\n(particle 3) the unitary transformation\nTwo bits Two bits\nU„=) e '\"\"~ A;) ((k+ m) modNI.\nk EPR pair Two bits EPR pair\nThis transformation brings Bob s particle to the origi-\nnal state of Alice's particle 1, and the teleportation is\ncomplete.\n"
+        },
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 32,
+          "end_line": 43,
+          "start_offset": 1511,
+          "end_offset": 2121,
+          "text": "All of what we have said above can be generalized\nto systems having N & 2 orthogonal states. In place\nof an EPR spin pair in the singlet state, Alice would\nuse a pair of N-state particles in a completely entangled\nstate. For definiteness let us write this entangled state as\nP . Ij) Ij ) /~N, where j = 0, 1, . . . , N —1 labels the N\nelements of an orthonormal basis for each of the N-state\nsystems. As before, Alice performs a joint measurement\non particles 1 and 2. One such measurement that has\nthe desired effect is the one whose eigenstates are lg„),\ndefined by\nlg„~) = ) e \"'~\" j) S I(j + m) mod N) /~¹\n"
+        },
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 45,
+          "end_line": 55,
+          "start_offset": 2147,
+          "end_offset": 2782,
+          "text": "where (Iu), lv)) and (Ip), Iq)) are any two pairs of or-\nthonormal states. These are maximally entangled states\n[ll], having maximally random marginal statistics for\nmeasurements on either particle separately. States which\nare less entangled reduce the fidelity of teleportation,\nand/or the range of states lg) that can be accurately tele-\nported. The states in Eq. (9) are also precisely those ob-\ntainable from the EPR singlet by a local one-particle uni-\ntary operation [12]. Their use for the nonclassical channel\nis entirely equivalent to that of the singlet (1). Maximal\nentanglement is necessary and suKcient for faithful tele-\n"
+        }
+      ]
+    },
+    {
+      "id": "n0002",
+      "label": "猜测内部消息成功率超过四分之一",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "可靠传送及图2方案",
+      "source_text": "sage accurately from B to A. The assumed lower capacity\n( 2 of the internal channel means that if B' were to guess\nthe internal classical message superluminally instead of wait-\ning for it to arrive, his probability 2 of guessing correctly\nwould exceed 1/4, resulting in a probability greater than 1/4\nfor successful superluminal transmission of the external two-\n",
+      "source_page": 4,
+      "source_statement": "sage accurately from B to A. The assumed lower capacity\n( 2 of the internal channel means that if B' were to guess\nthe internal classical message superluminally instead of wait-\ning for it to arrive, his probability 2 of guessing correctly\nwould exceed 1/4, resulting in a probability greater than 1/4\nfor successful superluminal transmission of the external two-",
+      "canonical_statement": "sage accurately from B to A. The assumed lower capacity\n( 2 of the internal channel means that if B' were to guess\nthe internal classical message superluminally instead of wait-\ning for it to arrive, his probability 2 of guessing correctly\nwould exceed 1/4, resulting in a probability greater than 1/4\nfor successful superluminal transmission of the external two-",
+      "mathematical_statement": "sage accurately from B to A. The assumed lower capacity\n( 2 of the internal channel means that if B' were to guess\nthe internal classical message superluminally instead of wait-\ning for it to arrive, his probability 2 of guessing correctly\nwould exceed 1/4, resulting in a probability greater than 1/4\nfor successful superluminal transmission of the external two-",
+      "dependencies": [
+        "n0021",
+        "n0006",
+        "n0005"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "图2的传送方案；反设传态使用容量 C<2 的内部经典信道但仍准确传送状态，并据此准确传送外部两比特消息。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "proof",
+          "start_line": 6,
+          "end_line": 17,
+          "start_offset": 301,
+          "end_offset": 1035,
+          "text": "of capacity is necessary for teleportation. To do so, assume\non the contrary that the teleportation from A' to B' uses an\ninternal classical channel of capacity C ( 2 bits, but is still\nable to transmit the wavy particle's state accurately from A'\nto B', and therefore still transmit the external two-bit mes-\nsage accurately from B to A. The assumed lower capacity\n( 2 of the internal channel means that if B' were to guess\nthe internal classical message superluminally instead of wait-\ning for it to arrive, his probability 2 of guessing correctly\nwould exceed 1/4, resulting in a probability greater than 1/4\nfor successful superluminal transmission of the external two-\nbit message from B to A. This in turn entails the existence\n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 11,
+          "end_line": 16,
+          "start_offset": 611,
+          "end_offset": 975,
+          "text": "sage accurately from B to A. The assumed lower capacity\n( 2 of the internal channel means that if B' were to guess\nthe internal classical message superluminally instead of wait-\ning for it to arrive, his probability 2 of guessing correctly\nwould exceed 1/4, resulting in a probability greater than 1/4\nfor successful superluminal transmission of the external two-\n"
+        }
+      ]
+    },
+    {
+      "id": "n0003",
+      "label": "超光速接收概率的区分",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "可靠传送及图2方案",
+      "source_text": "bit message from B to A. This in turn entails the existence\nof two distinct external two-bit messages, r and s, such that\nP(r]s), the probability of superluminally receiving r if s was\nsent, is less than 1/4, while P(r]r), the probability of super-\nluminally receiving r if r was sent, is greater than 1/4. By\n",
+      "source_page": 4,
+      "source_statement": "bit message from B to A. This in turn entails the existence\nof two distinct external two-bit messages, r and s, such that\nP(r]s), the probability of superluminally receiving r if s was\nsent, is less than 1/4, while P(r]r), the probability of super-\nluminally receiving r if r was sent, is greater than 1/4. By",
+      "canonical_statement": "bit message from B to A. This in turn entails the existence\nof two distinct external two-bit messages, r and s, such that\nP(r]s), the probability of superluminally receiving r if s was\nsent, is less than 1/4, while P(r]r), the probability of super-\nluminally receiving r if r was sent, is greater than 1/4. By",
+      "mathematical_statement": "bit message from B to A. This in turn entails the existence\nof two distinct external two-bit messages, r and s, such that\nP(r]s), the probability of superluminally receiving r if s was\nsent, is less than 1/4, while P(r]r), the probability of super-\nluminally receiving r if r was sent, is greater than 1/4. By",
+      "dependencies": [
+        "n0002"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用图2方案中的外部两比特消息及其超光速接收概率记号 P(r|s)。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "proof",
+          "start_line": 17,
+          "end_line": 23,
+          "start_offset": 975,
+          "end_offset": 1406,
+          "text": "bit message from B to A. This in turn entails the existence\nof two distinct external two-bit messages, r and s, such that\nP(r]s), the probability of superluminally receiving r if s was\nsent, is less than 1/4, while P(r]r), the probability of super-\nluminally receiving r if r was sent, is greater than 1/4. By\nredundant coding, even this statistical difkrence between 7-\nand 8 could be used to send reliable superluminal messages;\n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 17,
+          "end_line": 21,
+          "start_offset": 975,
+          "end_offset": 1285,
+          "text": "bit message from B to A. This in turn entails the existence\nof two distinct external two-bit messages, r and s, such that\nP(r]s), the probability of superluminally receiving r if s was\nsent, is less than 1/4, while P(r]r), the probability of super-\nluminally receiving r if r was sent, is greater than 1/4. By\n"
+        }
+      ]
+    },
+    {
+      "id": "n0004",
+      "label": "冗余编码导出可靠超光速通信",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "可靠传送及图2方案",
+      "source_text": "luminally receiving r if r was sent, is greater than 1/4. By\nredundant coding, even this statistical difkrence between 7-\nand 8 could be used to send reliable superluminal messages;\ntherefore reliable teleportation of a two-state particle cannot\nbe achieved with a classical channel of less than two bits of\n",
+      "source_page": 4,
+      "source_statement": "luminally receiving r if r was sent, is greater than 1/4. By\nredundant coding, even this statistical difkrence between 7-\nand 8 could be used to send reliable superluminal messages;\ntherefore reliable teleportation of a two-state particle cannot\nbe achieved with a classical channel of less than two bits of",
+      "canonical_statement": "luminally receiving r if r was sent, is greater than 1/4. By\nredundant coding, even this statistical difkrence between 7-\nand 8 could be used to send reliable superluminal messages;\ntherefore reliable teleportation of a two-state particle cannot\nbe achieved with a classical channel of less than two bits of",
+      "mathematical_statement": "luminally receiving r if r was sent, is greater than 1/4. By\nredundant coding, even this statistical difkrence between 7-\nand 8 could be used to send reliable superluminal messages;\ntherefore reliable teleportation of a two-state particle cannot\nbe achieved with a classical channel of less than two bits of",
+      "dependencies": [
+        "n0003",
+        "n0005"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "假设内部经典信道容量低于两比特，但传送仍能准确传送量子态；消息对的接收概率差异来自超光速猜测内部消息的方案。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 21,
+          "end_line": 25,
+          "start_offset": 1224,
+          "end_offset": 1532,
+          "text": "luminally receiving r if r was sent, is greater than 1/4. By\nredundant coding, even this statistical difkrence between 7-\nand 8 could be used to send reliable superluminal messages;\ntherefore reliable teleportation of a two-state particle cannot\nbe achieved with a classical channel of less than two bits of\n"
+        }
+      ]
+    },
+    {
+      "id": "n0005",
+      "label": "无超光速信息传递与EPR辅助传送设定",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "global physical setup",
+      "source_text": "contempt [2]. It is known that instantaneous information\ntransfer is definitely impossible [3]. Here, we show that\nEPR correlations can nevertheless assist in the \"telepor-\ntation\" of an intact quantum state from one place to\nanother, by a sender who knows neither the state to be\nteleported nor the location of the intended receiver.\n",
+      "source_page": 1,
+      "source_statement": "contempt [2]. It is known that instantaneous information\ntransfer is definitely impossible [3]. Here, we show that\nEPR correlations can nevertheless assist in the \"telepor-\ntation\" of an intact quantum state from one place to\nanother, by a sender who knows neither the state to be\nteleported nor the location of the intended receiver.",
+      "canonical_statement": "contempt [2]. It is known that instantaneous information\ntransfer is definitely impossible [3]. Here, we show that\nEPR correlations can nevertheless assist in the \"telepor-\ntation\" of an intact quantum state from one place to\nanother, by a sender who knows neither the state to be\nteleported nor the location of the intended receiver.",
+      "mathematical_statement": "contempt [2]. It is known that instantaneous information\ntransfer is definitely impossible [3]. Here, we show that\nEPR correlations can nevertheless assist in the \"telepor-\ntation\" of an intact quantum state from one place to\nanother, by a sender who knows neither the state to be\nteleported nor the location of the intended receiver.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "Alice与Bob预先共享EPR关联；Alice不知道未知态的具体形式，经典消息仍需从Alice传给Bob。",
+      "source_spans": [
+        {
+          "page": 1,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 28,
+          "start_offset": 1586,
+          "end_offset": 1921,
+          "text": "contempt [2]. It is known that instantaneous information\ntransfer is definitely impossible [3]. Here, we show that\nEPR correlations can nevertheless assist in the \"telepor-\ntation\" of an intact quantum state from one place to\nanother, by a sender who knows neither the state to be\nteleported nor the location of the intended receiver.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0006",
+      "label": "图2的四路编码方案",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "图2四路编码方案",
+      "source_text": "On the other hand, more complicated closed-loop di-\nagrams are possible, such as Fig. 2, obtained by substi-\ntuting Fig. 1(a) into the wavy line of Fig. 1(b). This\nrepresents a 4-way coding scheme in which the modu-\nlated EPR particle is teleported instead of being trans-\nmitted directly. Two incoming classical bits on the lower\nleft are reproduced reliably on the upper right, with the\nassistance of two shared EPR pairs and two other clas-\nsical bits, uncorrelated with the external bits, in an in-\nternal channel from A' to O'. This diagram is of interest\nbecause it can be used to show that a full two bits of\nclassical channel capacity are necessary for accurate tele-\nportation of a two-state particle (cf. caption).\n",
+      "source_page": 4,
+      "source_statement": "Teleportation resembles another recent scheme for us-\ning EPR correlations to help transmit useful information.\nIn \"4-way coding\" [12] modulation of one member of an\nEPR pair serves to reliably encode a 2-bit message in\nthe joint state of the complete pair. Teleportation and\n4-way coding can be seen as variations on the same un-\nderlying process, illustrated by the spacetime diagrams in\nOn the other hand, more complicated closed-loop di-\nagrams are possible, such as Fig. 2, obtained by substi-\ntuting Fig. 1(a) into the wavy line of Fig. 1(b). This\nrepresents a 4-way coding scheme in which the modu-\nlated EPR particle is teleported instead of being trans-\nmitted directly. Two incoming classical bits on the lower\nleft are reproduced reliably on the upper right, with the\nassistance of two shared EPR pairs and two other clas-\nsical bits, uncorrelated with the external bits, in an in-\nternal channel from A' to O'. This diagram is of interest\nbecause it can be used to show that a full two bits of\nclassical channel capacity are necessary for accurate tele-\nportation of a two-state particle (cf. caption).",
+      "canonical_statement": "Teleportation resembles another recent scheme for us-\ning EPR correlations to help transmit useful information.\nIn \"4-way coding\" [12] modulation of one member of an\nEPR pair serves to reliably encode a 2-bit message in\nthe joint state of the complete pair. Teleportation and\n4-way coding can be seen as variations on the same un-\nderlying process, illustrated by the spacetime diagrams in\nOn the other hand, more complicated closed-loop di-\nagrams are possible, such as Fig. 2, obtained by substi-\ntuting Fig. 1(a) into the wavy line of Fig. 1(b). This\nrepresents a 4-way coding scheme in which the modu-\nlated EPR particle is teleported instead of being trans-\nmitted directly. Two incoming classical bits on the lower\nleft are reproduced reliably on the upper right, with the\nassistance of two shared EPR pairs and two other clas-\nsical bits, uncorrelated with the external bits, in an in-\nternal channel from A' to O'. This diagram is of interest\nbecause it can be used to show that a full two bits of\nclassical channel capacity are necessary for accurate tele-\nportation of a two-state particle (cf. caption).",
+      "mathematical_statement": "Teleportation resembles another recent scheme for us-\ning EPR correlations to help transmit useful information.\nIn \"4-way coding\" [12] modulation of one member of an\nEPR pair serves to reliably encode a 2-bit message in\nthe joint state of the complete pair. Teleportation and\n4-way coding can be seen as variations on the same un-\nderlying process, illustrated by the spacetime diagrams in\nOn the other hand, more complicated closed-loop di-\nagrams are possible, such as Fig. 2, obtained by substi-\ntuting Fig. 1(a) into the wavy line of Fig. 1(b). This\nrepresents a 4-way coding scheme in which the modu-\nlated EPR particle is teleported instead of being trans-\nmitted directly. Two incoming classical bits on the lower\nleft are reproduced reliably on the upper right, with the\nassistance of two shared EPR pairs and two other clas-\nsical bits, uncorrelated with the external bits, in an in-\nternal channel from A' to O'. This diagram is of interest\nbecause it can be used to show that a full two bits of\nclassical channel capacity are necessary for accurate tele-\nportation of a two-state particle (cf. caption).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "图2构造；内部信道位于A'至O'，两内部经典比特与外部输入比特不相关；使用两对共享EPR对。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 44,
+          "end_line": 56,
+          "start_offset": 2483,
+          "end_offset": 3208,
+          "text": "On the other hand, more complicated closed-loop di-\nagrams are possible, such as Fig. 2, obtained by substi-\ntuting Fig. 1(a) into the wavy line of Fig. 1(b). This\nrepresents a 4-way coding scheme in which the modu-\nlated EPR particle is teleported instead of being trans-\nmitted directly. Two incoming classical bits on the lower\nleft are reproduced reliably on the upper right, with the\nassistance of two shared EPR pairs and two other clas-\nsical bits, uncorrelated with the external bits, in an in-\nternal channel from A' to O'. This diagram is of interest\nbecause it can be used to show that a full two bits of\nclassical channel capacity are necessary for accurate tele-\nportation of a two-state particle (cf. caption).\n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 33,
+          "end_line": 39,
+          "start_offset": 1898,
+          "end_offset": 2288,
+          "text": "Teleportation resembles another recent scheme for us-\ning EPR correlations to help transmit useful information.\nIn \"4-way coding\" [12] modulation of one member of an\nEPR pair serves to reliably encode a 2-bit message in\nthe joint state of the complete pair. Teleportation and\n4-way coding can be seen as variations on the same un-\nderlying process, illustrated by the spacetime diagrams in\n"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_n0001",
+      "inputs": [],
+      "outputs": [
+        "n0001"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 2
+    },
+    {
+      "id": "e_n0016",
+      "inputs": [],
+      "outputs": [
+        "n0016"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0021",
+      "inputs": [
+        "n0001"
+      ],
+      "outputs": [
+        "n0021"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0022",
+      "inputs": [
+        "n0004",
+        "n0005",
+        "n0002",
+        "n0003"
+      ],
+      "outputs": [
+        "n0022"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0023",
+      "inputs": [
+        "n0016"
+      ],
+      "outputs": [
+        "n0023"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0002",
+      "inputs": [
+        "n0021",
+        "n0006",
+        "n0005"
+      ],
+      "outputs": [
+        "n0002"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0003",
+      "inputs": [
+        "n0002"
+      ],
+      "outputs": [
+        "n0003"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0004",
+      "inputs": [
+        "n0003",
+        "n0005"
+      ],
+      "outputs": [
+        "n0004"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0005",
+      "inputs": [],
+      "outputs": [
+        "n0005"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 1
+    },
+    {
+      "id": "e_n0006",
+      "inputs": [],
+      "outputs": [
+        "n0006"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4
+    }
+  ]
+}

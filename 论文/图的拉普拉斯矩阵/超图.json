@@ -1,0 +1,1563 @@
+{
+  "title": "图的拉普拉斯矩阵",
+  "nodes": [
+    {
+      "id": "n0003",
+      "label": "几乎所有树有三谱共同的非同构伙伴",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "n 阶树的渐近族",
+      "source_text": "Theorem 5.2, below, there is a plentiful supply of nonisomorphic, Laplacian \ncospectral graphs. \n",
+      "source_page": 4,
+      "source_statement": "Theorem 5.2, below, there is a plentiful supply of nonisomorphic, Laplacian \ncospectral graphs.",
+      "canonical_statement": "Theorem 5.2, below, there is a plentiful supply of nonisomorphic, Laplacian \ncospectral graphs.",
+      "mathematical_statement": "Theorem 5.2, below, there is a plentiful supply of nonisomorphic, Laplacian \ncospectral graphs.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "令 t_n 为 n 个顶点的非同构树数，r_n 为其中存在满足三种同谱条件的非同构树伙伴的树数。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 18,
+          "end_line": 19,
+          "start_offset": 898,
+          "end_offset": 995,
+          "text": "Theorem 5.2, below, there is a plentiful supply of nonisomorphic, Laplacian \ncospectral graphs. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0005",
+      "label": "补图的拉普拉斯谱",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "任意 n 阶简单无向图",
+      "source_text": "Denote the complement of G (in K,) by G”, and let J,, be the n-by-n \nmatrix each of whose entries is 1. Then, as observed in [5], L(G) + L(G”) = \nL( K,) = nZ,, - 1,. It follows that \nS(G”) = (n - h,_,(G), n - h,-,(G) ,..., n - A,(G),O). (5) \n",
+      "source_page": 6,
+      "source_statement": "Denote the complement of G (in K,) by G”, and let J,, be the n-by-n \nmatrix each of whose entries is 1. Then, as observed in [5], L(G) + L(G”) = \nL( K,) = nZ,, - 1,. It follows that \nS(G”) = (n - h,_,(G), n - h,-,(G) ,..., n - A,(G),O). (5)",
+      "canonical_statement": "Denote the complement of G (in K,) by G”, and let J,, be the n-by-n \nmatrix each of whose entries is 1. Then, as observed in [5], L(G) + L(G”) = \nL( K,) = nZ,, - 1,. It follows that \nS(G”) = (n - h,_,(G), n - h,-,(G) ,..., n - A,(G),O). (5)",
+      "mathematical_statement": "Denote the complement of G (in K,) by G”, and let J,, be the n-by-n \nmatrix each of whose entries is 1. Then, as observed in [5], L(G) + L(G”) = \nL( K,) = nZ,, - 1,. It follows that \nS(G”) = (n - h,_,(G), n - h,-,(G) ,..., n - A,(G),O). (5)",
+      "dependencies": [
+        "n0073"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 为 n 阶无环无重边无向图；补图取于同一顶点集上的完全图。S(G) 按非增次序记录 L(G) 的全部特征值，最后一个为零；J_n 为全一矩阵。\n原文沿用的对象：n0069、n0074",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 5,
+          "start_offset": 20,
+          "end_offset": 262,
+          "text": "Denote the complement of G (in K,) by G”, and let J,, be the n-by-n \nmatrix each of whose entries is 1. Then, as observed in [5], L(G) + L(G”) = \nL( K,) = nZ,, - 1,. It follows that \nS(G”) = (n - h,_,(G), n - h,-,(G) ,..., n - A,(G),O). (5) \n"
+        },
+        {
+          "page": 2,
+          "role": "context",
+          "start_line": 2,
+          "end_line": 8,
+          "start_offset": 20,
+          "end_offset": 468,
+          "text": "It turns out that the Laplacian matrix, L(G) = QQt, is independent of \nthe orientation. In fact, L(G) = D(G) - A(G), where D(G) is the diagonal \nmatrix of vertex degrees and A(G) is the (0,l) adjacency matrix. One may \nalso describe L(G) by means of its quadratic form \nxL(G)xt = C(ri -xj)z> \nwhere x = (x,, x2,..., x,,), and the sum is over the pairs i < j for which \n(4,~~) E E. So L(G) is a symmetric, positive semidefinite, singular M-matrix. \n"
+        },
+        {
+          "page": 5,
+          "role": "context",
+          "start_line": 23,
+          "end_line": 27,
+          "start_offset": 263,
+          "end_offset": 579,
+          "text": "they have the same eigenvalues. Denote the spectrum of L(G) by \nS(G) = (A,, A,,..., A,), \nwhere we assume the eigenvalues to be arranged in nonincreasing order: \nA, > A, > *** > A,, = 0. When more than one graph is under discussion, we \nmay write hi(G) instead of Ai. It follows, e.g. from the matrix-tree theorem, \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0069",
+          "quote": "It turns out that the Laplacian matrix, L(G) = QQt, is independent of \nthe orientation. In fact, L(G) = D(G) - A(G), where D(G) is the diagonal \nmatrix of vertex degrees and A(G) is the (0,l) adjacency matrix. One may \nalso describe L(G) by means of its quadratic form \nxL(G)xt = C(ri -xj)z> \nwhere x = (x,, x2,..., x,,), and the sum is over the pairs i < j for which \n(4,~~) E E. So L(G) is a symmetric, positive semidefinite, singular M-matrix. ",
+          "evidence": {
+            "page": 2,
+            "start_line": 2,
+            "end_line": 8
+          }
+        },
+        {
+          "id": "n0074",
+          "quote": "It turns out that the Laplacian matrix, L(G) = QQt, is independent of \nthe orientation. In fact, L(G) = D(G) - A(G), where D(G) is the diagonal \nmatrix of vertex degrees and A(G) is the (0,l) adjacency matrix. One may \nalso describe L(G) by means of its quadratic form \nxL(G)xt = C(ri -xj)z> \nwhere x = (x,, x2,..., x,,), and the sum is over the pairs i < j for which \n(4,~~) E E. So L(G) is a symmetric, positive semidefinite, singular M-matrix. ",
+          "evidence": {
+            "page": 2,
+            "start_line": 2,
+            "end_line": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0018",
+      "label": "独立集大小控制拉普拉斯谱计数",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "任意图",
+      "source_text": "THEOREM 2.12. Let G be a graph. Then m,[d,, nl z a(G) and \nmJ0, d,l 2 a(G). \n",
+      "source_page": 10,
+      "source_statement": "THEOREM 2.12. Let G be a graph. Then m,[d,, nl z a(G) and \nmJ0, d,l 2 a(G).",
+      "canonical_statement": "THEOREM 2.12. Let G be a graph. Then m,[d,, nl z a(G) and \nmJ0, d,l 2 a(G).",
+      "mathematical_statement": "THEOREM 2.12. Let G be a graph. Then m,[d,, nl z a(G) and \nmJ0, d,l 2 a(G).",
+      "dependencies": [
+        "n0071"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 为图，L(G) 的特征值按文中记号排列；a(G) 为最大独立集大小。",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "proof",
+          "start_line": 17,
+          "end_line": 29,
+          "start_offset": 865,
+          "end_offset": 1698,
+          "text": "Proof. We require the following well-known fact from matrix theory: \nSuppose that Z3 is a principal submatrix of the symmetric matrix A. Then the \nnumber of nonnegative (respectively, nonpositive) eigenvalues of B is a lower \nbound for the number of nonnegative (respectively, nonpositive) eigenvalues \nof A. Suppose S = {vr,va,. . . , vJ is an independent set of vertices. Let B \nbe the leading k-by-k principal submatrix of L(G) - d,Z,. Then B is a \ndiagonal matrix, each of whose eigenvalues is nonnegative. Therefore, k is a \nlower bound for the number of nonnegative eigenvalues of L(G) - d, I,. \nThe argument for m,[O, d,] is similar. n \nIf G is r-regular, then Theorem 2.12 becomes \nm,[r, n] 2 a(G) G mc[O, r], \nfrom which one may recover the regular case of an analogous result for the \nadjacency matrix [30, Theorem 3.141. \n"
+        },
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 15,
+          "end_line": 16,
+          "start_offset": 788,
+          "end_offset": 865,
+          "text": "THEOREM 2.12. Let G be a graph. Then m,[d,, nl z a(G) and \nmJ0, d,l 2 a(G). \n"
+        }
+      ]
+    },
+    {
+      "id": "n0019",
+      "label": "树直径给出的两侧谱计数下界",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "n阶树及其直径d",
+      "source_text": "THEOREM 2.13 [63]. Zf T is a tree with diameter d, then m,(O,2> > \n[d/2], the greatest integer in d/2, and m,(2, n] > [d/2]. \n",
+      "source_page": 10,
+      "source_statement": "THEOREM 2.13 [63]. Zf T is a tree with diameter d, then m,(O,2> > \n[d/2], the greatest integer in d/2, and m,(2, n] > [d/2].",
+      "canonical_statement": "THEOREM 2.13 [63]. Zf T is a tree with diameter d, then m,(O,2> > \n[d/2], the greatest integer in d/2, and m,(2, n] > [d/2].",
+      "mathematical_statement": "THEOREM 2.13 [63]. Zf T is a tree with diameter d, then m,(O,2> > \n[d/2], the greatest integer in d/2, and m,(2, n] > [d/2].",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "T为n阶树，d为其直径；谱计数包括重数，方括号表示取整数部分。拉普拉斯矩阵采用本文统一定义。\n原文沿用的对象：n0069、n0081",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "context",
+          "start_line": 2,
+          "end_line": 4,
+          "start_offset": 20,
+          "end_offset": 191,
+          "text": "an interval of the real line, denote by m,(Z) the number of eigenvalues of \nL(G), multiplicities included, that belong to 1. Then m,(Z) is a natural \nextension of m,(A). \n"
+        },
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 30,
+          "end_line": 31,
+          "start_offset": 1698,
+          "end_offset": 1824,
+          "text": "THEOREM 2.13 [63]. Zf T is a tree with diameter d, then m,(O,2> > \n[d/2], the greatest integer in d/2, and m,(2, n] > [d/2]. \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0069",
+          "quote": "an interval of the real line, denote by m,(Z) the number of eigenvalues of \nL(G), multiplicities included, that belong to 1. Then m,(Z) is a natural \nextension of m,(A). ",
+          "evidence": {
+            "page": 10,
+            "start_line": 2,
+            "end_line": 4
+          }
+        },
+        {
+          "id": "n0081",
+          "quote": "an interval of the real line, denote by m,(Z) the number of eigenvalues of \nL(G), multiplicities included, that belong to 1. Then m,(Z) is a natural \nextension of m,(A). ",
+          "evidence": {
+            "page": 10,
+            "start_line": 2,
+            "end_line": 4
+          }
+        },
+        {
+          "id": "n0082",
+          "quote": "n",
+          "evidence": {
+            "page": 10,
+            "start_line": 30,
+            "end_line": 31
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0022",
+      "label": "最长路径控制大特征值数",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "连通图",
+      "source_text": "THEOREM 2.15. Let G be a connected graph. Zf t is the length of a \nlongest path in G, then m,(2, n] > [t/2]. \n",
+      "source_page": 11,
+      "source_statement": "THEOREM 2.15. Let G be a connected graph. Zf t is the length of a \nlongest path in G, then m,(2, n] > [t/2].",
+      "canonical_statement": "THEOREM 2.15. Let G be a connected graph. Zf t is the length of a \nlongest path in G, then m,(2, n] > [t/2].",
+      "mathematical_statement": "THEOREM 2.15. Let G be a connected graph. Zf t is the length of a \nlongest path in G, then m,(2, n] > [t/2].",
+      "dependencies": [
+        "n0019",
+        "n0023"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 连通，t 为最长路径长度。\n原文沿用的对象：n0069",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 4,
+          "end_line": 8,
+          "start_offset": 144,
+          "end_offset": 434,
+          "text": "Proof. If G is a tree, then t is the diameter and we use Theorem 2.13. \nOtherwise, the longest path in G is part of a spanning tree T. Since G may \nbe obtained from T by adding edges, the result follows from Theorem 2.16. \nn \nThe next result is part of the “Laplacian folklore” [63, 1041. \n"
+        },
+        {
+          "page": 11,
+          "role": "context",
+          "start_line": 4,
+          "end_line": 7,
+          "start_offset": 144,
+          "end_offset": 370,
+          "text": "Proof. If G is a tree, then t is the diameter and we use Theorem 2.13. \nOtherwise, the longest path in G is part of a spanning tree T. Since G may \nbe obtained from T by adding edges, the result follows from Theorem 2.16. \nn \n"
+        },
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 3,
+          "start_offset": 34,
+          "end_offset": 144,
+          "text": "THEOREM 2.15. Let G be a connected graph. Zf t is the length of a \nlongest path in G, then m,(2, n] > [t/2]. \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0069",
+          "quote": "Proof. If G is a tree, then t is the diameter and we use Theorem 2.13. \nOtherwise, the longest path in G is part of a spanning tree T. Since G may \nbe obtained from T by adding edges, the result follows from Theorem 2.16. \nn ",
+          "evidence": {
+            "page": 11,
+            "start_line": 4,
+            "end_line": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0023",
+      "label": "加一条边后的拉普拉斯谱交错",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "任意有限无向简单图及其添加一条缺边所得图",
+      "source_text": "The next result is part of the “Laplacian folklore” [63, 1041. \nTHEOREM 2.16. Zf u and w are nonadjacent vertices of G, let Gi be the \ngraph obtained from G by adding a new edge e = {u, w}, Then the n - 1 \nlargest eigenvalues of L(G) interlace the eigenvalues of L(G+). \n",
+      "source_page": 11,
+      "source_statement": "The next result is part of the “Laplacian folklore” [63, 1041. \nTHEOREM 2.16. Zf u and w are nonadjacent vertices of G, let Gi be the \ngraph obtained from G by adding a new edge e = {u, w}, Then the n - 1 \nlargest eigenvalues of L(G) interlace the eigenvalues of L(G+).",
+      "canonical_statement": "The next result is part of the “Laplacian folklore” [63, 1041. \nTHEOREM 2.16. Zf u and w are nonadjacent vertices of G, let Gi be the \ngraph obtained from G by adding a new edge e = {u, w}, Then the n - 1 \nlargest eigenvalues of L(G) interlace the eigenvalues of L(G+).",
+      "mathematical_statement": "The next result is part of the “Laplacian folklore” [63, 1041. \nTHEOREM 2.16. Zf u and w are nonadjacent vertices of G, let Gi be the \ngraph obtained from G by adding a new edge e = {u, w}, Then the n - 1 \nlargest eigenvalues of L(G) interlace the eigenvalues of L(G+).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 为 n 阶无向简单图，u、w 为非邻接顶点；G+ 由 G 添加边 {u,w} 得到。拉普拉斯矩阵及特征值降序排列沿用全文定义。\n原文沿用的对象：n0069、n0074",
+      "source_spans": [
+        {
+          "page": 2,
+          "role": "context",
+          "start_line": 2,
+          "end_line": 9,
+          "start_offset": 20,
+          "end_offset": 536,
+          "text": "It turns out that the Laplacian matrix, L(G) = QQt, is independent of \nthe orientation. In fact, L(G) = D(G) - A(G), where D(G) is the diagonal \nmatrix of vertex degrees and A(G) is the (0,l) adjacency matrix. One may \nalso describe L(G) by means of its quadratic form \nxL(G)xt = C(ri -xj)z> \nwhere x = (x,, x2,..., x,,), and the sum is over the pairs i < j for which \n(4,~~) E E. So L(G) is a symmetric, positive semidefinite, singular M-matrix. \nWe are primarily interested in nondirected graphs without loops or \n"
+        },
+        {
+          "page": 5,
+          "role": "context",
+          "start_line": 23,
+          "end_line": 27,
+          "start_offset": 263,
+          "end_offset": 579,
+          "text": "they have the same eigenvalues. Denote the spectrum of L(G) by \nS(G) = (A,, A,,..., A,), \nwhere we assume the eigenvalues to be arranged in nonincreasing order: \nA, > A, > *** > A,, = 0. When more than one graph is under discussion, we \nmay write hi(G) instead of Ai. It follows, e.g. from the matrix-tree theorem, \n"
+        },
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 8,
+          "end_line": 11,
+          "start_offset": 370,
+          "end_offset": 641,
+          "text": "The next result is part of the “Laplacian folklore” [63, 1041. \nTHEOREM 2.16. Zf u and w are nonadjacent vertices of G, let Gi be the \ngraph obtained from G by adding a new edge e = {u, w}, Then the n - 1 \nlargest eigenvalues of L(G) interlace the eigenvalues of L(G+). \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0069",
+          "quote": "It turns out that the Laplacian matrix, L(G) = QQt, is independent of \nthe orientation. In fact, L(G) = D(G) - A(G), where D(G) is the diagonal \nmatrix of vertex degrees and A(G) is the (0,l) adjacency matrix. One may \nalso describe L(G) by means of its quadratic form \nxL(G)xt = C(ri -xj)z> \nwhere x = (x,, x2,..., x,,), and the sum is over the pairs i < j for which \n(4,~~) E E. So L(G) is a symmetric, positive semidefinite, singular M-matrix. \nWe are primarily interested in nondirected graphs without loops or ",
+          "evidence": {
+            "page": 2,
+            "start_line": 2,
+            "end_line": 9
+          }
+        },
+        {
+          "id": "n0074",
+          "quote": "It turns out that the Laplacian matrix, L(G) = QQt, is independent of \nthe orientation. In fact, L(G) = D(G) - A(G), where D(G) is the diagonal \nmatrix of vertex degrees and A(G) is the (0,l) adjacency matrix. One may \nalso describe L(G) by means of its quadratic form \nxL(G)xt = C(ri -xj)z> \nwhere x = (x,, x2,..., x,,), and the sum is over the pairs i < j for which \n(4,~~) E E. So L(G) is a symmetric, positive semidefinite, singular M-matrix. \nWe are primarily interested in nondirected graphs without loops or ",
+          "evidence": {
+            "page": 2,
+            "start_line": 2,
+            "end_line": 9
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0027",
+      "label": "join 的拉普拉斯谱",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "图 join",
+      "source_text": "THEOREM 2.20. Let G, and G, be graphs on n, and n2 vertices, \nrespectively. Then the eigenvalues of L(G, V G,) are 0; n1 + n2; n2 + \nAi( 1 < i < n,; and nl + A,(G,), 1 < i < n2. \nThe product of G, and G, is the graph G, X G, whose vertex set is the \nCartesian product V(G,) X V(G,). Suppose v1,v2 E V(G,) and u1,u2 E \nV(G,). Then (vi, ui) and (v,, u2) are adjacent in G, X G, if and only if one \nof the following conditions is satisfied: (i) vi = v2 and (ur, uZ} E E(G,), or \n(ii) {vi, vZ] E E(G,) and u1 = u2. For example, the line graph of K,,, is \nK, X K,, and the “grid graph” is a product of paths. \n",
+      "source_page": 12,
+      "source_statement": "THEOREM 2.20. Let G, and G, be graphs on n, and n2 vertices, \nrespectively. Then the eigenvalues of L(G, V G,) are 0; n1 + n2; n2 + \nAi( 1 < i < n,; and nl + A,(G,), 1 < i < n2. \nThe product of G, and G, is the graph G, X G, whose vertex set is the \nCartesian product V(G,) X V(G,). Suppose v1,v2 E V(G,) and u1,u2 E \nV(G,). Then (vi, ui) and (v,, u2) are adjacent in G, X G, if and only if one \nof the following conditions is satisfied: (i) vi = v2 and (ur, uZ} E E(G,), or \n(ii) {vi, vZ] E E(G,) and u1 = u2. For example, the line graph of K,,, is \nK, X K,, and the “grid graph” is a product of paths.",
+      "canonical_statement": "THEOREM 2.20. Let G, and G, be graphs on n, and n2 vertices, \nrespectively. Then the eigenvalues of L(G, V G,) are 0; n1 + n2; n2 + \nAi( 1 < i < n,; and nl + A,(G,), 1 < i < n2. \nThe product of G, and G, is the graph G, X G, whose vertex set is the \nCartesian product V(G,) X V(G,). Suppose v1,v2 E V(G,) and u1,u2 E \nV(G,). Then (vi, ui) and (v,, u2) are adjacent in G, X G, if and only if one \nof the following conditions is satisfied: (i) vi = v2 and (ur, uZ} E E(G,), or \n(ii) {vi, vZ] E E(G,) and u1 = u2. For example, the line graph of K,,, is \nK, X K,, and the “grid graph” is a product of paths.",
+      "mathematical_statement": "THEOREM 2.20. Let G, and G, be graphs on n, and n2 vertices, \nrespectively. Then the eigenvalues of L(G, V G,) are 0; n1 + n2; n2 + \nAi( 1 < i < n,; and nl + A,(G,), 1 < i < n2. \nThe product of G, and G, is the graph G, X G, whose vertex set is the \nCartesian product V(G,) X V(G,). Suppose v1,v2 E V(G,) and u1,u2 E \nV(G,). Then (vi, ui) and (v,, u2) are adjacent in G, X G, if and only if one \nof the following conditions is satisfied: (i) vi = v2 and (ur, uZ} E E(G,), or \n(ii) {vi, vZ] E E(G,) and u1 = u2. For example, the line graph of K,,, is \nK, X K,, and the “grid graph” is a product of paths.",
+      "dependencies": [
+        "n0005"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G_1,G_2 阶数分别 n_1,n_2。\n原文沿用的对象：n0069",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "context",
+          "start_line": 6,
+          "end_line": 12,
+          "start_offset": 194,
+          "end_offset": 657,
+          "text": "The join, G, V G,, of G, and G, is the graph obtained from G, + G, \nby adding new edges from each vertex of G, to every vertex of G,. Thus, for \nexample, Ki V Ki = K,,,, the complete bipartite graph. Because G, V G, \n= (GE + Gg)‘, the next result is an immediate consequence of (5): \nTHEOREM 2.20. Let G, and G, be graphs on n, and n2 vertices, \nrespectively. Then the eigenvalues of L(G, V G,) are 0; n1 + n2; n2 + \nAi( 1 < i < n,; and nl + A,(G,), 1 < i < n2. \n"
+        },
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 10,
+          "end_line": 18,
+          "start_offset": 478,
+          "end_offset": 1083,
+          "text": "THEOREM 2.20. Let G, and G, be graphs on n, and n2 vertices, \nrespectively. Then the eigenvalues of L(G, V G,) are 0; n1 + n2; n2 + \nAi( 1 < i < n,; and nl + A,(G,), 1 < i < n2. \nThe product of G, and G, is the graph G, X G, whose vertex set is the \nCartesian product V(G,) X V(G,). Suppose v1,v2 E V(G,) and u1,u2 E \nV(G,). Then (vi, ui) and (v,, u2) are adjacent in G, X G, if and only if one \nof the following conditions is satisfied: (i) vi = v2 and (ur, uZ} E E(G,), or \n(ii) {vi, vZ] E E(G,) and u1 = u2. For example, the line graph of K,,, is \nK, X K,, and the “grid graph” is a product of paths. \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0069",
+          "quote": "The join, G, V G,, of G, and G, is the graph obtained from G, + G, \nby adding new edges from each vertex of G, to every vertex of G,. Thus, for \nexample, Ki V Ki = K,,,, the complete bipartite graph. Because G, V G, \n= (GE + Gg)‘, the next result is an immediate consequence of (5): \nTHEOREM 2.20. Let G, and G, be graphs on n, and n2 vertices, \nrespectively. Then the eigenvalues of L(G, V G,) are 0; n1 + n2; n2 + \nAi( 1 < i < n,; and nl + A,(G,), 1 < i < n2. ",
+          "evidence": {
+            "page": 12,
+            "start_line": 6,
+            "end_line": 12
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0039",
+      "label": "分隔集与距离给出代数连通度上界",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "由C分隔X与Y的连通图",
+      "source_text": "THEOREM 3.8 [4, Lemma 2.11. Suppose C separates X and Y in the \nconnected graph G. Let x = o(X), y = o(Y ), z be the number of edges \nhaving at least one “end” in C, and d be the minimum distance between a \nvertex in X and a vertex in Y. Then (x-’ + ~-~).z/d’ > a(G). \n",
+      "source_page": 16,
+      "source_statement": "THEOREM 3.8 [4, Lemma 2.11. Suppose C separates X and Y in the \nconnected graph G. Let x = o(X), y = o(Y ), z be the number of edges \nhaving at least one “end” in C, and d be the minimum distance between a \nvertex in X and a vertex in Y. Then (x-’ + ~-~).z/d’ > a(G).",
+      "canonical_statement": "THEOREM 3.8 [4, Lemma 2.11. Suppose C separates X and Y in the \nconnected graph G. Let x = o(X), y = o(Y ), z be the number of edges \nhaving at least one “end” in C, and d be the minimum distance between a \nvertex in X and a vertex in Y. Then (x-’ + ~-~).z/d’ > a(G).",
+      "mathematical_statement": "THEOREM 3.8 [4, Lemma 2.11. Suppose C separates X and Y in the \nconnected graph G. Let x = o(X), y = o(Y ), z be the number of edges \nhaving at least one “end” in C, and d be the minimum distance between a \nvertex in X and a vertex in Y. Then (x-’ + ~-~).z/d’ > a(G).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G为连通图，C分隔X与Y；x、y分别为两侧顶点数，z为至少有一个端点在C中的边数，d为两侧顶点间的最小距离；a(G)为代数连通度。\n原文沿用的对象：n0079、n0080",
+      "source_spans": [
+        {
+          "page": 13,
+          "role": "context",
+          "start_line": 18,
+          "end_line": 19,
+          "start_offset": 1006,
+          "end_offset": 1122,
+          "text": "Recall that the algebraic connectivity is a(G) = A,_ i(G). We begin this \nsection with an early result of Fiedler. \n"
+        },
+        {
+          "page": 16,
+          "role": "context",
+          "start_line": 3,
+          "end_line": 10,
+          "start_offset": 98,
+          "end_offset": 613,
+          "text": "sense: A subset C c V(G) is said to separate vertex sets X and Y if(i) X, Y, \nand C partition V(G), and (“> u no vertex of X is adjacent to a vertex of Y. It \nis of some interest to find separators with o(C) small and o(X) about equal \nto o(Y). \nTHEOREM 3.8 [4, Lemma 2.11. Suppose C separates X and Y in the \nconnected graph G. Let x = o(X), y = o(Y ), z be the number of edges \nhaving at least one “end” in C, and d be the minimum distance between a \nvertex in X and a vertex in Y. Then (x-’ + ~-~).z/d’ > a(G). \n"
+        },
+        {
+          "page": 16,
+          "role": "statement",
+          "start_line": 7,
+          "end_line": 10,
+          "start_offset": 344,
+          "end_offset": 613,
+          "text": "THEOREM 3.8 [4, Lemma 2.11. Suppose C separates X and Y in the \nconnected graph G. Let x = o(X), y = o(Y ), z be the number of edges \nhaving at least one “end” in C, and d be the minimum distance between a \nvertex in X and a vertex in Y. Then (x-’ + ~-~).z/d’ > a(G). \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0079",
+          "quote": "Recall that the algebraic connectivity is a(G) = A,_ i(G). We begin this \nsection with an early result of Fiedler. ",
+          "evidence": {
+            "page": 13,
+            "start_line": 18,
+            "end_line": 19
+          }
+        },
+        {
+          "id": "n0080",
+          "quote": "Recall that the algebraic connectivity is a(G) = A,_ i(G). We begin this \nsection with an early result of Fiedler. ",
+          "evidence": {
+            "page": 13,
+            "start_line": 18,
+            "end_line": 19
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0040",
+      "label": "两活跃分支的代数连通度界",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "满足条件的 I 型树",
+      "source_text": "COROLLARY 3.9. Let T be a type-l tree with characteristic vertex uT and \nsimple algebraic connectivity a(T). Zf x and y are the numbers of vertices in \nthe two active branches of T at uT, then a(T) < (x + y)/(2 ry). \n",
+      "source_page": 16,
+      "source_statement": "COROLLARY 3.9. Let T be a type-l tree with characteristic vertex uT and \nsimple algebraic connectivity a(T). Zf x and y are the numbers of vertices in \nthe two active branches of T at uT, then a(T) < (x + y)/(2 ry).",
+      "canonical_statement": "COROLLARY 3.9. Let T be a type-l tree with characteristic vertex uT and \nsimple algebraic connectivity a(T). Zf x and y are the numbers of vertices in \nthe two active branches of T at uT, then a(T) < (x + y)/(2 ry).",
+      "mathematical_statement": "COROLLARY 3.9. Let T be a type-l tree with characteristic vertex uT and \nsimple algebraic connectivity a(T). Zf x and y are the numbers of vertices in \nthe two active branches of T at uT, then a(T) < (x + y)/(2 ry).",
+      "dependencies": [
+        "n0039"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "x,y 为两个活跃分支的顶点数。\n原文沿用的对象：n0069",
+      "source_spans": [
+        {
+          "page": 16,
+          "role": "proof",
+          "start_line": 15,
+          "end_line": 25,
+          "start_offset": 874,
+          "end_offset": 1593,
+          "text": "Proof. Let T’ be the subtree induced by T on ur and the two active \nbranches. It is proved in [93] that a(T’) = a(T). The result is an immediate \nconsequence of Theorem 3.8. n \nIt is known [58] that a(T) is in the alternating part of the spectrum if and \nonly if at least two of the active branches at ur are isomorphic. If T has just \ntwo isomorphic branches at ur, then a(T) Q 2/( n - 1) (x = y in Corollary \n3.9). \nThe algebraic connectivity for trees on n vertices ranges from a(P,> = \n2[1 - cos(r/n)] to a( K,, n_1) = 1. Clearly, then, all trees are not equally \nconnected. Some results explaining the partial ordering imposed on trees by \na(T) were obtained in [60]. (Also see [113].) Other approaches appear in \n"
+        },
+        {
+          "page": 16,
+          "role": "context",
+          "start_line": 12,
+          "end_line": 17,
+          "start_offset": 657,
+          "end_offset": 1051,
+          "text": "COROLLARY 3.9. Let T be a type-l tree with characteristic vertex uT and \nsimple algebraic connectivity a(T). Zf x and y are the numbers of vertices in \nthe two active branches of T at uT, then a(T) < (x + y)/(2 ry). \nProof. Let T’ be the subtree induced by T on ur and the two active \nbranches. It is proved in [93] that a(T’) = a(T). The result is an immediate \nconsequence of Theorem 3.8. n \n"
+        },
+        {
+          "page": 16,
+          "role": "statement",
+          "start_line": 12,
+          "end_line": 14,
+          "start_offset": 657,
+          "end_offset": 874,
+          "text": "COROLLARY 3.9. Let T be a type-l tree with characteristic vertex uT and \nsimple algebraic connectivity a(T). Zf x and y are the numbers of vertices in \nthe two active branches of T at uT, then a(T) < (x + y)/(2 ry). \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0069",
+          "quote": "COROLLARY 3.9. Let T be a type-l tree with characteristic vertex uT and \nsimple algebraic connectivity a(T). Zf x and y are the numbers of vertices in \nthe two active branches of T at uT, then a(T) < (x + y)/(2 ry). \nProof. Let T’ be the subtree induced by T on ur and the two active \nbranches. It is proved in [93] that a(T’) = a(T). The result is an immediate \nconsequence of Theorem 3.8. n ",
+          "evidence": {
+            "page": 16,
+            "start_line": 12,
+            "end_line": 17
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0048",
+      "label": "色多项式定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "有限图",
+      "source_text": "n-l \np6(x) = c ( -l)‘ct(G)?. \nt=o \n(10) \n",
+      "source_page": 18,
+      "source_statement": "n-l \np6(x) = c ( -l)‘ct(G)?. \nt=o \n(10)",
+      "canonical_statement": "n-l \np6(x) = c ( -l)‘ct(G)?. \nt=o \n(10)",
+      "mathematical_statement": "n-l \np6(x) = c ( -l)‘ct(G)?. \nt=o \n(10)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 为有限图。",
+      "source_spans": [
+        {
+          "page": 18,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 26,
+          "start_offset": 1479,
+          "end_offset": 1520,
+          "text": "n-l \np6(x) = c ( -l)‘ct(G)?. \nt=o \n(10) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0057",
+      "label": "树的距离矩阵与邻接矩阵特征值互夹",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "树",
+      "source_text": "THEOREM 5.3. Let T be a tree. Then the eigenvalues of -2 K(T)-’ \ninterlace the eigenvalues of A(T). That is, let 8, > 0 > 6, > a** > 8, be the \neigenvalues of A(T), and suppose h, > A, > *a* z h,_ 1 are the nonzero \neigenvalues of L(T). Then \n",
+      "source_page": 22,
+      "source_statement": "THEOREM 5.3. Let T be a tree. Then the eigenvalues of -2 K(T)-’ \ninterlace the eigenvalues of A(T). That is, let 8, > 0 > 6, > a** > 8, be the \neigenvalues of A(T), and suppose h, > A, > *a* z h,_ 1 are the nonzero \neigenvalues of L(T). Then",
+      "canonical_statement": "THEOREM 5.3. Let T be a tree. Then the eigenvalues of -2 K(T)-’ \ninterlace the eigenvalues of A(T). That is, let 8, > 0 > 6, > a** > 8, be the \neigenvalues of A(T), and suppose h, > A, > *a* z h,_ 1 are the nonzero \neigenvalues of L(T). Then",
+      "mathematical_statement": "THEOREM 5.3. Let T be a tree. Then the eigenvalues of -2 K(T)-’ \ninterlace the eigenvalues of A(T). That is, let 8, > 0 > 6, > a** > 8, be the \neigenvalues of A(T), and suppose h, > A, > *a* z h,_ 1 are the nonzero \neigenvalues of L(T). Then",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "T 为树；K(T) 为树的距离矩阵，A(T) 为邻接矩阵，L(T) 为拉普拉斯矩阵。",
+      "source_spans": [
+        {
+          "page": 22,
+          "role": "statement",
+          "start_line": 28,
+          "end_line": 31,
+          "start_offset": 1746,
+          "end_offset": 1989,
+          "text": "THEOREM 5.3. Let T be a tree. Then the eigenvalues of -2 K(T)-’ \ninterlace the eigenvalues of A(T). That is, let 8, > 0 > 6, > a** > 8, be the \neigenvalues of A(T), and suppose h, > A, > *a* z h,_ 1 are the nonzero \neigenvalues of L(T). Then \n"
+        }
+      ]
+    },
+    {
+      "id": "n0061",
+      "label": "永久式定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "方阵",
+      "source_text": "Per A = c ii at,(,), \npss, t=1 \n(12) \n",
+      "source_page": 24,
+      "source_statement": "Per A = c ii at,(,), \npss, t=1 \n(12)",
+      "canonical_statement": "Per A = c ii at,(,), \npss, t=1 \n(12)",
+      "mathematical_statement": "Per A = c ii at,(,), \npss, t=1 \n(12)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "A 为 n 阶矩阵。",
+      "source_spans": [
+        {
+          "page": 24,
+          "role": "statement",
+          "start_line": 4,
+          "end_line": 6,
+          "start_offset": 74,
+          "end_offset": 112,
+          "text": "Per A = c ii at,(,), \npss, t=1 \n(12) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0063",
+      "label": "拉普拉斯特征多项式系数定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "有限图",
+      "source_text": "n-l \ndet[xZ - L(G)] = c ( -l)tb,(G)x”-t. \nt=a \n(14) \n",
+      "source_page": 25,
+      "source_statement": "n-l \ndet[xZ - L(G)] = c ( -l)tb,(G)x”-t. \nt=a \n(14)",
+      "canonical_statement": "n-l \ndet[xZ - L(G)] = c ( -l)tb,(G)x”-t. \nt=a \n(14)",
+      "mathematical_statement": "n-l \ndet[xZ - L(G)] = c ( -l)tb,(G)x”-t. \nt=a \n(14)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 为 n 阶图。",
+      "source_spans": [
+        {
+          "page": 25,
+          "role": "statement",
+          "start_line": 11,
+          "end_line": 14,
+          "start_offset": 663,
+          "end_offset": 716,
+          "text": "n-l \ndet[xZ - L(G)] = c ( -l)tb,(G)x”-t. \nt=a \n(14) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0065",
+      "label": "三类图多项式系数的比较",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "n阶连通无向简单图",
+      "source_text": "THEOREM 6.3. Let G be a connected graph on n vertices. Then a,,(G) = \nb,(G) = c,(G) = 1, a,(G) = b,(G) = 2c,(G) = 2m, and \na,(G) a b,(G) 2 (t + l)ct(G>, l<t<n. (15) \nIn (151, the left-hand inequality is immediate from Schur’s theorem [126]. \nIn the right-hand inequality [93], equality holds for t = n - 1 if and only if G \nis a tree; if n 2 4, then equality holds for t = n - 2 if and only if it holds for \nall t if and only if G = Ki,._i. \n",
+      "source_page": 25,
+      "source_statement": "THEOREM 6.3. Let G be a connected graph on n vertices. Then a,,(G) = \nb,(G) = c,(G) = 1, a,(G) = b,(G) = 2c,(G) = 2m, and \na,(G) a b,(G) 2 (t + l)ct(G>, l<t<n. (15) \nIn (151, the left-hand inequality is immediate from Schur’s theorem [126]. \nIn the right-hand inequality [93], equality holds for t = n - 1 if and only if G \nis a tree; if n 2 4, then equality holds for t = n - 2 if and only if it holds for \nall t if and only if G = Ki,._i.",
+      "canonical_statement": "THEOREM 6.3. Let G be a connected graph on n vertices. Then a,,(G) = \nb,(G) = c,(G) = 1, a,(G) = b,(G) = 2c,(G) = 2m, and \na,(G) a b,(G) 2 (t + l)ct(G>, l<t<n. (15) \nIn (151, the left-hand inequality is immediate from Schur’s theorem [126]. \nIn the right-hand inequality [93], equality holds for t = n - 1 if and only if G \nis a tree; if n 2 4, then equality holds for t = n - 2 if and only if it holds for \nall t if and only if G = Ki,._i.",
+      "mathematical_statement": "THEOREM 6.3. Let G be a connected graph on n vertices. Then a,,(G) = \nb,(G) = c,(G) = 1, a,(G) = b,(G) = 2c,(G) = 2m, and \na,(G) a b,(G) 2 (t + l)ct(G>, l<t<n. (15) \nIn (151, the left-hand inequality is immediate from Schur’s theorem [126]. \nIn the right-hand inequality [93], equality holds for t = n - 1 if and only if G \nis a tree; if n 2 4, then equality holds for t = n - 2 if and only if it holds for \nall t if and only if G = Ki,._i.",
+      "dependencies": [
+        "n0069",
+        "n0076",
+        "n0077"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G为n阶连通无向简单图，m为边数；a、b、c分别按永久多项式、拉普拉斯特征多项式和色多项式的展开定义。保留原文的指标范围及n至少为4时的等号条件。\n原文沿用的对象：n0075、n0063、n0048",
+      "source_spans": [
+        {
+          "page": 24,
+          "role": "context",
+          "start_line": 24,
+          "end_line": 27,
+          "start_offset": 1351,
+          "end_offset": 1490,
+          "text": "Now, per L(G) is just the constant coefficient in the Laplacian permunen- \ntal polynomial \nfc(x) = per[xZ -L(G)] = 2 (-l)tat(G)x”-t. \nt=o \n"
+        },
+        {
+          "page": 25,
+          "role": "context",
+          "start_line": 10,
+          "end_line": 14,
+          "start_offset": 614,
+          "end_offset": 716,
+          "text": "Denote the characteristic polynomial of L(G) by \nn-l \ndet[xZ - L(G)] = c ( -l)tb,(G)x”-t. \nt=a \n(14) \n"
+        },
+        {
+          "page": 25,
+          "role": "context",
+          "start_line": 21,
+          "end_line": 31,
+          "start_offset": 1061,
+          "end_offset": 1590,
+          "text": "As in (lo), denote the chromatic polynomial of G by \nn-1 \np&x) = c (-l)“~~(G)x”? \nt=o \nTHEOREM 6.3. Let G be a connected graph on n vertices. Then a,,(G) = \nb,(G) = c,(G) = 1, a,(G) = b,(G) = 2c,(G) = 2m, and \na,(G) a b,(G) 2 (t + l)ct(G>, l<t<n. (15) \nIn (151, the left-hand inequality is immediate from Schur’s theorem [126]. \nIn the right-hand inequality [93], equality holds for t = n - 1 if and only if G \nis a tree; if n 2 4, then equality holds for t = n - 2 if and only if it holds for \nall t if and only if G = Ki,._i. \n"
+        },
+        {
+          "page": 2,
+          "role": "context",
+          "start_line": 2,
+          "end_line": 8,
+          "start_offset": 20,
+          "end_offset": 468,
+          "text": "It turns out that the Laplacian matrix, L(G) = QQt, is independent of \nthe orientation. In fact, L(G) = D(G) - A(G), where D(G) is the diagonal \nmatrix of vertex degrees and A(G) is the (0,l) adjacency matrix. One may \nalso describe L(G) by means of its quadratic form \nxL(G)xt = C(ri -xj)z> \nwhere x = (x,, x2,..., x,,), and the sum is over the pairs i < j for which \n(4,~~) E E. So L(G) is a symmetric, positive semidefinite, singular M-matrix. \n"
+        },
+        {
+          "page": 25,
+          "role": "statement",
+          "start_line": 25,
+          "end_line": 31,
+          "start_offset": 1148,
+          "end_offset": 1590,
+          "text": "THEOREM 6.3. Let G be a connected graph on n vertices. Then a,,(G) = \nb,(G) = c,(G) = 1, a,(G) = b,(G) = 2c,(G) = 2m, and \na,(G) a b,(G) 2 (t + l)ct(G>, l<t<n. (15) \nIn (151, the left-hand inequality is immediate from Schur’s theorem [126]. \nIn the right-hand inequality [93], equality holds for t = n - 1 if and only if G \nis a tree; if n 2 4, then equality holds for t = n - 2 if and only if it holds for \nall t if and only if G = Ki,._i. \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0075",
+          "quote": "It turns out that the Laplacian matrix, L(G) = QQt, is independent of \nthe orientation. In fact, L(G) = D(G) - A(G), where D(G) is the diagonal \nmatrix of vertex degrees and A(G) is the (0,l) adjacency matrix. One may \nalso describe L(G) by means of its quadratic form \nxL(G)xt = C(ri -xj)z> \nwhere x = (x,, x2,..., x,,), and the sum is over the pairs i < j for which \n(4,~~) E E. So L(G) is a symmetric, positive semidefinite, singular M-matrix. ",
+          "evidence": {
+            "page": 2,
+            "start_line": 2,
+            "end_line": 8
+          }
+        },
+        {
+          "id": "n0063",
+          "quote": "It turns out that the Laplacian matrix, L(G) = QQt, is independent of \nthe orientation. In fact, L(G) = D(G) - A(G), where D(G) is the diagonal \nmatrix of vertex degrees and A(G) is the (0,l) adjacency matrix. One may \nalso describe L(G) by means of its quadratic form \nxL(G)xt = C(ri -xj)z> \nwhere x = (x,, x2,..., x,,), and the sum is over the pairs i < j for which \n(4,~~) E E. So L(G) is a symmetric, positive semidefinite, singular M-matrix. ",
+          "evidence": {
+            "page": 2,
+            "start_line": 2,
+            "end_line": 8
+          }
+        },
+        {
+          "id": "n0048",
+          "quote": "It turns out that the Laplacian matrix, L(G) = QQt, is independent of \nthe orientation. In fact, L(G) = D(G) - A(G), where D(G) is the diagonal \nmatrix of vertex degrees and A(G) is the (0,l) adjacency matrix. One may \nalso describe L(G) by means of its quadratic form \nxL(G)xt = C(ri -xj)z> \nwhere x = (x,, x2,..., x,,), and the sum is over the pairs i < j for which \n(4,~~) E E. So L(G) is a symmetric, positive semidefinite, singular M-matrix. ",
+          "evidence": {
+            "page": 2,
+            "start_line": 2,
+            "end_line": 8
+          }
+        },
+        {
+          "id": "n0083",
+          "quote": "chromatic polynomial of G",
+          "evidence": {
+            "page": 25,
+            "start_line": 21,
+            "end_line": 31
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0068",
+      "label": "几乎所有树共享全部 immanantal 多项式",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "n 阶树的渐近族",
+      "source_text": "THEOREM 6.6 [12]. Let t, be the number of nonisomorphic trees on n \nvertices. Let r,, be the number of such trees T for which there is a \nnonisomorphic tree T’ such that, simultaneously, for every character x of \nS,, both \n(iv) dx( xl - A(T)) = dx( rZ - A(T ‘)) and \n(v) d&Z - L(T)) = d,(xz - L(T’)). \nThen lim n+cc r,/t, = I. \nWe have used (iv) and (v) in the statement of Theorem 6.6 because it may \nbe viewed as a continuation of Theorem 5.2. \n",
+      "source_page": 27,
+      "source_statement": "THEOREM 6.6 [12]. Let t, be the number of nonisomorphic trees on n \nvertices. Let r,, be the number of such trees T for which there is a \nnonisomorphic tree T’ such that, simultaneously, for every character x of \nS,, both \n(iv) dx( xl - A(T)) = dx( rZ - A(T ‘)) and \n(v) d&Z - L(T)) = d,(xz - L(T’)). \nThen lim n+cc r,/t, = I. \nWe have used (iv) and (v) in the statement of Theorem 6.6 because it may \nbe viewed as a continuation of Theorem 5.2.",
+      "canonical_statement": "THEOREM 6.6 [12]. Let t, be the number of nonisomorphic trees on n \nvertices. Let r,, be the number of such trees T for which there is a \nnonisomorphic tree T’ such that, simultaneously, for every character x of \nS,, both \n(iv) dx( xl - A(T)) = dx( rZ - A(T ‘)) and \n(v) d&Z - L(T)) = d,(xz - L(T’)). \nThen lim n+cc r,/t, = I. \nWe have used (iv) and (v) in the statement of Theorem 6.6 because it may \nbe viewed as a continuation of Theorem 5.2.",
+      "mathematical_statement": "THEOREM 6.6 [12]. Let t, be the number of nonisomorphic trees on n \nvertices. Let r,, be the number of such trees T for which there is a \nnonisomorphic tree T’ such that, simultaneously, for every character x of \nS,, both \n(iv) dx( xl - A(T)) = dx( rZ - A(T ‘)) and \n(v) d&Z - L(T)) = d,(xz - L(T’)). \nThen lim n+cc r,/t, = I. \nWe have used (iv) and (v) in the statement of Theorem 6.6 because it may \nbe viewed as a continuation of Theorem 5.2.",
+      "dependencies": [
+        "n0003"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "t_n 为 n 阶非同构树数，r_n 计满足所述伙伴条件的树。",
+      "source_spans": [
+        {
+          "page": 27,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 31,
+          "start_offset": 1501,
+          "end_offset": 1948,
+          "text": "THEOREM 6.6 [12]. Let t, be the number of nonisomorphic trees on n \nvertices. Let r,, be the number of such trees T for which there is a \nnonisomorphic tree T’ such that, simultaneously, for every character x of \nS,, both \n(iv) dx( xl - A(T)) = dx( rZ - A(T ‘)) and \n(v) d&Z - L(T)) = d,(xz - L(T’)). \nThen lim n+cc r,/t, = I. \nWe have used (iv) and (v) in the statement of Theorem 6.6 because it may \nbe viewed as a continuation of Theorem 5.2. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0069",
+      "label": "关联矩阵与普通及加权图拉普拉斯矩阵",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全文；加权定义适用于正实边权图",
+      "source_text": "Let G = (V, E) be a graph with vertex set V = V(G) = {u,, 02,. . . , wn} \nand edge set E = E(G) = {el, e2,. . . , e,). For each edge ej = {vi, ok), \nchoose one of ui, vk to be the positive “end’ of ej and the other to be the \nnegative “end.” Thus G is given an orientation [ll]. The vertex-edge inci- \ndence matrix (or “cross-linking matrix” [33]) afforded by an orientation of G \nis the n-by-m matrix Q = Q(G) = (qi .I, where qij = + 1 if q is the positive \nend of ej, - 1 if it is the negative en d , and 0 otherwise. \n",
+      "source_page": 1,
+      "source_statement": "Let G = (V, E) be a graph with vertex set V = V(G) = {u,, 02,. . . , wn} \nand edge set E = E(G) = {el, e2,. . . , e,). For each edge ej = {vi, ok), \nchoose one of ui, vk to be the positive “end’ of ej and the other to be the \nnegative “end.” Thus G is given an orientation [ll]. The vertex-edge inci- \ndence matrix (or “cross-linking matrix” [33]) afforded by an orientation of G \nis the n-by-m matrix Q = Q(G) = (qi .I, where qij = + 1 if q is the positive \nend of ej, - 1 if it is the negative en d , and 0 otherwise.\nIt turns out that the Laplacian matrix, L(G) = QQt, is independent of \nthe orientation. In fact, L(G) = D(G) - A(G), where D(G) is the diagonal \nmatrix of vertex degrees and A(G) is the (0,l) adjacency matrix. One may \nalso describe L(G) by means of its quadratic form \nxL(G)xt = C(ri -xj)z> \nwhere x = (x,, x2,..., x,,), and the sum is over the pairs i < j for which \n(4,~~) E E. So L(G) is a symmetric, positive semidefinite, singular M-matrix. \nWe are primarily interested in nondirected graphs without loops or \nmultiple edges. However, many of the results we discuss have extensions to \nedge weighted graphs. A C-edge-weighted graph, Cc, is a pair consisting of a \ngraph G and a positive real-valued function C of its edges. The function C is \nmost conveniently described as an n-by-n, symmetric, nonnegative matrix \nC = (cij) with the property that ci. > 0 if and only if (vi, uj} E E. With ri \ndenoting the ith row sum of C, define L(G,) = diag(r,, r2,. . . , r,> - C. \nAnother way to describe L(Gc) is by means of its quadratic form: \nxL(Gc)xt = ccij( xi - xj)‘, \nwhere, as before, the sum is over the pairs i < j for which {z)~, v~} E E.",
+      "canonical_statement": "Let G = (V, E) be a graph with vertex set V = V(G) = {u,, 02,. . . , wn} \nand edge set E = E(G) = {el, e2,. . . , e,). For each edge ej = {vi, ok), \nchoose one of ui, vk to be the positive “end’ of ej and the other to be the \nnegative “end.” Thus G is given an orientation [ll]. The vertex-edge inci- \ndence matrix (or “cross-linking matrix” [33]) afforded by an orientation of G \nis the n-by-m matrix Q = Q(G) = (qi .I, where qij = + 1 if q is the positive \nend of ej, - 1 if it is the negative en d , and 0 otherwise.\nIt turns out that the Laplacian matrix, L(G) = QQt, is independent of \nthe orientation. In fact, L(G) = D(G) - A(G), where D(G) is the diagonal \nmatrix of vertex degrees and A(G) is the (0,l) adjacency matrix. One may \nalso describe L(G) by means of its quadratic form \nxL(G)xt = C(ri -xj)z> \nwhere x = (x,, x2,..., x,,), and the sum is over the pairs i < j for which \n(4,~~) E E. So L(G) is a symmetric, positive semidefinite, singular M-matrix. \nWe are primarily interested in nondirected graphs without loops or \nmultiple edges. However, many of the results we discuss have extensions to \nedge weighted graphs. A C-edge-weighted graph, Cc, is a pair consisting of a \ngraph G and a positive real-valued function C of its edges. The function C is \nmost conveniently described as an n-by-n, symmetric, nonnegative matrix \nC = (cij) with the property that ci. > 0 if and only if (vi, uj} E E. With ri \ndenoting the ith row sum of C, define L(G,) = diag(r,, r2,. . . , r,> - C. \nAnother way to describe L(Gc) is by means of its quadratic form: \nxL(Gc)xt = ccij( xi - xj)‘, \nwhere, as before, the sum is over the pairs i < j for which {z)~, v~} E E.",
+      "mathematical_statement": "Let G = (V, E) be a graph with vertex set V = V(G) = {u,, 02,. . . , wn} \nand edge set E = E(G) = {el, e2,. . . , e,). For each edge ej = {vi, ok), \nchoose one of ui, vk to be the positive “end’ of ej and the other to be the \nnegative “end.” Thus G is given an orientation [ll]. The vertex-edge inci- \ndence matrix (or “cross-linking matrix” [33]) afforded by an orientation of G \nis the n-by-m matrix Q = Q(G) = (qi .I, where qij = + 1 if q is the positive \nend of ej, - 1 if it is the negative en d , and 0 otherwise.\nIt turns out that the Laplacian matrix, L(G) = QQt, is independent of \nthe orientation. In fact, L(G) = D(G) - A(G), where D(G) is the diagonal \nmatrix of vertex degrees and A(G) is the (0,l) adjacency matrix. One may \nalso describe L(G) by means of its quadratic form \nxL(G)xt = C(ri -xj)z> \nwhere x = (x,, x2,..., x,,), and the sum is over the pairs i < j for which \n(4,~~) E E. So L(G) is a symmetric, positive semidefinite, singular M-matrix. \nWe are primarily interested in nondirected graphs without loops or \nmultiple edges. However, many of the results we discuss have extensions to \nedge weighted graphs. A C-edge-weighted graph, Cc, is a pair consisting of a \ngraph G and a positive real-valued function C of its edges. The function C is \nmost conveniently described as an n-by-n, symmetric, nonnegative matrix \nC = (cij) with the property that ci. > 0 if and only if (vi, uj} E E. With ri \ndenoting the ith row sum of C, define L(G,) = diag(r,, r2,. . . , r,> - C. \nAnother way to describe L(Gc) is by means of its quadratic form: \nxL(Gc)xt = ccij( xi - xj)‘, \nwhere, as before, the sum is over the pairs i < j for which {z)~, v~} E E.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "有限无向无环无重边图；关联矩阵使用任意选定的边方向。加权情形中边权为正，对称非负权矩阵的正元素恰对应图的边，行和用于定义加权拉普拉斯矩阵。",
+      "source_spans": [
+        {
+          "page": 1,
+          "role": "statement",
+          "start_line": 16,
+          "end_line": 22,
+          "start_offset": 744,
+          "end_offset": 1265,
+          "text": "Let G = (V, E) be a graph with vertex set V = V(G) = {u,, 02,. . . , wn} \nand edge set E = E(G) = {el, e2,. . . , e,). For each edge ej = {vi, ok), \nchoose one of ui, vk to be the positive “end’ of ej and the other to be the \nnegative “end.” Thus G is given an orientation [ll]. The vertex-edge inci- \ndence matrix (or “cross-linking matrix” [33]) afforded by an orientation of G \nis the n-by-m matrix Q = Q(G) = (qi .I, where qij = + 1 if q is the positive \nend of ej, - 1 if it is the negative en d , and 0 otherwise. \n"
+        },
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 18,
+          "start_offset": 20,
+          "end_offset": 1168,
+          "text": "It turns out that the Laplacian matrix, L(G) = QQt, is independent of \nthe orientation. In fact, L(G) = D(G) - A(G), where D(G) is the diagonal \nmatrix of vertex degrees and A(G) is the (0,l) adjacency matrix. One may \nalso describe L(G) by means of its quadratic form \nxL(G)xt = C(ri -xj)z> \nwhere x = (x,, x2,..., x,,), and the sum is over the pairs i < j for which \n(4,~~) E E. So L(G) is a symmetric, positive semidefinite, singular M-matrix. \nWe are primarily interested in nondirected graphs without loops or \nmultiple edges. However, many of the results we discuss have extensions to \nedge weighted graphs. A C-edge-weighted graph, Cc, is a pair consisting of a \ngraph G and a positive real-valued function C of its edges. The function C is \nmost conveniently described as an n-by-n, symmetric, nonnegative matrix \nC = (cij) with the property that ci. > 0 if and only if (vi, uj} E E. With ri \ndenoting the ith row sum of C, define L(G,) = diag(r,, r2,. . . , r,> - C. \nAnother way to describe L(Gc) is by means of its quadratic form: \nxL(Gc)xt = ccij( xi - xj)‘, \nwhere, as before, the sum is over the pairs i < j for which {z)~, v~} E E. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0071",
+      "label": "主子矩阵的非负与非正特征值计数界",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "对称矩阵及其任意主子矩阵",
+      "source_text": "Proof. We require the following well-known fact from matrix theory: \nSuppose that Z3 is a principal submatrix of the symmetric matrix A. Then the \nnumber of nonnegative (respectively, nonpositive) eigenvalues of B is a lower \nbound for the number of nonnegative (respectively, nonpositive) eigenvalues \nof A. Suppose S = {vr,va,. . . , vJ is an independent set of vertices. Let B \n",
+      "source_page": 10,
+      "source_statement": "Proof. We require the following well-known fact from matrix theory: \nSuppose that Z3 is a principal submatrix of the symmetric matrix A. Then the \nnumber of nonnegative (respectively, nonpositive) eigenvalues of B is a lower \nbound for the number of nonnegative (respectively, nonpositive) eigenvalues \nof A. Suppose S = {vr,va,. . . , vJ is an independent set of vertices. Let B",
+      "canonical_statement": "Proof. We require the following well-known fact from matrix theory: \nSuppose that Z3 is a principal submatrix of the symmetric matrix A. Then the \nnumber of nonnegative (respectively, nonpositive) eigenvalues of B is a lower \nbound for the number of nonnegative (respectively, nonpositive) eigenvalues \nof A. Suppose S = {vr,va,. . . , vJ is an independent set of vertices. Let B",
+      "mathematical_statement": "Proof. We require the following well-known fact from matrix theory: \nSuppose that Z3 is a principal submatrix of the symmetric matrix A. Then the \nnumber of nonnegative (respectively, nonpositive) eigenvalues of B is a lower \nbound for the number of nonnegative (respectively, nonpositive) eigenvalues \nof A. Suppose S = {vr,va,. . . , vJ is an independent set of vertices. Let B",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "A为对称矩阵，B为A的主子矩阵；分别比较非负和非正特征值的个数，包含零特征值。",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 17,
+          "end_line": 21,
+          "start_offset": 865,
+          "end_offset": 1246,
+          "text": "Proof. We require the following well-known fact from matrix theory: \nSuppose that Z3 is a principal submatrix of the symmetric matrix A. Then the \nnumber of nonnegative (respectively, nonpositive) eigenvalues of B is a lower \nbound for the number of nonnegative (respectively, nonpositive) eigenvalues \nof A. Suppose S = {vr,va,. . . , vJ is an independent set of vertices. Let B \n"
+        }
+      ]
+    },
+    {
+      "id": "n0073",
+      "label": "补图拉普拉斯矩阵恒等式",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "任意n阶简单无向图及其补图",
+      "source_text": "Denote the complement of G (in K,) by G”, and let J,, be the n-by-n \nmatrix each of whose entries is 1. Then, as observed in [5], L(G) + L(G”) = \nL( K,) = nZ,, - 1,. It follows that \n",
+      "source_page": 6,
+      "source_statement": "Denote the complement of G (in K,) by G”, and let J,, be the n-by-n \nmatrix each of whose entries is 1. Then, as observed in [5], L(G) + L(G”) = \nL( K,) = nZ,, - 1,. It follows that",
+      "canonical_statement": "Denote the complement of G (in K,) by G”, and let J,, be the n-by-n \nmatrix each of whose entries is 1. Then, as observed in [5], L(G) + L(G”) = \nL( K,) = nZ,, - 1,. It follows that",
+      "mathematical_statement": "Denote the complement of G (in K,) by G”, and let J,, be the n-by-n \nmatrix each of whose entries is 1. Then, as observed in [5], L(G) + L(G”) = \nL( K,) = nZ,, - 1,. It follows that",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G为n阶简单无向图；补图取于同一顶点集上的完全图；J为n阶全1矩阵，I为单位矩阵，L采用全文的图拉普拉斯定义。\n原文沿用的对象：n0069",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 4,
+          "start_offset": 20,
+          "end_offset": 203,
+          "text": "Denote the complement of G (in K,) by G”, and let J,, be the n-by-n \nmatrix each of whose entries is 1. Then, as observed in [5], L(G) + L(G”) = \nL( K,) = nZ,, - 1,. It follows that \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0069",
+          "quote": "Denote the complement of G (in K,) by G”, and let J,, be the n-by-n \nmatrix each of whose entries is 1. Then, as observed in [5], L(G) + L(G”) = \nL( K,) = nZ,, - 1,. It follows that ",
+          "evidence": {
+            "page": 6,
+            "start_line": 2,
+            "end_line": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0074",
+      "label": "拉普拉斯谱及特征值排序记号",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全文的拉普拉斯谱记号",
+      "source_text": "they have the same eigenvalues. Denote the spectrum of L(G) by \nS(G) = (A,, A,,..., A,), \nwhere we assume the eigenvalues to be arranged in nonincreasing order: \nA, > A, > *** > A,, = 0. When more than one graph is under discussion, we \nmay write hi(G) instead of Ai. It follows, e.g. from the matrix-tree theorem, \n",
+      "source_page": 5,
+      "source_statement": "they have the same eigenvalues. Denote the spectrum of L(G) by \nS(G) = (A,, A,,..., A,), \nwhere we assume the eigenvalues to be arranged in nonincreasing order: \nA, > A, > *** > A,, = 0. When more than one graph is under discussion, we \nmay write hi(G) instead of Ai. It follows, e.g. from the matrix-tree theorem,",
+      "canonical_statement": "they have the same eigenvalues. Denote the spectrum of L(G) by \nS(G) = (A,, A,,..., A,), \nwhere we assume the eigenvalues to be arranged in nonincreasing order: \nA, > A, > *** > A,, = 0. When more than one graph is under discussion, we \nmay write hi(G) instead of Ai. It follows, e.g. from the matrix-tree theorem,",
+      "mathematical_statement": "they have the same eigenvalues. Denote the spectrum of L(G) by \nS(G) = (A,, A,,..., A,), \nwhere we assume the eigenvalues to be arranged in nonincreasing order: \nA, > A, > *** > A,, = 0. When more than one graph is under discussion, we \nmay write hi(G) instead of Ai. It follows, e.g. from the matrix-tree theorem,",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 为文中有限图，L(G) 为其拉普拉斯矩阵；谱按重数列出，特征值按非增次序排列，多图比较时标明图参数。\n原文沿用的对象：n0069",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 27,
+          "start_offset": 263,
+          "end_offset": 579,
+          "text": "they have the same eigenvalues. Denote the spectrum of L(G) by \nS(G) = (A,, A,,..., A,), \nwhere we assume the eigenvalues to be arranged in nonincreasing order: \nA, > A, > *** > A,, = 0. When more than one graph is under discussion, we \nmay write hi(G) instead of Ai. It follows, e.g. from the matrix-tree theorem, \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0069",
+          "quote": "they have the same eigenvalues. Denote the spectrum of L(G) by \nS(G) = (A,, A,,..., A,), \nwhere we assume the eigenvalues to be arranged in nonincreasing order: \nA, > A, > *** > A,, = 0. When more than one graph is under discussion, we \nmay write hi(G) instead of Ai. It follows, e.g. from the matrix-tree theorem, ",
+          "evidence": {
+            "page": 5,
+            "start_line": 23,
+            "end_line": 27
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0075",
+      "label": "拉普拉斯永久多项式",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "有限无向简单图的拉普拉斯永久多项式",
+      "source_text": "Now, per L(G) is just the constant coefficient in the Laplacian permunen- \ntal polynomial \nfc(x) = per[xZ -L(G)] = 2 (-l)tat(G)x”-t. \nt=o \n",
+      "source_page": 24,
+      "source_statement": "Now, per L(G) is just the constant coefficient in the Laplacian permunen- \ntal polynomial \nfc(x) = per[xZ -L(G)] = 2 (-l)tat(G)x”-t. \nt=o",
+      "canonical_statement": "Now, per L(G) is just the constant coefficient in the Laplacian permunen- \ntal polynomial \nfc(x) = per[xZ -L(G)] = 2 (-l)tat(G)x”-t. \nt=o",
+      "mathematical_statement": "Now, per L(G) is just the constant coefficient in the Laplacian permunen- \ntal polynomial \nfc(x) = per[xZ -L(G)] = 2 (-l)tat(G)x”-t. \nt=o",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 为本文的有限无向简单图，L(G) 为其拉普拉斯矩阵，per 为方阵永久式；多项式采用原文的交替符号系数记号。\n原文沿用的对象：n0061、n0069",
+      "source_spans": [
+        {
+          "page": 24,
+          "role": "statement",
+          "start_line": 24,
+          "end_line": 27,
+          "start_offset": 1351,
+          "end_offset": 1490,
+          "text": "Now, per L(G) is just the constant coefficient in the Laplacian permunen- \ntal polynomial \nfc(x) = per[xZ -L(G)] = 2 (-l)tat(G)x”-t. \nt=o \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0061",
+          "quote": "Now, per L(G) is just the constant coefficient in the Laplacian permunen- \ntal polynomial \nfc(x) = per[xZ -L(G)] = 2 (-l)tat(G)x”-t. \nt=o ",
+          "evidence": {
+            "page": 24,
+            "start_line": 24,
+            "end_line": 27
+          }
+        },
+        {
+          "id": "n0069",
+          "quote": "Now, per L(G) is just the constant coefficient in the Laplacian permunen- \ntal polynomial \nfc(x) = per[xZ -L(G)] = 2 (-l)tat(G)x”-t. \nt=o ",
+          "evidence": {
+            "page": 24,
+            "start_line": 24,
+            "end_line": 27
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0076",
+      "label": "Schur 定理给出的永久式与行列式系数比较",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "定理6.3左侧系数不等式的外部依据",
+      "source_text": "THEOREM 6.3. Let G be a connected graph on n vertices. Then a,,(G) = \nb,(G) = c,(G) = 1, a,(G) = b,(G) = 2c,(G) = 2m, and \na,(G) a b,(G) 2 (t + l)ct(G>, l<t<n. (15) \nIn (151, the left-hand inequality is immediate from Schur’s theorem [126]. \n",
+      "source_page": 25,
+      "source_statement": "THEOREM 6.3. Let G be a connected graph on n vertices. Then a,,(G) = \nb,(G) = c,(G) = 1, a,(G) = b,(G) = 2c,(G) = 2m, and \na,(G) a b,(G) 2 (t + l)ct(G>, l<t<n. (15) \nIn (151, the left-hand inequality is immediate from Schur’s theorem [126].",
+      "canonical_statement": "THEOREM 6.3. Let G be a connected graph on n vertices. Then a,,(G) = \nb,(G) = c,(G) = 1, a,(G) = b,(G) = 2c,(G) = 2m, and \na,(G) a b,(G) 2 (t + l)ct(G>, l<t<n. (15) \nIn (151, the left-hand inequality is immediate from Schur’s theorem [126].",
+      "mathematical_statement": "THEOREM 6.3. Let G be a connected graph on n vertices. Then a,,(G) = \nb,(G) = c,(G) = 1, a,(G) = b,(G) = 2c,(G) = 2m, and \na,(G) a b,(G) 2 (t + l)ct(G>, l<t<n. (15) \nIn (151, the left-hand inequality is immediate from Schur’s theorem [126].",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 为 n 阶连通图；a_t(G) 为拉普拉斯永久多项式的系数，b_t(G) 为拉普拉斯特征多项式的系数；实际使用范围为定理6.3所列的 1<t<n。",
+      "source_spans": [
+        {
+          "page": 25,
+          "role": "statement",
+          "start_line": 25,
+          "end_line": 28,
+          "start_offset": 1148,
+          "end_offset": 1390,
+          "text": "THEOREM 6.3. Let G be a connected graph on n vertices. Then a,,(G) = \nb,(G) = c,(G) = 1, a,(G) = b,(G) = 2c,(G) = 2m, and \na,(G) a b,(G) 2 (t + l)ct(G>, l<t<n. (15) \nIn (151, the left-hand inequality is immediate from Schur’s theorem [126]. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0077",
+      "label": "三类图多项式系数的比较",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "n阶连通图；等号刻画另有正文所列阶数限制",
+      "source_text": "THEOREM 6.3. Let G be a connected graph on n vertices. Then a,,(G) = \nb,(G) = c,(G) = 1, a,(G) = b,(G) = 2c,(G) = 2m, and \na,(G) a b,(G) 2 (t + l)ct(G>, l<t<n. (15) \nIn (151, the left-hand inequality is immediate from Schur’s theorem [126]. \nIn the right-hand inequality [93], equality holds for t = n - 1 if and only if G \nis a tree; if n 2 4, then equality holds for t = n - 2 if and only if it holds for \nall t if and only if G = Ki,._i. \n",
+      "source_page": 25,
+      "source_statement": "THEOREM 6.3. Let G be a connected graph on n vertices. Then a,,(G) = \nb,(G) = c,(G) = 1, a,(G) = b,(G) = 2c,(G) = 2m, and \na,(G) a b,(G) 2 (t + l)ct(G>, l<t<n. (15) \nIn (151, the left-hand inequality is immediate from Schur’s theorem [126]. \nIn the right-hand inequality [93], equality holds for t = n - 1 if and only if G \nis a tree; if n 2 4, then equality holds for t = n - 2 if and only if it holds for \nall t if and only if G = Ki,._i.",
+      "canonical_statement": "THEOREM 6.3. Let G be a connected graph on n vertices. Then a,,(G) = \nb,(G) = c,(G) = 1, a,(G) = b,(G) = 2c,(G) = 2m, and \na,(G) a b,(G) 2 (t + l)ct(G>, l<t<n. (15) \nIn (151, the left-hand inequality is immediate from Schur’s theorem [126]. \nIn the right-hand inequality [93], equality holds for t = n - 1 if and only if G \nis a tree; if n 2 4, then equality holds for t = n - 2 if and only if it holds for \nall t if and only if G = Ki,._i.",
+      "mathematical_statement": "THEOREM 6.3. Let G be a connected graph on n vertices. Then a,,(G) = \nb,(G) = c,(G) = 1, a,(G) = b,(G) = 2c,(G) = 2m, and \na,(G) a b,(G) 2 (t + l)ct(G>, l<t<n. (15) \nIn (151, the left-hand inequality is immediate from Schur’s theorem [126]. \nIn the right-hand inequality [93], equality holds for t = n - 1 if and only if G \nis a tree; if n 2 4, then equality holds for t = n - 2 if and only if it holds for \nall t if and only if G = Ki,._i.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G为n阶连通图，m为边数；a_t、b_t、c_t分别采用第24页永久多项式、第25页式(14)及色多项式展开的系数约定。等号刻画中的n≥4限制只作用于倒数第二阶及全部阶同时取等的等价断言。\n原文沿用的对象：n0075、n0063、n0048",
+      "source_spans": [
+        {
+          "page": 25,
+          "role": "proof",
+          "start_line": 28,
+          "end_line": 31,
+          "start_offset": 1314,
+          "end_offset": 1590,
+          "text": "In (151, the left-hand inequality is immediate from Schur’s theorem [126]. \nIn the right-hand inequality [93], equality holds for t = n - 1 if and only if G \nis a tree; if n 2 4, then equality holds for t = n - 2 if and only if it holds for \nall t if and only if G = Ki,._i. \n"
+        },
+        {
+          "page": 24,
+          "role": "context",
+          "start_line": 24,
+          "end_line": 27,
+          "start_offset": 1351,
+          "end_offset": 1490,
+          "text": "Now, per L(G) is just the constant coefficient in the Laplacian permunen- \ntal polynomial \nfc(x) = per[xZ -L(G)] = 2 (-l)tat(G)x”-t. \nt=o \n"
+        },
+        {
+          "page": 25,
+          "role": "context",
+          "start_line": 10,
+          "end_line": 14,
+          "start_offset": 614,
+          "end_offset": 716,
+          "text": "Denote the characteristic polynomial of L(G) by \nn-l \ndet[xZ - L(G)] = c ( -l)tb,(G)x”-t. \nt=a \n(14) \n"
+        },
+        {
+          "page": 25,
+          "role": "context",
+          "start_line": 21,
+          "end_line": 31,
+          "start_offset": 1061,
+          "end_offset": 1590,
+          "text": "As in (lo), denote the chromatic polynomial of G by \nn-1 \np&x) = c (-l)“~~(G)x”? \nt=o \nTHEOREM 6.3. Let G be a connected graph on n vertices. Then a,,(G) = \nb,(G) = c,(G) = 1, a,(G) = b,(G) = 2c,(G) = 2m, and \na,(G) a b,(G) 2 (t + l)ct(G>, l<t<n. (15) \nIn (151, the left-hand inequality is immediate from Schur’s theorem [126]. \nIn the right-hand inequality [93], equality holds for t = n - 1 if and only if G \nis a tree; if n 2 4, then equality holds for t = n - 2 if and only if it holds for \nall t if and only if G = Ki,._i. \n"
+        },
+        {
+          "page": 25,
+          "role": "statement",
+          "start_line": 25,
+          "end_line": 31,
+          "start_offset": 1148,
+          "end_offset": 1590,
+          "text": "THEOREM 6.3. Let G be a connected graph on n vertices. Then a,,(G) = \nb,(G) = c,(G) = 1, a,(G) = b,(G) = 2c,(G) = 2m, and \na,(G) a b,(G) 2 (t + l)ct(G>, l<t<n. (15) \nIn (151, the left-hand inequality is immediate from Schur’s theorem [126]. \nIn the right-hand inequality [93], equality holds for t = n - 1 if and only if G \nis a tree; if n 2 4, then equality holds for t = n - 2 if and only if it holds for \nall t if and only if G = Ki,._i. \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0075",
+          "quote": "Now, per L(G) is just the constant coefficient in the Laplacian permunen- \ntal polynomial \nfc(x) = per[xZ -L(G)] = 2 (-l)tat(G)x”-t. \nt=o ",
+          "evidence": {
+            "page": 24,
+            "start_line": 24,
+            "end_line": 27
+          }
+        },
+        {
+          "id": "n0063",
+          "quote": "Now, per L(G) is just the constant coefficient in the Laplacian permunen- \ntal polynomial \nfc(x) = per[xZ -L(G)] = 2 (-l)tat(G)x”-t. \nt=o ",
+          "evidence": {
+            "page": 24,
+            "start_line": 24,
+            "end_line": 27
+          }
+        },
+        {
+          "id": "n0048",
+          "quote": "Now, per L(G) is just the constant coefficient in the Laplacian permunen- \ntal polynomial \nfc(x) = per[xZ -L(G)] = 2 (-l)tat(G)x”-t. \nt=o ",
+          "evidence": {
+            "page": 24,
+            "start_line": 24,
+            "end_line": 27
+          }
+        },
+        {
+          "id": "n0083",
+          "quote": "chromatic polynomial of G",
+          "evidence": {
+            "page": 25,
+            "start_line": 21,
+            "end_line": 31
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0079",
+      "label": "顶点集的分隔定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "任意图及其顶点集划分",
+      "source_text": "sense: A subset C c V(G) is said to separate vertex sets X and Y if(i) X, Y, \nand C partition V(G), and (“> u no vertex of X is adjacent to a vertex of Y. It \n",
+      "source_page": 16,
+      "source_statement": "sense: A subset C c V(G) is said to separate vertex sets X and Y if(i) X, Y, \nand C partition V(G), and (“> u no vertex of X is adjacent to a vertex of Y. It",
+      "canonical_statement": "sense: A subset C c V(G) is said to separate vertex sets X and Y if(i) X, Y, \nand C partition V(G), and (“> u no vertex of X is adjacent to a vertex of Y. It",
+      "mathematical_statement": "sense: A subset C c V(G) is said to separate vertex sets X and Y if(i) X, Y, \nand C partition V(G), and (“> u no vertex of X is adjacent to a vertex of Y. It",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 为图；X、Y、C 为其顶点子集。定义同时要求三者划分 V(G) 及不存在连接 X 与 Y 的边；第5—6行关于寻找小分隔集及平衡两侧大小的兴趣不属于定义条件。",
+      "source_spans": [
+        {
+          "page": 16,
+          "role": "statement",
+          "start_line": 3,
+          "end_line": 4,
+          "start_offset": 98,
+          "end_offset": 257,
+          "text": "sense: A subset C c V(G) is said to separate vertex sets X and Y if(i) X, Y, \nand C partition V(G), and (“> u no vertex of X is adjacent to a vertex of Y. It \n"
+        }
+      ]
+    },
+    {
+      "id": "n0080",
+      "label": "代数连通度定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全文的图代数连通度记号",
+      "source_text": "Recall that the algebraic connectivity is a(G) = A,_ i(G). We begin this \nsection with an early result of Fiedler. \n",
+      "source_page": 13,
+      "source_statement": "Recall that the algebraic connectivity is a(G) = A,_ i(G). We begin this \nsection with an early result of Fiedler.",
+      "canonical_statement": "Recall that the algebraic connectivity is a(G) = A,_ i(G). We begin this \nsection with an early result of Fiedler.",
+      "mathematical_statement": "Recall that the algebraic connectivity is a(G) = A,_ i(G). We begin this \nsection with an early result of Fiedler.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G为n阶图；拉普拉斯特征值沿用全文的降序排列记号，a(G)为其中的次小特征值。\n原文沿用的对象：n0074",
+      "source_spans": [
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 18,
+          "end_line": 19,
+          "start_offset": 1006,
+          "end_offset": 1122,
+          "text": "Recall that the algebraic connectivity is a(G) = A,_ i(G). We begin this \nsection with an early result of Fiedler. \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0074",
+          "quote": "Recall that the algebraic connectivity is a(G) = A,_ i(G). We begin this \nsection with an early result of Fiedler. ",
+          "evidence": {
+            "page": 13,
+            "start_line": 18,
+            "end_line": 19
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0081",
+      "label": "区间内拉普拉斯特征值计数",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全文的区间谱计数记号",
+      "source_text": "an interval of the real line, denote by m,(Z) the number of eigenvalues of \nL(G), multiplicities included, that belong to 1. Then m,(Z) is a natural \nextension of m,(A). \n",
+      "source_page": 10,
+      "source_statement": "m,(l) and the viscosity of polydimethylsiloxane is discussed in [llO]. If Z is\nan interval of the real line, denote by m,(Z) the number of eigenvalues of \nL(G), multiplicities included, that belong to 1. Then m,(Z) is a natural \nextension of m,(A).",
+      "canonical_statement": "m,(l) and the viscosity of polydimethylsiloxane is discussed in [llO]. If Z is\nan interval of the real line, denote by m,(Z) the number of eigenvalues of \nL(G), multiplicities included, that belong to 1. Then m,(Z) is a natural \nextension of m,(A).",
+      "mathematical_statement": "m,(l) and the viscosity of polydimethylsiloxane is discussed in [llO]. If Z is\nan interval of the real line, denote by m,(Z) the number of eigenvalues of \nL(G), multiplicities included, that belong to 1. Then m,(Z) is a natural \nextension of m,(A).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G为图，L(G)为其拉普拉斯矩阵；I为实数轴上的区间，计数包含特征值重数。\n原文沿用的对象：n0069",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 4,
+          "start_offset": 20,
+          "end_offset": 191,
+          "text": "an interval of the real line, denote by m,(Z) the number of eigenvalues of \nL(G), multiplicities included, that belong to 1. Then m,(Z) is a natural \nextension of m,(A). \n"
+        },
+        {
+          "page": 9,
+          "role": "statement",
+          "start_line": 36,
+          "end_line": 36,
+          "start_offset": 2165,
+          "end_offset": 2243,
+          "text": "m,(l) and the viscosity of polydimethylsiloxane is discussed in [llO]. If Z is"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0069",
+          "quote": "an interval of the real line, denote by m,(Z) the number of eigenvalues of \nL(G), multiplicities included, that belong to 1. Then m,(Z) is a natural \nextension of m,(A). ",
+          "evidence": {
+            "page": 10,
+            "start_line": 2,
+            "end_line": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0082",
+      "label": "图阶数记号",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "n阶树及其直径d",
+      "source_text": "[d/2], the greatest integer in d/2, and m,(2, n] > [d/2].",
+      "source_page": 10,
+      "source_statement": "[d/2], the greatest integer in d/2, and m,(2, n] > [d/2].",
+      "canonical_statement": "[d/2], the greatest integer in d/2, and m,(2, n] > [d/2].",
+      "mathematical_statement": "自然数 n 表示有限图 G 的顶点数，图的顶点类型取 Fin n；在树直径定理处 n 同样表示树的阶数。",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "自然数 n 表示有限图 G 的顶点数，图的顶点类型取 Fin n；在树直径定理处 n 同样表示树的阶数。",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 31,
+          "end_line": 31,
+          "start_offset": 1765,
+          "end_offset": 1824,
+          "text": "[d/2], the greatest integer in d/2, and m,(2, n] > [d/2]. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0083",
+      "label": "色多项式的抽象接口",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "n阶连通无向简单图",
+      "source_text": "As in (lo), denote the chromatic polynomial of G by",
+      "source_page": 25,
+      "source_statement": "As in (lo), denote the chromatic polynomial of G by",
+      "canonical_statement": "As in (lo), denote the chromatic polynomial of G by",
+      "mathematical_statement": "为有限图 G 配备具有色多项式语义的对象；此定义节点仅提供共享数学接口，系数关系由定理证明，不得把色多项式设为零多项式。",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "为有限图 G 配备具有色多项式语义的对象；此定义节点仅提供共享数学接口，系数关系由定理证明，不得把色多项式设为零多项式。",
+      "source_spans": [
+        {
+          "page": 25,
+          "role": "statement",
+          "start_line": 21,
+          "end_line": 21,
+          "start_offset": 1061,
+          "end_offset": 1114,
+          "text": "As in (lo), denote the chromatic polynomial of G by \n"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_n0003",
+      "inputs": [],
+      "outputs": [
+        "n0003"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0005",
+      "inputs": [
+        "n0073"
+      ],
+      "outputs": [
+        "n0005"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0018",
+      "inputs": [
+        "n0071"
+      ],
+      "outputs": [
+        "n0018"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0019",
+      "inputs": [],
+      "outputs": [
+        "n0019"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0022",
+      "inputs": [
+        "n0019",
+        "n0023"
+      ],
+      "outputs": [
+        "n0022"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 11
+    },
+    {
+      "id": "e_n0023",
+      "inputs": [],
+      "outputs": [
+        "n0023"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 11
+    },
+    {
+      "id": "e_n0027",
+      "inputs": [
+        "n0005"
+      ],
+      "outputs": [
+        "n0027"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 12
+    },
+    {
+      "id": "e_n0039",
+      "inputs": [],
+      "outputs": [
+        "n0039"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 16
+    },
+    {
+      "id": "e_n0040",
+      "inputs": [
+        "n0039"
+      ],
+      "outputs": [
+        "n0040"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 16
+    },
+    {
+      "id": "e_n0048",
+      "inputs": [],
+      "outputs": [
+        "n0048"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 18
+    },
+    {
+      "id": "e_n0057",
+      "inputs": [],
+      "outputs": [
+        "n0057"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 22
+    },
+    {
+      "id": "e_n0061",
+      "inputs": [],
+      "outputs": [
+        "n0061"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 24
+    },
+    {
+      "id": "e_n0063",
+      "inputs": [],
+      "outputs": [
+        "n0063"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 25
+    },
+    {
+      "id": "e_n0065",
+      "inputs": [
+        "n0069",
+        "n0076",
+        "n0077"
+      ],
+      "outputs": [
+        "n0065"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 25
+    },
+    {
+      "id": "e_n0068",
+      "inputs": [
+        "n0003"
+      ],
+      "outputs": [
+        "n0068"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 27
+    },
+    {
+      "id": "e_n0069",
+      "inputs": [],
+      "outputs": [
+        "n0069"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 1
+    },
+    {
+      "id": "e_n0071",
+      "inputs": [],
+      "outputs": [
+        "n0071"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0073",
+      "inputs": [],
+      "outputs": [
+        "n0073"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0074",
+      "inputs": [],
+      "outputs": [
+        "n0074"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0075",
+      "inputs": [],
+      "outputs": [
+        "n0075"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 24
+    },
+    {
+      "id": "e_n0076",
+      "inputs": [],
+      "outputs": [
+        "n0076"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 25
+    },
+    {
+      "id": "e_n0077",
+      "inputs": [],
+      "outputs": [
+        "n0077"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 25
+    },
+    {
+      "id": "e_n0079",
+      "inputs": [],
+      "outputs": [
+        "n0079"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 16
+    },
+    {
+      "id": "e_n0080",
+      "inputs": [],
+      "outputs": [
+        "n0080"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 13
+    },
+    {
+      "id": "e_n0081",
+      "inputs": [],
+      "outputs": [
+        "n0081"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0082",
+      "inputs": [],
+      "outputs": [
+        "n0082"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0083",
+      "inputs": [],
+      "outputs": [
+        "n0083"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 25
+    }
+  ]
+}

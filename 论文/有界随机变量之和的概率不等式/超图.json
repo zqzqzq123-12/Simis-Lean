@@ -1,0 +1,3057 @@
+{
+  "title": "有界随机变量之和的概率不等式",
+  "nodes": [
+    {
+      "id": "n0001",
+      "label": "和、样本均值及平均矩的记号",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局记号；独立且具有有限一、二阶矩的随机变量设置",
+      "source_text": "TET X1, X½,••, Xn be independent random variables with finite first and\n1 second moments,\nS = Xi+ ... + Xm\nX = S/n,\n1 = EX = ES/n,\no° = n var(X) = (var S)/n.\n(1.1)\n(1.2)\n(Thus if the X, have a common mean then its value is u and if they have a com-\nmon variance then its value is o?.) In section 2 upper bounds are given for the\n",
+      "source_page": 2,
+      "source_statement": "TET X1, X½,••, Xn be independent random variables with finite first and\n1 second moments,\nS = Xi+ ... + Xm\nX = S/n,\n1 = EX = ES/n,\no° = n var(X) = (var S)/n.\n(1.1)\n(1.2)\n(Thus if the X, have a common mean then its value is u and if they have a com-\nmon variance then its value is o?.) In section 2 upper bounds are given for the",
+      "canonical_statement": "TET X1, X½,••, Xn be independent random variables with finite first and\n1 second moments,\nS = Xi+ ... + Xm\nX = S/n,\n1 = EX = ES/n,\no° = n var(X) = (var S)/n.\n(1.1)\n(1.2)\n(Thus if the X, have a common mean then its value is u and if they have a com-\nmon variance then its value is o?.) In section 2 upper bounds are given for the",
+      "mathematical_statement": "TET X1, X½,••, Xn be independent random variables with finite first and\n1 second moments,\nS = Xi+ ... + Xm\nX = S/n,\n1 = EX = ES/n,\no° = n var(X) = (var S)/n.\n(1.1)\n(1.2)\n(Thus if the X, have a common mean then its value is u and if they have a com-\nmon variance then its value is o?.) In section 2 upper bounds are given for the",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "随机变量X₁,…,Xₙ独立，具有有限一阶和二阶矩；本条覆盖相邻的(1.1)、(1.2)及其解释。",
+      "source_spans": [
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 15,
+          "end_line": 24,
+          "start_offset": 689,
+          "end_offset": 1018,
+          "text": "TET X1, X½,••, Xn be independent random variables with finite first and\n1 second moments,\nS = Xi+ ... + Xm\nX = S/n,\n1 = EX = ES/n,\no° = n var(X) = (var S)/n.\n(1.1)\n(1.2)\n(Thus if the X, have a common mean then its value is u and if they have a com-\nmon variance then its value is o?.) In section 2 upper bounds are given for the\n"
+        }
+      ]
+    },
+    {
+      "id": "n0006",
+      "label": "指数矩尾界",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "positive constant. Hence\nPr{X - « ≥t} = Pr{S - ES > nt} ≤ Eeh (S-BS-n).\n(1.7)\n",
+      "source_page": 3,
+      "source_statement": "positive constant. Hence\nPr{X - « ≥t} = Pr{S - ES > nt} ≤ Eeh (S-BS-n).\n(1.7)",
+      "canonical_statement": "positive constant. Hence\nPr{X - « ≥t} = Pr{S - ES > nt} ≤ Eeh (S-BS-n).\n(1.7)",
+      "mathematical_statement": "positive constant. Hence\nPr{X - « ≥t} = Pr{S - ES > nt} ≤ Eeh (S-BS-n).\n(1.7)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "独立变量和S及h>0；按原文(1.7)的条件。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 13,
+          "end_line": 15,
+          "start_offset": 795,
+          "end_offset": 873,
+          "text": "positive constant. Hence\nPr{X - « ≥t} = Pr{S - ES > nt} ≤ Eeh (S-BS-n).\n(1.7)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0007",
+      "label": "Jensen不等式",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "s(ĘDæ)≤ŽpS(\n(1.9)\n",
+      "source_page": 3,
+      "source_statement": "s(ĘDæ)≤ŽpS(\n(1.9)",
+      "canonical_statement": "s(ĘDæ)≤ŽpS(\n(1.9)",
+      "mathematical_statement": "s(ĘDæ)≤ŽpS(\n(1.9)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "凸函数与相应可积随机变量。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 42,
+          "end_line": 43,
+          "start_offset": 2552,
+          "end_offset": 2570,
+          "text": "s(ĘDæ)≤ŽpS(\n(1.9)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0008",
+      "label": "独立有界变量的三种尾界",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "Theorem 1. If X1, X2, • • • , Xn are independent and O≤X;≤1 for i=1, • •',\nn, then for 0<t<1- «\nPr{X - м≥ť} ≤ }\n(2.1)\n=e-nio (x)\nSezni,\n(2.2)\n(2.3)\nwhere\n1\n9(4) =I -21\n- In\n=- 1\nforO < u <\n2\n(2.4)\n8(4) = 214(1- 1)\nfor -\n≤M<1.\nThe assumption 0≤X;≤1 has been made to give the bounds a simple form.\nIf instead we assume a≤X;≤b, the values « and t in the three upper bounds of\nthe theorem are to be replaced by («-a)/(b-a) and t/(b-a), respectively.*\nIf t>1-«, then under the assumptions of Theorem 1 the probability in\n(2.1) is zero. Inequality (2.1) remains true for t=1-« if the right-hand side\nis replaced by its limit as t tends to 1 - «, which is iại. In this special case the\nsign of equality in (2.1) can be attained. Indeed, if t=1-«, then Pr{X-«≥t}\n=Pr{X=1} =Pr{S=n}, and Pr{S=n} =u if\nPr{X; = 0} = 1 - M,\nPr{X; = 1} = N, i = 1,••• , n,\n(2.5)\nthat is, if S has the binomial distribution with parameters n and u.\nThe bound in (2.1) is the best that can be obtained from inequality (1.7)\nunder the assumptions of the theorem. Indeed, it is the minimum with respect\nto h of the right-hand side of (1.7) when the X; have the distribution (2.5).\nFor the special (binomial) case (2.5) the inequalities of Theorem 1 ex-\ncept for (2.2) with «<}) have been derived by Okamoto [11]. Inequality\n4 The following remarks are based on a referee's comments. If in Theorem 1 the assumption Xi≤1 is dropped\nthat is, if it is only assumed that the X; are non-negative with finite means, then Markov's inequality Pr { X -« ≥t}\n<«/(«+t) cannot be improved upon. (The bound is attained if X; takes the values 0 and n(«+t) with respective\nprobabilities t/(«+t) and «/(«+t), and X;= ••• =Xn =0 with probability one.) Thus the assumption that the\nX; are bounded on both sides is crucial to getting any improvement over Markov's bound. (The improvement\ntakes place when n and t are not too small.) Similarly, in Theorem 3 the assumption X; Sb is crucial to getting\nany improvement over the Chebyshev bound (1.6).-Further improvements could be obtained by using, instead\nof (1.7), inequalities of the form Pr|S2A| <EZc; exp h¿S, where the c¿ and h; are so chosen that, with probability\none, žci exp his 20 for S<A and 21 for S≥A. For example, if O<X¡<1, then O<S<n and hence Pr {S24}\n<E(eS -1)/(ehrA -1) for h>O. With 4 =n(u+t) and h =ho as defined in (4.7) this yields a slight improvement\nover the bounds of Theorem 1.",
+      "source_page": 4,
+      "source_statement": "Theorem 1. If X1, X2, • • • , Xn are independent and O≤X;≤1 for i=1, • •',\nn, then for 0<t<1- «\nPr{X - м≥ť} ≤ }\n(2.1)\n=e-nio (x)\nSezni,\n(2.2)\n(2.3)\nwhere\n1\n9(4) =I -21\n- In\n=- 1\nforO < u <\n2\n(2.4)\n8(4) = 214(1- 1)\nfor -\n≤M<1.\nThe assumption 0≤X;≤1 has been made to give the bounds a simple form.\nIf instead we assume a≤X;≤b, the values « and t in the three upper bounds of\nthe theorem are to be replaced by («-a)/(b-a) and t/(b-a), respectively.*\nIf t>1-«, then under the assumptions of Theorem 1 the probability in\n(2.1) is zero. Inequality (2.1) remains true for t=1-« if the right-hand side\nis replaced by its limit as t tends to 1 - «, which is iại. In this special case the\nsign of equality in (2.1) can be attained. Indeed, if t=1-«, then Pr{X-«≥t}\n=Pr{X=1} =Pr{S=n}, and Pr{S=n} =u if\nPr{X; = 0} = 1 - M,\nPr{X; = 1} = N, i = 1,••• , n,\n(2.5)\nthat is, if S has the binomial distribution with parameters n and u.\nThe bound in (2.1) is the best that can be obtained from inequality (1.7)\nunder the assumptions of the theorem. Indeed, it is the minimum with respect\nto h of the right-hand side of (1.7) when the X; have the distribution (2.5).\nFor the special (binomial) case (2.5) the inequalities of Theorem 1 ex-\ncept for (2.2) with «<}) have been derived by Okamoto [11]. Inequality\n4 The following remarks are based on a referee's comments. If in Theorem 1 the assumption Xi≤1 is dropped\nthat is, if it is only assumed that the X; are non-negative with finite means, then Markov's inequality Pr { X -« ≥t}\n<«/(«+t) cannot be improved upon. (The bound is attained if X; takes the values 0 and n(«+t) with respective\nprobabilities t/(«+t) and «/(«+t), and X;= ••• =Xn =0 with probability one.) Thus the assumption that the\nX; are bounded on both sides is crucial to getting any improvement over Markov's bound. (The improvement\ntakes place when n and t are not too small.) Similarly, in Theorem 3 the assumption X; Sb is crucial to getting\nany improvement over the Chebyshev bound (1.6).-Further improvements could be obtained by using, instead\nof (1.7), inequalities of the form Pr|S2A| <EZc; exp h¿S, where the c¿ and h; are so chosen that, with probability\none, žci exp his 20 for S<A and 21 for S≥A. For example, if O<X¡<1, then O<S<n and hence Pr {S24}\n<E(eS -1)/(ehrA -1) for h>O. With 4 =n(u+t) and h =ho as defined in (4.7) this yields a slight improvement\nover the bounds of Theorem 1.\n16\nAMERICAN STATISTICAL ASSOCIATION JOURNAL, MARCH 1963\n(2.1) for the binomial case is implicitly contained in Chernoff's paper 3,",
+      "canonical_statement": "Theorem 1. If X1, X2, • • • , Xn are independent and O≤X;≤1 for i=1, • •',\nn, then for 0<t<1- «\nPr{X - м≥ť} ≤ }\n(2.1)\n=e-nio (x)\nSezni,\n(2.2)\n(2.3)\nwhere\n1\n9(4) =I -21\n- In\n=- 1\nforO < u <\n2\n(2.4)\n8(4) = 214(1- 1)\nfor -\n≤M<1.\nThe assumption 0≤X;≤1 has been made to give the bounds a simple form.\nIf instead we assume a≤X;≤b, the values « and t in the three upper bounds of\nthe theorem are to be replaced by («-a)/(b-a) and t/(b-a), respectively.*\nIf t>1-«, then under the assumptions of Theorem 1 the probability in\n(2.1) is zero. Inequality (2.1) remains true for t=1-« if the right-hand side\nis replaced by its limit as t tends to 1 - «, which is iại. In this special case the\nsign of equality in (2.1) can be attained. Indeed, if t=1-«, then Pr{X-«≥t}\n=Pr{X=1} =Pr{S=n}, and Pr{S=n} =u if\nPr{X; = 0} = 1 - M,\nPr{X; = 1} = N, i = 1,••• , n,\n(2.5)\nthat is, if S has the binomial distribution with parameters n and u.\nThe bound in (2.1) is the best that can be obtained from inequality (1.7)\nunder the assumptions of the theorem. Indeed, it is the minimum with respect\nto h of the right-hand side of (1.7) when the X; have the distribution (2.5).\nFor the special (binomial) case (2.5) the inequalities of Theorem 1 ex-\ncept for (2.2) with «<}) have been derived by Okamoto [11]. Inequality\n4 The following remarks are based on a referee's comments. If in Theorem 1 the assumption Xi≤1 is dropped\nthat is, if it is only assumed that the X; are non-negative with finite means, then Markov's inequality Pr { X -« ≥t}\n<«/(«+t) cannot be improved upon. (The bound is attained if X; takes the values 0 and n(«+t) with respective\nprobabilities t/(«+t) and «/(«+t), and X;= ••• =Xn =0 with probability one.) Thus the assumption that the\nX; are bounded on both sides is crucial to getting any improvement over Markov's bound. (The improvement\ntakes place when n and t are not too small.) Similarly, in Theorem 3 the assumption X; Sb is crucial to getting\nany improvement over the Chebyshev bound (1.6).-Further improvements could be obtained by using, instead\nof (1.7), inequalities of the form Pr|S2A| <EZc; exp h¿S, where the c¿ and h; are so chosen that, with probability\none, žci exp his 20 for S<A and 21 for S≥A. For example, if O<X¡<1, then O<S<n and hence Pr {S24}\n<E(eS -1)/(ehrA -1) for h>O. With 4 =n(u+t) and h =ho as defined in (4.7) this yields a slight improvement\nover the bounds of Theorem 1.\n16\nAMERICAN STATISTICAL ASSOCIATION JOURNAL, MARCH 1963\n(2.1) for the binomial case is implicitly contained in Chernoff's paper 3,",
+      "mathematical_statement": "Theorem 1. If X1, X2, • • • , Xn are independent and O≤X;≤1 for i=1, • •',\nn, then for 0<t<1- «\nPr{X - м≥ť} ≤ }\n(2.1)\n=e-nio (x)\nSezni,\n(2.2)\n(2.3)\nwhere\n1\n9(4) =I -21\n- In\n=- 1\nforO < u <\n2\n(2.4)\n8(4) = 214(1- 1)\nfor -\n≤M<1.\nThe assumption 0≤X;≤1 has been made to give the bounds a simple form.\nIf instead we assume a≤X;≤b, the values « and t in the three upper bounds of\nthe theorem are to be replaced by («-a)/(b-a) and t/(b-a), respectively.*\nIf t>1-«, then under the assumptions of Theorem 1 the probability in\n(2.1) is zero. Inequality (2.1) remains true for t=1-« if the right-hand side\nis replaced by its limit as t tends to 1 - «, which is iại. In this special case the\nsign of equality in (2.1) can be attained. Indeed, if t=1-«, then Pr{X-«≥t}\n=Pr{X=1} =Pr{S=n}, and Pr{S=n} =u if\nPr{X; = 0} = 1 - M,\nPr{X; = 1} = N, i = 1,••• , n,\n(2.5)\nthat is, if S has the binomial distribution with parameters n and u.\nThe bound in (2.1) is the best that can be obtained from inequality (1.7)\nunder the assumptions of the theorem. Indeed, it is the minimum with respect\nto h of the right-hand side of (1.7) when the X; have the distribution (2.5).\nFor the special (binomial) case (2.5) the inequalities of Theorem 1 ex-\ncept for (2.2) with «<}) have been derived by Okamoto [11]. Inequality\n4 The following remarks are based on a referee's comments. If in Theorem 1 the assumption Xi≤1 is dropped\nthat is, if it is only assumed that the X; are non-negative with finite means, then Markov's inequality Pr { X -« ≥t}\n<«/(«+t) cannot be improved upon. (The bound is attained if X; takes the values 0 and n(«+t) with respective\nprobabilities t/(«+t) and «/(«+t), and X;= ••• =Xn =0 with probability one.) Thus the assumption that the\nX; are bounded on both sides is crucial to getting any improvement over Markov's bound. (The improvement\ntakes place when n and t are not too small.) Similarly, in Theorem 3 the assumption X; Sb is crucial to getting\nany improvement over the Chebyshev bound (1.6).-Further improvements could be obtained by using, instead\nof (1.7), inequalities of the form Pr|S2A| <EZc; exp h¿S, where the c¿ and h; are so chosen that, with probability\none, žci exp his 20 for S<A and 21 for S≥A. For example, if O<X¡<1, then O<S<n and hence Pr {S24}\n<E(eS -1)/(ehrA -1) for h>O. With 4 =n(u+t) and h =ho as defined in (4.7) this yields a slight improvement\nover the bounds of Theorem 1.\n16\nAMERICAN STATISTICAL ASSOCIATION JOURNAL, MARCH 1963\n(2.1) for the binomial case is implicitly contained in Chernoff's paper 3,",
+      "dependencies": [
+        "n0006",
+        "n0042",
+        "n0045",
+        "n0009",
+        "n0011"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X=n^{-1}\\sum_iX_i，\\mu=EX；X_i独立且0≤X_i≤1，0<t<1−\\mu。",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 40,
+          "start_offset": 188,
+          "end_offset": 844,
+          "text": "We now prove Theorem 1. By (1.7) and (1.8) we have for h >0\nPriX - M≥t} ≤e-hne-hnu ||| Eehzi.\ni=1\n(4.3)\nBy assumption O≤X:≤1. Let Mi=EX;. Then nu=M1tM2t\nLemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nIEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)\nSince the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)\nIt follows from (4.3), (4.4), and (4.5) that\nPriX-M>t} ≤{e-h-hx (1-1+ meh)}r.\n(4.6)\nThe right-hand side of (4.6) attains its minimum at h =ho, where\n(I - M) (u + t)\nho = In\n(4.7)\n(1 - M - t) p\nSince O<t<1-u, ho is positive. Inserting h=ho in (4.6) we obtain inequality\n(2.1) of Theorem 1.\n"
+        },
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 3,
+          "end_line": 15,
+          "start_offset": 56,
+          "end_offset": 709,
+          "text": "where H(x) =(1-2x-)In(1-x). By assumption 0≤t/(«+t)<1 and 0St/\n(1-¾) <1. For | x <1 we have the expansion\n10)=2+(3-2)0+(2-3)0+(3-1)0+..\n(4.10)\nwhere the coefficients are positive. Thus H(x) increases for 0<x<1. It follows\nfrom (4.9) that dG/dt>0 if and only if t/(1-u) >t/(u+t), that is, t>1-2u.\nHence if 1-2u >0, G(t, u) has its minimum at t=1-2u and the value of the\nminimum is\n((0*) /(1-24) =064).\nIf 1-2u ≤O, then G(t, u) has its minimum at t=0 and the value of the mini-\nmum is 1/ [2u(1 - u) ] =g(u) (see (3.5)). This proves inequality (2.2).\nIt is easily seen that g(u) 2g(½) =2. This implies inequality (2.3). The proof\nof Theorem 1 is complete.\n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 9,
+          "end_line": 55,
+          "start_offset": 374,
+          "end_offset": 2774,
+          "text": "Theorem 1. If X1, X2, • • • , Xn are independent and O≤X;≤1 for i=1, • •',\nn, then for 0<t<1- «\nPr{X - м≥ť} ≤ }\n(2.1)\n=e-nio (x)\nSezni,\n(2.2)\n(2.3)\nwhere\n1\n9(4) =I -21\n- In\n=- 1\nforO < u <\n2\n(2.4)\n8(4) = 214(1- 1)\nfor -\n≤M<1.\nThe assumption 0≤X;≤1 has been made to give the bounds a simple form.\nIf instead we assume a≤X;≤b, the values « and t in the three upper bounds of\nthe theorem are to be replaced by («-a)/(b-a) and t/(b-a), respectively.*\nIf t>1-«, then under the assumptions of Theorem 1 the probability in\n(2.1) is zero. Inequality (2.1) remains true for t=1-« if the right-hand side\nis replaced by its limit as t tends to 1 - «, which is iại. In this special case the\nsign of equality in (2.1) can be attained. Indeed, if t=1-«, then Pr{X-«≥t}\n=Pr{X=1} =Pr{S=n}, and Pr{S=n} =u if\nPr{X; = 0} = 1 - M,\nPr{X; = 1} = N, i = 1,••• , n,\n(2.5)\nthat is, if S has the binomial distribution with parameters n and u.\nThe bound in (2.1) is the best that can be obtained from inequality (1.7)\nunder the assumptions of the theorem. Indeed, it is the minimum with respect\nto h of the right-hand side of (1.7) when the X; have the distribution (2.5).\nFor the special (binomial) case (2.5) the inequalities of Theorem 1 ex-\ncept for (2.2) with «<}) have been derived by Okamoto [11]. Inequality\n4 The following remarks are based on a referee's comments. If in Theorem 1 the assumption Xi≤1 is dropped\nthat is, if it is only assumed that the X; are non-negative with finite means, then Markov's inequality Pr { X -« ≥t}\n<«/(«+t) cannot be improved upon. (The bound is attained if X; takes the values 0 and n(«+t) with respective\nprobabilities t/(«+t) and «/(«+t), and X;= ••• =Xn =0 with probability one.) Thus the assumption that the\nX; are bounded on both sides is crucial to getting any improvement over Markov's bound. (The improvement\ntakes place when n and t are not too small.) Similarly, in Theorem 3 the assumption X; Sb is crucial to getting\nany improvement over the Chebyshev bound (1.6).-Further improvements could be obtained by using, instead\nof (1.7), inequalities of the form Pr|S2A| <EZc; exp h¿S, where the c¿ and h; are so chosen that, with probability\none, žci exp his 20 for S<A and 21 for S≥A. For example, if O<X¡<1, then O<S<n and hence Pr {S24}\n<E(eS -1)/(ehrA -1) for h>O. With 4 =n(u+t) and h =ho as defined in (4.7) this yields a slight improvement\nover the bounds of Theorem 1."
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 3,
+          "start_offset": 0,
+          "end_offset": 131,
+          "text": "16\nAMERICAN STATISTICAL ASSOCIATION JOURNAL, MARCH 1963\n(2.1) for the binomial case is implicitly contained in Chernoff's paper 3,\n"
+        }
+      ]
+    },
+    {
+      "id": "n0009",
+      "label": "均值约束下的精细指数尾界",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理1的单位区间独立变量设置",
+      "source_text": "Let X1, X½, • •• , Xn be independent random variables and let S, X, u, and\n•' be defined by (1.1) and (1.2). First we consider bounds which do not depend\non ơ.\nTheorem 1. If X1, X2, • • • , Xn are independent and O≤X;≤1 for i=1, • •',\nn, then for 0<t<1- «\nPr{X - м≥ť} ≤ }\n(2.1)\n",
+      "source_page": 4,
+      "source_statement": "Let X1, X½, • •• , Xn be independent random variables and let S, X, u, and\n•' be defined by (1.1) and (1.2). First we consider bounds which do not depend\non ơ.\nTheorem 1. If X1, X2, • • • , Xn are independent and O≤X;≤1 for i=1, • •',\nn, then for 0<t<1- «\nPr{X - м≥ť} ≤ }\n(2.1)\nTET X1, X½,••, Xn be independent random variables with finite first and\n1 second moments,\nS = Xi+ ... + Xm\nX = S/n,\n1 = EX = ES/n,\no° = n var(X) = (var S)/n.\n(1.1)\n(1.2)\n(Thus if the X, have a common mean then its value is u and if they have a com-\nmon variance then its value is o?.) In section 2 upper bounds are given for the",
+      "canonical_statement": "Let X1, X½, • •• , Xn be independent random variables and let S, X, u, and\n•' be defined by (1.1) and (1.2). First we consider bounds which do not depend\non ơ.\nTheorem 1. If X1, X2, • • • , Xn are independent and O≤X;≤1 for i=1, • •',\nn, then for 0<t<1- «\nPr{X - м≥ť} ≤ }\n(2.1)\nTET X1, X½,••, Xn be independent random variables with finite first and\n1 second moments,\nS = Xi+ ... + Xm\nX = S/n,\n1 = EX = ES/n,\no° = n var(X) = (var S)/n.\n(1.1)\n(1.2)\n(Thus if the X, have a common mean then its value is u and if they have a com-\nmon variance then its value is o?.) In section 2 upper bounds are given for the",
+      "mathematical_statement": "Let X1, X½, • •• , Xn be independent random variables and let S, X, u, and\n•' be defined by (1.1) and (1.2). First we consider bounds which do not depend\non ơ.\nTheorem 1. If X1, X2, • • • , Xn are independent and O≤X;≤1 for i=1, • •',\nn, then for 0<t<1- «\nPr{X - м≥ť} ≤ }\n(2.1)\nTET X1, X½,••, Xn be independent random variables with finite first and\n1 second moments,\nS = Xi+ ... + Xm\nX = S/n,\n1 = EX = ES/n,\no° = n var(X) = (var S)/n.\n(1.1)\n(1.2)\n(Thus if the X, have a common mean then its value is u and if they have a com-\nmon variance then its value is o?.) In section 2 upper bounds are given for the",
+      "dependencies": [
+        "n0048",
+        "n0049"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用(1.1)、(1.2)的和、样本均值及其期望记号；变量相互独立，且每个变量几乎处处介于0与1之间，偏差满足0<t<1−μ。\n原文沿用的对象：n0001",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "context",
+          "start_line": 31,
+          "end_line": 40,
+          "start_offset": 555,
+          "end_offset": 844,
+          "text": "It follows from (4.3), (4.4), and (4.5) that\nPriX-M>t} ≤{e-h-hx (1-1+ meh)}r.\n(4.6)\nThe right-hand side of (4.6) attains its minimum at h =ho, where\n(I - M) (u + t)\nho = In\n(4.7)\n(1 - M - t) p\nSince O<t<1-u, ho is positive. Inserting h=ho in (4.6) we obtain inequality\n(2.1) of Theorem 1.\n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 6,
+          "end_line": 12,
+          "start_offset": 214,
+          "end_offset": 492,
+          "text": "Let X1, X½, • •• , Xn be independent random variables and let S, X, u, and\n•' be defined by (1.1) and (1.2). First we consider bounds which do not depend\non ơ.\nTheorem 1. If X1, X2, • • • , Xn are independent and O≤X;≤1 for i=1, • •',\nn, then for 0<t<1- «\nPr{X - м≥ť} ≤ }\n(2.1)\n"
+        },
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 15,
+          "end_line": 24,
+          "start_offset": 689,
+          "end_offset": 1018,
+          "text": "TET X1, X½,••, Xn be independent random variables with finite first and\n1 second moments,\nS = Xi+ ... + Xm\nX = S/n,\n1 = EX = ES/n,\no° = n var(X) = (var S)/n.\n(1.1)\n(1.2)\n(Thus if the X, have a common mean then its value is u and if they have a com-\nmon variance then its value is o?.) In section 2 upper bounds are given for the\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0001",
+          "quote": "It follows from (4.3), (4.4), and (4.5) that\nPriX-M>t} ≤{e-h-hx (1-1+ meh)}r.\n(4.6)\nThe right-hand side of (4.6) attains its minimum at h =ho, where\n(I - M) (u + t)\nho = In\n(4.7)\n(1 - M - t) p\nSince O<t<1-u, ho is positive. Inserting h=ho in (4.6) we obtain inequality\n(2.1) of Theorem 1.",
+          "evidence": {
+            "page": 10,
+            "start_line": 31,
+            "end_line": 40
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0011",
+      "label": "定理1尾界中的辅助函数定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理1中式(2.2)、(2.3)的辅助函数",
+      "source_text": "where\n1\n9(4) =I -21\n- In\n=- 1\nforO < u <\n2\n(2.4)\n8(4) = 214(1- 1)\nfor -\n≤M<1.\n",
+      "source_page": 4,
+      "source_statement": "where\n1\n9(4) =I -21\n- In\n=- 1\nforO < u <\n2\n(2.4)\n8(4) = 214(1- 1)\nfor -\n≤M<1.",
+      "canonical_statement": "where\n1\n9(4) =I -21\n- In\n=- 1\nforO < u <\n2\n(2.4)\n8(4) = 214(1- 1)\nfor -\n≤M<1.",
+      "mathematical_statement": "where\n1\n9(4) =I -21\n- In\n=- 1\nforO < u <\n2\n(2.4)\n8(4) = 214(1- 1)\nfor -\n≤M<1.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "定理1中独立且取值于单位区间的随机变量设置；沿用原文式(2.4)及其分段范围。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 17,
+          "end_line": 27,
+          "start_offset": 522,
+          "end_offset": 600,
+          "text": "where\n1\n9(4) =I -21\n- In\n=- 1\nforO < u <\n2\n(2.4)\n8(4) = 214(1- 1)\nfor -\n≤M<1.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0014",
+      "label": "Chernoff文献中的定理1引用（误索引）",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "文献比较段落，非本文数学声明",
+      "source_text": "Lemma 1. If X is a random variable such that aSXSb, then for any real\nnumber h\n6 - EX\nEX - a\nEehx <\n- eha + -\n- etb.\nо - a\n6 - a\n(4.2)",
+      "source_page": 10,
+      "source_statement": "Lemma 1. If X is a random variable such that aSXSb, then for any real\nnumber h\n6 - EX\nEX - a\nEehx <\n- eha + -\n- etb.\nо - a\n6 - a\n(4.2)",
+      "canonical_statement": "Lemma 1. If X is a random variable such that aSXSb, then for any real\nnumber h\n6 - EX\nEX - a\nEehx <\n- eha + -\n- etb.\nо - a\n6 - a\n(4.2)",
+      "mathematical_statement": "For the special (binomial) case (2.5) the inequalities of Theorem 1 ex-\ncept for (2.2) with «<}) have been derived by Okamoto [11]. Inequality\n(2.1) for the binomial case is implicitly contained in Chernoff's paper 3,\nTheorem 1 and Example 5].\nThe following theorem gives an extension of bound (2.3) to the case where\nthe ranges of the summands need not be the same.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第4页第43—44行至第5页第1—4行讨论二项分布特例下已有的尾界。",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 4,
+          "end_line": 13,
+          "start_offset": 53,
+          "end_offset": 188,
+          "text": "Lemma 1. If X is a random variable such that aSXSb, then for any real\nnumber h\n6 - EX\nEX - a\nEehx <\n- eha + -\n- etb.\nо - a\n6 - a\n(4.2)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0015",
+      "label": "不同区间上的独立变量尾界",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "Theorem 2. If X1, X½, •••, In are independent and diSX;Sb; (i=1,2, •••,\nn), then for t>0\nPriX-н2t} ≤e-27312;-) (bi-06)2\n(2.6)\nAs an application of Theorem 2 we obtain the following bound for the dis-\ntribution function of the difference of two sample means.\nCorollary. If Y1,', Im, 41, ', 4n are independent random variables\nwith values in the interval [a, b], and if T=(Y1t ... +Ym)/m, Z=(Z1\n+... +2n) /n, then for t>0\nPr{X -Z- (EY - EZ) ≥t} ≤e-2|(m-+n-+) (6-0).\n(2.7)\nThe inequalities of the next theorem depend also on the variance &/n of X.\nWe now assume that the X; have a common mean. For simplicity the mean is\ntaken to be zero.\n",
+      "source_page": 5,
+      "source_statement": "Theorem 2. If X1, X½, •••, In are independent and diSX;Sb; (i=1,2, •••,\nn), then for t>0\nPriX-н2t} ≤e-27312;-) (bi-06)2\n(2.6)\nAs an application of Theorem 2 we obtain the following bound for the dis-\ntribution function of the difference of two sample means.\nCorollary. If Y1,', Im, 41, ', 4n are independent random variables\nwith values in the interval [a, b], and if T=(Y1t ... +Ym)/m, Z=(Z1\n+... +2n) /n, then for t>0\nPr{X -Z- (EY - EZ) ≥t} ≤e-2|(m-+n-+) (6-0).\n(2.7)\nThe inequalities of the next theorem depend also on the variance &/n of X.\nWe now assume that the X; have a common mean. For simplicity the mean is\ntaken to be zero.",
+      "canonical_statement": "Theorem 2. If X1, X½, •••, In are independent and diSX;Sb; (i=1,2, •••,\nn), then for t>0\nPriX-н2t} ≤e-27312;-) (bi-06)2\n(2.6)\nAs an application of Theorem 2 we obtain the following bound for the dis-\ntribution function of the difference of two sample means.\nCorollary. If Y1,', Im, 41, ', 4n are independent random variables\nwith values in the interval [a, b], and if T=(Y1t ... +Ym)/m, Z=(Z1\n+... +2n) /n, then for t>0\nPr{X -Z- (EY - EZ) ≥t} ≤e-2|(m-+n-+) (6-0).\n(2.7)\nThe inequalities of the next theorem depend also on the variance &/n of X.\nWe now assume that the X; have a common mean. For simplicity the mean is\ntaken to be zero.",
+      "mathematical_statement": "Theorem 2. If X1, X½, •••, In are independent and diSX;Sb; (i=1,2, •••,\nn), then for t>0\nPriX-н2t} ≤e-27312;-) (bi-06)2\n(2.6)\nAs an application of Theorem 2 we obtain the following bound for the dis-\ntribution function of the difference of two sample means.\nCorollary. If Y1,', Im, 41, ', 4n are independent random variables\nwith values in the interval [a, b], and if T=(Y1t ... +Ym)/m, Z=(Z1\n+... +2n) /n, then for t>0\nPr{X -Z- (EY - EZ) ≥t} ≤e-2|(m-+n-+) (6-0).\n(2.7)\nThe inequalities of the next theorem depend also on the variance &/n of X.\nWe now assume that the X; have a common mean. For simplicity the mean is\ntaken to be zero.",
+      "dependencies": [
+        "n0006",
+        "n0042"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X=n^{-1}\\sum_iX_i，\\mu=EX；独立且a_i≤X_i≤b_i，t>0。",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 18,
+          "end_line": 47,
+          "start_offset": 818,
+          "end_offset": 1440,
+          "text": "In Theorem 2 we assume a:≤X;≤b;. Let again ui= EX;. By (1.7) and (1.8),\nPr{X - M ≥t} ≤e-hnt [|I Beh (X,-H6).\n(4.11)\nBy Lemma 1,\nEeh (Sі-ні) <e-hui|\nDi - ai\nehai + Mi - ai\nbi - di\n- hos) = e5 (hs),\n(4.12)\nwhere\nI(hi) = - hipi + In(1 - Pit piehi),\nНi - Oi\nhi = h(bi - ai),\nPi =\nbi - di\n(4.13)\n(4.14)\nThe first two derivatives of L(hi) are\nPi\nIl (h.) =-pit (I-p.)e-hit P:\nPi(1 - Pi) e-hi\nIi(h2i) = [(1- pi)e-ti +pi]\"\nThe last ratio is of the form u(1- u) where 0<u<1. Hence Li(h:) ≤¼. There-\nfore by Taylor's formula\nI(h:) ≤ L(O) + I (O)h; + thỉ = thỉ = th (b; - as)?.\n(4.15)\nHence by (4.12)\nBeh (ti-Hi) ≤ eth (bi-ai)?\n(4.16)"
+        },
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 7,
+          "start_offset": 34,
+          "end_offset": 233,
+          "text": "and by (4.11)\n23\nPriX-M2t} ≤e-hnit8h2i-1(bi-ai).\n(4.17)\nThe right-hand side of (4.17) has its minimum at h =4nt/ Z(b;- a;)%. Insert-\ning this value in (4.17) we obtain inequality (2.6) of Theorem 2.\n"
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 7,
+          "end_line": 20,
+          "start_offset": 280,
+          "end_offset": 916,
+          "text": "Theorem 2. If X1, X½, •••, In are independent and diSX;Sb; (i=1,2, •••,\nn), then for t>0\nPriX-н2t} ≤e-27312;-) (bi-06)2\n(2.6)\nAs an application of Theorem 2 we obtain the following bound for the dis-\ntribution function of the difference of two sample means.\nCorollary. If Y1,', Im, 41, ', 4n are independent random variables\nwith values in the interval [a, b], and if T=(Y1t ... +Ym)/m, Z=(Z1\n+... +2n) /n, then for t>0\nPr{X -Z- (EY - EZ) ≥t} ≤e-2|(m-+n-+) (6-0).\n(2.7)\nThe inequalities of the next theorem depend also on the variance &/n of X.\nWe now assume that the X; have a common mean. For simplicity the mean is\ntaken to be zero.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0018",
+      "label": "仅有上界约束时的方差型尾界",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "Theorem 3. If X1, X2, •\n•, Xn are independent, EX;=0, X;≤b(i =1, 2,\n...\nn), then for 0 <t<b\nPrt24)51+5g-4039)2(1-2)\n-(1-616)61(8+0))\n(2.8)\n≤e-(ntib (]+o\"16t) la (1+8410})-1].\n(2.9)\nHere the summands are assumed to be bounded only from above. However,\nto obtain from this theorem an upper bound for Pr{|X| Zt}, we must assume\nthat the summands are bounded on both sides.\nInequality (2.8) is the best that can be obtained from (1.7) under the present\nassumptions. It is the minimum with respect to h of the right-hand side of (1.7)\nwhen the X; have the distribution\nPrfxi=- 58 -5toi PelIr =B} =ptor i=1,...n. (210)\nInequality (2.8) is true also for t=b if the right-hand side is replaced by its\nlimit as t tends to b, which is l/(b' +?) J'. In this case the sign of equality in\n(2.8) is attained when the distribution is (2.10).\nThe bound (2.9) is due to Bennett (|2], inequality (8b)). (Bennett's nota-\ntion is different from mine. His first proof assumes X; ≤b( =his M), a second\n",
+      "source_page": 5,
+      "source_statement": "Theorem 3. If X1, X2, •\n•, Xn are independent, EX;=0, X;≤b(i =1, 2,\n...\nn), then for 0 <t<b\nPrt24)51+5g-4039)2(1-2)\n-(1-616)61(8+0))\n(2.8)\n≤e-(ntib (]+o\"16t) la (1+8410})-1].\n(2.9)\nHere the summands are assumed to be bounded only from above. However,\nto obtain from this theorem an upper bound for Pr{|X| Zt}, we must assume\nthat the summands are bounded on both sides.\nInequality (2.8) is the best that can be obtained from (1.7) under the present\nassumptions. It is the minimum with respect to h of the right-hand side of (1.7)\nwhen the X; have the distribution\nPrfxi=- 58 -5toi PelIr =B} =ptor i=1,...n. (210)\nInequality (2.8) is true also for t=b if the right-hand side is replaced by its\nlimit as t tends to b, which is l/(b' +?) J'. In this case the sign of equality in\n(2.8) is attained when the distribution is (2.10).\nThe bound (2.9) is due to Bennett (|2], inequality (8b)). (Bennett's nota-\ntion is different from mine. His first proof assumes X; ≤b( =his M), a second",
+      "canonical_statement": "Theorem 3. If X1, X2, •\n•, Xn are independent, EX;=0, X;≤b(i =1, 2,\n...\nn), then for 0 <t<b\nPrt24)51+5g-4039)2(1-2)\n-(1-616)61(8+0))\n(2.8)\n≤e-(ntib (]+o\"16t) la (1+8410})-1].\n(2.9)\nHere the summands are assumed to be bounded only from above. However,\nto obtain from this theorem an upper bound for Pr{|X| Zt}, we must assume\nthat the summands are bounded on both sides.\nInequality (2.8) is the best that can be obtained from (1.7) under the present\nassumptions. It is the minimum with respect to h of the right-hand side of (1.7)\nwhen the X; have the distribution\nPrfxi=- 58 -5toi PelIr =B} =ptor i=1,...n. (210)\nInequality (2.8) is true also for t=b if the right-hand side is replaced by its\nlimit as t tends to b, which is l/(b' +?) J'. In this case the sign of equality in\n(2.8) is attained when the distribution is (2.10).\nThe bound (2.9) is due to Bennett (|2], inequality (8b)). (Bennett's nota-\ntion is different from mine. His first proof assumes X; ≤b( =his M), a second",
+      "mathematical_statement": "Theorem 3. If X1, X2, •\n•, Xn are independent, EX;=0, X;≤b(i =1, 2,\n...\nn), then for 0 <t<b\nPrt24)51+5g-4039)2(1-2)\n-(1-616)61(8+0))\n(2.8)\n≤e-(ntib (]+o\"16t) la (1+8410})-1].\n(2.9)\nHere the summands are assumed to be bounded only from above. However,\nto obtain from this theorem an upper bound for Pr{|X| Zt}, we must assume\nthat the summands are bounded on both sides.\nInequality (2.8) is the best that can be obtained from (1.7) under the present\nassumptions. It is the minimum with respect to h of the right-hand side of (1.7)\nwhen the X; have the distribution\nPrfxi=- 58 -5toi PelIr =B} =ptor i=1,...n. (210)\nInequality (2.8) is true also for t=b if the right-hand side is replaced by its\nlimit as t tends to b, which is l/(b' +?) J'. In this case the sign of equality in\n(2.8) is attained when the distribution is (2.10).\nThe bound (2.9) is due to Bennett (|2], inequality (8b)). (Bennett's nota-\ntion is different from mine. His first proof assumes X; ≤b( =his M), a second",
+      "dependencies": [
+        "n0006",
+        "n0059",
+        "n0060",
+        "n0007",
+        "n0062"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X=n^{-1}\\sum_iX_i；X_i独立，EX_i=0、X_i≤b，0<t<b；\\sigma²为平均方差。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "proof",
+          "start_line": 42,
+          "end_line": 47,
+          "start_offset": 1896,
+          "end_offset": 2002,
+          "text": "proof (pp. 42-3) uses only X;≤b.)\nIf we let\nbt\nnt\n(2.11)\nBennett's inequality (bound (2.9)) can be written"
+        },
+        {
+          "page": 6,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 37,
+          "start_offset": 0,
+          "end_offset": 1438,
+          "text": "PROBABILITY INEQUALITIES FOR SUMS\nPr(IZ4 Sermas, m) = (1+-)In(1+8)-1.\nBennett has shown that (2.12) is better than Bernstein's\n17\n(2.12)\nPr{Xzt{ ≤eThg(h),\nh2(N) = 2(1 + $N)\n(2.13)\nInequality (2.12) is also better than Prohorov's [12]\nPr{Xzti SeThe(A),\n(2.14)\nhз(^) = - arcsinh - = - In -\n=+[+Q])\nIndeed, it can be shown that the bound in (2.12) is the best bound of the form\nexp (-rh(\\)) that can be obtained from (2.8) and hence from (1.7). If A is\nsmall, Bernstein's bound (2.13) does not differ much from Bennett's (2.12).\nUnder certain conditions X is approximately normally distributed when n is\nlarge, so that, for y = Vn t/o fixed,\nPr(X-wZ1) =Pr{8-NZ\ne*12dx = Ф(-У)\n(2.15)\nas n›∞. (Sufficient conditions are no?→∞ and LE|X;-EX;|/(ovn)3→0.)\nIt is instructive to compare the present bounds with the upper bound for &(- y)\nwhich results from inequality (1.7) when X is normally distributed. In this\ncase the right-hand side of (1.7) is exp(-hnt+h'no?/2). If we minimize with\nrespect to h we obtain\nPr(I - H≥1} = ø(- Vno\n≤ e-ní 120\"\n(2.16)\nor Ф(-y) ≤exp(-y'/2), where y>0. This bound for Ф(-y) is rather crude,\nespecially when y is large, in which case $(-y) is approximated by\n1\nexp(-y/2).\nYV2T\nIn contrast, the bounds (2.1) and (2.8) are attainable at the largest nontrivial\nvalues of t. It is interesting to note that the bound (2.2) with «≥} is equal to\nthe right-hand side of (2.16) in the binomial case (2.5). The bound (2.6) of\n"
+        },
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 9,
+          "end_line": 49,
+          "start_offset": 272,
+          "end_offset": 1425,
+          "text": "Lemma 2. If X is a random variable such that EX =0, EX'=«? and X≤b,\nthen for any positive number h\nEehx <\n63+0ął\n6-69183э73703\nebh.\nA proof of this inequality can be found in Bennett [1].\nLemma 3. If c> 0, the function\n(4.18)\nf(u) = In\n\\1 + u\n+[+°)\n(4.19)\nhas a negative second derivative for u≥0.\nTo prove this we write f(u) =c+ In f1(y), where y = 1 + u and\nf1(3) = 16-00-11+1.\nFor the second derivative f' (u) we have fì (y)f\" (u) =fi(y)fí (y) - (f' (y))'. Now\nfí(У) =(-y»-cу»)е-=»+Y},\nfí(У) = (243+2cу'+су1)е-1-213\n= - 2y-3e-cu(eov - 1 - cy - §cчy}),\nwhich is negative for cy >0. Since f1(y) > 0 for y> 1, it follows that f\"(u) <0\nfor u>O.\nWe now can prove Theorem 3. By assumption, EX;=0 and X;≤b. Let\nỷ=EX}, so that nơ'=ơitơit •• • tơn By (1.7), (1.8) and Lemma 2,\nPr{x≥t} ≤e-hne I]\n13+0(08103+63+2\n[ębn)\n= e-An6+28(66183,\n(4.20)\nwhere f is the function defined by (4.19), with c =bh. Since, by Lemma 3, f(u)\nhas a negative second derivative, -f(u) is convex for u≥.0. Therefore by\nJensen's inequality (1.9)\n=[xả≤(½ỏ16)-1619\n= In\n(62+028-1091010 +63+03\n(4.21)\nIf follows from (4.20) and (4.21) that\nPr{I≥t} ≤|\n63 tode (40816)1+63703\n]e->A).\n(4.22)"
+        },
+        {
+          "page": 13,
+          "role": "proof",
+          "start_line": 3,
+          "end_line": 16,
+          "start_offset": 56,
+          "end_offset": 644,
+          "text": "The right-hand side of (4.22) attains its minimum at h =h1, where\ntb\n1 +\nh1 =\n- In\n1 -\nInserting this value in (4.22), we obtain inequality (2.8) of Theorem 3.\nInequality (2.9) follows from equations (3.13) to (3.16). The proof of\nTheorem 3 is complete.\nAs noted above, the upper bound (2.9) for Pr {X2t} has been derived by\nBennett |2]. An alternative direct proof goes as follows. By Lemma 3, if u> 0,\nthen f\"(u) <0 and hence f(u) ≤f(0) +f'(0)u = (e°-1-c)u. Applying this in-\nequality to the right side of (4.20) (where c=bh) and minimizing with respect\nto h we obtain the bound (2.9).\n"
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 21,
+          "end_line": 41,
+          "start_offset": 916,
+          "end_offset": 1896,
+          "text": "Theorem 3. If X1, X2, •\n•, Xn are independent, EX;=0, X;≤b(i =1, 2,\n...\nn), then for 0 <t<b\nPrt24)51+5g-4039)2(1-2)\n-(1-616)61(8+0))\n(2.8)\n≤e-(ntib (]+o\"16t) la (1+8410})-1].\n(2.9)\nHere the summands are assumed to be bounded only from above. However,\nto obtain from this theorem an upper bound for Pr{|X| Zt}, we must assume\nthat the summands are bounded on both sides.\nInequality (2.8) is the best that can be obtained from (1.7) under the present\nassumptions. It is the minimum with respect to h of the right-hand side of (1.7)\nwhen the X; have the distribution\nPrfxi=- 58 -5toi PelIr =B} =ptor i=1,...n. (210)\nInequality (2.8) is true also for t=b if the right-hand side is replaced by its\nlimit as t tends to b, which is l/(b' +?) J'. In this case the sign of equality in\n(2.8) is attained when the distribution is (2.10).\nThe bound (2.9) is due to Bennett (|2], inequality (8b)). (Bennett's nota-\ntion is different from mine. His first proof assumes X; ≤b( =his M), a second\n"
+        }
+      ]
+    },
+    {
+      "id": "n0029",
+      "label": "鞅差序列条件",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "鞅推广局部",
+      "source_text": "that is,\nE(Sm |S1, -. •,S;) = S;\nI≤j≤m≤n,\n(2.18)\n",
+      "source_page": 7,
+      "source_statement": "that is,\nE(Sm |S1, -. •,S;) = S;\nI≤j≤m≤n,\n(2.18)",
+      "canonical_statement": "that is,\nE(Sm |S1, -. •,S;) = S;\nI≤j≤m≤n,\n(2.18)",
+      "mathematical_statement": "that is,\nE(Sm |S1, -. •,S;) = S;\nI≤j≤m≤n,\n(2.18)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "S'_m=S_m−ES_m，且E(S'_m|S'_1,…,S'_{m−1})=S'_{m−1}，按原文条件几乎处处成立。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 11,
+          "end_line": 14,
+          "start_offset": 661,
+          "end_offset": 710,
+          "text": "that is,\nE(Sm |S1, -. •,S;) = S;\nI≤j≤m≤n,\n(2.18)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0041",
+      "label": "指数函数的端点弦线上界",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "任意有界随机变量的逐点指数界",
+      "source_text": "Let X be a random variable such that a≤X≤b. Since the exponential func-\ntion exp(hX) is convex, its graph is bounded above on the interval a≤X≤b\nby the straight line which connects its ordinates at X = a and X =b. Thus\n6 - Х\nX - a\nehx ≤\n- eha +\nb - a\n- ehb,\na≤X≤b\n(4.1)\nb - a",
+      "source_page": 9,
+      "source_statement": "Let X be a random variable such that a≤X≤b. Since the exponential func-\ntion exp(hX) is convex, its graph is bounded above on the interval a≤X≤b\nby the straight line which connects its ordinates at X = a and X =b. Thus\n6 - Х\nX - a\nehx ≤\n- eha +\nb - a\n- ehb,\na≤X≤b\n(4.1)\nb - a",
+      "canonical_statement": "Let X be a random variable such that a≤X≤b. Since the exponential func-\ntion exp(hX) is convex, its graph is bounded above on the interval a≤X≤b\nby the straight line which connects its ordinates at X = a and X =b. Thus\n6 - Х\nX - a\nehx ≤\n- eha +\nb - a\n- ehb,\na≤X≤b\n(4.1)\nb - a",
+      "mathematical_statement": "Let X be a random variable such that a≤X≤b. Since the exponential func-\ntion exp(hX) is convex, its graph is bounded above on the interval a≤X≤b\nby the straight line which connects its ordinates at X = a and X =b. Thus\n6 - Х\nX - a\nehx ≤\n- eha +\nb - a\n- ehb,\na≤X≤b\n(4.1)\nb - a",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X为取值于有限区间[a,b]的随机变量，a<b；h为实数。逐点不等式不要求独立性。",
+      "source_spans": [
+        {
+          "page": 9,
+          "role": "proof",
+          "start_line": 44,
+          "end_line": 46,
+          "start_offset": 1552,
+          "end_offset": 1771,
+          "text": "Let X be a random variable such that a≤X≤b. Since the exponential func-\ntion exp(hX) is convex, its graph is bounded above on the interval a≤X≤b\nby the straight line which connects its ordinates at X = a and X =b. Thus\n"
+        },
+        {
+          "page": 9,
+          "role": "statement",
+          "start_line": 44,
+          "end_line": 55,
+          "start_offset": 1552,
+          "end_offset": 1827,
+          "text": "Let X be a random variable such that a≤X≤b. Since the exponential func-\ntion exp(hX) is convex, its graph is bounded above on the interval a≤X≤b\nby the straight line which connects its ordinates at X = a and X =b. Thus\n6 - Х\nX - a\nehx ≤\n- eha +\nb - a\n- ehb,\na≤X≤b\n(4.1)\nb - a"
+        }
+      ]
+    },
+    {
+      "id": "n0042",
+      "label": "有界随机变量的指数矩弦线界",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "Lemma 1. If X is a random variable such that aSXSb, then for any real\nnumber h\n6 - EX\nEX - a\nEehx <\n- eha + -\n- etb.\nо - a\n6 - a\n(4.2)\n",
+      "source_page": 10,
+      "source_statement": "Lemma 1. If X is a random variable such that aSXSb, then for any real\nnumber h\n6 - EX\nEX - a\nEehx <\n- eha + -\n- etb.\nо - a\n6 - a\n(4.2)",
+      "canonical_statement": "Lemma 1. If X is a random variable such that aSXSb, then for any real\nnumber h\n6 - EX\nEX - a\nEehx <\n- eha + -\n- etb.\nо - a\n6 - a\n(4.2)",
+      "mathematical_statement": "Lemma 1. If X is a random variable such that aSXSb, then for any real\nnumber h\n6 - EX\nEX - a\nEehx <\n- eha + -\n- etb.\nо - a\n6 - a\n(4.2)",
+      "dependencies": [
+        "n0041"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X为取值于有限区间[a,b]的随机变量，h为任意实数；端点权重按(4.2)解释，分母要求非退化区间。",
+      "source_spans": [
+        {
+          "page": 9,
+          "role": "proof",
+          "start_line": 44,
+          "end_line": 55,
+          "start_offset": 1552,
+          "end_offset": 1827,
+          "text": "Let X be a random variable such that a≤X≤b. Since the exponential func-\ntion exp(hX) is convex, its graph is bounded above on the interval a≤X≤b\nby the straight line which connects its ordinates at X = a and X =b. Thus\n6 - Х\nX - a\nehx ≤\n- eha +\nb - a\n- ehb,\na≤X≤b\n(4.1)\nb - a"
+        },
+        {
+          "page": 10,
+          "role": "proof",
+          "start_line": 3,
+          "end_line": 13,
+          "start_offset": 37,
+          "end_offset": 188,
+          "text": "Hence we obtain\nLemma 1. If X is a random variable such that aSXSb, then for any real\nnumber h\n6 - EX\nEX - a\nEehx <\n- eha + -\n- etb.\nо - a\n6 - a\n(4.2)\n"
+        },
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 4,
+          "end_line": 13,
+          "start_offset": 53,
+          "end_offset": 188,
+          "text": "Lemma 1. If X is a random variable such that aSXSb, then for any real\nnumber h\n6 - EX\nEX - a\nEehx <\n- eha + -\n- etb.\nо - a\n6 - a\n(4.2)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0044",
+      "label": "独立变量的乘积指数矩尾界",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理1证明的指数矩起始步骤",
+      "source_text": "We now prove Theorem 1. By (1.7) and (1.8) we have for h >0\nPriX - M≥t} ≤e-hne-hnu ||| Eehzi.\ni=1\n(4.3)\nBy assumption O≤X:≤1. Let Mi=EX;. Then nu=M1tM2t\nLemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\n",
+      "source_page": 10,
+      "source_statement": "We now prove Theorem 1. By (1.7) and (1.8) we have for h >0\nPriX - M≥t} ≤e-hne-hnu ||| Eehzi.\ni=1\n(4.3)\nBy assumption O≤X:≤1. Let Mi=EX;. Then nu=M1tM2t\nLemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nLet X1, X½, • •• , Xn be independent random variables and let S, X, u, and\n•' be defined by (1.1) and (1.2). First we consider bounds which do not depend\non ơ.\nTheorem 1. If X1, X2, • • • , Xn are independent and O≤X;≤1 for i=1, • •',\nn, then for 0<t<1- «\nTET X1, X½,••, Xn be independent random variables with finite first and\n1 second moments,\nS = Xi+ ... + Xm\nX = S/n,\n1 = EX = ES/n,\no° = n var(X) = (var S)/n.\n(1.1)\n(1.2)\n(Thus if the X, have a common mean then its value is u and if they have a com-\nmon variance then its value is o?.) In section 2 upper bounds are given for the",
+      "canonical_statement": "We now prove Theorem 1. By (1.7) and (1.8) we have for h >0\nPriX - M≥t} ≤e-hne-hnu ||| Eehzi.\ni=1\n(4.3)\nBy assumption O≤X:≤1. Let Mi=EX;. Then nu=M1tM2t\nLemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nLet X1, X½, • •• , Xn be independent random variables and let S, X, u, and\n•' be defined by (1.1) and (1.2). First we consider bounds which do not depend\non ơ.\nTheorem 1. If X1, X2, • • • , Xn are independent and O≤X;≤1 for i=1, • •',\nn, then for 0<t<1- «\nTET X1, X½,••, Xn be independent random variables with finite first and\n1 second moments,\nS = Xi+ ... + Xm\nX = S/n,\n1 = EX = ES/n,\no° = n var(X) = (var S)/n.\n(1.1)\n(1.2)\n(Thus if the X, have a common mean then its value is u and if they have a com-\nmon variance then its value is o?.) In section 2 upper bounds are given for the",
+      "mathematical_statement": "We now prove Theorem 1. By (1.7) and (1.8) we have for h >0\nPriX - M≥t} ≤e-hne-hnu ||| Eehzi.\ni=1\n(4.3)\nBy assumption O≤X:≤1. Let Mi=EX;. Then nu=M1tM2t\nLemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nLet X1, X½, • •• , Xn be independent random variables and let S, X, u, and\n•' be defined by (1.1) and (1.2). First we consider bounds which do not depend\non ơ.\nTheorem 1. If X1, X2, • • • , Xn are independent and O≤X;≤1 for i=1, • •',\nn, then for 0<t<1- «\nTET X1, X½,••, Xn be independent random variables with finite first and\n1 second moments,\nS = Xi+ ... + Xm\nX = S/n,\n1 = EX = ES/n,\no° = n var(X) = (var S)/n.\n(1.1)\n(1.2)\n(Thus if the X, have a common mean then its value is u and if they have a com-\nmon variance then its value is o?.) In section 2 upper bounds are given for the",
+      "dependencies": [
+        "n0006",
+        "n0102",
+        "n0103"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用(1.1)中的和、样本均值及平均均值记号；定理1假设变量相互独立且均在单位区间内，偏差满足0<t<1-μ；此式对每个h>0成立。\n原文沿用的对象：n0001",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "proof",
+          "start_line": 10,
+          "end_line": 19,
+          "start_offset": 576,
+          "end_offset": 983,
+          "text": "servation. The probability Pr {S-ES ≥nt} is the expected value of the func-\ntion which takes the values 0 and 1 according as S-ES-nt is <0 or 20.\nThis function does not exceed exp {h(S-ES-nt) }, where h is an arbitrary\npositive constant. Hence\nPr{X - « ≥t} = Pr{S - ES > nt} ≤ Eeh (S-BS-n).\n(1.7)\nIf, as we here assume, the summands of S are independent, then\nEeh(S-BS-n1) = e-hnt ÎI Eeh(xr-Bxs).\n(1.8)\n¡=1\n"
+        },
+        {
+          "page": 10,
+          "role": "context",
+          "start_line": 14,
+          "end_line": 17,
+          "start_offset": 188,
+          "end_offset": 292,
+          "text": "We now prove Theorem 1. By (1.7) and (1.8) we have for h >0\nPriX - M≥t} ≤e-hne-hnu ||| Eehzi.\ni=1\n(4.3)\n"
+        },
+        {
+          "page": 3,
+          "role": "context",
+          "start_line": 13,
+          "end_line": 19,
+          "start_offset": 795,
+          "end_offset": 983,
+          "text": "positive constant. Hence\nPr{X - « ≥t} = Pr{S - ES > nt} ≤ Eeh (S-BS-n).\n(1.7)\nIf, as we here assume, the summands of S are independent, then\nEeh(S-BS-n1) = e-hnt ÎI Eeh(xr-Bxs).\n(1.8)\n¡=1\n"
+        },
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 14,
+          "end_line": 20,
+          "start_offset": 188,
+          "end_offset": 389,
+          "text": "We now prove Theorem 1. By (1.7) and (1.8) we have for h >0\nPriX - M≥t} ≤e-hne-hnu ||| Eehzi.\ni=1\n(4.3)\nBy assumption O≤X:≤1. Let Mi=EX;. Then nu=M1tM2t\nLemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 6,
+          "end_line": 10,
+          "start_offset": 214,
+          "end_offset": 470,
+          "text": "Let X1, X½, • •• , Xn be independent random variables and let S, X, u, and\n•' be defined by (1.1) and (1.2). First we consider bounds which do not depend\non ơ.\nTheorem 1. If X1, X2, • • • , Xn are independent and O≤X;≤1 for i=1, • •',\nn, then for 0<t<1- «\n"
+        },
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 15,
+          "end_line": 24,
+          "start_offset": 689,
+          "end_offset": 1018,
+          "text": "TET X1, X½,••, Xn be independent random variables with finite first and\n1 second moments,\nS = Xi+ ... + Xm\nX = S/n,\n1 = EX = ES/n,\no° = n var(X) = (var S)/n.\n(1.1)\n(1.2)\n(Thus if the X, have a common mean then its value is u and if they have a com-\nmon variance then its value is o?.) In section 2 upper bounds are given for the\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0001",
+          "quote": "We now prove Theorem 1. By (1.7) and (1.8) we have for h >0\nPriX - M≥t} ≤e-hne-hnu ||| Eehzi.\ni=1\n(4.3)",
+          "evidence": {
+            "page": 10,
+            "start_line": 14,
+            "end_line": 17
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0045",
+      "label": "定理1的指数矩证明与优化",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理1证明局部",
+      "source_text": "Lemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nIEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)\nSince the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)\nIt follows from (4.3), (4.4), and (4.5) that\nPriX-M>t} ≤{e-h-hx (1-1+ meh)}r.\n(4.6)\nThe right-hand side of (4.6) attains its minimum at h =ho, where\n(I - M) (u + t)\nho = In\n(4.7)\n(1 - M - t) p\nSince O<t<1-u, ho is positive. Inserting h=ho in (4.6) we obtain inequality\n(2.1) of Theorem 1.\nTo prove inequality (2.2) we write the right-hand side of (2.1) in the form\nexp(-ntG(t, u)) (as in (3.2)), where\nG(t, 1) = M+t\nd + t\nI -u -t\n1 - u\n(4.8)\nInequality (2.2) will be proved by showing that g(u) as defined in (2.4) is the\nminimum of G(t, u) with respect to t, where O≤t<1-u. The derivative dG(t,\nu) /dt can be written in the form\nP20) - (1-3) (1-)\n-(1-2i+)11(1-4+2)\n=#()-#(+\n(4.9)",
+      "source_page": 10,
+      "source_statement": "Lemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nIEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)\nSince the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)\nIt follows from (4.3), (4.4), and (4.5) that\nPriX-M>t} ≤{e-h-hx (1-1+ meh)}r.\n(4.6)\nThe right-hand side of (4.6) attains its minimum at h =ho, where\n(I - M) (u + t)\nho = In\n(4.7)\n(1 - M - t) p\nSince O<t<1-u, ho is positive. Inserting h=ho in (4.6) we obtain inequality\n(2.1) of Theorem 1.\nTo prove inequality (2.2) we write the right-hand side of (2.1) in the form\nexp(-ntG(t, u)) (as in (3.2)), where\nG(t, 1) = M+t\nd + t\nI -u -t\n1 - u\n(4.8)\nInequality (2.2) will be proved by showing that g(u) as defined in (2.4) is the\nminimum of G(t, u) with respect to t, where O≤t<1-u. The derivative dG(t,\nu) /dt can be written in the form\nP20) - (1-3) (1-)\n-(1-2i+)11(1-4+2)\n=#()-#(+\n(4.9)\n22\nAMERICAN STATISTICAL ASSOCIATION JOURNAL, MARCH 1963\nwhere H(x) =(1-2x-)In(1-x). By assumption 0≤t/(«+t)<1 and 0St/\n(1-¾) <1. For | x <1 we have the expansion\n10)=2+(3-2)0+(2-3)0+(3-1)0+..\n(4.10)\nwhere the coefficients are positive. Thus H(x) increases for 0<x<1. It follows\nfrom (4.9) that dG/dt>0 if and only if t/(1-u) >t/(u+t), that is, t>1-2u.\nHence if 1-2u >0, G(t, u) has its minimum at t=1-2u and the value of the\nminimum is\n((0*) /(1-24) =064).\nIf 1-2u ≤O, then G(t, u) has its minimum at t=0 and the value of the mini-\nmum is 1/ [2u(1 - u) ] =g(u) (see (3.5)). This proves inequality (2.2).\nIt is easily seen that g(u) 2g(½) =2. This implies inequality (2.3). The proof\nof Theorem 1 is complete.\nWe next prove Theorem 2. The proof will also indicate a short direct deriva-\ntion of the simple bound (2.3).\nIn Theorem 2 we assume a:≤X;≤b;. Let again ui= EX;. By (1.7) and (1.8),\nPr{X - M ≥t} ≤e-hnt [|I Beh (X,-H6).\n(4.11)\nBy Lemma 1,\nEeh (Sі-ні) <e-hui|\nDi - ai\nehai + Mi - ai\nbi - di\n- hos) = e5 (hs),\n(4.12)\nwhere\nI(hi) = - hipi + In(1 - Pit piehi),\nНi - Oi\nhi = h(bi - ai),\nPi =\nbi - di\n(4.13)\n(4.14)\nThe first two derivatives of L(hi) are\nPi\nIl (h.) =-pit (I-p.)e-hit P:\nPi(1 - Pi) e-hi\nIi(h2i) = [(1- pi)e-ti +pi]\"\nThe last ratio is of the form u(1- u) where 0<u<1. Hence Li(h:) ≤¼. There-\nfore by Taylor's formula\nI(h:) ≤ L(O) + I (O)h; + thỉ = thỉ = th (b; - as)?.\n(4.15)\nHence by (4.12)\nBeh (ti-Hi) ≤ eth (bi-ai)?\n(4.16)\nPROBABILITY INEQUALITIES FOR SUMS\nand by (4.11)\n23\nPriX-M2t} ≤e-hnit8h2i-1(bi-ai).\n(4.17)\nThe right-hand side of (4.17) has its minimum at h =4nt/ Z(b;- a;)%. Insert-\ning this value in (4.17) we obtain inequality (2.6) of Theorem 2.\nTo prove Theorem 3 we need two lemmas.",
+      "canonical_statement": "Lemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nIEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)\nSince the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)\nIt follows from (4.3), (4.4), and (4.5) that\nPriX-M>t} ≤{e-h-hx (1-1+ meh)}r.\n(4.6)\nThe right-hand side of (4.6) attains its minimum at h =ho, where\n(I - M) (u + t)\nho = In\n(4.7)\n(1 - M - t) p\nSince O<t<1-u, ho is positive. Inserting h=ho in (4.6) we obtain inequality\n(2.1) of Theorem 1.\nTo prove inequality (2.2) we write the right-hand side of (2.1) in the form\nexp(-ntG(t, u)) (as in (3.2)), where\nG(t, 1) = M+t\nd + t\nI -u -t\n1 - u\n(4.8)\nInequality (2.2) will be proved by showing that g(u) as defined in (2.4) is the\nminimum of G(t, u) with respect to t, where O≤t<1-u. The derivative dG(t,\nu) /dt can be written in the form\nP20) - (1-3) (1-)\n-(1-2i+)11(1-4+2)\n=#()-#(+\n(4.9)\n22\nAMERICAN STATISTICAL ASSOCIATION JOURNAL, MARCH 1963\nwhere H(x) =(1-2x-)In(1-x). By assumption 0≤t/(«+t)<1 and 0St/\n(1-¾) <1. For | x <1 we have the expansion\n10)=2+(3-2)0+(2-3)0+(3-1)0+..\n(4.10)\nwhere the coefficients are positive. Thus H(x) increases for 0<x<1. It follows\nfrom (4.9) that dG/dt>0 if and only if t/(1-u) >t/(u+t), that is, t>1-2u.\nHence if 1-2u >0, G(t, u) has its minimum at t=1-2u and the value of the\nminimum is\n((0*) /(1-24) =064).\nIf 1-2u ≤O, then G(t, u) has its minimum at t=0 and the value of the mini-\nmum is 1/ [2u(1 - u) ] =g(u) (see (3.5)). This proves inequality (2.2).\nIt is easily seen that g(u) 2g(½) =2. This implies inequality (2.3). The proof\nof Theorem 1 is complete.\nWe next prove Theorem 2. The proof will also indicate a short direct deriva-\ntion of the simple bound (2.3).\nIn Theorem 2 we assume a:≤X;≤b;. Let again ui= EX;. By (1.7) and (1.8),\nPr{X - M ≥t} ≤e-hnt [|I Beh (X,-H6).\n(4.11)\nBy Lemma 1,\nEeh (Sі-ні) <e-hui|\nDi - ai\nehai + Mi - ai\nbi - di\n- hos) = e5 (hs),\n(4.12)\nwhere\nI(hi) = - hipi + In(1 - Pit piehi),\nНi - Oi\nhi = h(bi - ai),\nPi =\nbi - di\n(4.13)\n(4.14)\nThe first two derivatives of L(hi) are\nPi\nIl (h.) =-pit (I-p.)e-hit P:\nPi(1 - Pi) e-hi\nIi(h2i) = [(1- pi)e-ti +pi]\"\nThe last ratio is of the form u(1- u) where 0<u<1. Hence Li(h:) ≤¼. There-\nfore by Taylor's formula\nI(h:) ≤ L(O) + I (O)h; + thỉ = thỉ = th (b; - as)?.\n(4.15)\nHence by (4.12)\nBeh (ti-Hi) ≤ eth (bi-ai)?\n(4.16)\nPROBABILITY INEQUALITIES FOR SUMS\nand by (4.11)\n23\nPriX-M2t} ≤e-hnit8h2i-1(bi-ai).\n(4.17)\nThe right-hand side of (4.17) has its minimum at h =4nt/ Z(b;- a;)%. Insert-\ning this value in (4.17) we obtain inequality (2.6) of Theorem 2.\nTo prove Theorem 3 we need two lemmas.",
+      "mathematical_statement": "Lemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nIEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)\nSince the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)\nIt follows from (4.3), (4.4), and (4.5) that\nPriX-M>t} ≤{e-h-hx (1-1+ meh)}r.\n(4.6)\nThe right-hand side of (4.6) attains its minimum at h =ho, where\n(I - M) (u + t)\nho = In\n(4.7)\n(1 - M - t) p\nSince O<t<1-u, ho is positive. Inserting h=ho in (4.6) we obtain inequality\n(2.1) of Theorem 1.\nTo prove inequality (2.2) we write the right-hand side of (2.1) in the form\nexp(-ntG(t, u)) (as in (3.2)), where\nG(t, 1) = M+t\nd + t\nI -u -t\n1 - u\n(4.8)\nInequality (2.2) will be proved by showing that g(u) as defined in (2.4) is the\nminimum of G(t, u) with respect to t, where O≤t<1-u. The derivative dG(t,\nu) /dt can be written in the form\nP20) - (1-3) (1-)\n-(1-2i+)11(1-4+2)\n=#()-#(+\n(4.9)\n22\nAMERICAN STATISTICAL ASSOCIATION JOURNAL, MARCH 1963\nwhere H(x) =(1-2x-)In(1-x). By assumption 0≤t/(«+t)<1 and 0St/\n(1-¾) <1. For | x <1 we have the expansion\n10)=2+(3-2)0+(2-3)0+(3-1)0+..\n(4.10)\nwhere the coefficients are positive. Thus H(x) increases for 0<x<1. It follows\nfrom (4.9) that dG/dt>0 if and only if t/(1-u) >t/(u+t), that is, t>1-2u.\nHence if 1-2u >0, G(t, u) has its minimum at t=1-2u and the value of the\nminimum is\n((0*) /(1-24) =064).\nIf 1-2u ≤O, then G(t, u) has its minimum at t=0 and the value of the mini-\nmum is 1/ [2u(1 - u) ] =g(u) (see (3.5)). This proves inequality (2.2).\nIt is easily seen that g(u) 2g(½) =2. This implies inequality (2.3). The proof\nof Theorem 1 is complete.\nWe next prove Theorem 2. The proof will also indicate a short direct deriva-\ntion of the simple bound (2.3).\nIn Theorem 2 we assume a:≤X;≤b;. Let again ui= EX;. By (1.7) and (1.8),\nPr{X - M ≥t} ≤e-hnt [|I Beh (X,-H6).\n(4.11)\nBy Lemma 1,\nEeh (Sі-ні) <e-hui|\nDi - ai\nehai + Mi - ai\nbi - di\n- hos) = e5 (hs),\n(4.12)\nwhere\nI(hi) = - hipi + In(1 - Pit piehi),\nНi - Oi\nhi = h(bi - ai),\nPi =\nbi - di\n(4.13)\n(4.14)\nThe first two derivatives of L(hi) are\nPi\nIl (h.) =-pit (I-p.)e-hit P:\nPi(1 - Pi) e-hi\nIi(h2i) = [(1- pi)e-ti +pi]\"\nThe last ratio is of the form u(1- u) where 0<u<1. Hence Li(h:) ≤¼. There-\nfore by Taylor's formula\nI(h:) ≤ L(O) + I (O)h; + thỉ = thỉ = th (b; - as)?.\n(4.15)\nHence by (4.12)\nBeh (ti-Hi) ≤ eth (bi-ai)?\n(4.16)\nPROBABILITY INEQUALITIES FOR SUMS\nand by (4.11)\n23\nPriX-M2t} ≤e-hnit8h2i-1(bi-ai).\n(4.17)\nThe right-hand side of (4.17) has its minimum at h =4nt/ Z(b;- a;)%. Insert-\ning this value in (4.17) we obtain inequality (2.6) of Theorem 2.\nTo prove Theorem 3 we need two lemmas.",
+      "dependencies": [
+        "n0006",
+        "n0102",
+        "n0042",
+        "n0101",
+        "n0103",
+        "n0048",
+        "n0049",
+        "n0009",
+        "n0050",
+        "n0011",
+        "n0051",
+        "n0052",
+        "n0108"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "定理1的独立随机变量满足0≤X_i≤1，M_i=EX_i，u=n^{-1}ΣM_i，0<t<1-u；指数矩参数h>0。\n原文沿用的对象：n0001、n0011",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 54,
+          "start_offset": 188,
+          "end_offset": 1235,
+          "text": "We now prove Theorem 1. By (1.7) and (1.8) we have for h >0\nPriX - M≥t} ≤e-hne-hnu ||| Eehzi.\ni=1\n(4.3)\nBy assumption O≤X:≤1. Let Mi=EX;. Then nu=M1tM2t\nLemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nIEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)\nSince the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)\nIt follows from (4.3), (4.4), and (4.5) that\nPriX-M>t} ≤{e-h-hx (1-1+ meh)}r.\n(4.6)\nThe right-hand side of (4.6) attains its minimum at h =ho, where\n(I - M) (u + t)\nho = In\n(4.7)\n(1 - M - t) p\nSince O<t<1-u, ho is positive. Inserting h=ho in (4.6) we obtain inequality\n(2.1) of Theorem 1.\nTo prove inequality (2.2) we write the right-hand side of (2.1) in the form\nexp(-ntG(t, u)) (as in (3.2)), where\nG(t, 1) = M+t\nd + t\nI -u -t\n1 - u\n(4.8)\nInequality (2.2) will be proved by showing that g(u) as defined in (2.4) is the\nminimum of G(t, u) with respect to t, where O≤t<1-u. The derivative dG(t,\nu) /dt can be written in the form\nP20) - (1-3) (1-)\n-(1-2i+)11(1-4+2)\n=#()-#(+\n(4.9)"
+        },
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 3,
+          "end_line": 15,
+          "start_offset": 56,
+          "end_offset": 709,
+          "text": "where H(x) =(1-2x-)In(1-x). By assumption 0≤t/(«+t)<1 and 0St/\n(1-¾) <1. For | x <1 we have the expansion\n10)=2+(3-2)0+(2-3)0+(3-1)0+..\n(4.10)\nwhere the coefficients are positive. Thus H(x) increases for 0<x<1. It follows\nfrom (4.9) that dG/dt>0 if and only if t/(1-u) >t/(u+t), that is, t>1-2u.\nHence if 1-2u >0, G(t, u) has its minimum at t=1-2u and the value of the\nminimum is\n((0*) /(1-24) =064).\nIf 1-2u ≤O, then G(t, u) has its minimum at t=0 and the value of the mini-\nmum is 1/ [2u(1 - u) ] =g(u) (see (3.5)). This proves inequality (2.2).\nIt is easily seen that g(u) 2g(½) =2. This implies inequality (2.3). The proof\nof Theorem 1 is complete.\n"
+        },
+        {
+          "page": 10,
+          "role": "context",
+          "start_line": 14,
+          "end_line": 33,
+          "start_offset": 188,
+          "end_offset": 639,
+          "text": "We now prove Theorem 1. By (1.7) and (1.8) we have for h >0\nPriX - M≥t} ≤e-hne-hnu ||| Eehzi.\ni=1\n(4.3)\nBy assumption O≤X:≤1. Let Mi=EX;. Then nu=M1tM2t\nLemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nIEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)\nSince the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)\nIt follows from (4.3), (4.4), and (4.5) that\nPriX-M>t} ≤{e-h-hx (1-1+ meh)}r.\n(4.6)\n"
+        },
+        {
+          "page": 11,
+          "role": "context",
+          "start_line": 14,
+          "end_line": 15,
+          "start_offset": 604,
+          "end_offset": 709,
+          "text": "It is easily seen that g(u) 2g(½) =2. This implies inequality (2.3). The proof\nof Theorem 1 is complete.\n"
+        },
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 19,
+          "end_line": 54,
+          "start_offset": 341,
+          "end_offset": 1235,
+          "text": "Lemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nIEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)\nSince the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)\nIt follows from (4.3), (4.4), and (4.5) that\nPriX-M>t} ≤{e-h-hx (1-1+ meh)}r.\n(4.6)\nThe right-hand side of (4.6) attains its minimum at h =ho, where\n(I - M) (u + t)\nho = In\n(4.7)\n(1 - M - t) p\nSince O<t<1-u, ho is positive. Inserting h=ho in (4.6) we obtain inequality\n(2.1) of Theorem 1.\nTo prove inequality (2.2) we write the right-hand side of (2.1) in the form\nexp(-ntG(t, u)) (as in (3.2)), where\nG(t, 1) = M+t\nd + t\nI -u -t\n1 - u\n(4.8)\nInequality (2.2) will be proved by showing that g(u) as defined in (2.4) is the\nminimum of G(t, u) with respect to t, where O≤t<1-u. The derivative dG(t,\nu) /dt can be written in the form\nP20) - (1-3) (1-)\n-(1-2i+)11(1-4+2)\n=#()-#(+\n(4.9)"
+        },
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 47,
+          "start_offset": 0,
+          "end_offset": 1440,
+          "text": "22\nAMERICAN STATISTICAL ASSOCIATION JOURNAL, MARCH 1963\nwhere H(x) =(1-2x-)In(1-x). By assumption 0≤t/(«+t)<1 and 0St/\n(1-¾) <1. For | x <1 we have the expansion\n10)=2+(3-2)0+(2-3)0+(3-1)0+..\n(4.10)\nwhere the coefficients are positive. Thus H(x) increases for 0<x<1. It follows\nfrom (4.9) that dG/dt>0 if and only if t/(1-u) >t/(u+t), that is, t>1-2u.\nHence if 1-2u >0, G(t, u) has its minimum at t=1-2u and the value of the\nminimum is\n((0*) /(1-24) =064).\nIf 1-2u ≤O, then G(t, u) has its minimum at t=0 and the value of the mini-\nmum is 1/ [2u(1 - u) ] =g(u) (see (3.5)). This proves inequality (2.2).\nIt is easily seen that g(u) 2g(½) =2. This implies inequality (2.3). The proof\nof Theorem 1 is complete.\nWe next prove Theorem 2. The proof will also indicate a short direct deriva-\ntion of the simple bound (2.3).\nIn Theorem 2 we assume a:≤X;≤b;. Let again ui= EX;. By (1.7) and (1.8),\nPr{X - M ≥t} ≤e-hnt [|I Beh (X,-H6).\n(4.11)\nBy Lemma 1,\nEeh (Sі-ні) <e-hui|\nDi - ai\nehai + Mi - ai\nbi - di\n- hos) = e5 (hs),\n(4.12)\nwhere\nI(hi) = - hipi + In(1 - Pit piehi),\nНi - Oi\nhi = h(bi - ai),\nPi =\nbi - di\n(4.13)\n(4.14)\nThe first two derivatives of L(hi) are\nPi\nIl (h.) =-pit (I-p.)e-hit P:\nPi(1 - Pi) e-hi\nIi(h2i) = [(1- pi)e-ti +pi]\"\nThe last ratio is of the form u(1- u) where 0<u<1. Hence Li(h:) ≤¼. There-\nfore by Taylor's formula\nI(h:) ≤ L(O) + I (O)h; + thỉ = thỉ = th (b; - as)?.\n(4.15)\nHence by (4.12)\nBeh (ti-Hi) ≤ eth (bi-ai)?\n(4.16)"
+        },
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 8,
+          "start_offset": 0,
+          "end_offset": 272,
+          "text": "PROBABILITY INEQUALITIES FOR SUMS\nand by (4.11)\n23\nPriX-M2t} ≤e-hnit8h2i-1(bi-ai).\n(4.17)\nThe right-hand side of (4.17) has its minimum at h =4nt/ Z(b;- a;)%. Insert-\ning this value in (4.17) we obtain inequality (2.6) of Theorem 2.\nTo prove Theorem 3 we need two lemmas.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0001",
+          "quote": "We now prove Theorem 1. By (1.7) and (1.8) we have for h >0\nPriX - M≥t} ≤e-hne-hnu ||| Eehzi.\ni=1\n(4.3)\nBy assumption O≤X:≤1. Let Mi=EX;. Then nu=M1tM2t\nLemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nIEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)\nSince the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)\nIt follows from (4.3), (4.4), and (4.5) that\nPriX-M>t} ≤{e-h-hx (1-1+ meh)}r.\n(4.6)",
+          "evidence": {
+            "page": 10,
+            "start_line": 14,
+            "end_line": 33
+          }
+        },
+        {
+          "id": "n0011",
+          "quote": "It is easily seen that g(u) 2g(½) =2. This implies inequality (2.3). The proof\nof Theorem 1 is complete.",
+          "evidence": {
+            "page": 11,
+            "start_line": 14,
+            "end_line": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0046",
+      "label": "单位区间变量的指数矩乘积界",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理1证明中的单位区间独立变量设置",
+      "source_text": "IEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)\n",
+      "source_page": 10,
+      "source_statement": "IEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)",
+      "canonical_statement": "IEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)",
+      "mathematical_statement": "IEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)",
+      "dependencies": [
+        "n0042",
+        "n0014"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "定理1证明局部；X_i相互独立，0≤X_i≤1，M_i=EX_i，h>0，\\(\\nu=\\sum_iM_i\\)。",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "proof",
+          "start_line": 18,
+          "end_line": 24,
+          "start_offset": 292,
+          "end_offset": 430,
+          "text": "By assumption O≤X:≤1. Let Mi=EX;. Then nu=M1tM2t\nLemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nIEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)\n"
+        },
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 21,
+          "end_line": 24,
+          "start_offset": 389,
+          "end_offset": 430,
+          "text": "IEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0047",
+      "label": "指数矩乘积的算术平均界",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理1证明中对均值参数的乘积界",
+      "source_text": "By assumption O≤X:≤1. Let Mi=EX;. Then nu=M1tM2t\nLemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nIEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)\nSince the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)\n",
+      "source_page": 10,
+      "source_statement": "By assumption O≤X:≤1. Let Mi=EX;. Then nu=M1tM2t\nLemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nIEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)\nSince the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)",
+      "canonical_statement": "By assumption O≤X:≤1. Let Mi=EX;. Then nu=M1tM2t\nLemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nIEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)\nSince the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)",
+      "mathematical_statement": "By assumption O≤X:≤1. Let Mi=EX;. Then nu=M1tM2t\nLemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nIEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)\nSince the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)",
+      "dependencies": [
+        "n0101"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "n为正整数，h>0；定理1中0≤X_i≤1，μ_i=EX_i，nμ为各μ_i之和。因此各因子1−μ_i+μ_i exp(h)为正。独立性是后续尾界的设置，但本步平均值不等式不需要独立性。\n原文沿用的对象：n0001",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 18,
+          "end_line": 30,
+          "start_offset": 292,
+          "end_offset": 555,
+          "text": "By assumption O≤X:≤1. Let Mi=EX;. Then nu=M1tM2t\nLemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nIEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)\nSince the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0001",
+          "quote": "By assumption O≤X:≤1. Let Mi=EX;. Then nu=M1tM2t\nLemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nIEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)\nSince the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)",
+          "evidence": {
+            "page": 10,
+            "start_line": 18,
+            "end_line": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0048",
+      "label": "单位区间变量的待优化指数尾界",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理1证明中的单位区间独立变量设置",
+      "source_text": "We now prove Theorem 1. By (1.7) and (1.8) we have for h >0\nPriX - M≥t} ≤e-hne-hnu ||| Eehzi.\ni=1\n(4.3)\nBy assumption O≤X:≤1. Let Mi=EX;. Then nu=M1tM2t\nLemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nIEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)\nSince the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)\nIt follows from (4.3), (4.4), and (4.5) that\nPriX-M>t} ≤{e-h-hx (1-1+ meh)}r.\n(4.6)\n",
+      "source_page": 10,
+      "source_statement": "We now prove Theorem 1. By (1.7) and (1.8) we have for h >0\nPriX - M≥t} ≤e-hne-hnu ||| Eehzi.\ni=1\n(4.3)\nBy assumption O≤X:≤1. Let Mi=EX;. Then nu=M1tM2t\nLemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nIEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)\nSince the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)\nIt follows from (4.3), (4.4), and (4.5) that\nPriX-M>t} ≤{e-h-hx (1-1+ meh)}r.\n(4.6)",
+      "canonical_statement": "We now prove Theorem 1. By (1.7) and (1.8) we have for h >0\nPriX - M≥t} ≤e-hne-hnu ||| Eehzi.\ni=1\n(4.3)\nBy assumption O≤X:≤1. Let Mi=EX;. Then nu=M1tM2t\nLemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nIEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)\nSince the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)\nIt follows from (4.3), (4.4), and (4.5) that\nPriX-M>t} ≤{e-h-hx (1-1+ meh)}r.\n(4.6)",
+      "mathematical_statement": "We now prove Theorem 1. By (1.7) and (1.8) we have for h >0\nPriX - M≥t} ≤e-hne-hnu ||| Eehzi.\ni=1\n(4.3)\nBy assumption O≤X:≤1. Let Mi=EX;. Then nu=M1tM2t\nLemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nIEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)\nSince the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)\nIt follows from (4.3), (4.4), and (4.5) that\nPriX-M>t} ≤{e-h-hx (1-1+ meh)}r.\n(4.6)",
+      "dependencies": [
+        "n0044",
+        "n0046",
+        "n0047"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "定理1的设置：X_i相互独立且0≤X_i≤1，X为样本均值，μ_i=EX_i，μ=EX，nμ为各μ_i之和；指数参数h>0，优化阶段取0<t<1−μ。",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 14,
+          "end_line": 33,
+          "start_offset": 188,
+          "end_offset": 639,
+          "text": "We now prove Theorem 1. By (1.7) and (1.8) we have for h >0\nPriX - M≥t} ≤e-hne-hnu ||| Eehzi.\ni=1\n(4.3)\nBy assumption O≤X:≤1. Let Mi=EX;. Then nu=M1tM2t\nLemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nIEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)\nSince the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)\nIt follows from (4.3), (4.4), and (4.5) that\nPriX-M>t} ≤{e-h-hx (1-1+ meh)}r.\n(4.6)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0049",
+      "label": "指数尾界的最优正参数",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理1中(2.1)的参数优化",
+      "source_text": "It follows from (4.3), (4.4), and (4.5) that\nPriX-M>t} ≤{e-h-hx (1-1+ meh)}r.\n(4.6)\nThe right-hand side of (4.6) attains its minimum at h =ho, where\n(I - M) (u + t)\nho = In\n(4.7)\n(1 - M - t) p\nSince O<t<1-u, ho is positive. Inserting h=ho in (4.6) we obtain inequality\n(2.1) of Theorem 1.\n",
+      "source_page": 10,
+      "source_statement": "It follows from (4.3), (4.4), and (4.5) that\nPriX-M>t} ≤{e-h-hx (1-1+ meh)}r.\n(4.6)\nThe right-hand side of (4.6) attains its minimum at h =ho, where\n(I - M) (u + t)\nho = In\n(4.7)\n(1 - M - t) p\nSince O<t<1-u, ho is positive. Inserting h=ho in (4.6) we obtain inequality\n(2.1) of Theorem 1.",
+      "canonical_statement": "It follows from (4.3), (4.4), and (4.5) that\nPriX-M>t} ≤{e-h-hx (1-1+ meh)}r.\n(4.6)\nThe right-hand side of (4.6) attains its minimum at h =ho, where\n(I - M) (u + t)\nho = In\n(4.7)\n(1 - M - t) p\nSince O<t<1-u, ho is positive. Inserting h=ho in (4.6) we obtain inequality\n(2.1) of Theorem 1.",
+      "mathematical_statement": "It follows from (4.3), (4.4), and (4.5) that\nPriX-M>t} ≤{e-h-hx (1-1+ meh)}r.\n(4.6)\nThe right-hand side of (4.6) attains its minimum at h =ho, where\n(I - M) (u + t)\nho = In\n(4.7)\n(1 - M - t) p\nSince O<t<1-u, ho is positive. Inserting h=ho in (4.6) we obtain inequality\n(2.1) of Theorem 1.",
+      "dependencies": [
+        "n0048"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用定理1及(4.6)的n、均值μ、偏差t与指数参数h；此处0<μ<1、0<t<1−μ，优化范围为h>0。",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 31,
+          "end_line": 40,
+          "start_offset": 555,
+          "end_offset": 844,
+          "text": "It follows from (4.3), (4.4), and (4.5) that\nPriX-M>t} ≤{e-h-hx (1-1+ meh)}r.\n(4.6)\nThe right-hand side of (4.6) attains its minimum at h =ho, where\n(I - M) (u + t)\nho = In\n(4.7)\n(1 - M - t) p\nSince O<t<1-u, ho is positive. Inserting h=ho in (4.6) we obtain inequality\n(2.1) of Theorem 1.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0050",
+      "label": "函数G的定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理1中尾界参数优化",
+      "source_text": "G(t, 1) = M+t\nd + t\nI -u -t\n1 - u\n(4.8)\n",
+      "source_page": 10,
+      "source_statement": "G(t, 1) = M+t\nd + t\nI -u -t\n1 - u\n(4.8)",
+      "canonical_statement": "G(t, 1) = M+t\nd + t\nI -u -t\n1 - u\n(4.8)",
+      "mathematical_statement": "G(t, 1) = M+t\nd + t\nI -u -t\n1 - u\n(4.8)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "定理1的参数范围0≤t<1−μ；对应(2.1)的右端。",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 43,
+          "end_line": 47,
+          "start_offset": 957,
+          "end_offset": 997,
+          "text": "G(t, 1) = M+t\nd + t\nI -u -t\n1 - u\n(4.8)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0051",
+      "label": "函数G导数的重写",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理1证明中G的参数优化",
+      "source_text": "P20) - (1-3) (1-)\n-(1-2i+)11(1-4+2)\n=#()-#(+\n(4.9)",
+      "source_page": 10,
+      "source_statement": "P20) - (1-3) (1-)\n-(1-2i+)11(1-4+2)\n=#()-#(+\n(4.9)",
+      "canonical_statement": "P20) - (1-3) (1-)\n-(1-2i+)11(1-4+2)\n=#()-#(+\n(4.9)",
+      "mathematical_statement": "P20) - (1-3) (1-)\n-(1-2i+)11(1-4+2)\n=#()-#(+\n(4.9)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "定理1的证明中，G由式(4.8)定义，参数范围为0≤t<1-u。\n原文沿用的对象：n0050",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "proof",
+          "start_line": 48,
+          "end_line": 54,
+          "start_offset": 997,
+          "end_offset": 1235,
+          "text": "Inequality (2.2) will be proved by showing that g(u) as defined in (2.4) is the\nminimum of G(t, u) with respect to t, where O≤t<1-u. The derivative dG(t,\nu) /dt can be written in the form\nP20) - (1-3) (1-)\n-(1-2i+)11(1-4+2)\n=#()-#(+\n(4.9)"
+        },
+        {
+          "page": 10,
+          "role": "context",
+          "start_line": 41,
+          "end_line": 54,
+          "start_offset": 844,
+          "end_offset": 1235,
+          "text": "To prove inequality (2.2) we write the right-hand side of (2.1) in the form\nexp(-ntG(t, u)) (as in (3.2)), where\nG(t, 1) = M+t\nd + t\nI -u -t\n1 - u\n(4.8)\nInequality (2.2) will be proved by showing that g(u) as defined in (2.4) is the\nminimum of G(t, u) with respect to t, where O≤t<1-u. The derivative dG(t,\nu) /dt can be written in the form\nP20) - (1-3) (1-)\n-(1-2i+)11(1-4+2)\n=#()-#(+\n(4.9)"
+        },
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 51,
+          "end_line": 54,
+          "start_offset": 1185,
+          "end_offset": 1235,
+          "text": "P20) - (1-3) (1-)\n-(1-2i+)11(1-4+2)\n=#()-#(+\n(4.9)"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0050",
+          "quote": "To prove inequality (2.2) we write the right-hand side of (2.1) in the form\nexp(-ntG(t, u)) (as in (3.2)), where\nG(t, 1) = M+t\nd + t\nI -u -t\n1 - u\n(4.8)\nInequality (2.2) will be proved by showing that g(u) as defined in (2.4) is the\nminimum of G(t, u) with respect to t, where O≤t<1-u. The derivative dG(t,\nu) /dt can be written in the form\nP20) - (1-3) (1-)\n-(1-2i+)11(1-4+2)\n=#()-#(+\n(4.9)",
+          "evidence": {
+            "page": 10,
+            "start_line": 41,
+            "end_line": 54
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0052",
+      "label": "函数G的单调性与极小点",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理1中G的参数优化",
+      "source_text": "Hence if 1-2u >0, G(t, u) has its minimum at t=1-2u and the value of the\nminimum is",
+      "source_page": 11,
+      "source_statement": "Hence if 1-2u >0, G(t, u) has its minimum at t=1-2u and the value of the\nminimum is",
+      "canonical_statement": "Hence if 1-2u >0, G(t, u) has its minimum at t=1-2u and the value of the\nminimum is",
+      "mathematical_statement": "10)=2+(3-2)0+(2-3)0+(3-1)0+..\n(4.10)",
+      "dependencies": [
+        "n0051"
+      ],
+      "parent_id": null,
+      "children": [
+        "n0110",
+        "n0111",
+        "n0112"
+      ],
+      "depth": 0,
+      "context": "定理1证明中的参数u及函数G；沿用原文定义域和参数条件。\n原文沿用的对象：n0061",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 9,
+          "end_line": 10,
+          "start_offset": 352,
+          "end_offset": 436,
+          "text": "Hence if 1-2u >0, G(t, u) has its minimum at t=1-2u and the value of the\nminimum is\n"
+        },
+        {
+          "page": 11,
+          "role": "context",
+          "start_line": 5,
+          "end_line": 9,
+          "start_offset": 162,
+          "end_offset": 425,
+          "text": "10)=2+(3-2)0+(2-3)0+(3-1)0+..\n(4.10)\nwhere the coefficients are positive. Thus H(x) increases for 0<x<1. It follows\nfrom (4.9) that dG/dt>0 if and only if t/(1-u) >t/(u+t), that is, t>1-2u.\nHence if 1-2u >0, G(t, u) has its minimum at t=1-2u and the value of the\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0061",
+          "quote": "10)=2+(3-2)0+(2-3)0+(3-1)0+..\n(4.10)\nwhere the coefficients are positive. Thus H(x) increases for 0<x<1. It follows\nfrom (4.9) that dG/dt>0 if and only if t/(1-u) >t/(u+t), that is, t>1-2u.\nHence if 1-2u >0, G(t, u) has its minimum at t=1-2u and the value of the",
+          "evidence": {
+            "page": 11,
+            "start_line": 5,
+            "end_line": 9
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0059",
+      "label": "Bennett矩母函数引理",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "定理3证明",
+      "source_text": "Lemma 2. If X is a random variable such that EX =0, EX'=«? and X≤b,\nthen for any positive number h\nEehx <\n63+0ął\n6-69183э73703\nebh.\nA proof of this inequality can be found in Bennett [1].\n",
+      "source_page": 12,
+      "source_statement": "Lemma 2. If X is a random variable such that EX =0, EX'=«? and X≤b,\nthen for any positive number h\nEehx <\n63+0ął\n6-69183э73703\nebh.\nA proof of this inequality can be found in Bennett [1].",
+      "canonical_statement": "Lemma 2. If X is a random variable such that EX =0, EX'=«? and X≤b,\nthen for any positive number h\nEehx <\n63+0ął\n6-69183э73703\nebh.\nA proof of this inequality can be found in Bennett [1].",
+      "mathematical_statement": "Lemma 2. If X is a random variable such that EX =0, EX'=«? and X≤b,\nthen for any positive number h\nEehx <\n63+0ął\n6-69183э73703\nebh.\nA proof of this inequality can be found in Bennett [1].",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "EX=0，EX²=\u0000σ²，X≤b，h>0。",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 9,
+          "end_line": 15,
+          "start_offset": 272,
+          "end_offset": 460,
+          "text": "Lemma 2. If X is a random variable such that EX =0, EX'=«? and X≤b,\nthen for any positive number h\nEehx <\n63+0ął\n6-69183э73703\nebh.\nA proof of this inequality can be found in Bennett [1].\n"
+        }
+      ]
+    },
+    {
+      "id": "n0060",
+      "label": "对数矩界函数的严格凹性",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "引理3：任意c>0及u≥0",
+      "source_text": "Lemma 3. If c> 0, the function\n(4.18)\nf(u) = In\n\\1 + u\n+[+°)\n(4.19)\nhas a negative second derivative for u≥0.\n",
+      "source_page": 12,
+      "source_statement": "Lemma 3. If c> 0, the function\n(4.18)\nf(u) = In\n\\1 + u\n+[+°)\n(4.19)\nhas a negative second derivative for u≥0.",
+      "canonical_statement": "Lemma 3. If c> 0, the function\n(4.18)\nf(u) = In\n\\1 + u\n+[+°)\n(4.19)\nhas a negative second derivative for u≥0.",
+      "mathematical_statement": "Lemma 3. If c> 0, the function\n(4.18)\nf(u) = In\n\\1 + u\n+[+°)\n(4.19)\nhas a negative second derivative for u≥0.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "c>0，u≥0；f由式(4.19)定义。证明令y=1+u，并将f写成c加辅助函数的对数。\n原文沿用的对象：n0061",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 23,
+          "end_line": 30,
+          "start_offset": 570,
+          "end_offset": 916,
+          "text": "To prove this we write f(u) =c+ In f1(y), where y = 1 + u and\nf1(3) = 16-00-11+1.\nFor the second derivative f' (u) we have fì (y)f\" (u) =fi(y)fí (y) - (f' (y))'. Now\nfí(У) =(-y»-cу»)е-=»+Y},\nfí(У) = (243+2cу'+су1)е-1-213\n= - 2y-3e-cu(eov - 1 - cy - §cчy}),\nwhich is negative for cy >0. Since f1(y) > 0 for y> 1, it follows that f\"(u) <0\nfor u>O.\n"
+        },
+        {
+          "page": 12,
+          "role": "context",
+          "start_line": 16,
+          "end_line": 30,
+          "start_offset": 460,
+          "end_offset": 916,
+          "text": "Lemma 3. If c> 0, the function\n(4.18)\nf(u) = In\n\\1 + u\n+[+°)\n(4.19)\nhas a negative second derivative for u≥0.\nTo prove this we write f(u) =c+ In f1(y), where y = 1 + u and\nf1(3) = 16-00-11+1.\nFor the second derivative f' (u) we have fì (y)f\" (u) =fi(y)fí (y) - (f' (y))'. Now\nfí(У) =(-y»-cу»)е-=»+Y},\nfí(У) = (243+2cу'+су1)е-1-213\n= - 2y-3e-cu(eov - 1 - cy - §cчy}),\nwhich is negative for cy >0. Since f1(y) > 0 for y> 1, it follows that f\"(u) <0\nfor u>O.\n"
+        },
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 16,
+          "end_line": 22,
+          "start_offset": 460,
+          "end_offset": 570,
+          "text": "Lemma 3. If c> 0, the function\n(4.18)\nf(u) = In\n\\1 + u\n+[+°)\n(4.19)\nhas a negative second derivative for u≥0.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0061",
+          "quote": "Lemma 3. If c> 0, the function\n(4.18)\nf(u) = In\n\\1 + u\n+[+°)\n(4.19)\nhas a negative second derivative for u≥0.\nTo prove this we write f(u) =c+ In f1(y), where y = 1 + u and\nf1(3) = 16-00-11+1.\nFor the second derivative f' (u) we have fì (y)f\" (u) =fi(y)fí (y) - (f' (y))'. Now\nfí(У) =(-y»-cу»)е-=»+Y},\nfí(У) = (243+2cу'+су1)е-1-213\n= - 2y-3e-cu(eov - 1 - cy - §cчy}),\nwhich is negative for cy >0. Since f1(y) > 0 for y> 1, it follows that f\"(u) <0\nfor u>O.",
+          "evidence": {
+            "page": 12,
+            "start_line": 16,
+            "end_line": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0061",
+      "label": "对数矩界辅助函数的定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "引理3及定理3证明中的辅助函数",
+      "source_text": "Lemma 3. If c> 0, the function\n(4.18)\nf(u) = In\n\\1 + u\n+[+°)\n(4.19)\nhas a negative second derivative for u≥0.\n",
+      "source_page": 12,
+      "source_statement": "Lemma 3. If c> 0, the function\n(4.18)\nf(u) = In\n\\1 + u\n+[+°)\n(4.19)\nhas a negative second derivative for u≥0.",
+      "canonical_statement": "Lemma 3. If c> 0, the function\n(4.18)\nf(u) = In\n\\1 + u\n+[+°)\n(4.19)\nhas a negative second derivative for u≥0.",
+      "mathematical_statement": "Lemma 3. If c> 0, the function\n(4.18)\nf(u) = In\n\\1 + u\n+[+°)\n(4.19)\nhas a negative second derivative for u≥0.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "引理3中固定c>0，在u≥0上定义函数；定理3证明第38行将参数取为c=bh。",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 16,
+          "end_line": 22,
+          "start_offset": 460,
+          "end_offset": 570,
+          "text": "Lemma 3. If c> 0, the function\n(4.18)\nf(u) = In\n\\1 + u\n+[+°)\n(4.19)\nhas a negative second derivative for u≥0.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0062",
+      "label": "Bennett型尾概率估计",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理3证明局部",
+      "source_text": "Pr{x≥t} ≤e-hne I]\n13+0(08103+63+2\n[ębn)\n= e-An6+28(66183,\n(4.20)\n",
+      "source_page": 12,
+      "source_statement": "Pr{x≥t} ≤e-hne I]\n13+0(08103+63+2\n[ębn)\n= e-An6+28(66183,\n(4.20)",
+      "canonical_statement": "Pr{x≥t} ≤e-hne I]\n13+0(08103+63+2\n[ębn)\n= e-An6+28(66183,\n(4.20)",
+      "mathematical_statement": "Pr{x≥t} ≤e-hne I]\n13+0(08103+63+2\n[ębn)\n= e-An6+28(66183,\n(4.20)",
+      "dependencies": [
+        "n0059",
+        "n0006",
+        "n0103"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "定理3的设定：独立随机变量满足 \\(EX_i=0\\)、\\(X_i\\le b\\)；令 \\(\\sigma_i^2=EX_i^2\\)，并令 \\(c=bh\\)。",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 31,
+          "end_line": 38,
+          "start_offset": 916,
+          "end_offset": 1187,
+          "text": "We now can prove Theorem 3. By assumption, EX;=0 and X;≤b. Let\nỷ=EX}, so that nơ'=ơitơit •• • tơn By (1.7), (1.8) and Lemma 2,\nPr{x≥t} ≤e-hne I]\n13+0(08103+63+2\n[ębn)\n= e-An6+28(66183,\n(4.20)\nwhere f is the function defined by (4.19), with c =bh. Since, by Lemma 3, f(u)\n"
+        },
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 33,
+          "end_line": 37,
+          "start_offset": 1043,
+          "end_offset": 1108,
+          "text": "Pr{x≥t} ≤e-hne I]\n13+0(08103+63+2\n[ębn)\n= e-An6+28(66183,\n(4.20)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0066",
+      "label": "相依统计量的凸组合表示假设",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "第五节相依随机变量统计量的凸组合设置",
+      "source_text": "for certain sums of dependent random variables. Suppose that T is a random\nvariable which can be written in the form\nI = PITIt,PeT'z +..• + PNIN,\n(5.1)\nwhere each of T1, T2, ••, T'w is a sum of independent random variables and\nP1, P2, ' • •, pv are nonnegative numbers, PIt p2t • . • +pN=1. The random\nvariables T1, T2,•••, Tw need not be mutually independent. For h>0\n",
+      "source_page": 13,
+      "source_statement": "for certain sums of dependent random variables. Suppose that T is a random\nvariable which can be written in the form\nI = PITIt,PeT'z +..• + PNIN,\n(5.1)\nwhere each of T1, T2, ••, T'w is a sum of independent random variables and\nP1, P2, ' • •, pv are nonnegative numbers, PIt p2t • . • +pN=1. The random\nvariables T1, T2,•••, Tw need not be mutually independent. For h>0",
+      "canonical_statement": "for certain sums of dependent random variables. Suppose that T is a random\nvariable which can be written in the form\nI = PITIt,PeT'z +..• + PNIN,\n(5.1)\nwhere each of T1, T2, ••, T'w is a sum of independent random variables and\nP1, P2, ' • •, pv are nonnegative numbers, PIt p2t • . • +pN=1. The random\nvariables T1, T2,•••, Tw need not be mutually independent. For h>0",
+      "mathematical_statement": "for certain sums of dependent random variables. Suppose that T is a random\nvariable which can be written in the form\nI = PITIt,PeT'z +..• + PNIN,\n(5.1)\nwhere each of T1, T2, ••, T'w is a sum of independent random variables and\nP1, P2, ' • •, pv are nonnegative numbers, PIt p2t • . • +pN=1. The random\nvariables T1, T2,•••, Tw need not be mutually independent. For h>0",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "有限个分量T_i，每个分量为独立随机变量之和；确定性权重非负且总和为1，分量之间可相依。",
+      "source_spans": [
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 19,
+          "end_line": 25,
+          "start_offset": 760,
+          "end_offset": 1129,
+          "text": "for certain sums of dependent random variables. Suppose that T is a random\nvariable which can be written in the form\nI = PITIt,PeT'z +..• + PNIN,\n(5.1)\nwhere each of T1, T2, ••, T'w is a sum of independent random variables and\nP1, P2, ' • •, pv are nonnegative numbers, PIt p2t • . • +pN=1. The random\nvariables T1, T2,•••, Tw need not be mutually independent. For h>0\n"
+        }
+      ]
+    },
+    {
+      "id": "n0067",
+      "label": "U统计量的指数矩界",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "第五节单样本",
+      "source_text": "Pr{T ≥1} ≤ É puEEeNCT-D.\n(5.2)\n",
+      "source_page": 13,
+      "source_statement": "Pr{T ≥1} ≤ É puEEeNCT-D.\n(5.2)",
+      "canonical_statement": "Pr{T ≥1} ≤ É puEEeNCT-D.\n(5.2)",
+      "mathematical_statement": "Pr{T ≥1} ≤ É puEEeNCT-D.\n(5.2)",
+      "dependencies": [
+        "n0007",
+        "n0066"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "单样本U统计量；有界核；按正文(5.1)表示。\n原文沿用的对象：n0068",
+      "source_spans": [
+        {
+          "page": 13,
+          "role": "context",
+          "start_line": 21,
+          "end_line": 31,
+          "start_offset": 877,
+          "end_offset": 1304,
+          "text": "I = PITIt,PeT'z +..• + PNIN,\n(5.1)\nwhere each of T1, T2, ••, T'w is a sum of independent random variables and\nP1, P2, ' • •, pv are nonnegative numbers, PIt p2t • . • +pN=1. The random\nvariables T1, T2,•••, Tw need not be mutually independent. For h>0\nPriT≥t} ≤eh'Eeht.\nSince the exponential function is convex, we have by Jensen's inequality (1.9)\nexp(h7) - exp (h[p:r.) ≤Ểp, exp(hr).\nTherefore\nPr{T ≥1} ≤ É puEEeNCT-D.\n(5.2)\n"
+        },
+        {
+          "page": 14,
+          "role": "proof",
+          "start_line": 25,
+          "end_line": 30,
+          "start_offset": 1090,
+          "end_offset": 1236,
+          "text": "If the function g is bounded,\na ≤g(х1,..., хr) ≤b,\n(5.6)\nit follows from (5.2) and the proof of Theorem 2 that\nPr{U - EU 2t} ≤e-21 |(0-0)},\n(5.7)\n"
+        },
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 30,
+          "end_line": 31,
+          "start_offset": 1273,
+          "end_offset": 1304,
+          "text": "Pr{T ≥1} ≤ É puEEeNCT-D.\n(5.2)\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0068",
+          "quote": "I = PITIt,PeT'z +..• + PNIN,\n(5.1)\nwhere each of T1, T2, ••, T'w is a sum of independent random variables and\nP1, P2, ' • •, pv are nonnegative numbers, PIt p2t • . • +pN=1. The random\nvariables T1, T2,•••, Tw need not be mutually independent. For h>0\nPriT≥t} ≤eh'Eeht.\nSince the exponential function is convex, we have by Jensen's inequality (1.9)\nexp(h7) - exp (h[p:r.) ≤Ểp, exp(hr).\nTherefore\nPr{T ≥1} ≤ É puEEeNCT-D.\n(5.2)",
+          "evidence": {
+            "page": 13,
+            "start_line": 21,
+            "end_line": 31
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0068",
+      "label": "U统计量的平均表示",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "第五节",
+      "source_text": "25\nU =\nn(T) 5,5\nZg(Xi. •, Xi,),\n(5.3)\n",
+      "source_page": 14,
+      "source_statement": "25\nU =\nn(T) 5,5\nZg(Xi. •, Xi,),\n(5.3)",
+      "canonical_statement": "25\nU =\nn(T) 5,5\nZg(Xi. •, Xi,),\n(5.3)",
+      "mathematical_statement": "25\nU =\nn(T) 5,5\nZg(Xi. •, Xi,),\n(5.3)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "独立样本及对称核g。",
+      "source_spans": [
+        {
+          "page": 14,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 6,
+          "start_offset": 34,
+          "end_offset": 72,
+          "text": "25\nU =\nn(T) 5,5\nZg(Xi. •, Xi,),\n(5.3)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0072",
+      "label": "单样本U统计量尾界",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "第五节单样本",
+      "source_text": "Pr{U - EU 2t} ≤e-21 |(0-0)},\n(5.7)\n",
+      "source_page": 14,
+      "source_statement": "Pr{U - EU 2t} ≤e-21 |(0-0)},\n(5.7)",
+      "canonical_statement": "Pr{U - EU 2t} ≤e-21 |(0-0)},\n(5.7)",
+      "mathematical_statement": "Pr{U - EU 2t} ≤e-21 |(0-0)},\n(5.7)",
+      "dependencies": [
+        "n0067",
+        "n0015"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "独立同分布样本，有界对称核，按正文的⌊n/r⌋替换。\n原文沿用的对象：n0068",
+      "source_spans": [
+        {
+          "page": 14,
+          "role": "context",
+          "start_line": 25,
+          "end_line": 36,
+          "start_offset": 1090,
+          "end_offset": 1690,
+          "text": "If the function g is bounded,\na ≤g(х1,..., хr) ≤b,\n(5.6)\nit follows from (5.2) and the proof of Theorem 2 that\nPr{U - EU 2t} ≤e-21 |(0-0)},\n(5.7)\nwhere k = [n/r ]. This is an extension of the bound (2.3). To obtain simple exten-\nsions of the other inequalities of Theorems 1 and 3 we assume that the random\nvariables X1, X½, •, X, are identically distributed. In this case, if 0≤g(X1,\n, X,) ≤1, then the bounds of Theorem 1 with n replaced by [n/r] and\n«=Eg(X1, • • • , X,) are upper bounds for Pr {U-EUZt}, where EU = u. If\ng(X1, ' ••, X,) SEU+b, then the right-hand sides of (2.8) and (2.9) with n\n"
+        },
+        {
+          "page": 14,
+          "role": "statement",
+          "start_line": 29,
+          "end_line": 30,
+          "start_offset": 1201,
+          "end_offset": 1236,
+          "text": "Pr{U - EU 2t} ≤e-21 |(0-0)},\n(5.7)\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0068",
+          "quote": "If the function g is bounded,\na ≤g(х1,..., хr) ≤b,\n(5.6)\nit follows from (5.2) and the proof of Theorem 2 that\nPr{U - EU 2t} ≤e-21 |(0-0)},\n(5.7)\nwhere k = [n/r ]. This is an extension of the bound (2.3). To obtain simple exten-\nsions of the other inequalities of Theorems 1 and 3 we assume that the random\nvariables X1, X½, •, X, are identically distributed. In this case, if 0≤g(X1,\n, X,) ≤1, then the bounds of Theorem 1 with n replaced by [n/r] and\n«=Eg(X1, • • • , X,) are upper bounds for Pr {U-EUZt}, where EU = u. If\ng(X1, ' ••, X,) SEU+b, then the right-hand sides of (2.8) and (2.9) with n",
+          "evidence": {
+            "page": 14,
+            "start_line": 25,
+            "end_line": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0076",
+      "label": "允许重复指标的核平均统计量",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "第五节c的统计量W及其后续表示",
+      "source_text": "5c. Sums related to U statistics. Let again X1, X2, •••, Xn be independent\nand consider the random variable\nW =-\nÊ Êж(Х„,Хі).\n(5.12)\nNº i¡=1\nip=1\n",
+      "source_page": 15,
+      "source_statement": "5c. Sums related to U statistics. Let again X1, X2, •••, Xn be independent\nand consider the random variable\nW =-\nÊ Êж(Х„,Хі).\n(5.12)\nNº i¡=1\nip=1",
+      "canonical_statement": "5c. Sums related to U statistics. Let again X1, X2, •••, Xn be independent\nand consider the random variable\nW =-\nÊ Êж(Х„,Хі).\n(5.12)\nNº i¡=1\nip=1",
+      "mathematical_statement": "5c. Sums related to U statistics. Let again X1, X2, •••, Xn be independent\nand consider the random variable\nW =-\nÊ Êж(Х„,Хі).\n(5.12)\nNº i¡=1\nip=1",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第五节c：X1,…,Xn独立；给定r元核g，(5.12)中的各指标分别遍历1,…,n，允许指标重复。",
+      "source_spans": [
+        {
+          "page": 15,
+          "role": "statement",
+          "start_line": 29,
+          "end_line": 35,
+          "start_offset": 1235,
+          "end_offset": 1381,
+          "text": "5c. Sums related to U statistics. Let again X1, X2, •••, Xn be independent\nand consider the random variable\nW =-\nÊ Êж(Х„,Хі).\n(5.12)\nNº i¡=1\nip=1\n"
+        }
+      ]
+    },
+    {
+      "id": "n0077",
+      "label": "Cramér–von Mises统计量的定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "第五节c的Cramér–von Mises例子",
+      "source_text": "= [E.(8) - G() °G(x),\n(5.13)\n",
+      "source_page": 15,
+      "source_statement": "= [E.(8) - G() °G(x),\n(5.13)",
+      "canonical_statement": "= [E.(8) - G() °G(x),\n(5.13)",
+      "mathematical_statement": "= [E.(8) - G() °G(x),\n(5.13)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第五节c；G为给定的累积分布函数，nF_n(x)表示样本中不超过x的观测值个数。",
+      "source_spans": [
+        {
+          "page": 15,
+          "role": "statement",
+          "start_line": 37,
+          "end_line": 38,
+          "start_offset": 1457,
+          "end_offset": 1486,
+          "text": "= [E.(8) - G() °G(x),\n(5.13)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0078",
+      "label": "Cramér–von Mises统计量的核",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "第五节c的Cramér–von Mises例子",
+      "source_text": "g(x1, x2) = ] + ]G (x1) + {G (x2) - max{G(x1), G(x2)}. (5.14)\n",
+      "source_page": 15,
+      "source_statement": "g(x1, x2) = ] + ]G (x1) + {G (x2) - max{G(x1), G(x2)}. (5.14)",
+      "canonical_statement": "g(x1, x2) = ] + ]G (x1) + {G (x2) - max{G(x1), G(x2)}. (5.14)",
+      "mathematical_statement": "g(x1, x2) = ] + ]G (x1) + {G (x2) - max{G(x1), G(x2)}. (5.14)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用式(5.12)的统计量形式；G为给定的连续分布函数。\n原文沿用的对象：n0076、n0077",
+      "source_spans": [
+        {
+          "page": 15,
+          "role": "context",
+          "start_line": 37,
+          "end_line": 42,
+          "start_offset": 1457,
+          "end_offset": 1739,
+          "text": "= [E.(8) - G() °G(x),\n(5.13)\nwhere G(x) is a given cumulative distribution function and nFn(x) denotes the\nnumber of those X1, '•, Xn which are ≤x. If G(x) is continuous, we can\nwrite &' in the form (5.12). with r=2 and\ng(x1, x2) = ] + ]G (x1) + {G (x2) - max{G(x1), G(x2)}. (5.14)\n"
+        },
+        {
+          "page": 15,
+          "role": "statement",
+          "start_line": 42,
+          "end_line": 42,
+          "start_offset": 1677,
+          "end_offset": 1739,
+          "text": "g(x1, x2) = ] + ]G (x1) + {G (x2) - max{G(x1), G(x2)}. (5.14)\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0076",
+          "quote": "= [E.(8) - G() °G(x),\n(5.13)\nwhere G(x) is a given cumulative distribution function and nFn(x) denotes the\nnumber of those X1, '•, Xn which are ≤x. If G(x) is continuous, we can\nwrite &' in the form (5.12). with r=2 and\ng(x1, x2) = ] + ]G (x1) + {G (x2) - max{G(x1), G(x2)}. (5.14)",
+          "evidence": {
+            "page": 15,
+            "start_line": 37,
+            "end_line": 42
+          }
+        },
+        {
+          "id": "n0077",
+          "quote": "= [E.(8) - G() °G(x),\n(5.13)\nwhere G(x) is a given cumulative distribution function and nFn(x) denotes the\nnumber of those X1, '•, Xn which are ≤x. If G(x) is continuous, we can\nwrite &' in the form (5.12). with r=2 and\ng(x1, x2) = ] + ]G (x1) + {G (x2) - max{G(x1), G(x2)}. (5.14)",
+          "evidence": {
+            "page": 15,
+            "start_line": 37,
+            "end_line": 42
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0079",
+      "label": "统计量的U统计量表示",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "第五节c",
+      "source_text": "1\nW =-\nn (+)\nZg*(Xin, Xi),\n(5.15)",
+      "source_page": 15,
+      "source_statement": "1\nW =-\nn (+)\nZg*(Xin, Xi),\n(5.15)",
+      "canonical_statement": "1\nW =-\nn (+)\nZg*(Xin, Xi),\n(5.15)",
+      "mathematical_statement": "1\nW =-\nn (+)\nZg*(Xin, Xi),\n(5.15)",
+      "dependencies": [
+        "n0076",
+        "n0078"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X_1,\\ldots,X_n为独立样本，G为连续分布函数，nF_n(x)表示不超过x的样本个数；g由(5.14)定义，g*为其对称化核。",
+      "source_spans": [
+        {
+          "page": 15,
+          "role": "proof",
+          "start_line": 43,
+          "end_line": 48,
+          "start_offset": 1739,
+          "end_offset": 1844,
+          "text": "A random variable W of the form (5.12) can be written as a U statistic,\n1\nW =-\nn (+)\nZg*(Xin, Xi),\n(5.15)"
+        },
+        {
+          "page": 15,
+          "role": "statement",
+          "start_line": 44,
+          "end_line": 48,
+          "start_offset": 1811,
+          "end_offset": 1844,
+          "text": "1\nW =-\nn (+)\nZg*(Xin, Xi),\n(5.15)"
+        }
+      ]
+    },
+    {
+      "id": "n0087",
+      "label": "凸函数下的抽样均值比较",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "Theorem 4. If the function f(x) is continuous and convex then\nв(Èx)≤в(Èх).\n(6.2)\nApplied to f(x) =exp (hx) the theorem yields the claimed result if we recall\nthat the bounds of Theorems 1 to 3 have been obtained from inequality (1.7).\n(Note that the inequality Var X≤Var F is a special case of (6.2).)\nTo prove Theorem 4 we first observe that for an arbitrary function g of n\nvariables we have, in the notation of (5.3),\nEg(A1 •••, An) = -\n•, Cin),\n(6.3)\nEg (Y1,., Xn) = Nn 2\n2...\nÈ glCip\n• , Cin).\n(6.4)\nThe right-hand sides are of the same form as U in (5.3) and W in (5.12), respec-\ntively. It has been observed in section 5c that W can be written as U with g\nreplaced by an arithmetic mean g* of values of g. It follows that\nEg(Y1, ' • •, Yn) = Eg*(X1, •••, Xn).\n(6.5)\nAs mentioned after (5.17), the function g* is not uniquely determined. The ver-\nsion of g*(21,•', Xn) which is symmetric in x1, •••, xn will be denoted by",
+      "source_page": 17,
+      "source_statement": "Theorem 4. If the function f(x) is continuous and convex then\nв(Èx)≤в(Èх).\n(6.2)\nApplied to f(x) =exp (hx) the theorem yields the claimed result if we recall\nthat the bounds of Theorems 1 to 3 have been obtained from inequality (1.7).\n(Note that the inequality Var X≤Var F is a special case of (6.2).)\nTo prove Theorem 4 we first observe that for an arbitrary function g of n\nvariables we have, in the notation of (5.3),\nEg(A1 •••, An) = -\n•, Cin),\n(6.3)\nEg (Y1,., Xn) = Nn 2\n2...\nÈ glCip\n• , Cin).\n(6.4)\nThe right-hand sides are of the same form as U in (5.3) and W in (5.12), respec-\ntively. It has been observed in section 5c that W can be written as U with g\nreplaced by an arithmetic mean g* of values of g. It follows that\nEg(Y1, ' • •, Yn) = Eg*(X1, •••, Xn).\n(6.5)\nAs mentioned after (5.17), the function g* is not uniquely determined. The ver-\nsion of g*(21,•', Xn) which is symmetric in x1, •••, xn will be denoted by\nPROBABILITY INEQUALITIES FOR SUMS\n](X1,\n=J(X1T\n, xn). Here we are concerned with the special case g (x1,\n29\n• Хn)\n• t.Xn). In this case, if n =2,\nN -1\ng(X1, X2) =\n-I(21 +82) + 2N (201) + 2N(202).\nIn general g can be written as\nž(21,'.., Xn) = Z'p(К, P1,..., Pk, i1,..., 2½)/(P12is +\n• + ТкXі2), (6.6)\nwhere the sum L' is taken over the positive integers k, r1, • •\n• , Pk, 2łą\nsuch that k=1, • •, n; r1t ••• +r =n; and i, •, i are all different and\ndo not exceed n. The coefficients p are positive and do not depend on the func-\ntion f. In accordance with (6.5) we have\nEf(Y1+ • •• + Yn) = Eg(X1,•\n•, Хn).\n(6.7)\nIf we let f(x) = 1, we see from (6.6) and (6.7) that\nҐ'p(%, 11,..•, тк, іs, •.., і¼) = 1.\n(6.8)\nIf we put f(x) =x, then g(x1,\n, x») is a linear symmetric function of x1, '. ,\nXn and hence equal to K • (x1+\n• +Xn), where K is a constant factor. Since\nE(Y1+\n• +Yn) =E(Х1+ \n• +Xn), it follows from (6.7) that K =1. Thus\nŻ'p(k,ї1,\n',7%, і1,'., iк) (\"IXie +... + PкХix) = X1 +... + Хn. (6.9)\nIf f(x) is continuous and convex, it follows from (6.6), (6.8), (6.9) and Jensen's\ninequality (1.9) that\nHence Eg(X1, •\norem 4.\n8(x1,'.., хn) ≥f(x1 +... + Хп).\n(6.10)\n, Xn) ≥Ef(X1+ • • • +Xạ. With (6.7) this implies The-",
+      "canonical_statement": "Theorem 4. If the function f(x) is continuous and convex then\nв(Èx)≤в(Èх).\n(6.2)\nApplied to f(x) =exp (hx) the theorem yields the claimed result if we recall\nthat the bounds of Theorems 1 to 3 have been obtained from inequality (1.7).\n(Note that the inequality Var X≤Var F is a special case of (6.2).)\nTo prove Theorem 4 we first observe that for an arbitrary function g of n\nvariables we have, in the notation of (5.3),\nEg(A1 •••, An) = -\n•, Cin),\n(6.3)\nEg (Y1,., Xn) = Nn 2\n2...\nÈ glCip\n• , Cin).\n(6.4)\nThe right-hand sides are of the same form as U in (5.3) and W in (5.12), respec-\ntively. It has been observed in section 5c that W can be written as U with g\nreplaced by an arithmetic mean g* of values of g. It follows that\nEg(Y1, ' • •, Yn) = Eg*(X1, •••, Xn).\n(6.5)\nAs mentioned after (5.17), the function g* is not uniquely determined. The ver-\nsion of g*(21,•', Xn) which is symmetric in x1, •••, xn will be denoted by\nPROBABILITY INEQUALITIES FOR SUMS\n](X1,\n=J(X1T\n, xn). Here we are concerned with the special case g (x1,\n29\n• Хn)\n• t.Xn). In this case, if n =2,\nN -1\ng(X1, X2) =\n-I(21 +82) + 2N (201) + 2N(202).\nIn general g can be written as\nž(21,'.., Xn) = Z'p(К, P1,..., Pk, i1,..., 2½)/(P12is +\n• + ТкXі2), (6.6)\nwhere the sum L' is taken over the positive integers k, r1, • •\n• , Pk, 2łą\nsuch that k=1, • •, n; r1t ••• +r =n; and i, •, i are all different and\ndo not exceed n. The coefficients p are positive and do not depend on the func-\ntion f. In accordance with (6.5) we have\nEf(Y1+ • •• + Yn) = Eg(X1,•\n•, Хn).\n(6.7)\nIf we let f(x) = 1, we see from (6.6) and (6.7) that\nҐ'p(%, 11,..•, тк, іs, •.., і¼) = 1.\n(6.8)\nIf we put f(x) =x, then g(x1,\n, x») is a linear symmetric function of x1, '. ,\nXn and hence equal to K • (x1+\n• +Xn), where K is a constant factor. Since\nE(Y1+\n• +Yn) =E(Х1+ \n• +Xn), it follows from (6.7) that K =1. Thus\nŻ'p(k,ї1,\n',7%, і1,'., iк) (\"IXie +... + PкХix) = X1 +... + Хn. (6.9)\nIf f(x) is continuous and convex, it follows from (6.6), (6.8), (6.9) and Jensen's\ninequality (1.9) that\nHence Eg(X1, •\norem 4.\n8(x1,'.., хn) ≥f(x1 +... + Хп).\n(6.10)\n, Xn) ≥Ef(X1+ • • • +Xạ. With (6.7) this implies The-",
+      "mathematical_statement": "Theorem 4. If the function f(x) is continuous and convex then\nв(Èx)≤в(Èх).\n(6.2)\nApplied to f(x) =exp (hx) the theorem yields the claimed result if we recall\nthat the bounds of Theorems 1 to 3 have been obtained from inequality (1.7).\n(Note that the inequality Var X≤Var F is a special case of (6.2).)\nTo prove Theorem 4 we first observe that for an arbitrary function g of n\nvariables we have, in the notation of (5.3),\nEg(A1 •••, An) = -\n•, Cin),\n(6.3)\nEg (Y1,., Xn) = Nn 2\n2...\nÈ glCip\n• , Cin).\n(6.4)\nThe right-hand sides are of the same form as U in (5.3) and W in (5.12), respec-\ntively. It has been observed in section 5c that W can be written as U with g\nreplaced by an arithmetic mean g* of values of g. It follows that\nEg(Y1, ' • •, Yn) = Eg*(X1, •••, Xn).\n(6.5)\nAs mentioned after (5.17), the function g* is not uniquely determined. The ver-\nsion of g*(21,•', Xn) which is symmetric in x1, •••, xn will be denoted by\nPROBABILITY INEQUALITIES FOR SUMS\n](X1,\n=J(X1T\n, xn). Here we are concerned with the special case g (x1,\n29\n• Хn)\n• t.Xn). In this case, if n =2,\nN -1\ng(X1, X2) =\n-I(21 +82) + 2N (201) + 2N(202).\nIn general g can be written as\nž(21,'.., Xn) = Z'p(К, P1,..., Pk, i1,..., 2½)/(P12is +\n• + ТкXі2), (6.6)\nwhere the sum L' is taken over the positive integers k, r1, • •\n• , Pk, 2łą\nsuch that k=1, • •, n; r1t ••• +r =n; and i, •, i are all different and\ndo not exceed n. The coefficients p are positive and do not depend on the func-\ntion f. In accordance with (6.5) we have\nEf(Y1+ • •• + Yn) = Eg(X1,•\n•, Хn).\n(6.7)\nIf we let f(x) = 1, we see from (6.6) and (6.7) that\nҐ'p(%, 11,..•, тк, іs, •.., і¼) = 1.\n(6.8)\nIf we put f(x) =x, then g(x1,\n, x») is a linear symmetric function of x1, '. ,\nXn and hence equal to K • (x1+\n• +Xn), where K is a constant factor. Since\nE(Y1+\n• +Yn) =E(Х1+ \n• +Xn), it follows from (6.7) that K =1. Thus\nŻ'p(k,ї1,\n',7%, і1,'., iк) (\"IXie +... + PкХix) = X1 +... + Хn. (6.9)\nIf f(x) is continuous and convex, it follows from (6.6), (6.8), (6.9) and Jensen's\ninequality (1.9) that\nHence Eg(X1, •\norem 4.\n8(x1,'.., хn) ≥f(x1 +... + Хп).\n(6.10)\n, Xn) ≥Ef(X1+ • • • +Xạ. With (6.7) this implies The-",
+      "dependencies": [
+        "n0068",
+        "n0092",
+        "n0094",
+        "n0095",
+        "n0007"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "有限总体c_i；Y为无放回抽样，X为相应独立抽样；f连续且凸。",
+      "source_spans": [
+        {
+          "page": 17,
+          "role": "proof",
+          "start_line": 29,
+          "end_line": 49,
+          "start_offset": 1091,
+          "end_offset": 1864,
+          "text": "Theorem 4. If the function f(x) is continuous and convex then\nв(Èx)≤в(Èх).\n(6.2)\nApplied to f(x) =exp (hx) the theorem yields the claimed result if we recall\nthat the bounds of Theorems 1 to 3 have been obtained from inequality (1.7).\n(Note that the inequality Var X≤Var F is a special case of (6.2).)\nTo prove Theorem 4 we first observe that for an arbitrary function g of n\nvariables we have, in the notation of (5.3),\nEg(A1 •••, An) = -\n•, Cin),\n(6.3)\nEg (Y1,., Xn) = Nn 2\n2...\nÈ glCip\n• , Cin).\n(6.4)\nThe right-hand sides are of the same form as U in (5.3) and W in (5.12), respec-\ntively. It has been observed in section 5c that W can be written as U with g\nreplaced by an arithmetic mean g* of values of g. It follows that\nEg(Y1, ' • •, Yn) = Eg*(X1, •••, Xn).\n(6.5)\n"
+        },
+        {
+          "page": 18,
+          "role": "proof",
+          "start_line": 11,
+          "end_line": 40,
+          "start_offset": 196,
+          "end_offset": 1220,
+          "text": "In general g can be written as\nž(21,'.., Xn) = Z'p(К, P1,..., Pk, i1,..., 2½)/(P12is +\n• + ТкXі2), (6.6)\nwhere the sum L' is taken over the positive integers k, r1, • •\n• , Pk, 2łą\nsuch that k=1, • •, n; r1t ••• +r =n; and i, •, i are all different and\ndo not exceed n. The coefficients p are positive and do not depend on the func-\ntion f. In accordance with (6.5) we have\nEf(Y1+ • •• + Yn) = Eg(X1,•\n•, Хn).\n(6.7)\nIf we let f(x) = 1, we see from (6.6) and (6.7) that\nҐ'p(%, 11,..•, тк, іs, •.., і¼) = 1.\n(6.8)\nIf we put f(x) =x, then g(x1,\n, x») is a linear symmetric function of x1, '. ,\nXn and hence equal to K • (x1+\n• +Xn), where K is a constant factor. Since\nE(Y1+\n• +Yn) =E(Х1+ \n• +Xn), it follows from (6.7) that K =1. Thus\nŻ'p(k,ї1,\n',7%, і1,'., iк) (\"IXie +... + PкХix) = X1 +... + Хn. (6.9)\nIf f(x) is continuous and convex, it follows from (6.6), (6.8), (6.9) and Jensen's\ninequality (1.9) that\nHence Eg(X1, •\norem 4.\n8(x1,'.., хn) ≥f(x1 +... + Хп).\n(6.10)\n, Xn) ≥Ef(X1+ • • • +Xạ. With (6.7) this implies The-\n"
+        },
+        {
+          "page": 17,
+          "role": "statement",
+          "start_line": 29,
+          "end_line": 51,
+          "start_offset": 1091,
+          "end_offset": 2018,
+          "text": "Theorem 4. If the function f(x) is continuous and convex then\nв(Èx)≤в(Èх).\n(6.2)\nApplied to f(x) =exp (hx) the theorem yields the claimed result if we recall\nthat the bounds of Theorems 1 to 3 have been obtained from inequality (1.7).\n(Note that the inequality Var X≤Var F is a special case of (6.2).)\nTo prove Theorem 4 we first observe that for an arbitrary function g of n\nvariables we have, in the notation of (5.3),\nEg(A1 •••, An) = -\n•, Cin),\n(6.3)\nEg (Y1,., Xn) = Nn 2\n2...\nÈ glCip\n• , Cin).\n(6.4)\nThe right-hand sides are of the same form as U in (5.3) and W in (5.12), respec-\ntively. It has been observed in section 5c that W can be written as U with g\nreplaced by an arithmetic mean g* of values of g. It follows that\nEg(Y1, ' • •, Yn) = Eg*(X1, •••, Xn).\n(6.5)\nAs mentioned after (5.17), the function g* is not uniquely determined. The ver-\nsion of g*(21,•', Xn) which is symmetric in x1, •••, xn will be denoted by"
+        },
+        {
+          "page": 18,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 40,
+          "start_offset": 0,
+          "end_offset": 1220,
+          "text": "PROBABILITY INEQUALITIES FOR SUMS\n](X1,\n=J(X1T\n, xn). Here we are concerned with the special case g (x1,\n29\n• Хn)\n• t.Xn). In this case, if n =2,\nN -1\ng(X1, X2) =\n-I(21 +82) + 2N (201) + 2N(202).\nIn general g can be written as\nž(21,'.., Xn) = Z'p(К, P1,..., Pk, i1,..., 2½)/(P12is +\n• + ТкXі2), (6.6)\nwhere the sum L' is taken over the positive integers k, r1, • •\n• , Pk, 2łą\nsuch that k=1, • •, n; r1t ••• +r =n; and i, •, i are all different and\ndo not exceed n. The coefficients p are positive and do not depend on the func-\ntion f. In accordance with (6.5) we have\nEf(Y1+ • •• + Yn) = Eg(X1,•\n•, Хn).\n(6.7)\nIf we let f(x) = 1, we see from (6.6) and (6.7) that\nҐ'p(%, 11,..•, тк, іs, •.., і¼) = 1.\n(6.8)\nIf we put f(x) =x, then g(x1,\n, x») is a linear symmetric function of x1, '. ,\nXn and hence equal to K • (x1+\n• +Xn), where K is a constant factor. Since\nE(Y1+\n• +Yn) =E(Х1+ \n• +Xn), it follows from (6.7) that K =1. Thus\nŻ'p(k,ї1,\n',7%, і1,'., iк) (\"IXie +... + PкХix) = X1 +... + Хn. (6.9)\nIf f(x) is continuous and convex, it follows from (6.6), (6.8), (6.9) and Jensen's\ninequality (1.9) that\nHence Eg(X1, •\norem 4.\n8(x1,'.., хn) ≥f(x1 +... + Хп).\n(6.10)\n, Xn) ≥Ef(X1+ • • • +Xạ. With (6.7) this implies The-\n"
+        }
+      ]
+    },
+    {
+      "id": "n0089",
+      "label": "有放回抽样期望的表示",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理4证明局部",
+      "source_text": "Eg(A1 •••, An) = -\n•, Cin),\n(6.3)\n",
+      "source_page": 17,
+      "source_statement": "Eg(A1 •••, An) = -\n•, Cin),\n(6.3)",
+      "canonical_statement": "Eg(A1 •••, An) = -\n•, Cin),\n(6.3)",
+      "mathematical_statement": "Eg(A1 •••, An) = -\n•, Cin),\n(6.3)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第六节定理4证明；g 为任意 n 元函数，符号沿用(5.3)。",
+      "source_spans": [
+        {
+          "page": 17,
+          "role": "proof",
+          "start_line": 35,
+          "end_line": 49,
+          "start_offset": 1393,
+          "end_offset": 1864,
+          "text": "To prove Theorem 4 we first observe that for an arbitrary function g of n\nvariables we have, in the notation of (5.3),\nEg(A1 •••, An) = -\n•, Cin),\n(6.3)\nEg (Y1,., Xn) = Nn 2\n2...\nÈ glCip\n• , Cin).\n(6.4)\nThe right-hand sides are of the same form as U in (5.3) and W in (5.12), respec-\ntively. It has been observed in section 5c that W can be written as U with g\nreplaced by an arithmetic mean g* of values of g. It follows that\nEg(Y1, ' • •, Yn) = Eg*(X1, •••, Xn).\n(6.5)\n"
+        },
+        {
+          "page": 17,
+          "role": "statement",
+          "start_line": 37,
+          "end_line": 39,
+          "start_offset": 1512,
+          "end_offset": 1546,
+          "text": "Eg(A1 •••, An) = -\n•, Cin),\n(6.3)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0090",
+      "label": "(6.4) 无放回抽样期望的表示",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理4证明局部",
+      "source_text": "Eg (Y1,., Xn) = Nn 2\n2...\nÈ glCip\n• , Cin).\n(6.4)\n",
+      "source_page": 17,
+      "source_statement": "Eg (Y1,., Xn) = Nn 2\n2...\nÈ glCip\n• , Cin).\n(6.4)",
+      "canonical_statement": "Eg (Y1,., Xn) = Nn 2\n2...\nÈ glCip\n• , Cin).\n(6.4)",
+      "mathematical_statement": "Eg (Y1,., Xn) = Nn 2\n2...\nÈ glCip\n• , Cin).\n(6.4)",
+      "dependencies": [
+        "n0068",
+        "n0076"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用第五节(5.3)的U统计量及(5.12)的W表示；g为n个变量的函数，抽样记号依正文。",
+      "source_spans": [
+        {
+          "page": 17,
+          "role": "proof",
+          "start_line": 35,
+          "end_line": 49,
+          "start_offset": 1393,
+          "end_offset": 1864,
+          "text": "To prove Theorem 4 we first observe that for an arbitrary function g of n\nvariables we have, in the notation of (5.3),\nEg(A1 •••, An) = -\n•, Cin),\n(6.3)\nEg (Y1,., Xn) = Nn 2\n2...\nÈ glCip\n• , Cin).\n(6.4)\nThe right-hand sides are of the same form as U in (5.3) and W in (5.12), respec-\ntively. It has been observed in section 5c that W can be written as U with g\nreplaced by an arithmetic mean g* of values of g. It follows that\nEg(Y1, ' • •, Yn) = Eg*(X1, •••, Xn).\n(6.5)\n"
+        },
+        {
+          "page": 17,
+          "role": "statement",
+          "start_line": 40,
+          "end_line": 44,
+          "start_offset": 1546,
+          "end_offset": 1596,
+          "text": "Eg (Y1,., Xn) = Nn 2\n2...\nÈ glCip\n• , Cin).\n(6.4)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0091",
+      "label": "无放回与独立抽样的对称化期望恒等式",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理4证明局部",
+      "source_text": "Eg(Y1, ' • •, Yn) = Eg*(X1, •••, Xn).\n(6.5)\n",
+      "source_page": 17,
+      "source_statement": "Eg(Y1, ' • •, Yn) = Eg*(X1, •••, Xn).\n(6.5)",
+      "canonical_statement": "Eg(Y1, ' • •, Yn) = Eg*(X1, •••, Xn).\n(6.5)",
+      "mathematical_statement": "Eg(Y1, ' • •, Yn) = Eg*(X1, •••, Xn).\n(6.5)",
+      "dependencies": [
+        "n0089",
+        "n0090",
+        "n0068",
+        "n0076"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用第五节 U、W 的定义及第六节对无放回变量 Y_i、独立变量 X_i 的记号；g* 是第五节所述的 g 值算术平均所构成的核。",
+      "source_spans": [
+        {
+          "page": 17,
+          "role": "proof",
+          "start_line": 35,
+          "end_line": 49,
+          "start_offset": 1393,
+          "end_offset": 1864,
+          "text": "To prove Theorem 4 we first observe that for an arbitrary function g of n\nvariables we have, in the notation of (5.3),\nEg(A1 •••, An) = -\n•, Cin),\n(6.3)\nEg (Y1,., Xn) = Nn 2\n2...\nÈ glCip\n• , Cin).\n(6.4)\nThe right-hand sides are of the same form as U in (5.3) and W in (5.12), respec-\ntively. It has been observed in section 5c that W can be written as U with g\nreplaced by an arithmetic mean g* of values of g. It follows that\nEg(Y1, ' • •, Yn) = Eg*(X1, •••, Xn).\n(6.5)\n"
+        },
+        {
+          "page": 17,
+          "role": "statement",
+          "start_line": 48,
+          "end_line": 49,
+          "start_offset": 1820,
+          "end_offset": 1864,
+          "text": "Eg(Y1, ' • •, Yn) = Eg*(X1, •••, Xn).\n(6.5)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0092",
+      "label": "对称化核的重复指标表示",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "第六节定理4证明中的对称化核",
+      "source_text": "As mentioned after (5.17), the function g* is not uniquely determined. The ver-\nsion of g*(21,•', Xn) which is symmetric in x1, •••, xn will be denoted by",
+      "source_page": 17,
+      "source_statement": "As mentioned after (5.17), the function g* is not uniquely determined. The ver-\nsion of g*(21,•', Xn) which is symmetric in x1, •••, xn will be denoted by\n](X1,\n=J(X1T\n, xn). Here we are concerned with the special case g (x1,\n29\n• Хn)\n• t.Xn). In this case, if n =2,\nN -1\ng(X1, X2) =\n-I(21 +82) + 2N (201) + 2N(202).\nIn general g can be written as\nž(21,'.., Xn) = Z'p(К, P1,..., Pk, i1,..., 2½)/(P12is +\n• + ТкXі2), (6.6)\nwhere the sum L' is taken over the positive integers k, r1, • •\n• , Pk, 2łą\nsuch that k=1, • •, n; r1t ••• +r =n; and i, •, i are all different and\ndo not exceed n. The coefficients p are positive and do not depend on the func-\ntion f. In accordance with (6.5) we have",
+      "canonical_statement": "As mentioned after (5.17), the function g* is not uniquely determined. The ver-\nsion of g*(21,•', Xn) which is symmetric in x1, •••, xn will be denoted by\n](X1,\n=J(X1T\n, xn). Here we are concerned with the special case g (x1,\n29\n• Хn)\n• t.Xn). In this case, if n =2,\nN -1\ng(X1, X2) =\n-I(21 +82) + 2N (201) + 2N(202).\nIn general g can be written as\nž(21,'.., Xn) = Z'p(К, P1,..., Pk, i1,..., 2½)/(P12is +\n• + ТкXі2), (6.6)\nwhere the sum L' is taken over the positive integers k, r1, • •\n• , Pk, 2łą\nsuch that k=1, • •, n; r1t ••• +r =n; and i, •, i are all different and\ndo not exceed n. The coefficients p are positive and do not depend on the func-\ntion f. In accordance with (6.5) we have",
+      "mathematical_statement": "As mentioned after (5.17), the function g* is not uniquely determined. The ver-\nsion of g*(21,•', Xn) which is symmetric in x1, •••, xn will be denoted by\n](X1,\n=J(X1T\n, xn). Here we are concerned with the special case g (x1,\n29\n• Хn)\n• t.Xn). In this case, if n =2,\nN -1\ng(X1, X2) =\n-I(21 +82) + 2N (201) + 2N(202).\nIn general g can be written as\nž(21,'.., Xn) = Z'p(К, P1,..., Pk, i1,..., 2½)/(P12is +\n• + ТкXі2), (6.6)\nwhere the sum L' is taken over the positive integers k, r1, • •\n• , Pk, 2łą\nsuch that k=1, • •, n; r1t ••• +r =n; and i, •, i are all different and\ndo not exceed n. The coefficients p are positive and do not depend on the func-\ntion f. In accordance with (6.5) we have",
+      "dependencies": [
+        "n0079"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "有限总体大小为N，抽样大小为n，1≤n≤N；原核为任意函数f作用于n个变量之和。使用g*的完全对称版本。求和遍历1≤k≤n、正整数重复次数总和为n以及互异且不超过n的指标；系数为正且不依赖f。此处尚不要求f连续或凸。\n原文沿用的对象：n0100",
+      "source_spans": [
+        {
+          "page": 15,
+          "role": "context",
+          "start_line": 43,
+          "end_line": 48,
+          "start_offset": 1739,
+          "end_offset": 1844,
+          "text": "A random variable W of the form (5.12) can be written as a U statistic,\n1\nW =-\nn (+)\nZg*(Xin, Xi),\n(5.15)"
+        },
+        {
+          "page": 16,
+          "role": "context",
+          "start_line": 3,
+          "end_line": 15,
+          "start_offset": 37,
+          "end_offset": 506,
+          "text": "where g*(x1, •\n• , xr) is a weighted arithmetic mean of certain values of g. For\nexample, for r = 2 and r =3 we have, respectively,\no (er, ts) =\"- (2, 0) + -0(4, 7),\n(5.16)\n(n - 1) (n - 2)\ng*(X1, Х2, Хз) =\n9(21, 22, 23) + 7 - 1\nі9 (х1, Х1, Х2) + 9 (х1, Х2, Х1)\n+ g(x2, x1, x1)} + -\nn=9(21, 21, x1). (5.17)\n(The function g* for which (5.15) is satisfied is not uniquely determined. For\nexample, in (5.16) the value g(x1, x1) may be replaced by ½g(x1, x1) + ½g(x2, X2).)\n"
+        },
+        {
+          "page": 17,
+          "role": "context",
+          "start_line": 45,
+          "end_line": 51,
+          "start_offset": 1596,
+          "end_offset": 2018,
+          "text": "The right-hand sides are of the same form as U in (5.3) and W in (5.12), respec-\ntively. It has been observed in section 5c that W can be written as U with g\nreplaced by an arithmetic mean g* of values of g. It follows that\nEg(Y1, ' • •, Yn) = Eg*(X1, •••, Xn).\n(6.5)\nAs mentioned after (5.17), the function g* is not uniquely determined. The ver-\nsion of g*(21,•', Xn) which is symmetric in x1, •••, xn will be denoted by"
+        },
+        {
+          "page": 18,
+          "role": "context",
+          "start_line": 4,
+          "end_line": 18,
+          "start_offset": 47,
+          "end_offset": 570,
+          "text": ", xn). Here we are concerned with the special case g (x1,\n29\n• Хn)\n• t.Xn). In this case, if n =2,\nN -1\ng(X1, X2) =\n-I(21 +82) + 2N (201) + 2N(202).\nIn general g can be written as\nž(21,'.., Xn) = Z'p(К, P1,..., Pk, i1,..., 2½)/(P12is +\n• + ТкXі2), (6.6)\nwhere the sum L' is taken over the positive integers k, r1, • •\n• , Pk, 2łą\nsuch that k=1, • •, n; r1t ••• +r =n; and i, •, i are all different and\ndo not exceed n. The coefficients p are positive and do not depend on the func-\ntion f. In accordance with (6.5) we have\n"
+        },
+        {
+          "page": 17,
+          "role": "statement",
+          "start_line": 50,
+          "end_line": 51,
+          "start_offset": 1864,
+          "end_offset": 2018,
+          "text": "As mentioned after (5.17), the function g* is not uniquely determined. The ver-\nsion of g*(21,•', Xn) which is symmetric in x1, •••, xn will be denoted by"
+        },
+        {
+          "page": 18,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 18,
+          "start_offset": 34,
+          "end_offset": 570,
+          "text": "](X1,\n=J(X1T\n, xn). Here we are concerned with the special case g (x1,\n29\n• Хn)\n• t.Xn). In this case, if n =2,\nN -1\ng(X1, X2) =\n-I(21 +82) + 2N (201) + 2N(202).\nIn general g can be written as\nž(21,'.., Xn) = Z'p(К, P1,..., Pk, i1,..., 2½)/(P12is +\n• + ТкXі2), (6.6)\nwhere the sum L' is taken over the positive integers k, r1, • •\n• , Pk, 2łą\nsuch that k=1, • •, n; r1t ••• +r =n; and i, •, i are all different and\ndo not exceed n. The coefficients p are positive and do not depend on the func-\ntion f. In accordance with (6.5) we have\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0100",
+          "quote": "A random variable W of the form (5.12) can be written as a U statistic,\n1\nW =-\nn (+)\nZg*(Xin, Xi),\n(5.15)",
+          "evidence": {
+            "page": 15,
+            "start_line": 43,
+            "end_line": 48
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0093",
+      "label": "由(6.5)得到(6.7)",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理4证明局部",
+      "source_text": "Ef(Y1+ • •• + Yn) = Eg(X1,•\n•, Хn).\n(6.7)\n",
+      "source_page": 18,
+      "source_statement": "Ef(Y1+ • •• + Yn) = Eg(X1,•\n•, Хn).\n(6.7)",
+      "canonical_statement": "Ef(Y1+ • •• + Yn) = Eg(X1,•\n•, Хn).\n(6.7)",
+      "mathematical_statement": "Ef(Y1+ • •• + Yn) = Eg(X1,•\n•, Хn).\n(6.7)",
+      "dependencies": [
+        "n0091"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "定理4证明局部；g 是由 f(x₁+⋯+xₙ) 诱导的对称化函数，X 与 Y 按第五节记号取样。\n原文沿用的对象：n0068",
+      "source_spans": [
+        {
+          "page": 17,
+          "role": "context",
+          "start_line": 45,
+          "end_line": 49,
+          "start_offset": 1596,
+          "end_offset": 1864,
+          "text": "The right-hand sides are of the same form as U in (5.3) and W in (5.12), respec-\ntively. It has been observed in section 5c that W can be written as U with g\nreplaced by an arithmetic mean g* of values of g. It follows that\nEg(Y1, ' • •, Yn) = Eg*(X1, •••, Xn).\n(6.5)\n"
+        },
+        {
+          "page": 18,
+          "role": "statement",
+          "start_line": 19,
+          "end_line": 21,
+          "start_offset": 570,
+          "end_offset": 612,
+          "text": "Ef(Y1+ • •• + Yn) = Eg(X1,•\n•, Хn).\n(6.7)\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0068",
+          "quote": "The right-hand sides are of the same form as U in (5.3) and W in (5.12), respec-\ntively. It has been observed in section 5c that W can be written as U with g\nreplaced by an arithmetic mean g* of values of g. It follows that\nEg(Y1, ' • •, Yn) = Eg*(X1, •••, Xn).\n(6.5)",
+          "evidence": {
+            "page": 17,
+            "start_line": 45,
+            "end_line": 49
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0094",
+      "label": "对称化核权重的归一化",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理4证明中的对称化核权重",
+      "source_text": "In general g can be written as\nž(21,'.., Xn) = Z'p(К, P1,..., Pk, i1,..., 2½)/(P12is +\n• + ТкXі2), (6.6)\nwhere the sum L' is taken over the positive integers k, r1, • •\n• , Pk, 2łą\nsuch that k=1, • •, n; r1t ••• +r =n; and i, •, i are all different and\ndo not exceed n. The coefficients p are positive and do not depend on the func-\ntion f. In accordance with (6.5) we have\nEf(Y1+ • •• + Yn) = Eg(X1,•\n•, Хn).\n(6.7)\nIf we let f(x) = 1, we see from (6.6) and (6.7) that\nҐ'p(%, 11,..•, тк, іs, •.., і¼) = 1.\n(6.8)\n",
+      "source_page": 18,
+      "source_statement": "In general g can be written as\nž(21,'.., Xn) = Z'p(К, P1,..., Pk, i1,..., 2½)/(P12is +\n• + ТкXі2), (6.6)\nwhere the sum L' is taken over the positive integers k, r1, • •\n• , Pk, 2łą\nsuch that k=1, • •, n; r1t ••• +r =n; and i, •, i are all different and\ndo not exceed n. The coefficients p are positive and do not depend on the func-\ntion f. In accordance with (6.5) we have\nEf(Y1+ • •• + Yn) = Eg(X1,•\n•, Хn).\n(6.7)\nIf we let f(x) = 1, we see from (6.6) and (6.7) that\nҐ'p(%, 11,..•, тк, іs, •.., і¼) = 1.\n(6.8)",
+      "canonical_statement": "In general g can be written as\nž(21,'.., Xn) = Z'p(К, P1,..., Pk, i1,..., 2½)/(P12is +\n• + ТкXі2), (6.6)\nwhere the sum L' is taken over the positive integers k, r1, • •\n• , Pk, 2łą\nsuch that k=1, • •, n; r1t ••• +r =n; and i, •, i are all different and\ndo not exceed n. The coefficients p are positive and do not depend on the func-\ntion f. In accordance with (6.5) we have\nEf(Y1+ • •• + Yn) = Eg(X1,•\n•, Хn).\n(6.7)\nIf we let f(x) = 1, we see from (6.6) and (6.7) that\nҐ'p(%, 11,..•, тк, іs, •.., і¼) = 1.\n(6.8)",
+      "mathematical_statement": "In general g can be written as\nž(21,'.., Xn) = Z'p(К, P1,..., Pk, i1,..., 2½)/(P12is +\n• + ТкXі2), (6.6)\nwhere the sum L' is taken over the positive integers k, r1, • •\n• , Pk, 2łą\nsuch that k=1, • •, n; r1t ••• +r =n; and i, •, i are all different and\ndo not exceed n. The coefficients p are positive and do not depend on the func-\ntion f. In accordance with (6.5) we have\nEf(Y1+ • •• + Yn) = Eg(X1,•\n•, Хn).\n(6.7)\nIf we let f(x) = 1, we see from (6.6) and (6.7) that\nҐ'p(%, 11,..•, тк, іs, •.., і¼) = 1.\n(6.8)",
+      "dependencies": [
+        "n0092",
+        "n0093"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用第六节的抽样变量及对称化核；求和遍历正整数k、r及互异的指标，其中k介于1与n之间，各重数之和为n，指标不超过n；权重为正且不依赖函数f。",
+      "source_spans": [
+        {
+          "page": 18,
+          "role": "proof",
+          "start_line": 22,
+          "end_line": 24,
+          "start_offset": 612,
+          "end_offset": 708,
+          "text": "If we let f(x) = 1, we see from (6.6) and (6.7) that\nҐ'p(%, 11,..•, тк, іs, •.., і¼) = 1.\n(6.8)\n"
+        },
+        {
+          "page": 18,
+          "role": "statement",
+          "start_line": 11,
+          "end_line": 24,
+          "start_offset": 196,
+          "end_offset": 708,
+          "text": "In general g can be written as\nž(21,'.., Xn) = Z'p(К, P1,..., Pk, i1,..., 2½)/(P12is +\n• + ТкXі2), (6.6)\nwhere the sum L' is taken over the positive integers k, r1, • •\n• , Pk, 2łą\nsuch that k=1, • •, n; r1t ••• +r =n; and i, •, i are all different and\ndo not exceed n. The coefficients p are positive and do not depend on the func-\ntion f. In accordance with (6.5) we have\nEf(Y1+ • •• + Yn) = Eg(X1,•\n•, Хn).\n(6.7)\nIf we let f(x) = 1, we see from (6.6) and (6.7) that\nҐ'p(%, 11,..•, тк, іs, •.., і¼) = 1.\n(6.8)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0095",
+      "label": "对称化权重的重心恒等式",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理4证明局部",
+      "source_text": "Ż'p(k,ї1,\n',7%, і1,'., iк) (\"IXie +... + PкХix) = X1 +... + Хn. (6.9)\n",
+      "source_page": 18,
+      "source_statement": "Ż'p(k,ї1,\n',7%, і1,'., iк) (\"IXie +... + PкХix) = X1 +... + Хn. (6.9)",
+      "canonical_statement": "Ż'p(k,ї1,\n',7%, і1,'., iк) (\"IXie +... + PкХix) = X1 +... + Хn. (6.9)",
+      "mathematical_statement": "Ż'p(k,ї1,\n',7%, і1,'., iк) (\"IXie +... + PкХix) = X1 +... + Хn. (6.9)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第六节定理4证明；\\(g\\) 是对称化核，(6.6)中的权重为正且与 \\(f\\) 无关，(6.7)给出无放回和的函数期望与独立抽样下 \\(g\\) 的期望相等。",
+      "source_spans": [
+        {
+          "page": 18,
+          "role": "proof",
+          "start_line": 25,
+          "end_line": 33,
+          "start_offset": 708,
+          "end_offset": 999,
+          "text": "If we put f(x) =x, then g(x1,\n, x») is a linear symmetric function of x1, '. ,\nXn and hence equal to K • (x1+\n• +Xn), where K is a constant factor. Since\nE(Y1+\n• +Yn) =E(Х1+ \n• +Xn), it follows from (6.7) that K =1. Thus\nŻ'p(k,ї1,\n',7%, і1,'., iк) (\"IXie +... + PкХix) = X1 +... + Хn. (6.9)\n"
+        },
+        {
+          "page": 18,
+          "role": "statement",
+          "start_line": 32,
+          "end_line": 33,
+          "start_offset": 929,
+          "end_offset": 999,
+          "text": "Ż'p(k,ї1,\n',7%, і1,'., iк) (\"IXie +... + PкХix) = X1 +... + Хn. (6.9)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0098",
+      "label": "中心化部分和最大值的指数矩界",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "第二节独立变量最大部分和推广",
+      "source_text": "The inequalities of this section can be strengthened in the following way.\nLet Sm =Xit • .. +Xm for m=1, 2, • ••, n. It follows from a theorem of\nDoob, 17, p. 314 ] that\nPr{ max (Sm - ESm) ≥nt} ≤Eeh(Sn-BSn-nt)\n(2.17)\n1SmSn",
+      "source_page": 6,
+      "source_statement": "The inequalities of this section can be strengthened in the following way.\nLet Sm =Xit • .. +Xm for m=1, 2, • ••, n. It follows from a theorem of\nDoob, 17, p. 314 ] that\nPr{ max (Sm - ESm) ≥nt} ≤Eeh(Sn-BSn-nt)\n(2.17)\n1SmSn\nfor h>0. The right-hand side is the same as that of inequality (1.7) (where\nS =Sn). Since the inequalities of Theorems 1, 2, and 3 have been obtained from\n(1.7), the right-hand sides of those inequalities are upper bounds for the prob-\nability in (2.17) under the stated assumptions. This stronger result is analogous\nto an inequality of Kolmogorov (see, e.g., Feller [5, p. 220]).",
+      "canonical_statement": "The inequalities of this section can be strengthened in the following way.\nLet Sm =Xit • .. +Xm for m=1, 2, • ••, n. It follows from a theorem of\nDoob, 17, p. 314 ] that\nPr{ max (Sm - ESm) ≥nt} ≤Eeh(Sn-BSn-nt)\n(2.17)\n1SmSn\nfor h>0. The right-hand side is the same as that of inequality (1.7) (where\nS =Sn). Since the inequalities of Theorems 1, 2, and 3 have been obtained from\n(1.7), the right-hand sides of those inequalities are upper bounds for the prob-\nability in (2.17) under the stated assumptions. This stronger result is analogous\nto an inequality of Kolmogorov (see, e.g., Feller [5, p. 220]).",
+      "mathematical_statement": "The inequalities of this section can be strengthened in the following way.\nLet Sm =Xit • .. +Xm for m=1, 2, • ••, n. It follows from a theorem of\nDoob, 17, p. 314 ] that\nPr{ max (Sm - ESm) ≥nt} ≤Eeh(Sn-BSn-nt)\n(2.17)\n1SmSn\nfor h>0. The right-hand side is the same as that of inequality (1.7) (where\nS =Sn). Since the inequalities of Theorems 1, 2, and 3 have been obtained from\n(1.7), the right-hand sides of those inequalities are upper bounds for the prob-\nability in (2.17) under the stated assumptions. This stronger result is analogous\nto an inequality of Kolmogorov (see, e.g., Feller [5, p. 220]).",
+      "dependencies": [
+        "n0109"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用独立随机变量设置；部分和由第6页42行定义，最大值取遍1至n，指数参数h>0；各具体尾界仍须满足相应定理的假设。\n原文沿用的对象：n0001",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 41,
+          "end_line": 46,
+          "start_offset": 1678,
+          "end_offset": 1900,
+          "text": "The inequalities of this section can be strengthened in the following way.\nLet Sm =Xit • .. +Xm for m=1, 2, • ••, n. It follows from a theorem of\nDoob, 17, p. 314 ] that\nPr{ max (Sm - ESm) ≥nt} ≤Eeh(Sn-BSn-nt)\n(2.17)\n1SmSn"
+        },
+        {
+          "page": 7,
+          "role": "context",
+          "start_line": 3,
+          "end_line": 3,
+          "start_offset": 56,
+          "end_offset": 132,
+          "text": "for h>0. The right-hand side is the same as that of inequality (1.7) (where\n"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 3,
+          "end_line": 7,
+          "start_offset": 56,
+          "end_offset": 438,
+          "text": "for h>0. The right-hand side is the same as that of inequality (1.7) (where\nS =Sn). Since the inequalities of Theorems 1, 2, and 3 have been obtained from\n(1.7), the right-hand sides of those inequalities are upper bounds for the prob-\nability in (2.17) under the stated assumptions. This stronger result is analogous\nto an inequality of Kolmogorov (see, e.g., Feller [5, p. 220]).\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0001",
+          "quote": "The inequalities of this section can be strengthened in the following way.\nLet Sm =Xit • .. +Xm for m=1, 2, • ••, n. It follows from a theorem of\nDoob, 17, p. 314 ] that\nPr{ max (Sm - ESm) ≥nt} ≤Eeh(Sn-BSn-nt)\n(2.17)\n1SmSn",
+          "evidence": {
+            "page": 6,
+            "start_line": 41,
+            "end_line": 46
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0099",
+      "label": "定理1、2的鞅推广",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理1、2及其最大偏差版本的鞅推广",
+      "source_text": "Furthermore, the inequalities of Theorems 1 and 2 remain true if the as-\nsumption that X1, X2, •••, Xn are independent is replaced by the weaker\nassumption that the sequence Sm' = Sm- ESm, m =1,2, ••• , n, is a martingale,\nthat is,\nE(Sm |S1, -. •,S;) = S;\nI≤j≤m≤n,\n(2.18)\nwith probability one. Indeed, Doob's inequality (2.17) is true under this as-\nsumption. On the other hand, (2.18) implies that the conditional mean of Xm\nfor Sm-1 fixed is equal to its unconditional mean. A slight modification of the\nproofs of Theorems 1 and 2 yields the stated result.\n",
+      "source_page": 7,
+      "source_statement": "Furthermore, the inequalities of Theorems 1 and 2 remain true if the as-\nsumption that X1, X2, •••, Xn are independent is replaced by the weaker\nassumption that the sequence Sm' = Sm- ESm, m =1,2, ••• , n, is a martingale,\nthat is,\nE(Sm |S1, -. •,S;) = S;\nI≤j≤m≤n,\n(2.18)\nwith probability one. Indeed, Doob's inequality (2.17) is true under this as-\nsumption. On the other hand, (2.18) implies that the conditional mean of Xm\nfor Sm-1 fixed is equal to its unconditional mean. A slight modification of the\nproofs of Theorems 1 and 2 yields the stated result.",
+      "canonical_statement": "Furthermore, the inequalities of Theorems 1 and 2 remain true if the as-\nsumption that X1, X2, •••, Xn are independent is replaced by the weaker\nassumption that the sequence Sm' = Sm- ESm, m =1,2, ••• , n, is a martingale,\nthat is,\nE(Sm |S1, -. •,S;) = S;\nI≤j≤m≤n,\n(2.18)\nwith probability one. Indeed, Doob's inequality (2.17) is true under this as-\nsumption. On the other hand, (2.18) implies that the conditional mean of Xm\nfor Sm-1 fixed is equal to its unconditional mean. A slight modification of the\nproofs of Theorems 1 and 2 yields the stated result.",
+      "mathematical_statement": "Furthermore, the inequalities of Theorems 1 and 2 remain true if the as-\nsumption that X1, X2, •••, Xn are independent is replaced by the weaker\nassumption that the sequence Sm' = Sm- ESm, m =1,2, ••• , n, is a martingale,\nthat is,\nE(Sm |S1, -. •,S;) = S;\nI≤j≤m≤n,\n(2.18)\nwith probability one. Indeed, Doob's inequality (2.17) is true under this as-\nsumption. On the other hand, (2.18) implies that the conditional mean of Xm\nfor Sm-1 fixed is equal to its unconditional mean. A slight modification of the\nproofs of Theorems 1 and 2 yields the stated result.",
+      "dependencies": [
+        "n0029",
+        "n0042",
+        "n0098",
+        "n0008",
+        "n0015"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用部分和、样本均值与均值记号；分别保留定理1的单位区间限制及偏差范围，或定理2的各变量确定性区间限制及正偏差条件；独立性仅在此局部被(2.18)替代。\n原文沿用的对象：n0001",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 15,
+          "end_line": 18,
+          "start_offset": 710,
+          "end_offset": 997,
+          "text": "with probability one. Indeed, Doob's inequality (2.17) is true under this as-\nsumption. On the other hand, (2.18) implies that the conditional mean of Xm\nfor Sm-1 fixed is equal to its unconditional mean. A slight modification of the\nproofs of Theorems 1 and 2 yields the stated result.\n"
+        },
+        {
+          "page": 10,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 54,
+          "start_offset": 188,
+          "end_offset": 1235,
+          "text": "We now prove Theorem 1. By (1.7) and (1.8) we have for h >0\nPriX - M≥t} ≤e-hne-hnu ||| Eehzi.\ni=1\n(4.3)\nBy assumption O≤X:≤1. Let Mi=EX;. Then nu=M1tM2t\nLemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nIEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)\nSince the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)\nIt follows from (4.3), (4.4), and (4.5) that\nPriX-M>t} ≤{e-h-hx (1-1+ meh)}r.\n(4.6)\nThe right-hand side of (4.6) attains its minimum at h =ho, where\n(I - M) (u + t)\nho = In\n(4.7)\n(1 - M - t) p\nSince O<t<1-u, ho is positive. Inserting h=ho in (4.6) we obtain inequality\n(2.1) of Theorem 1.\nTo prove inequality (2.2) we write the right-hand side of (2.1) in the form\nexp(-ntG(t, u)) (as in (3.2)), where\nG(t, 1) = M+t\nd + t\nI -u -t\n1 - u\n(4.8)\nInequality (2.2) will be proved by showing that g(u) as defined in (2.4) is the\nminimum of G(t, u) with respect to t, where O≤t<1-u. The derivative dG(t,\nu) /dt can be written in the form\nP20) - (1-3) (1-)\n-(1-2i+)11(1-4+2)\n=#()-#(+\n(4.9)"
+        },
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 3,
+          "end_line": 47,
+          "start_offset": 56,
+          "end_offset": 1440,
+          "text": "where H(x) =(1-2x-)In(1-x). By assumption 0≤t/(«+t)<1 and 0St/\n(1-¾) <1. For | x <1 we have the expansion\n10)=2+(3-2)0+(2-3)0+(3-1)0+..\n(4.10)\nwhere the coefficients are positive. Thus H(x) increases for 0<x<1. It follows\nfrom (4.9) that dG/dt>0 if and only if t/(1-u) >t/(u+t), that is, t>1-2u.\nHence if 1-2u >0, G(t, u) has its minimum at t=1-2u and the value of the\nminimum is\n((0*) /(1-24) =064).\nIf 1-2u ≤O, then G(t, u) has its minimum at t=0 and the value of the mini-\nmum is 1/ [2u(1 - u) ] =g(u) (see (3.5)). This proves inequality (2.2).\nIt is easily seen that g(u) 2g(½) =2. This implies inequality (2.3). The proof\nof Theorem 1 is complete.\nWe next prove Theorem 2. The proof will also indicate a short direct deriva-\ntion of the simple bound (2.3).\nIn Theorem 2 we assume a:≤X;≤b;. Let again ui= EX;. By (1.7) and (1.8),\nPr{X - M ≥t} ≤e-hnt [|I Beh (X,-H6).\n(4.11)\nBy Lemma 1,\nEeh (Sі-ні) <e-hui|\nDi - ai\nehai + Mi - ai\nbi - di\n- hos) = e5 (hs),\n(4.12)\nwhere\nI(hi) = - hipi + In(1 - Pit piehi),\nНi - Oi\nhi = h(bi - ai),\nPi =\nbi - di\n(4.13)\n(4.14)\nThe first two derivatives of L(hi) are\nPi\nIl (h.) =-pit (I-p.)e-hit P:\nPi(1 - Pi) e-hi\nIi(h2i) = [(1- pi)e-ti +pi]\"\nThe last ratio is of the form u(1- u) where 0<u<1. Hence Li(h:) ≤¼. There-\nfore by Taylor's formula\nI(h:) ≤ L(O) + I (O)h; + thỉ = thỉ = th (b; - as)?.\n(4.15)\nHence by (4.12)\nBeh (ti-Hi) ≤ eth (bi-ai)?\n(4.16)"
+        },
+        {
+          "page": 12,
+          "role": "context",
+          "start_line": 2,
+          "end_line": 7,
+          "start_offset": 34,
+          "end_offset": 233,
+          "text": "and by (4.11)\n23\nPriX-M2t} ≤e-hnit8h2i-1(bi-ai).\n(4.17)\nThe right-hand side of (4.17) has its minimum at h =4nt/ Z(b;- a;)%. Insert-\ning this value in (4.17) we obtain inequality (2.6) of Theorem 2.\n"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 8,
+          "end_line": 18,
+          "start_offset": 438,
+          "end_offset": 997,
+          "text": "Furthermore, the inequalities of Theorems 1 and 2 remain true if the as-\nsumption that X1, X2, •••, Xn are independent is replaced by the weaker\nassumption that the sequence Sm' = Sm- ESm, m =1,2, ••• , n, is a martingale,\nthat is,\nE(Sm |S1, -. •,S;) = S;\nI≤j≤m≤n,\n(2.18)\nwith probability one. Indeed, Doob's inequality (2.17) is true under this as-\nsumption. On the other hand, (2.18) implies that the conditional mean of Xm\nfor Sm-1 fixed is equal to its unconditional mean. A slight modification of the\nproofs of Theorems 1 and 2 yields the stated result.\n"
+        },
+        {
+          "page": 10,
+          "role": "context",
+          "start_line": 18,
+          "end_line": 40,
+          "start_offset": 292,
+          "end_offset": 844,
+          "text": "By assumption O≤X:≤1. Let Mi=EX;. Then nu=M1tM2t\nLemma 1 with X = Xi, a=0, 6=1, we have\n.+Mn. By\nIEehxi <І (1 - Mi + Mie»).\ni=1\ni=1\n(4.4)\nSince the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)\nIt follows from (4.3), (4.4), and (4.5) that\nPriX-M>t} ≤{e-h-hx (1-1+ meh)}r.\n(4.6)\nThe right-hand side of (4.6) attains its minimum at h =ho, where\n(I - M) (u + t)\nho = In\n(4.7)\n(1 - M - t) p\nSince O<t<1-u, ho is positive. Inserting h=ho in (4.6) we obtain inequality\n(2.1) of Theorem 1.\n"
+        },
+        {
+          "page": 11,
+          "role": "context",
+          "start_line": 18,
+          "end_line": 47,
+          "start_offset": 818,
+          "end_offset": 1440,
+          "text": "In Theorem 2 we assume a:≤X;≤b;. Let again ui= EX;. By (1.7) and (1.8),\nPr{X - M ≥t} ≤e-hnt [|I Beh (X,-H6).\n(4.11)\nBy Lemma 1,\nEeh (Sі-ні) <e-hui|\nDi - ai\nehai + Mi - ai\nbi - di\n- hos) = e5 (hs),\n(4.12)\nwhere\nI(hi) = - hipi + In(1 - Pit piehi),\nНi - Oi\nhi = h(bi - ai),\nPi =\nbi - di\n(4.13)\n(4.14)\nThe first two derivatives of L(hi) are\nPi\nIl (h.) =-pit (I-p.)e-hit P:\nPi(1 - Pi) e-hi\nIi(h2i) = [(1- pi)e-ti +pi]\"\nThe last ratio is of the form u(1- u) where 0<u<1. Hence Li(h:) ≤¼. There-\nfore by Taylor's formula\nI(h:) ≤ L(O) + I (O)h; + thỉ = thỉ = th (b; - as)?.\n(4.15)\nHence by (4.12)\nBeh (ti-Hi) ≤ eth (bi-ai)?\n(4.16)"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0001",
+          "quote": "Furthermore, the inequalities of Theorems 1 and 2 remain true if the as-\nsumption that X1, X2, •••, Xn are independent is replaced by the weaker\nassumption that the sequence Sm' = Sm- ESm, m =1,2, ••• , n, is a martingale,\nthat is,\nE(Sm |S1, -. •,S;) = S;\nI≤j≤m≤n,\n(2.18)\nwith probability one. Indeed, Doob's inequality (2.17) is true under this as-\nsumption. On the other hand, (2.18) implies that the conditional mean of Xm\nfor Sm-1 fixed is equal to its unconditional mean. A slight modification of the\nproofs of Theorems 1 and 2 yields the stated result.",
+          "evidence": {
+            "page": 7,
+            "start_line": 8,
+            "end_line": 18
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0100",
+      "label": "对称化核的记号约定",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "第六节定理4证明中的对称化核",
+      "source_text": "As mentioned after (5.17), the function g* is not uniquely determined. The ver-\nsion of g*(21,•', Xn) which is symmetric in x1, •••, xn will be denoted by",
+      "source_page": 17,
+      "source_statement": "As mentioned after (5.17), the function g* is not uniquely determined. The ver-\nsion of g*(21,•', Xn) which is symmetric in x1, •••, xn will be denoted by\n](X1,\n=J(X1T\n, xn). Here we are concerned with the special case g (x1,\n29\n• Хn)\n• t.Xn). In this case, if n =2,",
+      "canonical_statement": "As mentioned after (5.17), the function g* is not uniquely determined. The ver-\nsion of g*(21,•', Xn) which is symmetric in x1, •••, xn will be denoted by\n](X1,\n=J(X1T\n, xn). Here we are concerned with the special case g (x1,\n29\n• Хn)\n• t.Xn). In this case, if n =2,",
+      "mathematical_statement": "As mentioned after (5.17), the function g* is not uniquely determined. The ver-\nsion of g*(21,•', Xn) which is symmetric in x1, •••, xn will be denoted by\n](X1,\n=J(X1T\n, xn). Here we are concerned with the special case g (x1,\n29\n• Хn)\n• t.Xn). In this case, if n =2,",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第六节有限总体C有N个值，X为大小n的无放回样本，Y为有放回样本；g*为(6.5)所用的值的算术平均核，此处选取关于全部n个坐标对称的版本，并考虑g由f作用于坐标和而成的情形。",
+      "source_spans": [
+        {
+          "page": 17,
+          "role": "statement",
+          "start_line": 50,
+          "end_line": 51,
+          "start_offset": 1864,
+          "end_offset": 2018,
+          "text": "As mentioned after (5.17), the function g* is not uniquely determined. The ver-\nsion of g*(21,•', Xn) which is symmetric in x1, •••, xn will be denoted by"
+        },
+        {
+          "page": 18,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 7,
+          "start_offset": 34,
+          "end_offset": 146,
+          "text": "](X1,\n=J(X1T\n, xn). Here we are concerned with the special case g (x1,\n29\n• Хn)\n• t.Xn). In this case, if n =2,\n"
+        }
+      ]
+    },
+    {
+      "id": "n0101",
+      "label": "几何平均不超过算术平均",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "通用有限非负数不等式；在定理1证明中实例化",
+      "source_text": "Since the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)\n",
+      "source_page": 10,
+      "source_statement": "Since the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)",
+      "canonical_statement": "Since the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)",
+      "mathematical_statement": "Since the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "有限个非负实数；本次应用取正数1−μ_i+μ_i exp(h)，其中h>0、μ_i=EX_i∈[0,1]，且各μ_i的平均为μ。",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 25,
+          "end_line": 30,
+          "start_offset": 430,
+          "end_offset": 555,
+          "text": "Since the geometric mean does not exceed the arithmetic mean,\n{II(I - He t mes)''\n≤ -\nN i=1\nE(1- Mi+ Mieh) =1- Nt met.\n(4.5)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0102",
+      "label": "独立变量指数矩的乘积分解",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "独立随机变量的指数矩计算",
+      "source_text": "If, as we here assume, the summands of S are independent, then\nEeh(S-BS-n1) = e-hnt ÎI Eeh(xr-Bxs).\n(1.8)\n¡=1\n",
+      "source_page": 3,
+      "source_statement": "If, as we here assume, the summands of S are independent, then\nEeh(S-BS-n1) = e-hnt ÎI Eeh(xr-Bxs).\n(1.8)\n¡=1\nTET X1, X½,••, Xn be independent random variables with finite first and\n1 second moments,\nS = Xi+ ... + Xm\nX = S/n,\n1 = EX = ES/n,\no° = n var(X) = (var S)/n.\n(1.1)\n(1.2)\n(Thus if the X, have a common mean then its value is u and if they have a com-\nmon variance then its value is o?.) In section 2 upper bounds are given for the",
+      "canonical_statement": "If, as we here assume, the summands of S are independent, then\nEeh(S-BS-n1) = e-hnt ÎI Eeh(xr-Bxs).\n(1.8)\n¡=1\nTET X1, X½,••, Xn be independent random variables with finite first and\n1 second moments,\nS = Xi+ ... + Xm\nX = S/n,\n1 = EX = ES/n,\no° = n var(X) = (var S)/n.\n(1.1)\n(1.2)\n(Thus if the X, have a common mean then its value is u and if they have a com-\nmon variance then its value is o?.) In section 2 upper bounds are given for the",
+      "mathematical_statement": "If, as we here assume, the summands of S are independent, then\nEeh(S-BS-n1) = e-hnt ÎI Eeh(xr-Bxs).\n(1.8)\n¡=1\nTET X1, X½,••, Xn be independent random variables with finite first and\n1 second moments,\nS = Xi+ ... + Xm\nX = S/n,\n1 = EX = ES/n,\no° = n var(X) = (var S)/n.\n(1.1)\n(1.2)\n(Thus if the X, have a common mean then its value is u and if they have a com-\nmon variance then its value is o?.) In section 2 upper bounds are given for the",
+      "dependencies": [
+        "n0103"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用(1.1)中的S及各随机变量记号，并采用正文的独立随机变量假设。\n原文沿用的对象：n0001",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 16,
+          "end_line": 19,
+          "start_offset": 873,
+          "end_offset": 983,
+          "text": "If, as we here assume, the summands of S are independent, then\nEeh(S-BS-n1) = e-hnt ÎI Eeh(xr-Bxs).\n(1.8)\n¡=1\n"
+        },
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 15,
+          "end_line": 24,
+          "start_offset": 689,
+          "end_offset": 1018,
+          "text": "TET X1, X½,••, Xn be independent random variables with finite first and\n1 second moments,\nS = Xi+ ... + Xm\nX = S/n,\n1 = EX = ES/n,\no° = n var(X) = (var S)/n.\n(1.1)\n(1.2)\n(Thus if the X, have a common mean then its value is u and if they have a com-\nmon variance then its value is o?.) In section 2 upper bounds are given for the\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0001",
+          "quote": "If, as we here assume, the summands of S are independent, then\nEeh(S-BS-n1) = e-hnt ÎI Eeh(xr-Bxs).\n(1.8)\n¡=1",
+          "evidence": {
+            "page": 3,
+            "start_line": 16,
+            "end_line": 19
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0103",
+      "label": "定理1的独立性、单位区间及偏差参数假设",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "定理1及其单位区间指数尾界证明局部",
+      "source_text": "Let X1, X½, • •• , Xn be independent random variables and let S, X, u, and\n•' be defined by (1.1) and (1.2). First we consider bounds which do not depend\non ơ.\nTheorem 1. If X1, X2, • • • , Xn are independent and O≤X;≤1 for i=1, • •',\nn, then for 0<t<1- «\n",
+      "source_page": 4,
+      "source_statement": "Let X1, X½, • •• , Xn be independent random variables and let S, X, u, and\n•' be defined by (1.1) and (1.2). First we consider bounds which do not depend\non ơ.\nTheorem 1. If X1, X2, • • • , Xn are independent and O≤X;≤1 for i=1, • •',\nn, then for 0<t<1- «\nTET X1, X½,••, Xn be independent random variables with finite first and\n1 second moments,\nS = Xi+ ... + Xm\nX = S/n,\n1 = EX = ES/n,\no° = n var(X) = (var S)/n.\n(1.1)\n(1.2)\n(Thus if the X, have a common mean then its value is u and if they have a com-\nmon variance then its value is o?.) In section 2 upper bounds are given for the",
+      "canonical_statement": "Let X1, X½, • •• , Xn be independent random variables and let S, X, u, and\n•' be defined by (1.1) and (1.2). First we consider bounds which do not depend\non ơ.\nTheorem 1. If X1, X2, • • • , Xn are independent and O≤X;≤1 for i=1, • •',\nn, then for 0<t<1- «\nTET X1, X½,••, Xn be independent random variables with finite first and\n1 second moments,\nS = Xi+ ... + Xm\nX = S/n,\n1 = EX = ES/n,\no° = n var(X) = (var S)/n.\n(1.1)\n(1.2)\n(Thus if the X, have a common mean then its value is u and if they have a com-\nmon variance then its value is o?.) In section 2 upper bounds are given for the",
+      "mathematical_statement": "Let X1, X½, • •• , Xn be independent random variables and let S, X, u, and\n•' be defined by (1.1) and (1.2). First we consider bounds which do not depend\non ơ.\nTheorem 1. If X1, X2, • • • , Xn are independent and O≤X;≤1 for i=1, • •',\nn, then for 0<t<1- «\nTET X1, X½,••, Xn be independent random variables with finite first and\n1 second moments,\nS = Xi+ ... + Xm\nX = S/n,\n1 = EX = ES/n,\no° = n var(X) = (var S)/n.\n(1.1)\n(1.2)\n(Thus if the X, have a common mean then its value is u and if they have a com-\nmon variance then its value is o?.) In section 2 upper bounds are given for the",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "有限个随机变量；S、样本均值、总体平均均值及平均方差按(1.1)、(1.2)定义。第2页的一、二阶矩存在条件在单位区间设置下自动满足。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 6,
+          "end_line": 10,
+          "start_offset": 214,
+          "end_offset": 470,
+          "text": "Let X1, X½, • •• , Xn be independent random variables and let S, X, u, and\n•' be defined by (1.1) and (1.2). First we consider bounds which do not depend\non ơ.\nTheorem 1. If X1, X2, • • • , Xn are independent and O≤X;≤1 for i=1, • •',\nn, then for 0<t<1- «\n"
+        },
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 15,
+          "end_line": 24,
+          "start_offset": 689,
+          "end_offset": 1018,
+          "text": "TET X1, X½,••, Xn be independent random variables with finite first and\n1 second moments,\nS = Xi+ ... + Xm\nX = S/n,\n1 = EX = ES/n,\no° = n var(X) = (var S)/n.\n(1.1)\n(1.2)\n(Thus if the X, have a common mean then its value is u and if they have a com-\nmon variance then its value is o?.) In section 2 upper bounds are given for the\n"
+        }
+      ]
+    },
+    {
+      "id": "n0107",
+      "label": "优化 G 得到简化尾界",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理1证明中的G参数优化",
+      "source_text": "To prove inequality (2.2) we write the right-hand side of (2.1) in the form\nexp(-ntG(t, u)) (as in (3.2)), where\nG(t, 1) = M+t\nd + t\nI -u -t\n1 - u\n(4.8)\nInequality (2.2) will be proved by showing that g(u) as defined in (2.4) is the\nminimum of G(t, u) with respect to t, where O≤t<1-u. The derivative dG(t,\nu) /dt can be written in the form\nP20) - (1-3) (1-)\n-(1-2i+)11(1-4+2)\n=#()-#(+\n(4.9)",
+      "source_page": 10,
+      "source_statement": "To prove inequality (2.2) we write the right-hand side of (2.1) in the form\nexp(-ntG(t, u)) (as in (3.2)), where\nG(t, 1) = M+t\nd + t\nI -u -t\n1 - u\n(4.8)\nInequality (2.2) will be proved by showing that g(u) as defined in (2.4) is the\nminimum of G(t, u) with respect to t, where O≤t<1-u. The derivative dG(t,\nu) /dt can be written in the form\nP20) - (1-3) (1-)\n-(1-2i+)11(1-4+2)\n=#()-#(+\n(4.9)\nwhere H(x) =(1-2x-)In(1-x). By assumption 0≤t/(«+t)<1 and 0St/\n(1-¾) <1. For | x <1 we have the expansion\n10)=2+(3-2)0+(2-3)0+(3-1)0+..\n(4.10)\nwhere the coefficients are positive. Thus H(x) increases for 0<x<1. It follows\nfrom (4.9) that dG/dt>0 if and only if t/(1-u) >t/(u+t), that is, t>1-2u.\nHence if 1-2u >0, G(t, u) has its minimum at t=1-2u and the value of the\nminimum is\n((0*) /(1-24) =064).\nIf 1-2u ≤O, then G(t, u) has its minimum at t=0 and the value of the mini-\nmum is 1/ [2u(1 - u) ] =g(u) (see (3.5)). This proves inequality (2.2).",
+      "canonical_statement": "To prove inequality (2.2) we write the right-hand side of (2.1) in the form\nexp(-ntG(t, u)) (as in (3.2)), where\nG(t, 1) = M+t\nd + t\nI -u -t\n1 - u\n(4.8)\nInequality (2.2) will be proved by showing that g(u) as defined in (2.4) is the\nminimum of G(t, u) with respect to t, where O≤t<1-u. The derivative dG(t,\nu) /dt can be written in the form\nP20) - (1-3) (1-)\n-(1-2i+)11(1-4+2)\n=#()-#(+\n(4.9)\nwhere H(x) =(1-2x-)In(1-x). By assumption 0≤t/(«+t)<1 and 0St/\n(1-¾) <1. For | x <1 we have the expansion\n10)=2+(3-2)0+(2-3)0+(3-1)0+..\n(4.10)\nwhere the coefficients are positive. Thus H(x) increases for 0<x<1. It follows\nfrom (4.9) that dG/dt>0 if and only if t/(1-u) >t/(u+t), that is, t>1-2u.\nHence if 1-2u >0, G(t, u) has its minimum at t=1-2u and the value of the\nminimum is\n((0*) /(1-24) =064).\nIf 1-2u ≤O, then G(t, u) has its minimum at t=0 and the value of the mini-\nmum is 1/ [2u(1 - u) ] =g(u) (see (3.5)). This proves inequality (2.2).",
+      "mathematical_statement": "To prove inequality (2.2) we write the right-hand side of (2.1) in the form\nexp(-ntG(t, u)) (as in (3.2)), where\nG(t, 1) = M+t\nd + t\nI -u -t\n1 - u\n(4.8)\nInequality (2.2) will be proved by showing that g(u) as defined in (2.4) is the\nminimum of G(t, u) with respect to t, where O≤t<1-u. The derivative dG(t,\nu) /dt can be written in the form\nP20) - (1-3) (1-)\n-(1-2i+)11(1-4+2)\n=#()-#(+\n(4.9)\nwhere H(x) =(1-2x-)In(1-x). By assumption 0≤t/(«+t)<1 and 0St/\n(1-¾) <1. For | x <1 we have the expansion\n10)=2+(3-2)0+(2-3)0+(3-1)0+..\n(4.10)\nwhere the coefficients are positive. Thus H(x) increases for 0<x<1. It follows\nfrom (4.9) that dG/dt>0 if and only if t/(1-u) >t/(u+t), that is, t>1-2u.\nHence if 1-2u >0, G(t, u) has its minimum at t=1-2u and the value of the\nminimum is\n((0*) /(1-24) =064).\nIf 1-2u ≤O, then G(t, u) has its minimum at t=0 and the value of the mini-\nmum is 1/ [2u(1 - u) ] =g(u) (see (3.5)). This proves inequality (2.2).",
+      "dependencies": [
+        "n0050",
+        "n0051",
+        "n0052",
+        "n0011",
+        "n0009"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "定理1中独立随机变量满足 0≤X_i≤1，均值参数为 u，且 0≤t<1-u；g 为式(2.4)定义的辅助函数。",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 41,
+          "end_line": 54,
+          "start_offset": 844,
+          "end_offset": 1235,
+          "text": "To prove inequality (2.2) we write the right-hand side of (2.1) in the form\nexp(-ntG(t, u)) (as in (3.2)), where\nG(t, 1) = M+t\nd + t\nI -u -t\n1 - u\n(4.8)\nInequality (2.2) will be proved by showing that g(u) as defined in (2.4) is the\nminimum of G(t, u) with respect to t, where O≤t<1-u. The derivative dG(t,\nu) /dt can be written in the form\nP20) - (1-3) (1-)\n-(1-2i+)11(1-4+2)\n=#()-#(+\n(4.9)"
+        },
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 3,
+          "end_line": 15,
+          "start_offset": 56,
+          "end_offset": 709,
+          "text": "where H(x) =(1-2x-)In(1-x). By assumption 0≤t/(«+t)<1 and 0St/\n(1-¾) <1. For | x <1 we have the expansion\n10)=2+(3-2)0+(2-3)0+(3-1)0+..\n(4.10)\nwhere the coefficients are positive. Thus H(x) increases for 0<x<1. It follows\nfrom (4.9) that dG/dt>0 if and only if t/(1-u) >t/(u+t), that is, t>1-2u.\nHence if 1-2u >0, G(t, u) has its minimum at t=1-2u and the value of the\nminimum is\n((0*) /(1-24) =064).\nIf 1-2u ≤O, then G(t, u) has its minimum at t=0 and the value of the mini-\nmum is 1/ [2u(1 - u) ] =g(u) (see (3.5)). This proves inequality (2.2).\nIt is easily seen that g(u) 2g(½) =2. This implies inequality (2.3). The proof\nof Theorem 1 is complete.\n"
+        },
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 3,
+          "end_line": 13,
+          "start_offset": 56,
+          "end_offset": 604,
+          "text": "where H(x) =(1-2x-)In(1-x). By assumption 0≤t/(«+t)<1 and 0St/\n(1-¾) <1. For | x <1 we have the expansion\n10)=2+(3-2)0+(2-3)0+(3-1)0+..\n(4.10)\nwhere the coefficients are positive. Thus H(x) increases for 0<x<1. It follows\nfrom (4.9) that dG/dt>0 if and only if t/(1-u) >t/(u+t), that is, t>1-2u.\nHence if 1-2u >0, G(t, u) has its minimum at t=1-2u and the value of the\nminimum is\n((0*) /(1-24) =064).\nIf 1-2u ≤O, then G(t, u) has its minimum at t=0 and the value of the mini-\nmum is 1/ [2u(1 - u) ] =g(u) (see (3.5)). This proves inequality (2.2).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0108",
+      "label": "定理1中函数G的最小化推出(2.3)",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理1证明局部",
+      "source_text": "It is easily seen that g(u) 2g(½) =2. This implies inequality (2.3). The proof\nof Theorem 1 is complete.\n",
+      "source_page": 11,
+      "source_statement": "It is easily seen that g(u) 2g(½) =2. This implies inequality (2.3). The proof\nof Theorem 1 is complete.",
+      "canonical_statement": "It is easily seen that g(u) 2g(½) =2. This implies inequality (2.3). The proof\nof Theorem 1 is complete.",
+      "mathematical_statement": "It is easily seen that g(u) 2g(½) =2. This implies inequality (2.3). The proof\nof Theorem 1 is complete.",
+      "dependencies": [
+        "n0107",
+        "n0011"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "定理1的独立变量单位区间设置，0<μ<1且0<t<1−μ。",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 14,
+          "end_line": 15,
+          "start_offset": 604,
+          "end_offset": 709,
+          "text": "It is easily seen that g(u) 2g(½) =2. This implies inequality (2.3). The proof\nof Theorem 1 is complete.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0109",
+      "label": "Doob最大不等式",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "全局；部分和最大值论证",
+      "source_text": "Let Sm =Xit • .. +Xm for m=1, 2, • ••, n. It follows from a theorem of\nDoob, 17, p. 314 ] that\nPr{ max (Sm - ESm) ≥nt} ≤Eeh(Sn-BSn-nt)\n(2.17)\n1SmSn",
+      "source_page": 6,
+      "source_statement": "Let Sm =Xit • .. +Xm for m=1, 2, • ••, n. It follows from a theorem of\nDoob, 17, p. 314 ] that\nPr{ max (Sm - ESm) ≥nt} ≤Eeh(Sn-BSn-nt)\n(2.17)\n1SmSn\nfor h>0. The right-hand side is the same as that of inequality (1.7) (where",
+      "canonical_statement": "Let Sm =Xit • .. +Xm for m=1, 2, • ••, n. It follows from a theorem of\nDoob, 17, p. 314 ] that\nPr{ max (Sm - ESm) ≥nt} ≤Eeh(Sn-BSn-nt)\n(2.17)\n1SmSn\nfor h>0. The right-hand side is the same as that of inequality (1.7) (where",
+      "mathematical_statement": "Let Sm =Xit • .. +Xm for m=1, 2, • ••, n. It follows from a theorem of\nDoob, 17, p. 314 ] that\nPr{ max (Sm - ESm) ≥nt} ≤Eeh(Sn-BSn-nt)\n(2.17)\n1SmSn\nfor h>0. The right-hand side is the same as that of inequality (1.7) (where",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "\\(S_m=X_1+\\cdots+X_m\\)，\\(m=1,\\ldots,n\\)，且\\(h>0\\)；后续将(1.7)及定理1、2、3的右端界用于(2.17)。",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 42,
+          "end_line": 46,
+          "start_offset": 1753,
+          "end_offset": 1900,
+          "text": "Let Sm =Xit • .. +Xm for m=1, 2, • ••, n. It follows from a theorem of\nDoob, 17, p. 314 ] that\nPr{ max (Sm - ESm) ≥nt} ≤Eeh(Sn-BSn-nt)\n(2.17)\n1SmSn"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 3,
+          "end_line": 3,
+          "start_offset": 56,
+          "end_offset": 132,
+          "text": "for h>0. The right-hand side is the same as that of inequality (1.7) (where\n"
+        }
+      ]
+    },
+    {
+      "id": "n0110",
+      "label": "由正系数推出递增",
+      "kind": "proof_step",
+      "role": "claim",
+      "scope_label": "定理1证明中式(4.10)之后的全局推导",
+      "source_text": "where the coefficients are positive. Thus H(x) increases for 0<x<1. It follows",
+      "source_page": 11,
+      "source_statement": "where the coefficients are positive. Thus H(x) increases for 0<x<1. It follows",
+      "mathematical_statement": "where the coefficients are positive. Thus H(x) increases for 0<x<1. It follows",
+      "dependencies": [],
+      "parent_id": "n0052",
+      "children": [],
+      "depth": 1,
+      "context": "沿用父目标的函数 \\(H\\)、参数 \\(u,t\\) 及定理1证明的背景；不新增假设。",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 7,
+          "end_line": 7,
+          "start_offset": 199,
+          "end_offset": 278,
+          "text": "where the coefficients are positive. Thus H(x) increases for 0<x<1. It follows\n"
+        }
+      ]
+    },
+    {
+      "id": "n0111",
+      "label": "导数符号判据",
+      "kind": "proof_step",
+      "role": "claim",
+      "scope_label": "定理1证明中由式(4.9)判断导数符号",
+      "source_text": "from (4.9) that dG/dt>0 if and only if t/(1-u) >t/(u+t), that is, t>1-2u.",
+      "source_page": 11,
+      "source_statement": "from (4.9) that dG/dt>0 if and only if t/(1-u) >t/(u+t), that is, t>1-2u.",
+      "mathematical_statement": "from (4.9) that dG/dt>0 if and only if t/(1-u) >t/(u+t), that is, t>1-2u.",
+      "dependencies": [
+        "n0051",
+        "n0110"
+      ],
+      "parent_id": "n0052",
+      "children": [],
+      "depth": 1,
+      "context": "沿用父目标的参数 \\(u,t\\)、函数 \\(G\\) 及 n0051 所给式(4.9)背景；不新增假设。",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 8,
+          "end_line": 8,
+          "start_offset": 278,
+          "end_offset": 352,
+          "text": "from (4.9) that dG/dt>0 if and only if t/(1-u) >t/(u+t), that is, t>1-2u.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0112",
+      "label": "父目标式(4.10)",
+      "kind": "proof_step",
+      "role": "conclusion",
+      "scope_label": "定理1中G的参数优化",
+      "source_text": "10)=2+(3-2)0+(2-3)0+(3-1)0+..\n(4.10)",
+      "source_page": 11,
+      "source_statement": "10)=2+(3-2)0+(2-3)0+(3-1)0+..\n(4.10)",
+      "mathematical_statement": "10)=2+(3-2)0+(2-3)0+(3-1)0+..\n(4.10)",
+      "dependencies": [],
+      "parent_id": "n0052",
+      "children": [],
+      "depth": 1,
+      "context": "沿用父目标关于定理1证明中参数 \\(u\\) 与函数 \\(G\\) 的背景、原文定义域和参数条件，以及既有依赖 n0051。",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 5,
+          "end_line": 6,
+          "start_offset": 162,
+          "end_offset": 199,
+          "text": "10)=2+(3-2)0+(2-3)0+(3-1)0+..\n(4.10)\n"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_n0001",
+      "inputs": [],
+      "outputs": [
+        "n0001"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 2
+    },
+    {
+      "id": "e_n0006",
+      "inputs": [],
+      "outputs": [
+        "n0006"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0007",
+      "inputs": [],
+      "outputs": [
+        "n0007"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0008",
+      "inputs": [
+        "n0006",
+        "n0042",
+        "n0045",
+        "n0009",
+        "n0011"
+      ],
+      "outputs": [
+        "n0008"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0009",
+      "inputs": [
+        "n0048",
+        "n0049"
+      ],
+      "outputs": [
+        "n0009"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0011",
+      "inputs": [],
+      "outputs": [
+        "n0011"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0014",
+      "inputs": [],
+      "outputs": [
+        "n0014"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0015",
+      "inputs": [
+        "n0006",
+        "n0042"
+      ],
+      "outputs": [
+        "n0015"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0018",
+      "inputs": [
+        "n0006",
+        "n0059",
+        "n0060",
+        "n0007",
+        "n0062"
+      ],
+      "outputs": [
+        "n0018"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0029",
+      "inputs": [],
+      "outputs": [
+        "n0029"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0041",
+      "inputs": [],
+      "outputs": [
+        "n0041"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 9
+    },
+    {
+      "id": "e_n0042",
+      "inputs": [
+        "n0041"
+      ],
+      "outputs": [
+        "n0042"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0044",
+      "inputs": [
+        "n0006",
+        "n0102",
+        "n0103"
+      ],
+      "outputs": [
+        "n0044"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0045",
+      "inputs": [
+        "n0006",
+        "n0102",
+        "n0042",
+        "n0101",
+        "n0103",
+        "n0048",
+        "n0049",
+        "n0009",
+        "n0050",
+        "n0011",
+        "n0051",
+        "n0052",
+        "n0108"
+      ],
+      "outputs": [
+        "n0045"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0046",
+      "inputs": [
+        "n0042",
+        "n0014"
+      ],
+      "outputs": [
+        "n0046"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0047",
+      "inputs": [
+        "n0101"
+      ],
+      "outputs": [
+        "n0047"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0048",
+      "inputs": [
+        "n0044",
+        "n0046",
+        "n0047"
+      ],
+      "outputs": [
+        "n0048"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0049",
+      "inputs": [
+        "n0048"
+      ],
+      "outputs": [
+        "n0049"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0050",
+      "inputs": [],
+      "outputs": [
+        "n0050"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0051",
+      "inputs": [],
+      "outputs": [
+        "n0051"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0052",
+      "inputs": [
+        "n0051"
+      ],
+      "outputs": [
+        "n0052"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 11
+    },
+    {
+      "id": "e_n0059",
+      "inputs": [],
+      "outputs": [
+        "n0059"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 12
+    },
+    {
+      "id": "e_n0060",
+      "inputs": [],
+      "outputs": [
+        "n0060"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 12
+    },
+    {
+      "id": "e_n0061",
+      "inputs": [],
+      "outputs": [
+        "n0061"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 12
+    },
+    {
+      "id": "e_n0062",
+      "inputs": [
+        "n0059",
+        "n0006",
+        "n0103"
+      ],
+      "outputs": [
+        "n0062"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 12
+    },
+    {
+      "id": "e_n0066",
+      "inputs": [],
+      "outputs": [
+        "n0066"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 13
+    },
+    {
+      "id": "e_n0067",
+      "inputs": [
+        "n0007",
+        "n0066"
+      ],
+      "outputs": [
+        "n0067"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 13
+    },
+    {
+      "id": "e_n0068",
+      "inputs": [],
+      "outputs": [
+        "n0068"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 14
+    },
+    {
+      "id": "e_n0072",
+      "inputs": [
+        "n0067",
+        "n0015"
+      ],
+      "outputs": [
+        "n0072"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 14
+    },
+    {
+      "id": "e_n0076",
+      "inputs": [],
+      "outputs": [
+        "n0076"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 15
+    },
+    {
+      "id": "e_n0077",
+      "inputs": [],
+      "outputs": [
+        "n0077"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 15
+    },
+    {
+      "id": "e_n0078",
+      "inputs": [],
+      "outputs": [
+        "n0078"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 15
+    },
+    {
+      "id": "e_n0079",
+      "inputs": [
+        "n0076",
+        "n0078"
+      ],
+      "outputs": [
+        "n0079"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 15
+    },
+    {
+      "id": "e_n0087",
+      "inputs": [
+        "n0068",
+        "n0092",
+        "n0094",
+        "n0095",
+        "n0007"
+      ],
+      "outputs": [
+        "n0087"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 17
+    },
+    {
+      "id": "e_n0089",
+      "inputs": [],
+      "outputs": [
+        "n0089"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 17
+    },
+    {
+      "id": "e_n0090",
+      "inputs": [
+        "n0068",
+        "n0076"
+      ],
+      "outputs": [
+        "n0090"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 17
+    },
+    {
+      "id": "e_n0091",
+      "inputs": [
+        "n0089",
+        "n0090",
+        "n0068",
+        "n0076"
+      ],
+      "outputs": [
+        "n0091"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 17
+    },
+    {
+      "id": "e_n0092",
+      "inputs": [
+        "n0079"
+      ],
+      "outputs": [
+        "n0092"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 17
+    },
+    {
+      "id": "e_n0093",
+      "inputs": [
+        "n0091"
+      ],
+      "outputs": [
+        "n0093"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 18
+    },
+    {
+      "id": "e_n0094",
+      "inputs": [
+        "n0092",
+        "n0093"
+      ],
+      "outputs": [
+        "n0094"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 18
+    },
+    {
+      "id": "e_n0095",
+      "inputs": [],
+      "outputs": [
+        "n0095"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 18
+    },
+    {
+      "id": "e_n0098",
+      "inputs": [
+        "n0109"
+      ],
+      "outputs": [
+        "n0098"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0099",
+      "inputs": [
+        "n0029",
+        "n0042",
+        "n0098",
+        "n0008",
+        "n0015"
+      ],
+      "outputs": [
+        "n0099"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0100",
+      "inputs": [],
+      "outputs": [
+        "n0100"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 17
+    },
+    {
+      "id": "e_n0101",
+      "inputs": [],
+      "outputs": [
+        "n0101"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0102",
+      "inputs": [
+        "n0103"
+      ],
+      "outputs": [
+        "n0102"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0103",
+      "inputs": [],
+      "outputs": [
+        "n0103"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0107",
+      "inputs": [
+        "n0050",
+        "n0051",
+        "n0052",
+        "n0011",
+        "n0009"
+      ],
+      "outputs": [
+        "n0107"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0108",
+      "inputs": [
+        "n0107",
+        "n0011"
+      ],
+      "outputs": [
+        "n0108"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 11
+    },
+    {
+      "id": "e_n0109",
+      "inputs": [],
+      "outputs": [
+        "n0109"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0110",
+      "inputs": [],
+      "outputs": [
+        "n0110"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 11,
+      "parent_id": "n0052"
+    },
+    {
+      "id": "e_n0111",
+      "inputs": [
+        "n0051",
+        "n0110"
+      ],
+      "outputs": [
+        "n0111"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 11,
+      "parent_id": "n0052"
+    },
+    {
+      "id": "e_n0112",
+      "inputs": [],
+      "outputs": [
+        "n0112"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 11,
+      "parent_id": "n0052"
+    }
+  ]
+}

@@ -1,0 +1,2274 @@
+{
+  "title": "On the Variational Principle",
+  "nodes": [
+    {
+      "id": "n0001",
+      "label": "完备度量空间上的变分原理",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 1.1. Let V be a complete metric space, and F: V -+ IR U (+ CO} \na 1.s.c. function, $ + CO, bounded from below. For every point u E V sattifying \n(1.2) and every h > 0, there exists some point v E V such that \nWJ) < F(u), (1.3) \nd(u, 4 < 4 (1.4) \n‘dw # v, F(w) > F(w) - (E/A) d(w, w). (1.5) \n",
+      "source_page": 1,
+      "source_statement": "THEOREM 1.1. Let V be a complete metric space, and F: V -+ IR U (+ CO} \na 1.s.c. function, $ + CO, bounded from below. For every point u E V sattifying \n(1.2) and every h > 0, there exists some point v E V such that \nWJ) < F(u), (1.3) \nd(u, 4 < 4 (1.4) \n‘dw # v, F(w) > F(w) - (E/A) d(w, w). (1.5)",
+      "canonical_statement": "THEOREM 1.1. Let V be a complete metric space, and F: V -+ IR U (+ CO} \na 1.s.c. function, $ + CO, bounded from below. For every point u E V sattifying \n(1.2) and every h > 0, there exists some point v E V such that \nWJ) < F(u), (1.3) \nd(u, 4 < 4 (1.4) \n‘dw # v, F(w) > F(w) - (E/A) d(w, w). (1.5)",
+      "mathematical_statement": "THEOREM 1.1. Let V be a complete metric space, and F: V -+ IR U (+ CO} \na 1.s.c. function, $ + CO, bounded from below. For every point u E V sattifying \n(1.2) and every h > 0, there exists some point v E V such that \nWJ) < F(u), (1.3) \nd(u, 4 < 4 (1.4) \n‘dw # v, F(w) > F(w) - (E/A) d(w, w). (1.5)",
+      "dependencies": [
+        "n0006",
+        "n0011",
+        "n0012",
+        "n0013",
+        "n0014"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "V 为完备度量空间，F:V→R∪{+∞} 下半连续且有有限下界；u 满足 (1.2)，h>0。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "proof",
+          "start_line": 5,
+          "end_line": 21,
+          "start_offset": 309,
+          "end_offset": 1124,
+          "text": "We now proceed easily to prove Theorem 1.1. Take S to be the epigraph \nofF \ns = {(v, u) I v E v, a > F(v)). (1.15) \nIt is a closed subset of V x [w, as F is 1.s.c. Take a: = C/A, and (vr , a,) to \nbe (u, F(u)). Apply Lemma 1.2 to obtain a maximal element (a, a) in S \nsatisfying: \n(v> 4 > (~9 F(4). (1.16) \nAs (v, a) E S, we have also (v, F(v)) > (v, u). Since (v, a) is maximal, \na = F(v). The maximality can be written \n(w, b) E S * (b - F(v)) + (44 d(w, 4 > 0, \nunless w = v and 6 = F(v). \n(1.17) \nTaking b = F(w) yields (1.5). Now, going back to (1.16), we get \n(F(v) - F(u)) + (44 d@,4 < 0. (1.18) \nHence, of course, F(v) < F(u). Thanks to (1.2), we must have \nF(v) 2 F(u) - E. Writing it into (l.lS), we get (c/h) d(v, U) < 6, which is \n(1.4) and ends the proof. We shall now apply Theorem 1 .l in different \n"
+        },
+        {
+          "page": 1,
+          "role": "statement",
+          "start_line": 25,
+          "end_line": 30,
+          "start_offset": 1384,
+          "end_offset": 1683,
+          "text": "THEOREM 1.1. Let V be a complete metric space, and F: V -+ IR U (+ CO} \na 1.s.c. function, $ + CO, bounded from below. For every point u E V sattifying \n(1.2) and every h > 0, there exists some point v E V such that \nWJ) < F(u), (1.3) \nd(u, 4 < 4 (1.4) \n‘dw # v, F(w) > F(w) - (E/A) d(w, w). (1.5) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0006",
+      "label": "闭集中的极大元引理",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "LEMMA 1.2. Let S be a closed subset of V x R such that: \n3m E Iw: (v, u) E S * a > m. (l-7) \nThen, for every (vI , a,) E S, there exists for the ordering < an element \n(ti, Z) E S which is maximal and greater than (q , aI). \n",
+      "source_page": 2,
+      "source_statement": "LEMMA 1.2. Let S be a closed subset of V x R such that: \n3m E Iw: (v, u) E S * a > m. (l-7) \nThen, for every (vI , a,) E S, there exists for the ordering < an element \n(ti, Z) E S which is maximal and greater than (q , aI).",
+      "canonical_statement": "LEMMA 1.2. Let S be a closed subset of V x R such that: \n3m E Iw: (v, u) E S * a > m. (l-7) \nThen, for every (vI , a,) E S, there exists for the ordering < an element \n(ti, Z) E S which is maximal and greater than (q , aI).",
+      "mathematical_statement": "LEMMA 1.2. Let S be a closed subset of V x R such that: \n3m E Iw: (v, u) E S * a > m. (l-7) \nThen, for every (vI , a,) E S, there exists for the ordering < an element \n(ti, Z) E S which is maximal and greater than (q , aI).",
+      "dependencies": [
+        "n0130",
+        "n0131"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "V 为完备度量空间；S 是 V×R 中的闭集，存在 m∈R 使每个 (v,a)∈S 都满足 a≥m；序关系为文中式(1.8)所定义。",
+      "source_spans": [
+        {
+          "page": 2,
+          "role": "proof",
+          "start_line": 17,
+          "end_line": 35,
+          "start_offset": 978,
+          "end_offset": 1753,
+          "text": "Proof. Let us define inductively a sequence (v, , a,) E S, n E N, starting \nwith (or , ur). Suppose (wn , a,) is known. Denote \ns, = e4 4 E s I (f4 4 > (%A 3 %I>> U.8) \nm, = inf{a E Iw 1 (0, u) E S,}. (1.9) \nClearly, m, > m. Define now (v,+~, a,+J to be any point of S,, such that \na, - a,+1 I > Ha, - m,). (1.10) \nAll the sets S,, are closed nonempty, and S,,, C S, for every n. Moreover, \nwe get from (1.10) \nI a,+, - m,+l I d 4 I a, - m, I < (WY I al - m I . \nHence, for every (w, u) E Snfl , we get, using (1.8): \nI an+, - a I < (WY I al - m I \nd(vn+, , 9 < UP) (l/4 I al - m I . \n(1.11) \n(1.12) \n(1.13) \nWhich proves that the diameter of S, goes to zero as n + to. As V x R is \nmetric complete, the sets S, have one point (@, a) in common: \n((v; a)} = ; s, . (1.14) \n114"
+        },
+        {
+          "page": 3,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 4,
+          "start_offset": 16,
+          "end_offset": 309,
+          "text": "By definition, (v, a) > (v, , a,) for every n, in particular for n = 1. Sup- \npose now there exists some (6, 2) E S greater than (v, a). By transitivity, one \ngets (fi, ii> > (vn , a,) for every n, i.e., (a, 2) E n,“=, S, , hence (a, 2) = (Q, g). - - This proves (v. a) is indeed maxima1.l I \n"
+        },
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 13,
+          "end_line": 16,
+          "start_offset": 753,
+          "end_offset": 978,
+          "text": "LEMMA 1.2. Let S be a closed subset of V x R such that: \n3m E Iw: (v, u) E S * a > m. (l-7) \nThen, for every (vI , a,) E S, there exists for the ordering < an element \n(ti, Z) E S which is maximal and greater than (q , aI). \n"
+        }
+      ]
+    },
+    {
+      "id": "n0007",
+      "label": "递归子集上的下确界定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "引理1.2的证明",
+      "source_text": "s, = e4 4 E s I (f4 4 > (%A 3 %I>> U.8) \nm, = inf{a E Iw 1 (0, u) E S,}. (1.9) \n",
+      "source_page": 2,
+      "source_statement": "s, = e4 4 E s I (f4 4 > (%A 3 %I>> U.8) \nm, = inf{a E Iw 1 (0, u) E S,}. (1.9)",
+      "canonical_statement": "s, = e4 4 E s I (f4 4 > (%A 3 %I>> U.8) \nm, = inf{a E Iw 1 (0, u) E S,}. (1.9)",
+      "mathematical_statement": "s, = e4 4 E s I (f4 4 > (%A 3 %I>> U.8) \nm, = inf{a E Iw 1 (0, u) E S,}. (1.9)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用引理1.2证明中已定义的 S_n；S 是闭且第二坐标有下界的集合。",
+      "source_spans": [
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 19,
+          "end_line": 20,
+          "start_offset": 1106,
+          "end_offset": 1186,
+          "text": "s, = e4 4 E s I (f4 4 > (%A 3 %I>> U.8) \nm, = inf{a E Iw 1 (0, u) E S,}. (1.9) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0008",
+      "label": "递归构造的收敛控制",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "闭且有下界的集合 S 上的引理1.2证明",
+      "source_text": "a, - a,+1 I > Ha, - m,). (1.10) \n",
+      "source_page": 2,
+      "source_statement": "a, - a,+1 I > Ha, - m,). (1.10)",
+      "canonical_statement": "a, - a,+1 I > Ha, - m,). (1.10)",
+      "mathematical_statement": "a, - a,+1 I > Ha, - m,). (1.10)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "引理1.2中闭且有下界的集合 S；递归点 (v_n,a_n)、集合 S_n 和 m_n 按引理证明定义。",
+      "source_spans": [
+        {
+          "page": 2,
+          "role": "proof",
+          "start_line": 21,
+          "end_line": 22,
+          "start_offset": 1186,
+          "end_offset": 1293,
+          "text": "Clearly, m, > m. Define now (v,+~, a,+J to be any point of S,, such that \na, - a,+1 I > Ha, - m,). (1.10) \n"
+        },
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 22,
+          "end_line": 22,
+          "start_offset": 1260,
+          "end_offset": 1293,
+          "text": "a, - a,+1 I > Ha, - m,). (1.10) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0011",
+      "label": "泛函的上图集合",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理1.1证明中的上图应用",
+      "source_text": "We now proceed easily to prove Theorem 1.1. Take S to be the epigraph \nofF \ns = {(v, u) I v E v, a > F(v)). (1.15) \nIt is a closed subset of V x [w, as F is 1.s.c. Take a: = C/A, and (vr , a,) to \n",
+      "source_page": 3,
+      "source_statement": "We now proceed easily to prove Theorem 1.1. Take S to be the epigraph \nofF \ns = {(v, u) I v E v, a > F(v)). (1.15) \nIt is a closed subset of V x [w, as F is 1.s.c. Take a: = C/A, and (vr , a,) to",
+      "canonical_statement": "We now proceed easily to prove Theorem 1.1. Take S to be the epigraph \nofF \ns = {(v, u) I v E v, a > F(v)). (1.15) \nIt is a closed subset of V x [w, as F is 1.s.c. Take a: = C/A, and (vr , a,) to",
+      "mathematical_statement": "We now proceed easily to prove Theorem 1.1. Take S to be the epigraph \nofF \ns = {(v, u) I v E v, a > F(v)). (1.15) \nIt is a closed subset of V x [w, as F is 1.s.c. Take a: = C/A, and (vr , a,) to",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "F 是定理1.1中的下半连续泛函；V 为该定理所述度量空间。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 5,
+          "end_line": 8,
+          "start_offset": 309,
+          "end_offset": 506,
+          "text": "We now proceed easily to prove Theorem 1.1. Take S to be the epigraph \nofF \ns = {(v, u) I v E v, a > F(v)). (1.15) \nIt is a closed subset of V x [w, as F is 1.s.c. Take a: = C/A, and (vr , a,) to \n"
+        }
+      ]
+    },
+    {
+      "id": "n0012",
+      "label": "极大元相对起始点的估计",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理1.1证明中的上图应用",
+      "source_text": "satisfying: \n(v> 4 > (~9 F(4). (1.16) \n",
+      "source_page": 3,
+      "source_statement": "satisfying: \n(v> 4 > (~9 F(4). (1.16)",
+      "canonical_statement": "satisfying: \n(v> 4 > (~9 F(4). (1.16)",
+      "mathematical_statement": "satisfying: \n(v> 4 > (~9 F(4). (1.16)",
+      "dependencies": [
+        "n0006"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "令 S 为 F 的上图，起始点为 (u,F(u))，序关系由度量和常数 c/h 定义。\n原文沿用的对象：n0011",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "proof",
+          "start_line": 8,
+          "end_line": 11,
+          "start_offset": 425,
+          "end_offset": 616,
+          "text": "It is a closed subset of V x [w, as F is 1.s.c. Take a: = C/A, and (vr , a,) to \nbe (u, F(u)). Apply Lemma 1.2 to obtain a maximal element (a, a) in S \nsatisfying: \n(v> 4 > (~9 F(4). (1.16) \n"
+        },
+        {
+          "page": 3,
+          "role": "proof",
+          "start_line": 17,
+          "end_line": 20,
+          "start_offset": 810,
+          "end_offset": 1052,
+          "text": "Taking b = F(w) yields (1.5). Now, going back to (1.16), we get \n(F(v) - F(u)) + (44 d@,4 < 0. (1.18) \nHence, of course, F(v) < F(u). Thanks to (1.2), we must have \nF(v) 2 F(u) - E. Writing it into (l.lS), we get (c/h) d(v, U) < 6, which is \n"
+        },
+        {
+          "page": 3,
+          "role": "context",
+          "start_line": 5,
+          "end_line": 11,
+          "start_offset": 309,
+          "end_offset": 616,
+          "text": "We now proceed easily to prove Theorem 1.1. Take S to be the epigraph \nofF \ns = {(v, u) I v E v, a > F(v)). (1.15) \nIt is a closed subset of V x [w, as F is 1.s.c. Take a: = C/A, and (vr , a,) to \nbe (u, F(u)). Apply Lemma 1.2 to obtain a maximal element (a, a) in S \nsatisfying: \n(v> 4 > (~9 F(4). (1.16) \n"
+        },
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 10,
+          "end_line": 11,
+          "start_offset": 577,
+          "end_offset": 616,
+          "text": "satisfying: \n(v> 4 > (~9 F(4). (1.16) \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0011",
+          "quote": "We now proceed easily to prove Theorem 1.1. Take S to be the epigraph \nofF \ns = {(v, u) I v E v, a > F(v)). (1.15) \nIt is a closed subset of V x [w, as F is 1.s.c. Take a: = C/A, and (vr , a,) to \nbe (u, F(u)). Apply Lemma 1.2 to obtain a maximal element (a, a) in S \nsatisfying: \n(v> 4 > (~9 F(4). (1.16) ",
+          "evidence": {
+            "page": 3,
+            "start_line": 5,
+            "end_line": 11
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0013",
+      "label": "极大性推出的斜率估计",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理1.1证明中的上图 S",
+      "source_text": "(w, b) E S * (b - F(v)) + (44 d(w, 4 > 0, \nunless w = v and 6 = F(v). \n(1.17) \n",
+      "source_page": 3,
+      "source_statement": "(w, b) E S * (b - F(v)) + (44 d(w, 4 > 0, \nunless w = v and 6 = F(v). \n(1.17)",
+      "canonical_statement": "(w, b) E S * (b - F(v)) + (44 d(w, 4 > 0, \nunless w = v and 6 = F(v). \n(1.17)",
+      "mathematical_statement": "(w, b) E S * (b - F(v)) + (44 d(w, 4 > 0, \nunless w = v and 6 = F(v). \n(1.17)",
+      "dependencies": [
+        "n0006",
+        "n0011",
+        "n0012"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "S 为 F 的上图，(v,F(v)) 是由引理1.2取得的极大元；关系中的点 (w,b) 属于 S。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "proof",
+          "start_line": 12,
+          "end_line": 16,
+          "start_offset": 616,
+          "end_offset": 810,
+          "text": "As (v, a) E S, we have also (v, F(v)) > (v, u). Since (v, a) is maximal, \na = F(v). The maximality can be written \n(w, b) E S * (b - F(v)) + (44 d(w, 4 > 0, \nunless w = v and 6 = F(v). \n(1.17) \n"
+        },
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 14,
+          "end_line": 16,
+          "start_offset": 731,
+          "end_offset": 810,
+          "text": "(w, b) E S * (b - F(v)) + (44 d(w, 4 > 0, \nunless w = v and 6 = F(v). \n(1.17) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0014",
+      "label": "极大点的能量差估计",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理1.1证明中的所选极大元及起始点",
+      "source_text": "(F(v) - F(u)) + (44 d@,4 < 0. (1.18) \n",
+      "source_page": 3,
+      "source_statement": "(F(v) - F(u)) + (44 d@,4 < 0. (1.18)",
+      "canonical_statement": "(F(v) - F(u)) + (44 d@,4 < 0. (1.18)",
+      "mathematical_statement": "(F(v) - F(u)) + (44 d@,4 < 0. (1.18)",
+      "dependencies": [
+        "n0012",
+        "n0013"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "在定理1.1的证明中，S 是 F 的上图，(v,F(v)) 是由引理1.2选出的极大元，且 (u,F(u)) 为起始点；ε、λ及度量满足定理1.1的假设。\n原文沿用的对象：n0011",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "context",
+          "start_line": 12,
+          "end_line": 18,
+          "start_offset": 616,
+          "end_offset": 913,
+          "text": "As (v, a) E S, we have also (v, F(v)) > (v, u). Since (v, a) is maximal, \na = F(v). The maximality can be written \n(w, b) E S * (b - F(v)) + (44 d(w, 4 > 0, \nunless w = v and 6 = F(v). \n(1.17) \nTaking b = F(w) yields (1.5). Now, going back to (1.16), we get \n(F(v) - F(u)) + (44 d@,4 < 0. (1.18) \n"
+        },
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 18,
+          "end_line": 18,
+          "start_offset": 875,
+          "end_offset": 913,
+          "text": "(F(v) - F(u)) + (44 d@,4 < 0. (1.18) \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0011",
+          "quote": "As (v, a) E S, we have also (v, F(v)) > (v, u). Since (v, a) is maximal, \na = F(v). The maximality can be written \n(w, b) E S * (b - F(v)) + (44 d(w, 4 > 0, \nunless w = v and 6 = F(v). \n(1.17) \nTaking b = F(w) yields (1.5). Now, going back to (1.16), we get \n(F(v) - F(u)) + (44 d@,4 < 0. (1.18) ",
+          "evidence": {
+            "page": 3,
+            "start_line": 12,
+            "end_line": 18
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0016",
+      "label": "连续 Fréchet 可微函数的刻画",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "DEFINITION 2.1. Let F be a Gateaux-differentiable function with open \ndomain, such that u -F’(u) is a continuous mapping from the domain of F \ninto I’*. Then F is also continuously Frechet-differentiable, and is called a \nCl function. \n",
+      "source_page": 4,
+      "source_statement": "DEFINITION 2.1. Let F be a Gateaux-differentiable function with open \ndomain, such that u -F’(u) is a continuous mapping from the domain of F \ninto I’*. Then F is also continuously Frechet-differentiable, and is called a \nCl function.",
+      "canonical_statement": "DEFINITION 2.1. Let F be a Gateaux-differentiable function with open \ndomain, such that u -F’(u) is a continuous mapping from the domain of F \ninto I’*. Then F is also continuously Frechet-differentiable, and is called a \nCl function.",
+      "mathematical_statement": "DEFINITION 2.1. Let F be a Gateaux-differentiable function with open \ndomain, such that u -F’(u) is a continuous mapping from the domain of F \ninto I’*. Then F is also continuously Frechet-differentiable, and is called a \nCl function.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "函数定义在 Banach 空间 V 的开子集上，导数取值于 V 的对偶空间 V*。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "proof",
+          "start_line": 9,
+          "end_line": 23,
+          "start_offset": 499,
+          "end_offset": 1257,
+          "text": "Proof. Under our hypothesis, we have to prove that the Gateaux- \nderivative F’(u) is in fact a Frechet-derivative. Take any point u,, in the \ndomain of F and some 7 > 0 such that the ball of radius 7 around us is \ncontained in the domain of F. For every v E V with 11~1 11 < 7, there exists \nsome 0 E [0, I] such that \nF&I + 4 - %) = (W) F(u, + tv)ltzo . \nUsing the Gateaux-differentiability \nF(u, + v) - FM = W(u, + W, v> \n= @“(u,), v> + <F’(u, + W - F’h,), v>. C2.2) \nFor every E > 0, we can take 7 > 0 small enough so that // u - u0 II < 77 \nimplies /I F’(u,) - F’(u)ll* < E. Taking u,, + 19v as u in formula (2.2), we get \nI FOG + v) - 0,) - @‘M, v>l G E II ZJ II \nwhich indeed proves Frechet-differentiability. \nIn this setting, Theorem 1.1 becomes \nI \n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 5,
+          "end_line": 8,
+          "start_offset": 263,
+          "end_offset": 499,
+          "text": "DEFINITION 2.1. Let F be a Gateaux-differentiable function with open \ndomain, such that u -F’(u) is a continuous mapping from the domain of F \ninto I’*. Then F is also continuously Frechet-differentiable, and is called a \nCl function. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0017",
+      "label": "Banach 空间近似驻点定理",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 2.2. Let V be a Banach space, and F: V + [w u {+a} a 1.s.c. \nfunction, G&teaux-dajjerentiable and such that \n- co < infF < + co. \nThen, for every E > 0, every u E V such that F(u) < infF + E, every h > 0, \nthere exists v E V such that: \nF(v) G F(u)> (2.3) \nII v - u II < A (2.4) \nII wv)ll* < 4. (2.5)",
+      "source_page": 4,
+      "source_statement": "THEOREM 2.2. Let V be a Banach space, and F: V + [w u {+a} a 1.s.c. \nfunction, G&teaux-dajjerentiable and such that \n- co < infF < + co. \nThen, for every E > 0, every u E V such that F(u) < infF + E, every h > 0, \nthere exists v E V such that: \nF(v) G F(u)> (2.3) \nII v - u II < A (2.4) \nII wv)ll* < 4. (2.5)",
+      "canonical_statement": "THEOREM 2.2. Let V be a Banach space, and F: V + [w u {+a} a 1.s.c. \nfunction, G&teaux-dajjerentiable and such that \n- co < infF < + co. \nThen, for every E > 0, every u E V such that F(u) < infF + E, every h > 0, \nthere exists v E V such that: \nF(v) G F(u)> (2.3) \nII v - u II < A (2.4) \nII wv)ll* < 4. (2.5)",
+      "mathematical_statement": "THEOREM 2.2. Let V be a Banach space, and F: V + [w u {+a} a 1.s.c. \nfunction, G&teaux-dajjerentiable and such that \n- co < infF < + co. \nThen, for every E > 0, every u E V such that F(u) < infF + E, every h > 0, \nthere exists v E V such that: \nF(v) G F(u)> (2.3) \nII v - u II < A (2.4) \nII wv)ll* < 4. (2.5)",
+      "dependencies": [
+        "n0001"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "V 为 Banach 空间；F 下半连续、Gâteaux 可微且 inf F 有限；ε>0、u 满足指定近似极小条件，h>0。\n原文沿用的对象：n0016",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "context",
+          "start_line": 2,
+          "end_line": 12,
+          "start_offset": 16,
+          "end_offset": 411,
+          "text": "Proof. It is a straightforward application of Theorem 1.1. Inequality (1.5) \ngives us, for every w E V and every t 3 0 \nF@ + tw) > FW - (44 t II w II , (2.6) \n(F@ + w - m4)lt 3 -(a II w II * (2.7) \nLetting t -+ 0, we obtain \n(44 F(v + WI t-o 2 444 II w II - \nHence, through (2.1) \n(23) \nW(4, w> > 44) II w II * (2.9) \nThe inequality (2.9), holding for every w E V, means that \nII w~)ll* < 4. I \n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 24,
+          "end_line": 31,
+          "start_offset": 1257,
+          "end_offset": 1565,
+          "text": "THEOREM 2.2. Let V be a Banach space, and F: V + [w u {+a} a 1.s.c. \nfunction, G&teaux-dajjerentiable and such that \n- co < infF < + co. \nThen, for every E > 0, every u E V such that F(u) < infF + E, every h > 0, \nthere exists v E V such that: \nF(v) G F(u)> (2.3) \nII v - u II < A (2.4) \nII wv)ll* < 4. (2.5)"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0016",
+          "quote": "Proof. It is a straightforward application of Theorem 1.1. Inequality (1.5) \ngives us, for every w E V and every t 3 0 \nF@ + tw) > FW - (44 t II w II , (2.6) \n(F@ + w - m4)lt 3 -(a II w II * (2.7) \nLetting t -+ 0, we obtain \n(44 F(v + WI t-o 2 444 II w II - \nHence, through (2.1) \n(23) \nW(4, w> > 44) II w II * (2.9) \nThe inequality (2.9), holding for every w E V, means that \nII w~)ll* < 4. I ",
+          "evidence": {
+            "page": 5,
+            "start_line": 2,
+            "end_line": 12
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0024",
+      "label": "近似驻点存在性",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "COROLLARY 2.3. For every E > 0, there exists some point v, such that \nF(q) - infF < c2 (2.10) \nIIF’wll* < 6 (2.11) \n",
+      "source_page": 5,
+      "source_statement": "COROLLARY 2.3. For every E > 0, there exists some point v, such that \nF(q) - infF < c2 (2.10) \nIIF’wll* < 6 (2.11)",
+      "canonical_statement": "COROLLARY 2.3. For every E > 0, there exists some point v, such that \nF(q) - infF < c2 (2.10) \nIIF’wll* < 6 (2.11)",
+      "mathematical_statement": "COROLLARY 2.3. For every E > 0, there exists some point v, such that \nF(q) - infF < c2 (2.10) \nIIF’wll* < 6 (2.11)",
+      "dependencies": [
+        "n0017"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "Banach 空间上的下半连续 Gâteaux 可微泛函，inf F 有限。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "proof",
+          "start_line": 13,
+          "end_line": 22,
+          "start_offset": 411,
+          "end_offset": 978,
+          "text": "COROLLARY 2.3. For every E > 0, there exists some point v, such that \nF(q) - infF < c2 (2.10) \nIIF’wll* < 6 (2.11) \nProof. Just take c2 instead of E and E instead of h in the preceding theo- \nrem. a \nWe can view the preceding corollary as telling us that the equation \nF’(v) = 0, although it need have no solution, alway has “approximate \nsolutions,” i.e., there exists a sequence u, such that /I F’(u,)Ij* ---f 0 as n---f co. \nThe cluster points of such sequences have been studied elsewhere [ 131, [ 141. \nLet us just draw some easy consequences of Corollary 2.3. \n"
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 13,
+          "end_line": 15,
+          "start_offset": 411,
+          "end_offset": 527,
+          "text": "COROLLARY 2.3. For every E > 0, there exists some point v, such that \nF(q) - infF < c2 (2.10) \nIIF’wll* < 6 (2.11) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0027",
+      "label": "导数值域稠密性",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "COROLLARY 2.4. Suppose further that there exist constants k > 0 and c \nsuch that: \nVVE v, F(w) 2 k II ~1 II + c. (2.12) \nThen, the rangeF’(V) is dense in kB*, where B* is the closed unit ball of V*. \n",
+      "source_page": 5,
+      "source_statement": "COROLLARY 2.4. Suppose further that there exist constants k > 0 and c \nsuch that: \nVVE v, F(w) 2 k II ~1 II + c. (2.12) \nThen, the rangeF’(V) is dense in kB*, where B* is the closed unit ball of V*.",
+      "canonical_statement": "COROLLARY 2.4. Suppose further that there exist constants k > 0 and c \nsuch that: \nVVE v, F(w) 2 k II ~1 II + c. (2.12) \nThen, the rangeF’(V) is dense in kB*, where B* is the closed unit ball of V*.",
+      "mathematical_statement": "COROLLARY 2.4. Suppose further that there exist constants k > 0 and c \nsuch that: \nVVE v, F(w) 2 k II ~1 II + c. (2.12) \nThen, the rangeF’(V) is dense in kB*, where B* is the closed unit ball of V*.",
+      "dependencies": [
+        "n0024"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "Banach 空间；存在 k>0,c 使 F(w)≥k||w||+c。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "proof",
+          "start_line": 27,
+          "end_line": 30,
+          "start_offset": 1178,
+          "end_offset": 1387,
+          "text": "Proof. Take u* E V* with /I u* II < k. It suffices to prove that, for every \nE > 0, there exists u, E V such that /I F’(q) - u* II* < E. \nConsider the function G on V defined by \nG(o) = F(o) - (ZJ, u*). (2.13)"
+        },
+        {
+          "page": 6,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 8,
+          "start_offset": 0,
+          "end_offset": 315,
+          "text": "ON THE VARIATIONAL PRINCIPLE 329 \nClearly, G is Glteaux-differentiable, with G’(w) =F’(v) - u*, and I.s.c. \nMoreover \ninf G = i${F(w) - (v, u*)} \n(2.14) \nHence G satisfies all assumptions of Corollary 2.3, and there must exist \nsome point u, E I’ such that I/ G’(uJj* < E. This means \nIIF’ - II* /I* < E. I (2.15) \n"
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 26,
+          "start_offset": 978,
+          "end_offset": 1178,
+          "text": "COROLLARY 2.4. Suppose further that there exist constants k > 0 and c \nsuch that: \nVVE v, F(w) 2 k II ~1 II + c. (2.12) \nThen, the rangeF’(V) is dense in kB*, where B* is the closed unit ball of V*. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0031",
+      "label": "导数值域稠密于整个对偶空间",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "COROLLARY 2.5. Suppose further that there exists Some continuous function \n@: R++Ru{+ a3} \nsuch that @(t)/t -+ co as t -+ 00, and \nVVE v, 0) 3 @(II fI II). \nThen, the rangeF’( V) is dense in V*. \n(2.16) \n",
+      "source_page": 6,
+      "source_statement": "COROLLARY 2.5. Suppose further that there exists Some continuous function \n@: R++Ru{+ a3} \nsuch that @(t)/t -+ co as t -+ 00, and \nVVE v, 0) 3 @(II fI II). \nThen, the rangeF’( V) is dense in V*. \n(2.16)",
+      "canonical_statement": "COROLLARY 2.5. Suppose further that there exists Some continuous function \n@: R++Ru{+ a3} \nsuch that @(t)/t -+ co as t -+ 00, and \nVVE v, 0) 3 @(II fI II). \nThen, the rangeF’( V) is dense in V*. \n(2.16)",
+      "mathematical_statement": "COROLLARY 2.5. Suppose further that there exists Some continuous function \n@: R++Ru{+ a3} \nsuch that @(t)/t -+ co as t -+ 00, and \nVVE v, 0) 3 @(II fI II). \nThen, the rangeF’( V) is dense in V*. \n(2.16)",
+      "dependencies": [
+        "n0027"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "存在连续 φ 且 φ(t)/t→∞，并有 F(v)≥φ(||v||)。",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "proof",
+          "start_line": 15,
+          "end_line": 16,
+          "start_offset": 519,
+          "end_offset": 660,
+          "text": "Proof. Indeed, for every K > 0 there exists some c E Iw such that F \nsatisfies (2.12). Hence F’( V) is dense in every closed ball of I’*. I \n"
+        },
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 9,
+          "end_line": 14,
+          "start_offset": 315,
+          "end_offset": 519,
+          "text": "COROLLARY 2.5. Suppose further that there exists Some continuous function \n@: R++Ru{+ a3} \nsuch that @(t)/t -+ co as t -+ 00, and \nVVE v, 0) 3 @(II fI II). \nThen, the rangeF’( V) is dense in V*. \n(2.16) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0034",
+      "label": "约束梯度线性独立假设",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "可行集上的每个可行点",
+      "source_text": "type: \nVv E %?, the {Gi’(v) 1 i E I(v)} are linearly independent. (3.4) \n",
+      "source_page": 7,
+      "source_statement": "type: \nVv E %?, the {Gi’(v) 1 i E I(v)} are linearly independent. (3.4)",
+      "canonical_statement": "type: \nVv E %?, the {Gi’(v) 1 i E I(v)} are linearly independent. (3.4)",
+      "mathematical_statement": "type: \nVv E %?, the {Gi’(v) 1 i E I(v)} are linearly independent. (3.4)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "可行点 v 属于可行集 V；I(v) 是 v 处饱和约束的指标集。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 5,
+          "end_line": 6,
+          "start_offset": 190,
+          "end_offset": 263,
+          "text": "type: \nVv E %?, the {Gi’(v) 1 i E I(v)} are linearly independent. (3.4) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0035",
+      "label": "约束优化的近似乘子定理",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "可行集局部正则条件",
+      "source_text": "THEOREM 3.1. Suppose F is Frkhet-dz#erentiable, and the G,‘s are Cl- \nfunctions satisfying regularity assumption (3.4). Suppose moreover F is bounded \nbelow on the feasible set \nin&F(v) > --co. \nThen, for every E > 0, there exists some point v, such that \nv< E v and F(vJ d $F(v) + c2, \nthere exists real numbers A1 ,..., A, such that: \nhi > 0 Vi E{P + 1, 4, \nA,=0 if G(v) # 0, I \nDefine a function if: V -+ R u { + y} by \nF(v)=+co if V$U \nP(v) =F(v) if VE%?. \n(3.6) \n(3.7) \n(3.8) \nIt is I.s.c. and bounded from below. Applying Theorem 1.1 we get a \npoint v, such that \nP(v,) < infF + 2 (3.9) \nVW # vi, P(w)>P(v)-•f~v-w~~. (3.10)",
+      "source_page": 7,
+      "source_statement": "THEOREM 3.1. Suppose F is Frkhet-dz#erentiable, and the G,‘s are Cl- \nfunctions satisfying regularity assumption (3.4). Suppose moreover F is bounded \nbelow on the feasible set \nin&F(v) > --co. \nThen, for every E > 0, there exists some point v, such that \nv< E v and F(vJ d $F(v) + c2, \nthere exists real numbers A1 ,..., A, such that: \nhi > 0 Vi E{P + 1, 4, \nA,=0 if G(v) # 0, I \nDefine a function if: V -+ R u { + y} by \nF(v)=+co if V$U \nP(v) =F(v) if VE%?. \n(3.6) \n(3.7) \n(3.8) \nIt is I.s.c. and bounded from below. Applying Theorem 1.1 we get a \npoint v, such that \nP(v,) < infF + 2 (3.9) \nVW # vi, P(w)>P(v)-•f~v-w~~. (3.10)\nON THE VARIATIONAL PRINCIPLE 331 \nHence, using (3.8), \nv, E %? and F(vJ < in&F(v) + G. \nVWEV, F(w)>F(v)-ClIjU-VII. \nThe rest of the proof proceeds by two steps. \n(3.12)",
+      "canonical_statement": "THEOREM 3.1. Suppose F is Frkhet-dz#erentiable, and the G,‘s are Cl- \nfunctions satisfying regularity assumption (3.4). Suppose moreover F is bounded \nbelow on the feasible set \nin&F(v) > --co. \nThen, for every E > 0, there exists some point v, such that \nv< E v and F(vJ d $F(v) + c2, \nthere exists real numbers A1 ,..., A, such that: \nhi > 0 Vi E{P + 1, 4, \nA,=0 if G(v) # 0, I \nDefine a function if: V -+ R u { + y} by \nF(v)=+co if V$U \nP(v) =F(v) if VE%?. \n(3.6) \n(3.7) \n(3.8) \nIt is I.s.c. and bounded from below. Applying Theorem 1.1 we get a \npoint v, such that \nP(v,) < infF + 2 (3.9) \nVW # vi, P(w)>P(v)-•f~v-w~~. (3.10)\nON THE VARIATIONAL PRINCIPLE 331 \nHence, using (3.8), \nv, E %? and F(vJ < in&F(v) + G. \nVWEV, F(w)>F(v)-ClIjU-VII. \nThe rest of the proof proceeds by two steps. \n(3.12)",
+      "mathematical_statement": "THEOREM 3.1. Suppose F is Frkhet-dz#erentiable, and the G,‘s are Cl- \nfunctions satisfying regularity assumption (3.4). Suppose moreover F is bounded \nbelow on the feasible set \nin&F(v) > --co. \nThen, for every E > 0, there exists some point v, such that \nv< E v and F(vJ d $F(v) + c2, \nthere exists real numbers A1 ,..., A, such that: \nhi > 0 Vi E{P + 1, 4, \nA,=0 if G(v) # 0, I \nDefine a function if: V -+ R u { + y} by \nF(v)=+co if V$U \nP(v) =F(v) if VE%?. \n(3.6) \n(3.7) \n(3.8) \nIt is I.s.c. and bounded from below. Applying Theorem 1.1 we get a \npoint v, such that \nP(v,) < infF + 2 (3.9) \nVW # vi, P(w)>P(v)-•f~v-w~~. (3.10)\nON THE VARIATIONAL PRINCIPLE 331 \nHence, using (3.8), \nv, E %? and F(vJ < in&F(v) + G. \nVWEV, F(w)>F(v)-ClIjU-VII. \nThe rest of the proof proceeds by two steps. \n(3.12)",
+      "dependencies": [
+        "n0001",
+        "n0039",
+        "n0042",
+        "n0034"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "Banach空间 V；可行集由等式约束 G_i=0 与不等式约束 G_j≤0 确定；活跃指标集 I(v) 如式(3.3)；约束梯度满足式(3.4)的线性独立性。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 20,
+          "end_line": 29,
+          "start_offset": 884,
+          "end_offset": 1132,
+          "text": "Define a function if: V -+ R u { + y} by \nF(v)=+co if V$U \nP(v) =F(v) if VE%?. \n(3.6) \n(3.7) \n(3.8) \nIt is I.s.c. and bounded from below. Applying Theorem 1.1 we get a \npoint v, such that \nP(v,) < infF + 2 (3.9) \nVW # vi, P(w)>P(v)-•f~v-w~~. (3.10)"
+        },
+        {
+          "page": 8,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 31,
+          "start_offset": 34,
+          "end_offset": 1084,
+          "text": "Hence, using (3.8), \nv, E %? and F(vJ < in&F(v) + G. \nVWEV, F(w)>F(v)-ClIjU-VII. \nThe rest of the proof proceeds by two steps. \n(3.12) \nLEMMA 3.2. Let h be a vector in V such that \nThen \n<G’(v,), h) = 0, ViE{l,...,p} \n(G’W h) 3 0, ViE{p + l,..., m} nI(v,). \nW(v), h) b --E II h II. \n(3.13) \n(3.14) \n(3.15) \nProof. Let h be a vector in V satisfying (3.13) and (3.14). By a standard \nargument using assumption (3.4) and the implicit function theorem, there \nexists some Cl-curve u: [0, r] -+ V such that \nu(0) = vc and (du/dt) (0) = h. (3.16) \nFrom (3.12) we get \ntJt E LO, 4 m(t)) - WON 3 - E II w - @)lI * (3.17) \nDividing by t and letting t go to zero, we obtain, using (3.16) again \nW(vJ, h) 3 --E II h II . 1 (3.18) \nLEMMA 3.3. Let ui*, 1 < i <p, vj*, 1 <j < q, and w* be linear func- \ntionals V such that: \nimply \n(ui*, h) = 0 for 1 <i <p, \n<vui*, h) > 0 for 1 <j < q, \n(w*, h) 3 --E II h II. (3.19) \nThen there exist p real numbers Xi , 1 < i < p, and q nonnegative numbers, \np9, 1 <j<q,suchthat \n/I w* - i A$,” - i /.qq” ii* < E. i=l j=l (3.20)"
+        },
+        {
+          "page": 9,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 30,
+          "start_offset": 16,
+          "end_offset": 1206,
+          "text": "Proof. It is a variant of the celebrated Farkas-Minkowski lemma. Consider \nin V* the convex cone I’ \n(3.21) \nand the convex set Sz: \ni2 = r + cB*. (3.22) \nWhere B* denote the unit ball of V*. It is well-known that r is closed and \nB* compact in the weak-* topology u( V*, V). Hence Q is closed in that \ntopology. \nSuppose now (3.20) is not true. This means that the set 52 does not contain \nw*. As it is convex closed in the weak -* topology, we may use the Hahn- \nBanach separation theorem to get some vector h E V and some number \nE E [w such that \n(wO*, h) < a (3.23) \n(x*, h) 3 a, vx* E Q. (3.24) \nWrite (3.24) in another way \n(Y*, h) + 4x*, h) 3 a, vy* E r, Vz* E B”, (3.25) \n<y*, h) 3 a + E sup G*, --h), z*eB* vy* E r. (3.26) \nThis supremum is known to be I/ h 11 . Hence, \n<Y*, h> 2 a + E II h II , vy* E r. (3.27) \nWe now use the fact that r is made of lines or half-lines. Take y* = tui*, \nwhere 1 < i < p and t is any real number; we get \nt(u,*, h) 3 a + E II h II, VtelR. (3.28) \nHence, \n(Ui*, h) = 0, 1 <i<p. (3.29) \nNow take y * = tvj*, where 1 < j < q and t is any nonnegative number; \nwe get \nHence, \nt<vj*, h> > 0~ + E II h II 9 Vt 3 0. (3.30) \n(vj , h) 3 0, 1 <jdq. (3.31)"
+        },
+        {
+          "page": 10,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 12,
+          "start_offset": 0,
+          "end_offset": 474,
+          "text": "ON THE VARIATIONAL PRINCIPLE 333 \nAt last, take y* = 0. We get from (3.27) \na < -•EIlhll- \nFormula (3.23) then yields \ncw*, h) -=c --z II h II * \n(3.32) \n(3.33) \nPut now together formulas (3.29), (3.31), and (3.33). They show the \nvector h to be a counter-example to the assumptions of the lemma. In other \nwords, if the conclusion (3.20) is false, then so is the hypothesis. This proves \nthe lemma. I \nTheorem 3.1 now follows by putting together Lemmata 3.2 and 3.3. As a \n"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 11,
+          "end_line": 29,
+          "start_offset": 503,
+          "end_offset": 1132,
+          "text": "THEOREM 3.1. Suppose F is Frkhet-dz#erentiable, and the G,‘s are Cl- \nfunctions satisfying regularity assumption (3.4). Suppose moreover F is bounded \nbelow on the feasible set \nin&F(v) > --co. \nThen, for every E > 0, there exists some point v, such that \nv< E v and F(vJ d $F(v) + c2, \nthere exists real numbers A1 ,..., A, such that: \nhi > 0 Vi E{P + 1, 4, \nA,=0 if G(v) # 0, I \nDefine a function if: V -+ R u { + y} by \nF(v)=+co if V$U \nP(v) =F(v) if VE%?. \n(3.6) \n(3.7) \n(3.8) \nIt is I.s.c. and bounded from below. Applying Theorem 1.1 we get a \npoint v, such that \nP(v,) < infF + 2 (3.9) \nVW # vi, P(w)>P(v)-•f~v-w~~. (3.10)"
+        },
+        {
+          "page": 8,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 6,
+          "start_offset": 0,
+          "end_offset": 170,
+          "text": "ON THE VARIATIONAL PRINCIPLE 331 \nHence, using (3.8), \nv, E %? and F(vJ < in&F(v) + G. \nVWEV, F(w)>F(v)-ClIjU-VII. \nThe rest of the proof proceeds by two steps. \n(3.12) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0039",
+      "label": "可行切向方向上的目标导数估计",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理 3.1 所选近似点 v_e 处",
+      "source_text": "LEMMA 3.2. Let h be a vector in V such that \nThen \n<G’(v,), h) = 0, ViE{l,...,p} \n(G’W h) 3 0, ViE{p + l,..., m} nI(v,). \nW(v), h) b --E II h II. \n(3.13) \n(3.14) \n(3.15) \n",
+      "source_page": 8,
+      "source_statement": "LEMMA 3.2. Let h be a vector in V such that \nThen \n<G’(v,), h) = 0, ViE{l,...,p} \n(G’W h) 3 0, ViE{p + l,..., m} nI(v,). \nW(v), h) b --E II h II. \n(3.13) \n(3.14) \n(3.15)",
+      "canonical_statement": "LEMMA 3.2. Let h be a vector in V such that \nThen \n<G’(v,), h) = 0, ViE{l,...,p} \n(G’W h) 3 0, ViE{p + l,..., m} nI(v,). \nW(v), h) b --E II h II. \n(3.13) \n(3.14) \n(3.15)",
+      "mathematical_statement": "LEMMA 3.2. Let h be a vector in V such that \nThen \n<G’(v,), h) = 0, ViE{l,...,p} \n(G’W h) 3 0, ViE{p + l,..., m} nI(v,). \nW(v), h) b --E II h II. \n(3.13) \n(3.14) \n(3.15)",
+      "dependencies": [
+        "n0034"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "V 为 Banach 空间，v_e 为定理 3.1 中选取的可行近似点；ε>0。h 满足 (3.13)、(3.14)，结论为 (3.15)。",
+      "source_spans": [
+        {
+          "page": 8,
+          "role": "proof",
+          "start_line": 15,
+          "end_line": 22,
+          "start_offset": 341,
+          "end_offset": 754,
+          "text": "Proof. Let h be a vector in V satisfying (3.13) and (3.14). By a standard \nargument using assumption (3.4) and the implicit function theorem, there \nexists some Cl-curve u: [0, r] -+ V such that \nu(0) = vc and (du/dt) (0) = h. (3.16) \nFrom (3.12) we get \ntJt E LO, 4 m(t)) - WON 3 - E II w - @)lI * (3.17) \nDividing by t and letting t go to zero, we obtain, using (3.16) again \nW(vJ, h) 3 --E II h II . 1 (3.18) \n"
+        },
+        {
+          "page": 8,
+          "role": "statement",
+          "start_line": 7,
+          "end_line": 14,
+          "start_offset": 170,
+          "end_offset": 341,
+          "text": "LEMMA 3.2. Let h be a vector in V such that \nThen \n<G’(v,), h) = 0, ViE{l,...,p} \n(G’W h) 3 0, ViE{p + l,..., m} nI(v,). \nW(v), h) b --E II h II. \n(3.13) \n(3.14) \n(3.15) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0042",
+      "label": "近似乘子表示引理",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "LEMMA 3.3. Let ui*, 1 < i <p, vj*, 1 <j < q, and w* be linear func- \ntionals V such that: \nimply \n(ui*, h) = 0 for 1 <i <p, \n<vui*, h) > 0 for 1 <j < q, \n(w*, h) 3 --E II h II. (3.19) \nThen there exist p real numbers Xi , 1 < i < p, and q nonnegative numbers, \np9, 1 <j<q,suchthat \n/I w* - i A$,” - i /.qq” ii* < E. i=l j=l (3.20)",
+      "source_page": 8,
+      "source_statement": "LEMMA 3.3. Let ui*, 1 < i <p, vj*, 1 <j < q, and w* be linear func- \ntionals V such that: \nimply \n(ui*, h) = 0 for 1 <i <p, \n<vui*, h) > 0 for 1 <j < q, \n(w*, h) 3 --E II h II. (3.19) \nThen there exist p real numbers Xi , 1 < i < p, and q nonnegative numbers, \np9, 1 <j<q,suchthat \n/I w* - i A$,” - i /.qq” ii* < E. i=l j=l (3.20)",
+      "canonical_statement": "LEMMA 3.3. Let ui*, 1 < i <p, vj*, 1 <j < q, and w* be linear func- \ntionals V such that: \nimply \n(ui*, h) = 0 for 1 <i <p, \n<vui*, h) > 0 for 1 <j < q, \n(w*, h) 3 --E II h II. (3.19) \nThen there exist p real numbers Xi , 1 < i < p, and q nonnegative numbers, \np9, 1 <j<q,suchthat \n/I w* - i A$,” - i /.qq” ii* < E. i=l j=l (3.20)",
+      "mathematical_statement": "LEMMA 3.3. Let ui*, 1 < i <p, vj*, 1 <j < q, and w* be linear func- \ntionals V such that: \nimply \n(ui*, h) = 0 for 1 <i <p, \n<vui*, h) > 0 for 1 <j < q, \n(w*, h) 3 --E II h II. (3.19) \nThen there exist p real numbers Xi , 1 < i < p, and q nonnegative numbers, \np9, 1 <j<q,suchthat \n/I w* - i A$,” - i /.qq” ii* < E. i=l j=l (3.20)",
+      "dependencies": [
+        "n0039"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "V* 中给定有限组线性泛函及 ε>0，假设 (3.19)。",
+      "source_spans": [
+        {
+          "page": 9,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 30,
+          "start_offset": 16,
+          "end_offset": 1206,
+          "text": "Proof. It is a variant of the celebrated Farkas-Minkowski lemma. Consider \nin V* the convex cone I’ \n(3.21) \nand the convex set Sz: \ni2 = r + cB*. (3.22) \nWhere B* denote the unit ball of V*. It is well-known that r is closed and \nB* compact in the weak-* topology u( V*, V). Hence Q is closed in that \ntopology. \nSuppose now (3.20) is not true. This means that the set 52 does not contain \nw*. As it is convex closed in the weak -* topology, we may use the Hahn- \nBanach separation theorem to get some vector h E V and some number \nE E [w such that \n(wO*, h) < a (3.23) \n(x*, h) 3 a, vx* E Q. (3.24) \nWrite (3.24) in another way \n(Y*, h) + 4x*, h) 3 a, vy* E r, Vz* E B”, (3.25) \n<y*, h) 3 a + E sup G*, --h), z*eB* vy* E r. (3.26) \nThis supremum is known to be I/ h 11 . Hence, \n<Y*, h> 2 a + E II h II , vy* E r. (3.27) \nWe now use the fact that r is made of lines or half-lines. Take y* = tui*, \nwhere 1 < i < p and t is any real number; we get \nt(u,*, h) 3 a + E II h II, VtelR. (3.28) \nHence, \n(Ui*, h) = 0, 1 <i<p. (3.29) \nNow take y * = tvj*, where 1 < j < q and t is any nonnegative number; \nwe get \nHence, \nt<vj*, h> > 0~ + E II h II 9 Vt 3 0. (3.30) \n(vj , h) 3 0, 1 <jdq. (3.31)"
+        },
+        {
+          "page": 10,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 11,
+          "start_offset": 0,
+          "end_offset": 403,
+          "text": "ON THE VARIATIONAL PRINCIPLE 333 \nAt last, take y* = 0. We get from (3.27) \na < -•EIlhll- \nFormula (3.23) then yields \ncw*, h) -=c --z II h II * \n(3.32) \n(3.33) \nPut now together formulas (3.29), (3.31), and (3.33). They show the \nvector h to be a counter-example to the assumptions of the lemma. In other \nwords, if the conclusion (3.20) is false, then so is the hypothesis. This proves \nthe lemma. I \n"
+        },
+        {
+          "page": 8,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 31,
+          "start_offset": 754,
+          "end_offset": 1084,
+          "text": "LEMMA 3.3. Let ui*, 1 < i <p, vj*, 1 <j < q, and w* be linear func- \ntionals V such that: \nimply \n(ui*, h) = 0 for 1 <i <p, \n<vui*, h) > 0 for 1 <j < q, \n(w*, h) 3 --E II h II. (3.19) \nThen there exist p real numbers Xi , 1 < i < p, and q nonnegative numbers, \np9, 1 <j<q,suchthat \n/I w* - i A$,” - i /.qq” ii* < E. i=l j=l (3.20)"
+        }
+      ]
+    },
+    {
+      "id": "n0054",
+      "label": "单约束近似非线性特征值结论",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "零水平集",
+      "source_text": "COROLLARY 3.4. Let F be a Frkhet-d@rentiable function and G a Cl- \nfunction such that \nG(v) = 0 + G’(v) # 0. (3.34) \nSuppose moreover that \n3mER:G(v)=O=F(v)>m. (3.35) \nThen, for every E > 0, there exist some point v, and some A, E R such that: \nG(q) = 0 (3.36) \nIF’(%) - wwl* < 6. (3.37) \nIf V is a Hilbert space, we can identify V and V* in the usual way, and \n(3.37) then means that the distance of the gradient of F at v, to the one- \ndimensional subspace generated by the gradient of G at v, is not greater \nthan E. \n",
+      "source_page": 10,
+      "source_statement": "COROLLARY 3.4. Let F be a Frkhet-d@rentiable function and G a Cl- \nfunction such that \nG(v) = 0 + G’(v) # 0. (3.34) \nSuppose moreover that \n3mER:G(v)=O=F(v)>m. (3.35) \nThen, for every E > 0, there exist some point v, and some A, E R such that: \nG(q) = 0 (3.36) \nIF’(%) - wwl* < 6. (3.37) \nIf V is a Hilbert space, we can identify V and V* in the usual way, and \n(3.37) then means that the distance of the gradient of F at v, to the one- \ndimensional subspace generated by the gradient of G at v, is not greater \nthan E.",
+      "canonical_statement": "COROLLARY 3.4. Let F be a Frkhet-d@rentiable function and G a Cl- \nfunction such that \nG(v) = 0 + G’(v) # 0. (3.34) \nSuppose moreover that \n3mER:G(v)=O=F(v)>m. (3.35) \nThen, for every E > 0, there exist some point v, and some A, E R such that: \nG(q) = 0 (3.36) \nIF’(%) - wwl* < 6. (3.37) \nIf V is a Hilbert space, we can identify V and V* in the usual way, and \n(3.37) then means that the distance of the gradient of F at v, to the one- \ndimensional subspace generated by the gradient of G at v, is not greater \nthan E.",
+      "mathematical_statement": "COROLLARY 3.4. Let F be a Frkhet-d@rentiable function and G a Cl- \nfunction such that \nG(v) = 0 + G’(v) # 0. (3.34) \nSuppose moreover that \n3mER:G(v)=O=F(v)>m. (3.35) \nThen, for every E > 0, there exist some point v, and some A, E R such that: \nG(q) = 0 (3.36) \nIF’(%) - wwl* < 6. (3.37) \nIf V is a Hilbert space, we can identify V and V* in the usual way, and \n(3.37) then means that the distance of the gradient of F at v, to the one- \ndimensional subspace generated by the gradient of G at v, is not greater \nthan E.",
+      "dependencies": [
+        "n0035"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "F Fréchet 可微、G 为 C¹；G(v)=0 蕴含 G'(v)≠0；F 在零水平集下有界。",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "proof",
+          "start_line": 12,
+          "end_line": 26,
+          "start_offset": 403,
+          "end_offset": 1078,
+          "text": "Theorem 3.1 now follows by putting together Lemmata 3.2 and 3.3. As a \nsimple corollary (case of one constraint) we get a nonlinear eigenvalue \ntheorem. \nCOROLLARY 3.4. Let F be a Frkhet-d@rentiable function and G a Cl- \nfunction such that \nG(v) = 0 + G’(v) # 0. (3.34) \nSuppose moreover that \n3mER:G(v)=O=F(v)>m. (3.35) \nThen, for every E > 0, there exist some point v, and some A, E R such that: \nG(q) = 0 (3.36) \nIF’(%) - wwl* < 6. (3.37) \nIf V is a Hilbert space, we can identify V and V* in the usual way, and \n(3.37) then means that the distance of the gradient of F at v, to the one- \ndimensional subspace generated by the gradient of G at v, is not greater \nthan E. \n"
+        },
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 15,
+          "end_line": 26,
+          "start_offset": 557,
+          "end_offset": 1078,
+          "text": "COROLLARY 3.4. Let F be a Frkhet-d@rentiable function and G a Cl- \nfunction such that \nG(v) = 0 + G’(v) # 0. (3.34) \nSuppose moreover that \n3mER:G(v)=O=F(v)>m. (3.35) \nThen, for every E > 0, there exist some point v, and some A, E R such that: \nG(q) = 0 (3.36) \nIF’(%) - wwl* < 6. (3.37) \nIf V is a Hilbert space, we can identify V and V* in the usual way, and \n(3.37) then means that the distance of the gradient of F at v, to the one- \ndimensional subspace generated by the gradient of G at v, is not greater \nthan E. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0061",
+      "label": "扰动 Plateau 问题的唯一解",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "指定 Sobolev 空间中的稠密扰动集合",
+      "source_text": "PROPOSITION 4.1. There exists in W;l*l(Q) a neighbourhood of the origin, \nand a dense subset 9 in this neighbourhood, such that, for every T E Y, the \nperturbed minimal hypersurface equation \n(4.10) \nv - 00 E w,‘qq \nand the perturbed Plateau’s problem \ninf I R (1 + j grad v Ia dx)li2 - (T, v} \n(4.11) \nv E vg + W(y(J?) \nboth have a unique solution. \nB. Partial Differential Equations \nLet Sz be a bounded open subset of [w”, and p E ] 1, + co[ a given constant. \nDenote by W,‘*p(Q) the corresponding Sobolev space (i.e., the Banach space \nof LP-functions with LP-first derivatives and zero trace on the boundary).",
+      "source_page": 12,
+      "source_statement": "PROPOSITION 4.1. There exists in W;l*l(Q) a neighbourhood of the origin, \nand a dense subset 9 in this neighbourhood, such that, for every T E Y, the \nperturbed minimal hypersurface equation \n(4.10) \nv - 00 E w,‘qq \nand the perturbed Plateau’s problem \ninf I R (1 + j grad v Ia dx)li2 - (T, v} \n(4.11) \nv E vg + W(y(J?) \nboth have a unique solution. \nB. Partial Differential Equations \nLet Sz be a bounded open subset of [w”, and p E ] 1, + co[ a given constant. \nDenote by W,‘*p(Q) the corresponding Sobolev space (i.e., the Banach space \nof LP-functions with LP-first derivatives and zero trace on the boundary).",
+      "canonical_statement": "PROPOSITION 4.1. There exists in W;l*l(Q) a neighbourhood of the origin, \nand a dense subset 9 in this neighbourhood, such that, for every T E Y, the \nperturbed minimal hypersurface equation \n(4.10) \nv - 00 E w,‘qq \nand the perturbed Plateau’s problem \ninf I R (1 + j grad v Ia dx)li2 - (T, v} \n(4.11) \nv E vg + W(y(J?) \nboth have a unique solution. \nB. Partial Differential Equations \nLet Sz be a bounded open subset of [w”, and p E ] 1, + co[ a given constant. \nDenote by W,‘*p(Q) the corresponding Sobolev space (i.e., the Banach space \nof LP-functions with LP-first derivatives and zero trace on the boundary).",
+      "mathematical_statement": "PROPOSITION 4.1. There exists in W;l*l(Q) a neighbourhood of the origin, \nand a dense subset 9 in this neighbourhood, such that, for every T E Y, the \nperturbed minimal hypersurface equation \n(4.10) \nv - 00 E w,‘qq \nand the perturbed Plateau’s problem \ninf I R (1 + j grad v Ia dx)li2 - (T, v} \n(4.11) \nv E vg + W(y(J?) \nboth have a unique solution. \nB. Partial Differential Equations \nLet Sz be a bounded open subset of [w”, and p E ] 1, + co[ a given constant. \nDenote by W,‘*p(Q) the corresponding Sobolev space (i.e., the Banach space \nof LP-functions with LP-first derivatives and zero trace on the boundary).",
+      "dependencies": [
+        "n0024"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "Sobolev 空间 W₀¹,¹(Q)；被积泛函及边界数据按 (4.3) 定义。",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 16,
+          "end_line": 31,
+          "start_offset": 648,
+          "end_offset": 1353,
+          "text": "Denote by F the function to be minimized on W~*l(Q): \nF(u) = ja (1 + I grad ~(4 \nIt is well known that this function \ndifferentiable with derivative \n+ grad v&l2 &)ri2. (4-3) \nis convex, continuous, Gateaux- \nall derivatives on the right-hand side to be taken in the sense of distributions. \nOf courseF’(u) E W-l*m(sZ), which is both the dual of We*’ and the Sobolev \nspace of distributions which can be obtained from L”-functions by first order \ndifferentiation. \nMoreover, for every u E We*‘, we have \ns (1 + 1 grad u(x) + grad Vet” dx)lj2 52 \n> j. I grad +>I dx - jD I grad ~o(x)I dx. \nThe PoincarC inequality yields some k > 0 such that \n(4.5) \nvu E wy(Q), s I grad u(x)1 dx 3 k II u ll,,,I,l. (4.6) n"
+        },
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 23,
+          "start_offset": 34,
+          "end_offset": 995,
+          "text": "Hence, (4.5) becomes \nF(u) > k I/ 24 I/-const. (4.7) \nWe may now apply Corollary 2.3. There exists in I&I*, where B* is the unit \nball of W-l+(Q), d a ense subset S such that, for every T E S, the equation \nF’(u) = T has some solution u in lVJ(52). For every T E wlJ(sZ), define the \nperturbed function FT: \nF=(u) = F(u) - (T, u). (4-V \nThen, for every T E S, there is some point z+ where \nFT’(uT) = 0. (4.9) \nBut FT is convex and even strictly convex. Hence (4.9) is a necessary and \nsufficient condition for optimality: the point uT is the unique minimum of FT \non W,‘,‘. Let us state our results together. \nPROPOSITION 4.1. There exists in W;l*l(Q) a neighbourhood of the origin, \nand a dense subset 9 in this neighbourhood, such that, for every T E Y, the \nperturbed minimal hypersurface equation \n(4.10) \nv - 00 E w,‘qq \nand the perturbed Plateau’s problem \ninf I R (1 + j grad v Ia dx)li2 - (T, v} \n(4.11) \nv E vg + W(y(J?) \nboth have a unique solution. \n"
+        },
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 14,
+          "end_line": 27,
+          "start_offset": 644,
+          "end_offset": 1258,
+          "text": "PROPOSITION 4.1. There exists in W;l*l(Q) a neighbourhood of the origin, \nand a dense subset 9 in this neighbourhood, such that, for every T E Y, the \nperturbed minimal hypersurface equation \n(4.10) \nv - 00 E w,‘qq \nand the perturbed Plateau’s problem \ninf I R (1 + j grad v Ia dx)li2 - (T, v} \n(4.11) \nv E vg + W(y(J?) \nboth have a unique solution. \nB. Partial Differential Equations \nLet Sz be a bounded open subset of [w”, and p E ] 1, + co[ a given constant. \nDenote by W,‘*p(Q) the corresponding Sobolev space (i.e., the Banach space \nof LP-functions with LP-first derivatives and zero trace on the boundary)."
+        }
+      ]
+    },
+    {
+      "id": "n0064",
+      "label": "变分积分泛函的连续可微性",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "指定 Sobolev 空间",
+      "source_text": "Make one more easy assumption \nSW, E We*“: 1 f(x, grad w,,(x)) dx < + co. \nWe now define a nontrivial function F on Wisp(Q) by \n(4.15) \nVW E wpyq, F(o) = /of(x, grad v(x)) dx. (4.16) \nLEMMA 4.2. F is a Cl-function on Weep, finite evmywhere. \nProof. We first prove that F is Gateaux-differentiable. Take any point us \nwhere F(u,) is finite. For every v E Wi*p(Q), consider the function \nt t+ F(u, + tv) = Jo f (x, grad us(x) + t grad w(x)) dx. \n",
+      "source_page": 13,
+      "source_statement": "Make one more easy assumption \nSW, E We*“: 1 f(x, grad w,,(x)) dx < + co. \nWe now define a nontrivial function F on Wisp(Q) by \n(4.15) \nVW E wpyq, F(o) = /of(x, grad v(x)) dx. (4.16) \nLEMMA 4.2. F is a Cl-function on Weep, finite evmywhere. \nProof. We first prove that F is Gateaux-differentiable. Take any point us \nwhere F(u,) is finite. For every v E Wi*p(Q), consider the function \nt t+ F(u, + tv) = Jo f (x, grad us(x) + t grad w(x)) dx.",
+      "canonical_statement": "Make one more easy assumption \nSW, E We*“: 1 f(x, grad w,,(x)) dx < + co. \nWe now define a nontrivial function F on Wisp(Q) by \n(4.15) \nVW E wpyq, F(o) = /of(x, grad v(x)) dx. (4.16) \nLEMMA 4.2. F is a Cl-function on Weep, finite evmywhere. \nProof. We first prove that F is Gateaux-differentiable. Take any point us \nwhere F(u,) is finite. For every v E Wi*p(Q), consider the function \nt t+ F(u, + tv) = Jo f (x, grad us(x) + t grad w(x)) dx.",
+      "mathematical_statement": "Make one more easy assumption \nSW, E We*“: 1 f(x, grad w,,(x)) dx < + co. \nWe now define a nontrivial function F on Wisp(Q) by \n(4.15) \nVW E wpyq, F(o) = /of(x, grad v(x)) dx. (4.16) \nLEMMA 4.2. F is a Cl-function on Weep, finite evmywhere. \nProof. We first prove that F is Gateaux-differentiable. Take any point us \nwhere F(u,) is finite. For every v E Wi*p(Q), consider the function \nt t+ F(u, + tv) = Jo f (x, grad us(x) + t grad w(x)) dx.",
+      "dependencies": [
+        "n0135",
+        "n0136"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "有界开集 \\(Q\\)，\\(1<p<\\infty\\)，\\(W^{1,p}_0(Q)\\)；被积函数满足文中 (4.12)–(4.14)，并存在有限能量函数。",
+      "source_spans": [
+        {
+          "page": 13,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 31,
+          "start_offset": 487,
+          "end_offset": 1351,
+          "text": "Proof. We first prove that F is Gateaux-differentiable. Take any point us \nwhere F(u,) is finite. For every v E Wi*p(Q), consider the function \nt t+ F(u, + tv) = Jo f (x, grad us(x) + t grad w(x)) dx. \nFor 0 < t < 1, formula (4.14) yields \n(4.17) \n@/at)f (x, grad u,,(x) + t grad $x))l \n= (grad v(x),fi(x, grad u,,(x) + t grad v(x))> (4.18) \n< 1 grad V(X)/ (a + 6 1 grad us(x) + t grad 0(x)1”-‘). \nSuppose first 1 <p < 2. Then (p + 0)8-l < pp-l+ a*l for every non- \nnegative real numbers p and u, and (4.18) yields \n@Vat) f (x, grad u,,(x) + t grad v(x))1 \n< 1 grad w(x)] (a + b j grad u,,(x)l*r + b / grad w(x)\\*-I). \n(4.19) \nSuppose now p > 2. Then (p + u)r-l < 2rm2 (pp-l + up-l) for every \nnon-negative real numbers p and u, and (4.18) yields \nI(Vt) f (x, grad uO(x) + t grad v(x))1 \n< I grad V(X)/ (a + 2p-2b I grad ~,(x)lp-~ + 2pp2b I grad w(x)l*-I). \n(4.20)"
+        },
+        {
+          "page": 14,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 28,
+          "start_offset": 0,
+          "end_offset": 1246,
+          "text": "ON THE VARIATIONAL PRINCIPLE 337 \nIn both cases, we get an estimate \nI P/at) f(x, grad 44 + t grad +>)I < g(x) (4.21) \nwhere g ELI(Q). \nIt is well known that condition (4.21) enables us to differentiate (4.17), to \nget \nF(u, + to) < + @J, Vt E P, 11, (4.22) \nfwcl + ts) Itco = s, <grad 49, f'(x, grad q,(x))> dx. (4.23) \nFor any u E Wi*p(Q), taking u,, = o,, and tv = u - uO in (4.22) yields \nF(u) < + y; hence F is finite everywhere. The right-hand side of (4.23) \nshows the distribution: \n(4.24) \n(UP + l/q = 1) P o era m t’ g on v E IIJ’~*~(Q). Hence F is Gateaux-differentiable, \nwith derivative \n(4.25) \nIt remains to prove the continuity of the mapping u -+F’(u). A theorem \nof Krasnoselski [17, Chapt. I, Theorem 2.11 states that, under hypothesis \n(4.14), the mapping \n11 I-+ (W%> (*, grad 4.)) (4.26) \nis continuous fromLP(SZ) intoL*(Q) (l/p + l/q = 1). Moreover, the mapping \nh I-+ ahpxi (4.27) \nis continuous from D(Q) into IVES. Hence (4.25), which arises through \ncombining (4.26) and (4.27) and summing over i, must be continuous from \nIVY*” into IV.*(Q). I \nWe now have a straightforward application of Corollary 2.3. We can also \napply Corollary 3.4, defining G by \nvv E w;*p(12), G(w) = ; j-n gl 1% 1’ dx - 01, (4.28) \n409/47/2-8"
+        },
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 8,
+          "end_line": 16,
+          "start_offset": 245,
+          "end_offset": 689,
+          "text": "Make one more easy assumption \nSW, E We*“: 1 f(x, grad w,,(x)) dx < + co. \nWe now define a nontrivial function F on Wisp(Q) by \n(4.15) \nVW E wpyq, F(o) = /of(x, grad v(x)) dx. (4.16) \nLEMMA 4.2. F is a Cl-function on Weep, finite evmywhere. \nProof. We first prove that F is Gateaux-differentiable. Take any point us \nwhere F(u,) is finite. For every v E Wi*p(Q), consider the function \nt t+ F(u, + tv) = Jo f (x, grad us(x) + t grad w(x)) dx. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0074",
+      "label": "PDE 的近似解与近似乘子条件",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "指定 PDE Sobolev 空间",
+      "source_text": "PROPOSITION 4.3. Let there be given p E 11, + co[ and f: $2 x W -+ R \na borelian function satisfying Assumption (4.12), (4.13), (4.14). Then \n(a) for every E > 0, there exists some function u, E W,‘*P(J2) such that \n(b) for every E > 0 and 01 > 0, there exist some real number X and some \nfunction v, E W,‘*“(Q) such that: \n",
+      "source_page": 15,
+      "source_statement": "PROPOSITION 4.3. Let there be given p E 11, + co[ and f: $2 x W -+ R \na borelian function satisfying Assumption (4.12), (4.13), (4.14). Then \n(a) for every E > 0, there exists some function u, E W,‘*P(J2) such that \n(b) for every E > 0 and 01 > 0, there exist some real number X and some \nfunction v, E W,‘*“(Q) such that:",
+      "canonical_statement": "PROPOSITION 4.3. Let there be given p E 11, + co[ and f: $2 x W -+ R \na borelian function satisfying Assumption (4.12), (4.13), (4.14). Then \n(a) for every E > 0, there exists some function u, E W,‘*P(J2) such that \n(b) for every E > 0 and 01 > 0, there exist some real number X and some \nfunction v, E W,‘*“(Q) such that:",
+      "mathematical_statement": "PROPOSITION 4.3. Let there be given p E 11, + co[ and f: $2 x W -+ R \na borelian function satisfying Assumption (4.12), (4.13), (4.14). Then \n(a) for every E > 0, there exists some function u, E W,‘*P(J2) such that \n(b) for every E > 0 and 01 > 0, there exist some real number X and some \nfunction v, E W,‘*“(Q) such that:",
+      "dependencies": [
+        "n0064",
+        "n0024",
+        "n0054"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "p∈(1,∞)，f 满足 (4.12)–(4.14)，空间为 W₀¹,p(Q)。",
+      "source_spans": [
+        {
+          "page": 14,
+          "role": "proof",
+          "start_line": 25,
+          "end_line": 27,
+          "start_offset": 1073,
+          "end_offset": 1236,
+          "text": "We now have a straightforward application of Corollary 2.3. We can also \napply Corollary 3.4, defining G by \nvv E w;*p(12), G(w) = ; j-n gl 1% 1’ dx - 01, (4.28) \n"
+        },
+        {
+          "page": 15,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 12,
+          "start_offset": 0,
+          "end_offset": 733,
+          "text": "338 I. EKELAND \nwhere 01 is a positive constant. Indeed, it follows from Lemma 4.2. that G \nis a Cl-function with derivative \nTaking w = 21 in (4.30), we see that G’(v) = 0 implies all first derivatives \n&/ax, are zero in D(Q), and since v E W,‘*P(Q) (is null on the boundary), v \nmust be zero in IF’~*p(Q), hence G(v) = --a: # 0. This proves Assumption \n(3.34) and shows Corollary 3.4 is applicable. We get \nPROPOSITION 4.3. Let there be given p E 11, + co[ and f: $2 x W -+ R \na borelian function satisfying Assumption (4.12), (4.13), (4.14). Then \n(a) for every E > 0, there exists some function u, E W,‘*P(J2) such that \n(b) for every E > 0 and 01 > 0, there exist some real number X and some \nfunction v, E W,‘*“(Q) such that: \n"
+        },
+        {
+          "page": 15,
+          "role": "statement",
+          "start_line": 8,
+          "end_line": 12,
+          "start_offset": 409,
+          "end_offset": 733,
+          "text": "PROPOSITION 4.3. Let there be given p E 11, + co[ and f: $2 x W -+ R \na borelian function satisfying Assumption (4.12), (4.13), (4.14). Then \n(a) for every E > 0, there exists some function u, E W,‘*P(J2) such that \n(b) for every E > 0 and 01 > 0, there exist some real number X and some \nfunction v, E W,‘*“(Q) such that: \n"
+        }
+      ]
+    },
+    {
+      "id": "n0076",
+      "label": "完备黎曼流形近似临界点",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "PROPOSITION 5.1. Let F be a Cl function on a complete riemannian manifold \n8?. If F is bounded from below, then, for every E 3 0 there exists some point \np, E M such that \nF(p,) < inf F + c2 (5.1) \nII gradWd/,~ < E. (5.2) \n",
+      "source_page": 16,
+      "source_statement": "PROPOSITION 5.1. Let F be a Cl function on a complete riemannian manifold \n8?. If F is bounded from below, then, for every E 3 0 there exists some point \np, E M such that \nF(p,) < inf F + c2 (5.1) \nII gradWd/,~ < E. (5.2)",
+      "canonical_statement": "PROPOSITION 5.1. Let F be a Cl function on a complete riemannian manifold \n8?. If F is bounded from below, then, for every E 3 0 there exists some point \np, E M such that \nF(p,) < inf F + c2 (5.1) \nII gradWd/,~ < E. (5.2)",
+      "mathematical_statement": "PROPOSITION 5.1. Let F be a Cl function on a complete riemannian manifold \n8?. If F is bounded from below, then, for every E 3 0 there exists some point \np, E M such that \nF(p,) < inf F + c2 (5.1) \nII gradWd/,~ < E. (5.2)",
+      "dependencies": [
+        "n0001"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "M 完备黎曼流形，F 为有下界的 C¹ 函数。\n原文沿用的对象：n0129",
+      "source_spans": [
+        {
+          "page": 16,
+          "role": "context",
+          "start_line": 32,
+          "end_line": 34,
+          "start_offset": 1780,
+          "end_offset": 1901,
+          "text": "Proof. Using Theorem 1.1, we see there exists a point p, E M satisfying \n(5.1) and \nVP’PMM, F(PJ Z I;(P) - 4P, PC). (5.3)"
+        },
+        {
+          "page": 17,
+          "role": "context",
+          "start_line": 2,
+          "end_line": 28,
+          "start_offset": 16,
+          "end_offset": 753,
+          "text": "Recall the exponential mapping exppE induces a Cm-diffeomorphism from \nsome open subset 4? 3 0 of TM,- onto some open subset V 3p, of M. \nFurthermore: \nc \nT exp,(O) = Identity in TM, , \nVXES’, 4P, , ew, 4 = II x IIDs - \nNow (5 3) implies \nVXEE, FoexppEx >Foexp,hO --~IIxll~,, \nvx E e, Vt > 0, (F 0 exp, tx -F 0 exp,, 0)/t Z --E I/ x IID, \nLetting t + 0, we obtain \nVXEf&, W 0 ew,J (0) x > --E II x b. . \nAs % is an open subset around 0, we get \nII TP 0 exp9J (0)llic d e- \nBut \nT(F 0 exp,) (0) = Wexp, 0) = T’(A), \ndue to (5 4), so that (5 9) becomes \nII TF(p,)Il;~ G E- \n(5.4) \n(5.5) \n(5.6) \n(5.7) \n(5.8) \nWY \n(5.10) \nHence, identifying as usual the Hilbert space TMDE with its dual through \n(.> %I, > \nII grad F(P.>II~~ G E. I (5.11) \n"
+        },
+        {
+          "page": 16,
+          "role": "statement",
+          "start_line": 27,
+          "end_line": 31,
+          "start_offset": 1557,
+          "end_offset": 1780,
+          "text": "PROPOSITION 5.1. Let F be a Cl function on a complete riemannian manifold \n8?. If F is bounded from below, then, for every E 3 0 there exists some point \np, E M such that \nF(p,) < inf F + c2 (5.1) \nII gradWd/,~ < E. (5.2) \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0129",
+          "quote": "Proof. Using Theorem 1.1, we see there exists a point p, E M satisfying \n(5.1) and \nVP’PMM, F(PJ Z I;(P) - 4P, PC). (5.3)",
+          "evidence": {
+            "page": 16,
+            "start_line": 32,
+            "end_line": 34
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0081",
+      "label": "路径空间邻域的定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "路径空间",
+      "source_text": "that ~‘([a~-~ , ui]) C K for 1 < i < n and \n< c. (6.1) \n",
+      "source_page": 18,
+      "source_statement": "that ~‘([a~-~ , ui]) C K for 1 < i < n and \n< c. (6.1)",
+      "canonical_statement": "that ~‘([a~-~ , ui]) C K for 1 < i < n and \n< c. (6.1)",
+      "mathematical_statement": "that ~‘([a~-~ , ui]) C K for 1 < i < n and \n< c. (6.1)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "连续路径按有限分割分段落在坐标图中；路径空间为 \\(L^{1,2}([0,1];M)\\)。",
+      "source_spans": [
+        {
+          "page": 18,
+          "role": "statement",
+          "start_line": 19,
+          "end_line": 20,
+          "start_offset": 1136,
+          "end_offset": 1192,
+          "text": "that ~‘([a~-~ , ui]) C K for 1 < i < n and \n< c. (6.1) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0082",
+      "label": "固定端点路径的光滑稠密性",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "固定端点路径空间",
+      "source_text": "LEMMA 6.1. Cm paths are dense among L12 paths starting at p and ending \nat q. \n",
+      "source_page": 18,
+      "source_statement": "LEMMA 6.1. Cm paths are dense among L12 paths starting at p and ending \nat q.",
+      "canonical_statement": "LEMMA 6.1. Cm paths are dense among L12 paths starting at p and ending \nat q.",
+      "mathematical_statement": "LEMMA 6.1. Cm paths are dense among L12 paths starting at p and ending \nat q.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "\\(M\\) 为连通完备黎曼流形，\\(p,q\\in M\\)；路径采用局部坐标定义的 \\(L^2_1([0,1];M)\\) 意义。\n原文沿用的对象：n0134、n0081",
+      "source_spans": [
+        {
+          "page": 18,
+          "role": "context",
+          "start_line": 25,
+          "end_line": 27,
+          "start_offset": 1399,
+          "end_offset": 1591,
+          "text": "Proof. Let c E L12([0, 11; 1M) such that c(0) = p and c( 1) = q. The lemma \nstates that, for every E > 0, there exists a Cc0 path c’ such that c’(0) := p \nand c’(l) = q which verifies (6.1). \n"
+        },
+        {
+          "page": 19,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 20,
+          "start_offset": 16,
+          "end_offset": 861,
+          "text": "For every subinterval [a+r , ui] and every k E N, define: \nWe have \nNk = [u,-~ , a,, + l/k] u [ai - I/k, ai]. \ndt --+ 0 as k-t co, \nH (64 \ns II Nk g vi 0 c(t) Ii ’ dt + 0 as k-+ co. (6.3) H \nDefine a function 8,: [u~-~, UJ + H by B,(u~-J = pi 0 C(Ui-1)) and \n& Ok(t) = 0 if t6N, \nIt is clear from (6.2) and (6.3) that (d/dt) 8, -+ (d/dt) vi o c inL2([uim1 , ai]; H) \nas k-+ co. Moreover, \ne,(u,) = b(4 + jaTl f e,(t) 4 \n&(aJ = vpi 0 c(ui-1) + (~~~~k f vi 0 c(t) dt + I,, f vi 0 44 4 \nek(ui) = pi o +,). \n(6.5) \nIt follows from the usual Sobolev inequalities, or even from the Ascoli \ntheorem, that 0, is continuous and converges uniformly to v’i o c as k + co \nWe choose k large enough so that, \nWe now smooth down Ok by convolution. Extend 8, by Oa(ui-l) to the left \nand B,(q) to the right. Using distribution theory, we can find a nonnegative"
+        },
+        {
+          "page": 20,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 19,
+          "start_offset": 0,
+          "end_offset": 623,
+          "text": "ON THE VARIATIONAL PRINCIPLE 343 \nCm function p: Ii2 + Iw, which is zero outside [- 1/2K, 1/2/z], and satisfies: \ns pdt= 1, R \nThanks to (6.7), we have \np * e,(t) = q-3 o 4%) \np * e,(t) = 9Ji o 4%) \nfor \nfor a, - - \n(6.7) \n(6.8) \n(6.9) \n(6.10) \n(6.11) \nAdding (6.6), (6.8), and (6.9), we obtain \n(6.12) \nWe now set c’ = pi1 0 (p * 6,). The path c’: [0, I] -+ M is well defined, \nand is C” on every subinterval [ai-r , a,], 1 < i ,< n. The pieces fit together \nbecause c’ is locally constant at the partition points ai ((6.10) and (6.11)). It \nonly remains to add the n inequalities (6.12) for 1 < i < n to obtain (6.1). a \n"
+        },
+        {
+          "page": 20,
+          "role": "context",
+          "start_line": 16,
+          "end_line": 19,
+          "start_offset": 304,
+          "end_offset": 623,
+          "text": "We now set c’ = pi1 0 (p * 6,). The path c’: [0, I] -+ M is well defined, \nand is C” on every subinterval [ai-r , a,], 1 < i ,< n. The pieces fit together \nbecause c’ is locally constant at the partition points ai ((6.10) and (6.11)). It \nonly remains to add the n inequalities (6.12) for 1 < i < n to obtain (6.1). a \n"
+        },
+        {
+          "page": 18,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 24,
+          "start_offset": 1320,
+          "end_offset": 1399,
+          "text": "LEMMA 6.1. Cm paths are dense among L12 paths starting at p and ending \nat q. \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0134",
+          "quote": "Proof. Let c E L12([0, 11; 1M) such that c(0) = p and c( 1) = q. The lemma \nstates that, for every E > 0, there exists a Cc0 path c’ such that c’(0) := p \nand c’(l) = q which verifies (6.1). ",
+          "evidence": {
+            "page": 18,
+            "start_line": 25,
+            "end_line": 27
+          }
+        },
+        {
+          "id": "n0081",
+          "quote": "Proof. Let c E L12([0, 11; 1M) such that c(0) = p and c( 1) = q. The lemma \nstates that, for every E > 0, there exists a Cc0 path c’ such that c’(0) := p \nand c’(l) = q which verifies (6.1). ",
+          "evidence": {
+            "page": 18,
+            "start_line": 25,
+            "end_line": 27
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0085",
+      "label": "固定端点路径空间为闭子流形",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "固定端点路径子流形",
+      "source_text": "LEMMA 6.2. Set \nv = {c EL12([0, 11; M) 1 c(0) = p, c(1) =q} \nThen V is a closed Cm submanifold ofL12([0, 11; M). \n",
+      "source_page": 21,
+      "source_statement": "LEMMA 6.2. Set \nv = {c EL12([0, 11; M) 1 c(0) = p, c(1) =q} \nThen V is a closed Cm submanifold ofL12([0, 11; M).",
+      "canonical_statement": "LEMMA 6.2. Set \nv = {c EL12([0, 11; M) 1 c(0) = p, c(1) =q} \nThen V is a closed Cm submanifold ofL12([0, 11; M).",
+      "mathematical_statement": "LEMMA 6.2. Set \nv = {c EL12([0, 11; M) 1 c(0) = p, c(1) =q} \nThen V is a closed Cm submanifold ofL12([0, 11; M).",
+      "dependencies": [
+        "n0129"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "在完备黎曼流形M上的L²路径流形中，p、q为固定端点。\n原文沿用的对象：n0129",
+      "source_spans": [
+        {
+          "page": 21,
+          "role": "proof",
+          "start_line": 5,
+          "end_line": 20,
+          "start_offset": 130,
+          "end_offset": 938,
+          "text": "Proof. Consider the evaluation mapping: \nev: c t+ (c(O), c(1)) \nev: L12([0, 11; M) 4 M X M. \nIt is clearly Cm, the tangent map at c being 6 H (f(O), f(1)) from L12(TM,) \ninto TA&,) x TM,b) . It is easily seen to be surjective, and its kernel \nsplits, This proves that the evaluation mapping is transversal to (p, q), and \nhence that I’ = ew-l(p, q) is a closed 1’2” submanifold ofL12([0, 11; M) [5, I]). \nWe can even express the tangent space TV,: \nTVc = (5 EL?(TM,) 1 5(O) = 0, S(l) = O}. I W6) \nWe define the riemannian inner product of two vectors 5 and 4’ in TV, by: \nG, SlX’ = j-l O’c(t,&)> Vcct)WDcct, dt, (6.17) \nand we denote by So the associated riemannian metric. \nWe easily check that, for .$ E TVc, \nIntegrating over [0, 11, we get \nComparing (6.14) and (6.17), we get, for every f E TVc: \n(6.19)"
+        },
+        {
+          "page": 22,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 9,
+          "start_offset": 0,
+          "end_offset": 494,
+          "text": "ON THE VARIATIONAL PRINCIPLE 345 \nHence, of course, for every paths c and c’ in V, \nsyc, c’) < S(c, c’) < 3SO(c, 8). (6.20) \nAs V is closed in L,s([O, 11; M), it is S-complete, and from (6.20), we see \nthat it also is SO-complete. Hence V, endowed with the riemannian structure \ndefined by (6.17), is a complete riemannian manifold. \nConsider now the energy function. F: V + 08 defined by \nF(c) = I’ II Wllh dt. 0 (6.16) \nThis function has been extensively studied by several authors [20, 22, \n"
+        },
+        {
+          "page": 20,
+          "role": "context",
+          "start_line": 21,
+          "end_line": 29,
+          "start_offset": 703,
+          "end_offset": 1234,
+          "text": "Recall that there is a Cm-manifold structure, and even a riemannian structure, \non Li2([0, 11; M) compatible with its topology [28, 15, 25, 261. For every \nc E&~([O, 11; n/r), the tangent space TL12([0, 11; M), is canonically isomorphic \nto Li2(7’MJ, so that a tangent vector to Lr2([0, I]; M) at c is an Li2 path c in \nTM over c: \nE: t ++ s(t) where 0) E TM,(t) . (6.13) \nThe riemannian inner product of two tangent vectors 6 and E’ in Lr2( TIM,) \nis given by: \n(53 5% = Jo1 <E(t), 5“(t)>c(n dt + s’ <Vm&), Vd’Wc(t) dt. (6.14) 0 \n"
+        },
+        {
+          "page": 21,
+          "role": "context",
+          "start_line": 5,
+          "end_line": 13,
+          "start_offset": 130,
+          "end_offset": 627,
+          "text": "Proof. Consider the evaluation mapping: \nev: c t+ (c(O), c(1)) \nev: L12([0, 11; M) 4 M X M. \nIt is clearly Cm, the tangent map at c being 6 H (f(O), f(1)) from L12(TM,) \ninto TA&,) x TM,b) . It is easily seen to be surjective, and its kernel \nsplits, This proves that the evaluation mapping is transversal to (p, q), and \nhence that I’ = ew-l(p, q) is a closed 1’2” submanifold ofL12([0, 11; M) [5, I]). \nWe can even express the tangent space TV,: \nTVc = (5 EL?(TM,) 1 5(O) = 0, S(l) = O}. I W6) \n"
+        },
+        {
+          "page": 21,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 4,
+          "start_offset": 16,
+          "end_offset": 130,
+          "text": "LEMMA 6.2. Set \nv = {c EL12([0, 11; M) 1 c(0) = p, c(1) =q} \nThen V is a closed Cm submanifold ofL12([0, 11; M). \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0129",
+          "quote": "Recall that there is a Cm-manifold structure, and even a riemannian structure, \non Li2([0, 11; M) compatible with its topology [28, 15, 25, 261. For every \nc E&~([O, 11; n/r), the tangent space TL12([0, 11; M), is canonically isomorphic \nto Li2(7’MJ, so that a tangent vector to Lr2([0, I]; M) at c is an Li2 path c in \nTM over c: \nE: t ++ s(t) where 0) E TM,(t) . (6.13) \nThe riemannian inner product of two tangent vectors 6 and E’ in Lr2( TIM,) \nis given by: \n(53 5% = Jo1 <E(t), 5“(t)>c(n dt + s’ <Vm&), Vd’Wc(t) dt. (6.14) 0 ",
+          "evidence": {
+            "page": 20,
+            "start_line": 21,
+            "end_line": 29
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0089",
+      "label": "近似最短且近似测地的路径",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "固定端点路径空间",
+      "source_text": "THEOREM 6.3. For every c > 0, there exists a Cm path c, joining p and q \nand a vector x, E TIM, such that \nJo1 II 4(t)ltEct, dt < &$j II WI&t, dt + l 8 (6.17) \n1’ II 4,(t) - 4wll:&, dt d % JO (6.18) \nwhere Z<(t) is obtained from x, by parallel translation along c, . \n",
+      "source_page": 22,
+      "source_statement": "THEOREM 6.3. For every c > 0, there exists a Cm path c, joining p and q \nand a vector x, E TIM, such that \nJo1 II 4(t)ltEct, dt < &$j II WI&t, dt + l 8 (6.17) \n1’ II 4,(t) - 4wll:&, dt d % JO (6.18) \nwhere Z<(t) is obtained from x, by parallel translation along c, .",
+      "canonical_statement": "THEOREM 6.3. For every c > 0, there exists a Cm path c, joining p and q \nand a vector x, E TIM, such that \nJo1 II 4(t)ltEct, dt < &$j II WI&t, dt + l 8 (6.17) \n1’ II 4,(t) - 4wll:&, dt d % JO (6.18) \nwhere Z<(t) is obtained from x, by parallel translation along c, .",
+      "mathematical_statement": "THEOREM 6.3. For every c > 0, there exists a Cm path c, joining p and q \nand a vector x, E TIM, such that \nJo1 II 4(t)ltEct, dt < &$j II WI&t, dt + l 8 (6.17) \n1’ II 4,(t) - 4wll:&, dt d % JO (6.18) \nwhere Z<(t) is obtained from x, by parallel translation along c, .",
+      "dependencies": [
+        "n0076",
+        "n0082",
+        "n0085"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "M 为连通完备黎曼流形；路径空间中端点固定的 Sobolev 路径流形配备正文构造的完备黎曼结构。\n原文沿用的对象：n0129",
+      "source_spans": [
+        {
+          "page": 22,
+          "role": "context",
+          "start_line": 17,
+          "end_line": 26,
+          "start_offset": 911,
+          "end_offset": 1352,
+          "text": "Proof. Let r) > 0 be given. From Proposition 5.1, we can find a path \nc’ E~~([O, 11; M) J ‘oining p and q such that \nF(c’) < &$‘F(c> + q2, (6.19) \nV[ E TV,* , I(gradF(c’), 01 < rl II 6 Ilt - (6.20) \nUsing Lemma 6.1, we can find a Cm path c joining p and q, near enough c’ \nfor \nI F(c) - W)l < T’ and I II grad W’) Ilo, - II grad F(c) IL I < 7) \nto hold. Hence we get \nF(c) < i;fF + 2q2, (6.21) \nV~ETV,, I(gradF(c), E>I < 271 II 4 II:. (6.22)"
+        },
+        {
+          "page": 23,
+          "role": "context",
+          "start_line": 2,
+          "end_line": 26,
+          "start_offset": 16,
+          "end_offset": 970,
+          "text": "Let us first take care of condition (6.22). For any e E TVc , define eyp, 4 E V \nbY \nvt E [O, 11, (G, 63 (t) = expdt) t(t)- (6.23) \nThis is clearly a Cm map, the derivative of which at zero is the identity \nin TV, , so that \nVIE TV,, l(wW 0 e%J (Oh 0 I < 277 II 5 II: . (6.24) \nFor every 5 E TVc , i.e., every 5 eL12( TM,) such that ((0) = 0 and \nt(l) = 0, the left-hand side can be expressed in another way: \n(grad(F 0 &) (Oh 0 \n(6.25) \na1 a =- j (it wm dt), $ exp,w 4t))c(t) dt 1 aff 0 . ==0 \nThe derivative a/& 11 a/at exp,(,) a((t)& is a continuous function of \nboth 01 and t, which vary in compact sets. Hence, \nUsing the Levi-Civita connection, for every t E [0, 11: \n= 5(t) . G(t), ~(tht) \n= xvt(tw~ 4t)ht) \n= XW), WI + V&,&), 4th \n= WdW, 4th * \nLet us now state (6.24) again \nVt~Tf’c/,, 2 j-l Pcct,W, W,(t) dt 0 \n< 271 [j-’ <Vm&), VmW>c(t) dt]“‘s 0 \n(6.26) \n(6.27) \n(6.28) \nConsider the mapping Der: f ++ V,&, which sends L12( TM,) into L2( TM,)."
+        },
+        {
+          "page": 24,
+          "role": "context",
+          "start_line": 2,
+          "end_line": 23,
+          "start_offset": 34,
+          "end_offset": 1338,
+          "text": "We seek a characterization of Der(TV,). It is easy to check that, whenever \nw eLs(TMJ, the solution <w of the linear differential equation V,,,,{(t) = w(t) \nsuch that f,(O) = 0 belongs to L,2(TM,). It remains to get &,,(l) = 0. \nFor any x E TMp , denote by x”(t) E TMc(,) the vector obtained from x by \nparallel translation along c, i.e., the solution of the differential equation \nVi&(t) = 0 such that Z(0) = X. It follows from the definition that, for any \nw EP(TMJ, \nI ’ <w(t), f(t)),(t) dt = (L(l), a(l)>. 0 (4.29) \nThe mapping x ++ x”( 1) from TM, to TM, is easily seen to be surjective, so \nthat &,(l) = 0 if and only if (6.29) vanishes for all x E TM,. In other words, \nw E Der(Tvc) if and only if \nVXE TMD, s ’ (4th W,(t) dt = 0. 0 \nDenote by E the vector space of paths 2: t -+ 2(t) for all x E TM= . It is a \nclosed subspace of L2( TM,), so we can state (6.28) in the following way: \nQ.JEE~* <a,+ bvllull inL2(TM,J. (6.31) \nNow C can be written as x” + 5, where 3i; E E and 5 E E’-, so that (6.31) \nbecomes 115 11 < 7. In other words, there exists some vector x E TM, such \nthat the associated path f E C”(TM,) satisfies \nI--411 <v in L2( TM,), (6.32) \ns o1 II i.(t) - Wlh dt < $. (6.33) \nTaking q small enough for 2~~ to be less than E, we obtain (6.17) and (6.18) \nfrom (6.32) and (6.33). I \n"
+        },
+        {
+          "page": 22,
+          "role": "statement",
+          "start_line": 12,
+          "end_line": 16,
+          "start_offset": 643,
+          "end_offset": 911,
+          "text": "THEOREM 6.3. For every c > 0, there exists a Cm path c, joining p and q \nand a vector x, E TIM, such that \nJo1 II 4(t)ltEct, dt < &$j II WI&t, dt + l 8 (6.17) \n1’ II 4,(t) - 4wll:&, dt d % JO (6.18) \nwhere Z<(t) is obtained from x, by parallel translation along c, . \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0129",
+          "quote": "Proof. Let r) > 0 be given. From Proposition 5.1, we can find a path \nc’ E~~([O, 11; M) J ‘oining p and q such that \nF(c’) < &$‘F(c> + q2, (6.19) \nV[ E TV,* , I(gradF(c’), 01 < rl II 6 Ilt - (6.20) \nUsing Lemma 6.1, we can find a Cm path c joining p and q, near enough c’ \nfor \nI F(c) - W)l < T’ and I II grad W’) Ilo, - II grad F(c) IL I < 7) \nto hold. Hence we get \nF(c) < i;fF + 2q2, (6.21) \nV~ETV,, I(gradF(c), E>I < 271 II 4 II:. (6.22)",
+          "evidence": {
+            "page": 22,
+            "start_line": 17,
+            "end_line": 26
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0106",
+      "label": "近似最优控制的最大值条件",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "给定控制系统与时间区间",
+      "source_text": "THEOREM 7.1. For every E > 0, there exists a measurable control u, , \nthe corresponding trajectory being x, , such that \n&E(T)) < inf &(TN + E (7.4) \n< f (40, ~,@), t>, p.(t)> < y$ f (x&)9 % 49 i&D x % a.e., (7.5)",
+      "source_page": 25,
+      "source_statement": "THEOREM 7.1. For every E > 0, there exists a measurable control u, , \nthe corresponding trajectory being x, , such that \n&E(T)) < inf &(TN + E (7.4) \n< f (40, ~,@), t>, p.(t)> < y$ f (x&)9 % 49 i&D x % a.e., (7.5)\nON THE VARIATIONAL PRINCIPLE 349 \nwhere p, is the solution of the linear d@rential equation \n4’dW = -tfz’(xXt), u,(t), 0 * p&J \nPXT) = g’(x,(T)). \n(74 \nWhenever we can take E = 0 in (7.4), we can also take E = 0 in (7.5). \nIn other words, whenever there exists an optimal control, it satisfies the \nPontryagin maximum principle. However, our theorem holds even when \nthere is no optimal solution. We prove it in several steps. \nFirst, we denote by 4 the set of measurable controls u: [0, T] + K, \nendowed with the following metric \nS(u, , u2) = meas{t E [O, T] I q(t) # z+(t)>. (7.7)",
+      "canonical_statement": "THEOREM 7.1. For every E > 0, there exists a measurable control u, , \nthe corresponding trajectory being x, , such that \n&E(T)) < inf &(TN + E (7.4) \n< f (40, ~,@), t>, p.(t)> < y$ f (x&)9 % 49 i&D x % a.e., (7.5)\nON THE VARIATIONAL PRINCIPLE 349 \nwhere p, is the solution of the linear d@rential equation \n4’dW = -tfz’(xXt), u,(t), 0 * p&J \nPXT) = g’(x,(T)). \n(74 \nWhenever we can take E = 0 in (7.4), we can also take E = 0 in (7.5). \nIn other words, whenever there exists an optimal control, it satisfies the \nPontryagin maximum principle. However, our theorem holds even when \nthere is no optimal solution. We prove it in several steps. \nFirst, we denote by 4 the set of measurable controls u: [0, T] + K, \nendowed with the following metric \nS(u, , u2) = meas{t E [O, T] I q(t) # z+(t)>. (7.7)",
+      "mathematical_statement": "THEOREM 7.1. For every E > 0, there exists a measurable control u, , \nthe corresponding trajectory being x, , such that \n&E(T)) < inf &(TN + E (7.4) \n< f (40, ~,@), t>, p.(t)> < y$ f (x&)9 % 49 i&D x % a.e., (7.5)\nON THE VARIATIONAL PRINCIPLE 349 \nwhere p, is the solution of the linear d@rential equation \n4’dW = -tfz’(xXt), u,(t), 0 * p&J \nPXT) = g’(x,(T)). \n(74 \nWhenever we can take E = 0 in (7.4), we can also take E = 0 in (7.5). \nIn other words, whenever there exists an optimal control, it satisfies the \nPontryagin maximum principle. However, our theorem holds even when \nthere is no optimal solution. We prove it in several steps. \nFirst, we denote by 4 the set of measurable controls u: [0, T] + K, \nendowed with the following metric \nS(u, , u2) = meas{t E [O, T] I q(t) # z+(t)>. (7.7)",
+      "dependencies": [
+        "n0109",
+        "n0110",
+        "n0116",
+        "n0001",
+        "n0124",
+        "n0119"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "给定方程(7.1)及其控制集K、区间[0,T]、初值x0、成本函数g；控制取值可测，状态方程及其正则性条件由本节设定给出。",
+      "source_spans": [
+        {
+          "page": 26,
+          "role": "proof",
+          "start_line": 10,
+          "end_line": 32,
+          "start_offset": 428,
+          "end_offset": 1445,
+          "text": "First, we denote by 4 the set of measurable controls u: [0, T] + K, \nendowed with the following metric \nS(u, , u2) = meas{t E [O, T] I q(t) # z+(t)>. (7.7) \nLEMMA 7.2. 9’l is a complete metric space. \nProof. Let us first check that S is a distance. Take any ur , ua , ua in G!!: \nit I Ul@) + w> c tt I w f 33(t)) ” it I us(t) f %2(t)>, (7.8) \nmeas@ I q(t) f u&)) < meas@ I @> f u&)) + meas@ I us(t) f u&>), \n(7.9) \n%I , 4 < +I 7 us) + qu, , 4. (7.10) \nLet (u,),,~ be a Cauchy sequence in &. We can extract a subsequence \nhzJkEN such that B(u,~ , u,~+~) < 1/2k, and we will show that this subse- \nquence converges. Indeed, set \nAk = u it I &z,(t) f %z,+,(t)>. \nP>k \n(7.11) \nWe have \n1 measA,= f &=--- 2k-l ’ and A, 1 A,+1 . p=k \nDefine P E 4 by \nVt$Ak, u(t) = z&,(t). (7.12) \nBy definition, the subsequence (QkeN converges to U. As the sequence \nhJ?EN is Cauchy, it converges to s as a whole. I \nLEMMA 7.3. The mapping F: u t+g(x(T)), where u E a’, x is the corre- \nsponding solution of (7. l), is continuous over ‘SF."
+        },
+        {
+          "page": 27,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 31,
+          "start_offset": 16,
+          "end_offset": 1260,
+          "text": "Proof. Let (u,),~~ be a sequence converging towards ii in 4. The sequence \nof trajectories (X&N is relatively compact, hence there exists a subsequence \nxlc which converges uniformly to X. It remains to prove that f is the trajectory \nassociated with U. \nFor that, write Eq. (7.1) differently \nx&J = xo + j- t f Ws), u,+(s), d)) ds. 0 (7.13) \nNow, as k -+ co, xlc + z uniformly, uk -+ u a.e., and the integrand remains \nbounded by (7.3). We can apply the Lebesgue convergence theorem, which \nyields \nx(t) = x0 + s,‘f (x(s), u(s), s) ds. I (7.14) \nWe now are in a position to apply Theorem 1.1. We get a measurable \ncontrol u, E 92 such that \nF(UJ < infF + 2, \nVUE@, F(u) 2 F(%) - 4% 4 \nthe corresponding trajectory being X, given by \n(7.15) \n(7.16) \n$ (t> = f (%(a G), t) a.e., \nx,(O) = x0 . \n(7.17) \nTake to E IO, T[ where the equality holds, us E K, and define v, E 99 for \nevery 7 > 0 in the following way: \nv,(t) = *o if t E [O, Tl n Ito - 79 to[, \n(7.18) \nv,(t) = u,(t) if t $ [O, q f-l Ito - 7, 4Jr. \nClearly, S(v, , uI) = T, when 7 is small enough. Denoting by x, the cor- \nresponding trajectory, we shall prove in Lemma 7.4, that \n~dxm IrzO = (f W”), *o Y to) - f (x.(&A ue(to), to), A(to)>. (7.19) \nBut (7.16) yields \nfor 7 > 0. (7.20)"
+        },
+        {
+          "page": 28,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 30,
+          "start_offset": 34,
+          "end_offset": 1184,
+          "text": "Putting (7.19) and (7.20) together, we get \n( f Wo), u 0 > to) - f(x (t ) u (t ) t > P (t )> 6 0, E 0, 0) c 0 3 - E9 (7.21) \nwhich ends the proof, because u. is any point of K and to is any point of \nIO, T[ where equality holds in (7.17). \nLEMMA 7.4. \n&d%(T)) lTZO = ( f(x&o), uo 3 to) - fMtoh @o), to), P&o)>- \nProof. This is a classical result, which can be found, for instance, in [24]. \nWe sketch the proof here for the reader’s convenience. Write \nX&o) = 4to - 4 + s,“,f (W, uo 9 s) ds \n0 \n= dto) - +Wdt) (to) + Tf b&o), uo 3 to) + O(T) \n= Go) - 4 f (Go), %(to), to) - f Mto), uo , to)) + W), \n(7.22) \nwhich yields \n(d/d4 GoLo = f (Go), uo , to) - f (@oh u&o), to). (7.23) \nHence, \n(d/dT) %(T)l,=o = R(T) to) if (dto), *o , to) - f (@oh @oh to)], \nwhere R( T, T,,) is the resolvent of the linearized equation \n(dE/dt) (0 = f ‘(G), u,(t), t) * t(t). \nWe now have: \n(7.24) \n(7.25) \n(d/dT) &A TN I T=o \n= (g’(x,(O, WW ~,(TLo> \n= <g’c%(T)), R(T) to) [f (Go), uo 9 to) - f Mto), a,), tom \n(7.26) \n= CW’, to) gWT)h [f (@oh uo 9 to) - f @Go), u&o), toll). \nBut tR(T, To) g’(x,(T)) is just p<(t,), where p, is the solution of (7.6). \nHence the result. I"
+        },
+        {
+          "page": 25,
+          "role": "statement",
+          "start_line": 30,
+          "end_line": 33,
+          "start_offset": 1511,
+          "end_offset": 1724,
+          "text": "THEOREM 7.1. For every E > 0, there exists a measurable control u, , \nthe corresponding trajectory being x, , such that \n&E(T)) < inf &(TN + E (7.4) \n< f (40, ~,@), t>, p.(t)> < y$ f (x&)9 % 49 i&D x % a.e., (7.5)"
+        },
+        {
+          "page": 26,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 12,
+          "start_offset": 0,
+          "end_offset": 585,
+          "text": "ON THE VARIATIONAL PRINCIPLE 349 \nwhere p, is the solution of the linear d@rential equation \n4’dW = -tfz’(xXt), u,(t), 0 * p&J \nPXT) = g’(x,(T)). \n(74 \nWhenever we can take E = 0 in (7.4), we can also take E = 0 in (7.5). \nIn other words, whenever there exists an optimal control, it satisfies the \nPontryagin maximum principle. However, our theorem holds even when \nthere is no optimal solution. We prove it in several steps. \nFirst, we denote by 4 the set of measurable controls u: [0, T] + K, \nendowed with the following metric \nS(u, , u2) = meas{t E [O, T] I q(t) # z+(t)>. (7.7) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0109",
+      "label": "控制空间上的测度差度量",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "控制空间",
+      "source_text": "First, we denote by 4 the set of measurable controls u: [0, T] + K, \nendowed with the following metric \nS(u, , u2) = meas{t E [O, T] I q(t) # z+(t)>. (7.7) \n",
+      "source_page": 26,
+      "source_statement": "First, we denote by 4 the set of measurable controls u: [0, T] + K, \nendowed with the following metric \nS(u, , u2) = meas{t E [O, T] I q(t) # z+(t)>. (7.7)",
+      "canonical_statement": "First, we denote by 4 the set of measurable controls u: [0, T] + K, \nendowed with the following metric \nS(u, , u2) = meas{t E [O, T] I q(t) # z+(t)>. (7.7)",
+      "mathematical_statement": "First, we denote by 4 the set of measurable controls u: [0, T] + K, \nendowed with the following metric \nS(u, , u2) = meas{t E [O, T] I q(t) # z+(t)>. (7.7)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "控制集合为从 [0,T] 到 K 的可测控制；距离由两控制取值不同的时刻集合的测度给出。",
+      "source_spans": [
+        {
+          "page": 26,
+          "role": "statement",
+          "start_line": 10,
+          "end_line": 12,
+          "start_offset": 428,
+          "end_offset": 585,
+          "text": "First, we denote by 4 the set of measurable controls u: [0, T] + K, \nendowed with the following metric \nS(u, , u2) = meas{t E [O, T] I q(t) # z+(t)>. (7.7) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0110",
+      "label": "控制空间的完备性",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "控制空间",
+      "source_text": "LEMMA 7.2. 9’l is a complete metric space. \n",
+      "source_page": 26,
+      "source_statement": "LEMMA 7.2. 9’l is a complete metric space.",
+      "canonical_statement": "LEMMA 7.2. 9’l is a complete metric space.",
+      "mathematical_statement": "LEMMA 7.2. 9’l is a complete metric space.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "控制为从[0,T]到K的可测函数，距离由式(7.7)定义。\n原文沿用的对象：n0109",
+      "source_spans": [
+        {
+          "page": 26,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 30,
+          "start_offset": 629,
+          "end_offset": 1323,
+          "text": "Proof. Let us first check that S is a distance. Take any ur , ua , ua in G!!: \nit I Ul@) + w> c tt I w f 33(t)) ” it I us(t) f %2(t)>, (7.8) \nmeas@ I q(t) f u&)) < meas@ I @> f u&)) + meas@ I us(t) f u&>), \n(7.9) \n%I , 4 < +I 7 us) + qu, , 4. (7.10) \nLet (u,),,~ be a Cauchy sequence in &. We can extract a subsequence \nhzJkEN such that B(u,~ , u,~+~) < 1/2k, and we will show that this subse- \nquence converges. Indeed, set \nAk = u it I &z,(t) f %z,+,(t)>. \nP>k \n(7.11) \nWe have \n1 measA,= f &=--- 2k-l ’ and A, 1 A,+1 . p=k \nDefine P E 4 by \nVt$Ak, u(t) = z&,(t). (7.12) \nBy definition, the subsequence (QkeN converges to U. As the sequence \nhJ?EN is Cauchy, it converges to s as a whole. I \n"
+        },
+        {
+          "page": 26,
+          "role": "context",
+          "start_line": 10,
+          "end_line": 30,
+          "start_offset": 428,
+          "end_offset": 1323,
+          "text": "First, we denote by 4 the set of measurable controls u: [0, T] + K, \nendowed with the following metric \nS(u, , u2) = meas{t E [O, T] I q(t) # z+(t)>. (7.7) \nLEMMA 7.2. 9’l is a complete metric space. \nProof. Let us first check that S is a distance. Take any ur , ua , ua in G!!: \nit I Ul@) + w> c tt I w f 33(t)) ” it I us(t) f %2(t)>, (7.8) \nmeas@ I q(t) f u&)) < meas@ I @> f u&)) + meas@ I us(t) f u&>), \n(7.9) \n%I , 4 < +I 7 us) + qu, , 4. (7.10) \nLet (u,),,~ be a Cauchy sequence in &. We can extract a subsequence \nhzJkEN such that B(u,~ , u,~+~) < 1/2k, and we will show that this subse- \nquence converges. Indeed, set \nAk = u it I &z,(t) f %z,+,(t)>. \nP>k \n(7.11) \nWe have \n1 measA,= f &=--- 2k-l ’ and A, 1 A,+1 . p=k \nDefine P E 4 by \nVt$Ak, u(t) = z&,(t). (7.12) \nBy definition, the subsequence (QkeN converges to U. As the sequence \nhJ?EN is Cauchy, it converges to s as a whole. I \n"
+        },
+        {
+          "page": 26,
+          "role": "statement",
+          "start_line": 13,
+          "end_line": 13,
+          "start_offset": 585,
+          "end_offset": 629,
+          "text": "LEMMA 7.2. 9’l is a complete metric space. \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0109",
+          "quote": "First, we denote by 4 the set of measurable controls u: [0, T] + K, \nendowed with the following metric \nS(u, , u2) = meas{t E [O, T] I q(t) # z+(t)>. (7.7) \nLEMMA 7.2. 9’l is a complete metric space. ",
+          "evidence": {
+            "page": 26,
+            "start_line": 10,
+            "end_line": 13
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0116",
+      "label": "终端目标关于控制连续",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "控制空间",
+      "source_text": "LEMMA 7.3. The mapping F: u t+g(x(T)), where u E a’, x is the corre- \nsponding solution of (7. l), is continuous over ‘SF.",
+      "source_page": 26,
+      "source_statement": "LEMMA 7.3. The mapping F: u t+g(x(T)), where u E a’, x is the corre- \nsponding solution of (7. l), is continuous over ‘SF.",
+      "canonical_statement": "LEMMA 7.3. The mapping F: u t+g(x(T)), where u E a’, x is the corre- \nsponding solution of (7. l), is continuous over ‘SF.",
+      "mathematical_statement": "LEMMA 7.3. The mapping F: u t+g(x(T)), where u E a’, x is the corre- \nsponding solution of (7. l), is continuous over ‘SF.",
+      "dependencies": [
+        "n0110"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "系统满足正文的连续性、增长假设；控制空间采用 (7.7) 度量。",
+      "source_spans": [
+        {
+          "page": 27,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 11,
+          "start_offset": 16,
+          "end_offset": 563,
+          "text": "Proof. Let (u,),~~ be a sequence converging towards ii in 4. The sequence \nof trajectories (X&N is relatively compact, hence there exists a subsequence \nxlc which converges uniformly to X. It remains to prove that f is the trajectory \nassociated with U. \nFor that, write Eq. (7.1) differently \nx&J = xo + j- t f Ws), u,+(s), d)) ds. 0 (7.13) \nNow, as k -+ co, xlc + z uniformly, uk -+ u a.e., and the integrand remains \nbounded by (7.3). We can apply the Lebesgue convergence theorem, which \nyields \nx(t) = x0 + s,‘f (x(s), u(s), s) ds. I (7.14) \n"
+        },
+        {
+          "page": 26,
+          "role": "statement",
+          "start_line": 31,
+          "end_line": 32,
+          "start_offset": 1323,
+          "end_offset": 1445,
+          "text": "LEMMA 7.3. The mapping F: u t+g(x(T)), where u E a’, x is the corre- \nsponding solution of (7. l), is continuous over ‘SF."
+        }
+      ]
+    },
+    {
+      "id": "n0119",
+      "label": "针状扰动下终端目标的一阶变分",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "选定轨迹及扰动时刻",
+      "source_text": "$ (t> = f (%(a G), t) a.e., \nx,(O) = x0 . \n(7.17) \n",
+      "source_page": 27,
+      "source_statement": "$ (t> = f (%(a G), t) a.e., \nx,(O) = x0 . \n(7.17)",
+      "canonical_statement": "$ (t> = f (%(a G), t) a.e., \nx,(O) = x0 . \n(7.17)",
+      "mathematical_statement": "$ (t> = f (%(a G), t) a.e., \nx,(O) = x0 . \n(7.17)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "采用定理 7.1 的控制系统、选定控制及对应轨迹；在时刻 t_0 将控制替换为 u_0，p_ε 满足终端值为 g'(x_ε(T)) 的伴随方程。",
+      "source_spans": [
+        {
+          "page": 28,
+          "role": "proof",
+          "start_line": 8,
+          "end_line": 30,
+          "start_offset": 346,
+          "end_offset": 1184,
+          "text": "Proof. This is a classical result, which can be found, for instance, in [24]. \nWe sketch the proof here for the reader’s convenience. Write \nX&o) = 4to - 4 + s,“,f (W, uo 9 s) ds \n0 \n= dto) - +Wdt) (to) + Tf b&o), uo 3 to) + O(T) \n= Go) - 4 f (Go), %(to), to) - f Mto), uo , to)) + W), \n(7.22) \nwhich yields \n(d/d4 GoLo = f (Go), uo , to) - f (@oh u&o), to). (7.23) \nHence, \n(d/dT) %(T)l,=o = R(T) to) if (dto), *o , to) - f (@oh @oh to)], \nwhere R( T, T,,) is the resolvent of the linearized equation \n(dE/dt) (0 = f ‘(G), u,(t), t) * t(t). \nWe now have: \n(7.24) \n(7.25) \n(d/dT) &A TN I T=o \n= (g’(x,(O, WW ~,(TLo> \n= <g’c%(T)), R(T) to) [f (Go), uo 9 to) - f Mto), a,), tom \n(7.26) \n= CW’, to) gWT)h [f (@oh uo 9 to) - f @Go), u&o), toll). \nBut tR(T, To) g’(x,(T)) is just p<(t,), where p, is the solution of (7.6). \nHence the result. I"
+        },
+        {
+          "page": 27,
+          "role": "statement",
+          "start_line": 19,
+          "end_line": 21,
+          "start_offset": 766,
+          "end_offset": 817,
+          "text": "$ (t> = f (%(a G), t) a.e., \nx,(O) = x0 . \n(7.17) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0124",
+      "label": "针状扰动下终端目标的一阶变分",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "选定轨迹及扰动时刻",
+      "source_text": "LEMMA 7.4. \n&d%(T)) lTZO = ( f(x&o), uo 3 to) - fMtoh @o), to), P&o)>- \n",
+      "source_page": 28,
+      "source_statement": "LEMMA 7.4. \n&d%(T)) lTZO = ( f(x&o), uo 3 to) - fMtoh @o), to), P&o)>-",
+      "canonical_statement": "LEMMA 7.4. \n&d%(T)) lTZO = ( f(x&o), uo 3 to) - fMtoh @o), to), P&o)>-",
+      "mathematical_statement": "LEMMA 7.4. \n&d%(T)) lTZO = ( f(x&o), uo 3 to) - fMtoh @o), to), P&o)>-",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "固定控制系统、选定控制及对应轨迹；扰动时刻为方程成立的几乎处处时刻，扰动控制值任取于K；伴随变量由终端条件确定。",
+      "source_spans": [
+        {
+          "page": 28,
+          "role": "proof",
+          "start_line": 8,
+          "end_line": 30,
+          "start_offset": 346,
+          "end_offset": 1184,
+          "text": "Proof. This is a classical result, which can be found, for instance, in [24]. \nWe sketch the proof here for the reader’s convenience. Write \nX&o) = 4to - 4 + s,“,f (W, uo 9 s) ds \n0 \n= dto) - +Wdt) (to) + Tf b&o), uo 3 to) + O(T) \n= Go) - 4 f (Go), %(to), to) - f Mto), uo , to)) + W), \n(7.22) \nwhich yields \n(d/d4 GoLo = f (Go), uo , to) - f (@oh u&o), to). (7.23) \nHence, \n(d/dT) %(T)l,=o = R(T) to) if (dto), *o , to) - f (@oh @oh to)], \nwhere R( T, T,,) is the resolvent of the linearized equation \n(dE/dt) (0 = f ‘(G), u,(t), t) * t(t). \nWe now have: \n(7.24) \n(7.25) \n(d/dT) &A TN I T=o \n= (g’(x,(O, WW ~,(TLo> \n= <g’c%(T)), R(T) to) [f (Go), uo 9 to) - f Mto), a,), tom \n(7.26) \n= CW’, to) gWT)h [f (@oh uo 9 to) - f @Go), u&o), toll). \nBut tR(T, To) g’(x,(T)) is just p<(t,), where p, is the solution of (7.6). \nHence the result. I"
+        },
+        {
+          "page": 28,
+          "role": "statement",
+          "start_line": 6,
+          "end_line": 7,
+          "start_offset": 274,
+          "end_offset": 346,
+          "text": "LEMMA 7.4. \n&d%(T)) lTZO = ( f(x&o), uo 3 to) - fMtoh @o), to), P&o)>- \n"
+        }
+      ]
+    },
+    {
+      "id": "n0128",
+      "label": "Palais–Smale 存在定理",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "This proposition sheds a new light on the celebrated condition (C) that \nR. Palais and S. Smale introduced in their work on generalized Morse theory \n(see [23], [27], [22]). Recall this condition \n(C) if S is a subset of M on which I F 1 is bounded but 012 which ]I grad F [I \nis not bounded away from zero, then there is a criticalpoint ofF in the closure of S \nWe now get, as a corollary of Proposition 5.1, the \nPALAIS-SMALE EXISTENCE THEOREM. Assume M is a complete riemannian \nmanifold, and F is a Cl function on M satisfying condition (C) If F is bounded \nfrom below on M, then F assumes its greatest lower bound on M",
+      "source_page": 17,
+      "source_statement": "This proposition sheds a new light on the celebrated condition (C) that \nR. Palais and S. Smale introduced in their work on generalized Morse theory \n(see [23], [27], [22]). Recall this condition \n(C) if S is a subset of M on which I F 1 is bounded but 012 which ]I grad F [I \nis not bounded away from zero, then there is a criticalpoint ofF in the closure of S \nWe now get, as a corollary of Proposition 5.1, the \nPALAIS-SMALE EXISTENCE THEOREM. Assume M is a complete riemannian \nmanifold, and F is a Cl function on M satisfying condition (C) If F is bounded \nfrom below on M, then F assumes its greatest lower bound on M",
+      "canonical_statement": "This proposition sheds a new light on the celebrated condition (C) that \nR. Palais and S. Smale introduced in their work on generalized Morse theory \n(see [23], [27], [22]). Recall this condition \n(C) if S is a subset of M on which I F 1 is bounded but 012 which ]I grad F [I \nis not bounded away from zero, then there is a criticalpoint ofF in the closure of S \nWe now get, as a corollary of Proposition 5.1, the \nPALAIS-SMALE EXISTENCE THEOREM. Assume M is a complete riemannian \nmanifold, and F is a Cl function on M satisfying condition (C) If F is bounded \nfrom below on M, then F assumes its greatest lower bound on M",
+      "mathematical_statement": "This proposition sheds a new light on the celebrated condition (C) that \nR. Palais and S. Smale introduced in their work on generalized Morse theory \n(see [23], [27], [22]). Recall this condition \n(C) if S is a subset of M on which I F 1 is bounded but 012 which ]I grad F [I \nis not bounded away from zero, then there is a criticalpoint ofF in the closure of S \nWe now get, as a corollary of Proposition 5.1, the \nPALAIS-SMALE EXISTENCE THEOREM. Assume M is a complete riemannian \nmanifold, and F is a Cl function on M satisfying condition (C) If F is bounded \nfrom below on M, then F assumes its greatest lower bound on M",
+      "dependencies": [
+        "n0076"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "M 为完备黎曼流形，F 为 M 上的 C¹ 函数；条件 (C) 指：若 S⊂M 上 |F| 有界而 ||grad F|| 不远离零，则 S 的闭包中有 F 的临界点。",
+      "source_spans": [
+        {
+          "page": 17,
+          "role": "proof",
+          "start_line": 35,
+          "end_line": 37,
+          "start_offset": 1168,
+          "end_offset": 1376,
+          "text": "PALAIS-SMALE EXISTENCE THEOREM. Assume M is a complete riemannian \nmanifold, and F is a Cl function on M satisfying condition (C) If F is bounded \nfrom below on M, then F assumes its greatest lower bound on M"
+        },
+        {
+          "page": 18,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 8,
+          "start_offset": 34,
+          "end_offset": 410,
+          "text": "Proof. Proposition 5.1 tells us there is a sequence (pJnGN in M such that \nF(p,) + inf F (5.12) \nII vWpA,,, + 0. (5.13) \nApplying condition (C) to the subset S = (JneN {p,} we see there is a \ncritical point 5 of F in the closure of S. This just means that the sequence \n(P,),,~ has a cluster point p such that F’(p) = 0 As F is Cl, we get \nF(p) = F-5 F(p,J = inf F. I (5.14) \n"
+        },
+        {
+          "page": 17,
+          "role": "statement",
+          "start_line": 29,
+          "end_line": 37,
+          "start_offset": 753,
+          "end_offset": 1376,
+          "text": "This proposition sheds a new light on the celebrated condition (C) that \nR. Palais and S. Smale introduced in their work on generalized Morse theory \n(see [23], [27], [22]). Recall this condition \n(C) if S is a subset of M on which I F 1 is bounded but 012 which ]I grad F [I \nis not bounded away from zero, then there is a criticalpoint ofF in the closure of S \nWe now get, as a corollary of Proposition 5.1, the \nPALAIS-SMALE EXISTENCE THEOREM. Assume M is a complete riemannian \nmanifold, and F is a Cl function on M satisfying condition (C) If F is bounded \nfrom below on M, then F assumes its greatest lower bound on M"
+        }
+      ]
+    },
+    {
+      "id": "n0129",
+      "label": "黎曼距离与路径空间度量",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局及路径空间",
+      "source_text": "Recall that the riemannian structure defines on M a metric d which is \ncompatible with its manifold topology; namely, given any two points p, 4 \nin the same component of M, define their distance as \nd(p, q) = inf 11’ II WI dt I 0 c E Cm([O, 11; M), c(0) = p, c(l) = ql . \nThe manifold M is assumed to be complete for this metric. This implies in \nparticular that any geodesic, i.e., any Cm path c such that V,C = 0, can be \nextended indefinitely, and is in fact a Cm mapping from [0, +co[ into M. \nHence, for every point p E M, we can define the exponential mapping exp, : \nTIM, + M by exp, x = c(l), where c is the unique geodesic such that c(O) = p \n",
+      "source_page": 16,
+      "source_statement": "Recall that the riemannian structure defines on M a metric d which is \ncompatible with its manifold topology; namely, given any two points p, 4 \nin the same component of M, define their distance as \nd(p, q) = inf 11’ II WI dt I 0 c E Cm([O, 11; M), c(0) = p, c(l) = ql . \nThe manifold M is assumed to be complete for this metric. This implies in \nparticular that any geodesic, i.e., any Cm path c such that V,C = 0, can be \nextended indefinitely, and is in fact a Cm mapping from [0, +co[ into M. \nHence, for every point p E M, we can define the exponential mapping exp, : \nTIM, + M by exp, x = c(l), where c is the unique geodesic such that c(O) = p\nConvergence inLr2( [0, l] ; M) implies uniform convergence in C”( [0, I] ; M). \nRecall that there is a Cm-manifold structure, and even a riemannian structure, \non Li2([0, 11; M) compatible with its topology [28, 15, 25, 261. For every \nc E&~([O, 11; n/r), the tangent space TL12([0, 11; M), is canonically isomorphic \nto Li2(7’MJ, so that a tangent vector to Lr2([0, I]; M) at c is an Li2 path c in \nTM over c: \nE: t ++ s(t) where 0) E TM,(t) . (6.13) \nThe riemannian inner product of two tangent vectors 6 and E’ in Lr2( TIM,) \nis given by: \n(53 5% = Jo1 <E(t), 5“(t)>c(n dt + s’ <Vm&), Vd’Wc(t) dt. (6.14) 0 \nThe associated riemannian metric will be denoted by 6, and L12([0, 11; M) \ncan be shown to be complete as a metric space. From now on, we shall \nalways consider Lr2([0, 11; M) as a complete riemannian manifold.",
+      "canonical_statement": "Recall that the riemannian structure defines on M a metric d which is \ncompatible with its manifold topology; namely, given any two points p, 4 \nin the same component of M, define their distance as \nd(p, q) = inf 11’ II WI dt I 0 c E Cm([O, 11; M), c(0) = p, c(l) = ql . \nThe manifold M is assumed to be complete for this metric. This implies in \nparticular that any geodesic, i.e., any Cm path c such that V,C = 0, can be \nextended indefinitely, and is in fact a Cm mapping from [0, +co[ into M. \nHence, for every point p E M, we can define the exponential mapping exp, : \nTIM, + M by exp, x = c(l), where c is the unique geodesic such that c(O) = p\nConvergence inLr2( [0, l] ; M) implies uniform convergence in C”( [0, I] ; M). \nRecall that there is a Cm-manifold structure, and even a riemannian structure, \non Li2([0, 11; M) compatible with its topology [28, 15, 25, 261. For every \nc E&~([O, 11; n/r), the tangent space TL12([0, 11; M), is canonically isomorphic \nto Li2(7’MJ, so that a tangent vector to Lr2([0, I]; M) at c is an Li2 path c in \nTM over c: \nE: t ++ s(t) where 0) E TM,(t) . (6.13) \nThe riemannian inner product of two tangent vectors 6 and E’ in Lr2( TIM,) \nis given by: \n(53 5% = Jo1 <E(t), 5“(t)>c(n dt + s’ <Vm&), Vd’Wc(t) dt. (6.14) 0 \nThe associated riemannian metric will be denoted by 6, and L12([0, 11; M) \ncan be shown to be complete as a metric space. From now on, we shall \nalways consider Lr2([0, 11; M) as a complete riemannian manifold.",
+      "mathematical_statement": "Recall that the riemannian structure defines on M a metric d which is \ncompatible with its manifold topology; namely, given any two points p, 4 \nin the same component of M, define their distance as \nd(p, q) = inf 11’ II WI dt I 0 c E Cm([O, 11; M), c(0) = p, c(l) = ql . \nThe manifold M is assumed to be complete for this metric. This implies in \nparticular that any geodesic, i.e., any Cm path c such that V,C = 0, can be \nextended indefinitely, and is in fact a Cm mapping from [0, +co[ into M. \nHence, for every point p E M, we can define the exponential mapping exp, : \nTIM, + M by exp, x = c(l), where c is the unique geodesic such that c(O) = p\nConvergence inLr2( [0, l] ; M) implies uniform convergence in C”( [0, I] ; M). \nRecall that there is a Cm-manifold structure, and even a riemannian structure, \non Li2([0, 11; M) compatible with its topology [28, 15, 25, 261. For every \nc E&~([O, 11; n/r), the tangent space TL12([0, 11; M), is canonically isomorphic \nto Li2(7’MJ, so that a tangent vector to Lr2([0, I]; M) at c is an Li2 path c in \nTM over c: \nE: t ++ s(t) where 0) E TM,(t) . (6.13) \nThe riemannian inner product of two tangent vectors 6 and E’ in Lr2( TIM,) \nis given by: \n(53 5% = Jo1 <E(t), 5“(t)>c(n dt + s’ <Vm&), Vd’Wc(t) dt. (6.14) 0 \nThe associated riemannian metric will be denoted by 6, and L12([0, 11; M) \ncan be shown to be complete as a metric space. From now on, we shall \nalways consider Lr2([0, 11; M) as a complete riemannian manifold.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "黎曼流形 M；路径空间 L²([0,1];M)，其切向量为沿路径的 L² 切向量场。",
+      "source_spans": [
+        {
+          "page": 16,
+          "role": "statement",
+          "start_line": 8,
+          "end_line": 16,
+          "start_offset": 216,
+          "end_offset": 868,
+          "text": "Recall that the riemannian structure defines on M a metric d which is \ncompatible with its manifold topology; namely, given any two points p, 4 \nin the same component of M, define their distance as \nd(p, q) = inf 11’ II WI dt I 0 c E Cm([O, 11; M), c(0) = p, c(l) = ql . \nThe manifold M is assumed to be complete for this metric. This implies in \nparticular that any geodesic, i.e., any Cm path c such that V,C = 0, can be \nextended indefinitely, and is in fact a Cm mapping from [0, +co[ into M. \nHence, for every point p E M, we can define the exponential mapping exp, : \nTIM, + M by exp, x = c(l), where c is the unique geodesic such that c(O) = p \n"
+        },
+        {
+          "page": 20,
+          "role": "statement",
+          "start_line": 20,
+          "end_line": 32,
+          "start_offset": 623,
+          "end_offset": 1444,
+          "text": "Convergence inLr2( [0, l] ; M) implies uniform convergence in C”( [0, I] ; M). \nRecall that there is a Cm-manifold structure, and even a riemannian structure, \non Li2([0, 11; M) compatible with its topology [28, 15, 25, 261. For every \nc E&~([O, 11; n/r), the tangent space TL12([0, 11; M), is canonically isomorphic \nto Li2(7’MJ, so that a tangent vector to Lr2([0, I]; M) at c is an Li2 path c in \nTM over c: \nE: t ++ s(t) where 0) E TM,(t) . (6.13) \nThe riemannian inner product of two tangent vectors 6 and E’ in Lr2( TIM,) \nis given by: \n(53 5% = Jo1 <E(t), 5“(t)>c(n dt + s’ <Vm&), Vd’Wc(t) dt. (6.14) 0 \nThe associated riemannian metric will be denoted by 6, and L12([0, 11; M) \ncan be shown to be complete as a metric space. From now on, we shall \nalways consider Lr2([0, 11; M) as a complete riemannian manifold."
+        }
+      ]
+    },
+    {
+      "id": "n0130",
+      "label": "引理1.2的递归构造",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "引理1.2的证明",
+      "source_text": "Proof. Let us define inductively a sequence (v, , a,) E S, n E N, starting \nwith (or , ur). Suppose (wn , a,) is known. Denote \ns, = e4 4 E s I (f4 4 > (%A 3 %I>> U.8) \nm, = inf{a E Iw 1 (0, u) E S,}. (1.9) \nClearly, m, > m. Define now (v,+~, a,+J to be any point of S,, such that \na, - a,+1 I > Ha, - m,). (1.10) \nAll the sets S,, are closed nonempty, and S,,, C S, for every n. Moreover, \n",
+      "source_page": 2,
+      "source_statement": "Proof. Let us define inductively a sequence (v, , a,) E S, n E N, starting \nwith (or , ur). Suppose (wn , a,) is known. Denote \ns, = e4 4 E s I (f4 4 > (%A 3 %I>> U.8) \nm, = inf{a E Iw 1 (0, u) E S,}. (1.9) \nClearly, m, > m. Define now (v,+~, a,+J to be any point of S,, such that \na, - a,+1 I > Ha, - m,). (1.10) \nAll the sets S,, are closed nonempty, and S,,, C S, for every n. Moreover,",
+      "canonical_statement": "Proof. Let us define inductively a sequence (v, , a,) E S, n E N, starting \nwith (or , ur). Suppose (wn , a,) is known. Denote \ns, = e4 4 E s I (f4 4 > (%A 3 %I>> U.8) \nm, = inf{a E Iw 1 (0, u) E S,}. (1.9) \nClearly, m, > m. Define now (v,+~, a,+J to be any point of S,, such that \na, - a,+1 I > Ha, - m,). (1.10) \nAll the sets S,, are closed nonempty, and S,,, C S, for every n. Moreover,",
+      "mathematical_statement": "Proof. Let us define inductively a sequence (v, , a,) E S, n E N, starting \nwith (or , ur). Suppose (wn , a,) is known. Denote \ns, = e4 4 E s I (f4 4 > (%A 3 %I>> U.8) \nm, = inf{a E Iw 1 (0, u) E S,}. (1.9) \nClearly, m, > m. Define now (v,+~, a,+J to be any point of S,, such that \na, - a,+1 I > Ha, - m,). (1.10) \nAll the sets S,, are closed nonempty, and S,,, C S, for every n. Moreover,",
+      "dependencies": [
+        "n0007",
+        "n0008"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "在引理1.2的闭集 S 与序关系下，递归从给定的 (v_1,a_1) 开始。",
+      "source_spans": [
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 17,
+          "end_line": 23,
+          "start_offset": 978,
+          "end_offset": 1369,
+          "text": "Proof. Let us define inductively a sequence (v, , a,) E S, n E N, starting \nwith (or , ur). Suppose (wn , a,) is known. Denote \ns, = e4 4 E s I (f4 4 > (%A 3 %I>> U.8) \nm, = inf{a E Iw 1 (0, u) E S,}. (1.9) \nClearly, m, > m. Define now (v,+~, a,+J to be any point of S,, such that \na, - a,+1 I > Ha, - m,). (1.10) \nAll the sets S,, are closed nonempty, and S,,, C S, for every n. Moreover, \n"
+        }
+      ]
+    },
+    {
+      "id": "n0131",
+      "label": "递归构造的收敛控制",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "闭且有下界的集合 S 上的引理1.2证明",
+      "source_text": "Clearly, m, > m. Define now (v,+~, a,+J to be any point of S,, such that \na, - a,+1 I > Ha, - m,). (1.10) \nAll the sets S,, are closed nonempty, and S,,, C S, for every n. Moreover, \nwe get from (1.10) \nI a,+, - m,+l I d 4 I a, - m, I < (WY I al - m I . \nHence, for every (w, u) E Snfl , we get, using (1.8): \nI an+, - a I < (WY I al - m I \nd(vn+, , 9 < UP) (l/4 I al - m I . \n(1.11) \n",
+      "source_page": 2,
+      "source_statement": "Clearly, m, > m. Define now (v,+~, a,+J to be any point of S,, such that \na, - a,+1 I > Ha, - m,). (1.10) \nAll the sets S,, are closed nonempty, and S,,, C S, for every n. Moreover, \nwe get from (1.10) \nI a,+, - m,+l I d 4 I a, - m, I < (WY I al - m I . \nHence, for every (w, u) E Snfl , we get, using (1.8): \nI an+, - a I < (WY I al - m I \nd(vn+, , 9 < UP) (l/4 I al - m I . \n(1.11)\nWhich proves that the diameter of S, goes to zero as n + to. As V x R is",
+      "canonical_statement": "Clearly, m, > m. Define now (v,+~, a,+J to be any point of S,, such that \na, - a,+1 I > Ha, - m,). (1.10) \nAll the sets S,, are closed nonempty, and S,,, C S, for every n. Moreover, \nwe get from (1.10) \nI a,+, - m,+l I d 4 I a, - m, I < (WY I al - m I . \nHence, for every (w, u) E Snfl , we get, using (1.8): \nI an+, - a I < (WY I al - m I \nd(vn+, , 9 < UP) (l/4 I al - m I . \n(1.11)\nWhich proves that the diameter of S, goes to zero as n + to. As V x R is",
+      "mathematical_statement": "Clearly, m, > m. Define now (v,+~, a,+J to be any point of S,, such that \na, - a,+1 I > Ha, - m,). (1.10) \nAll the sets S,, are closed nonempty, and S,,, C S, for every n. Moreover, \nwe get from (1.10) \nI a,+, - m,+l I d 4 I a, - m, I < (WY I al - m I . \nHence, for every (w, u) E Snfl , we get, using (1.8): \nI an+, - a I < (WY I al - m I \nd(vn+, , 9 < UP) (l/4 I al - m I . \n(1.11)\nWhich proves that the diameter of S, goes to zero as n + to. As V x R is",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "引理1.2中的闭集 S\\subset V\\times\\mathbb R，有第二坐标下界；从指定初始点开始递归。",
+      "source_spans": [
+        {
+          "page": 2,
+          "role": "proof",
+          "start_line": 17,
+          "end_line": 29,
+          "start_offset": 978,
+          "end_offset": 1571,
+          "text": "Proof. Let us define inductively a sequence (v, , a,) E S, n E N, starting \nwith (or , ur). Suppose (wn , a,) is known. Denote \ns, = e4 4 E s I (f4 4 > (%A 3 %I>> U.8) \nm, = inf{a E Iw 1 (0, u) E S,}. (1.9) \nClearly, m, > m. Define now (v,+~, a,+J to be any point of S,, such that \na, - a,+1 I > Ha, - m,). (1.10) \nAll the sets S,, are closed nonempty, and S,,, C S, for every n. Moreover, \nwe get from (1.10) \nI a,+, - m,+l I d 4 I a, - m, I < (WY I al - m I . \nHence, for every (w, u) E Snfl , we get, using (1.8): \nI an+, - a I < (WY I al - m I \nd(vn+, , 9 < UP) (l/4 I al - m I . \n(1.11) \n"
+        },
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 21,
+          "end_line": 29,
+          "start_offset": 1186,
+          "end_offset": 1571,
+          "text": "Clearly, m, > m. Define now (v,+~, a,+J to be any point of S,, such that \na, - a,+1 I > Ha, - m,). (1.10) \nAll the sets S,, are closed nonempty, and S,,, C S, for every n. Moreover, \nwe get from (1.10) \nI a,+, - m,+l I d 4 I a, - m, I < (WY I al - m I . \nHence, for every (w, u) E Snfl , we get, using (1.8): \nI an+, - a I < (WY I al - m I \nd(vn+, , 9 < UP) (l/4 I al - m I . \n(1.11) \n"
+        },
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 32,
+          "end_line": 32,
+          "start_offset": 1587,
+          "end_offset": 1661,
+          "text": "Which proves that the diameter of S, goes to zero as n + to. As V x R is \n"
+        }
+      ]
+    },
+    {
+      "id": "n0134",
+      "label": "固定端点路径空间的局部拓扑",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "路径空间",
+      "source_text": "As before, we shall denote by M a connected complete riemannian mani- \nfold, byp and q two points of M. Several equivalent definitions of the Sobolev \nmanifold Lr2( [0, l] ; M) h ave been given; see [20,21] and [9]. Let us proceed \nin the following way. If c: [0, l] -+ M is a continuous path, find in [0, l] a \nfinite number of partition points a, = 0, al ,..., a,-, , a, = 1, such that for \n1 < i < n, the image of the ith subinterval c([ui-r , U~]) is contained in the \ndomain K of some chart vr: < + H. Then c belongs to Lr2( [0, 11, M) if and \nonly if (dldt) qi 0 c E L2([ai, , ai]; H) for 1 < i < n. Moreover, we may define \na neighbourhood of c in Lr2([0, 11, M) as th e set of continuons paths c’ such \nthat ~‘([a~-~ , ui]) C K for 1 < i < n and \n< c. (6.1) \nWe endow Lr2([0, l] ; M) with the topology defined by all such neighbour- \nhoods, for E > 0, and we state a preliminary lemma: \n",
+      "source_page": 18,
+      "source_statement": "As before, we shall denote by M a connected complete riemannian mani- \nfold, byp and q two points of M. Several equivalent definitions of the Sobolev \nmanifold Lr2( [0, l] ; M) h ave been given; see [20,21] and [9]. Let us proceed \nin the following way. If c: [0, l] -+ M is a continuous path, find in [0, l] a \nfinite number of partition points a, = 0, al ,..., a,-, , a, = 1, such that for \n1 < i < n, the image of the ith subinterval c([ui-r , U~]) is contained in the \ndomain K of some chart vr: < + H. Then c belongs to Lr2( [0, 11, M) if and \nonly if (dldt) qi 0 c E L2([ai, , ai]; H) for 1 < i < n. Moreover, we may define \na neighbourhood of c in Lr2([0, 11, M) as th e set of continuons paths c’ such \nthat ~‘([a~-~ , ui]) C K for 1 < i < n and \n< c. (6.1) \nWe endow Lr2([0, l] ; M) with the topology defined by all such neighbour- \nhoods, for E > 0, and we state a preliminary lemma:",
+      "canonical_statement": "As before, we shall denote by M a connected complete riemannian mani- \nfold, byp and q two points of M. Several equivalent definitions of the Sobolev \nmanifold Lr2( [0, l] ; M) h ave been given; see [20,21] and [9]. Let us proceed \nin the following way. If c: [0, l] -+ M is a continuous path, find in [0, l] a \nfinite number of partition points a, = 0, al ,..., a,-, , a, = 1, such that for \n1 < i < n, the image of the ith subinterval c([ui-r , U~]) is contained in the \ndomain K of some chart vr: < + H. Then c belongs to Lr2( [0, 11, M) if and \nonly if (dldt) qi 0 c E L2([ai, , ai]; H) for 1 < i < n. Moreover, we may define \na neighbourhood of c in Lr2([0, 11, M) as th e set of continuons paths c’ such \nthat ~‘([a~-~ , ui]) C K for 1 < i < n and \n< c. (6.1) \nWe endow Lr2([0, l] ; M) with the topology defined by all such neighbour- \nhoods, for E > 0, and we state a preliminary lemma:",
+      "mathematical_statement": "As before, we shall denote by M a connected complete riemannian mani- \nfold, byp and q two points of M. Several equivalent definitions of the Sobolev \nmanifold Lr2( [0, l] ; M) h ave been given; see [20,21] and [9]. Let us proceed \nin the following way. If c: [0, l] -+ M is a continuous path, find in [0, l] a \nfinite number of partition points a, = 0, al ,..., a,-, , a, = 1, such that for \n1 < i < n, the image of the ith subinterval c([ui-r , U~]) is contained in the \ndomain K of some chart vr: < + H. Then c belongs to Lr2( [0, 11, M) if and \nonly if (dldt) qi 0 c E L2([ai, , ai]; H) for 1 < i < n. Moreover, we may define \na neighbourhood of c in Lr2([0, 11, M) as th e set of continuons paths c’ such \nthat ~‘([a~-~ , ui]) C K for 1 < i < n and \n< c. (6.1) \nWe endow Lr2([0, l] ; M) with the topology defined by all such neighbour- \nhoods, for E > 0, and we state a preliminary lemma:",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "M为连通完备黎曼流形，p、q为M中两点；路径定义在[0,1]上。",
+      "source_spans": [
+        {
+          "page": 18,
+          "role": "statement",
+          "start_line": 10,
+          "end_line": 22,
+          "start_offset": 425,
+          "end_offset": 1320,
+          "text": "As before, we shall denote by M a connected complete riemannian mani- \nfold, byp and q two points of M. Several equivalent definitions of the Sobolev \nmanifold Lr2( [0, l] ; M) h ave been given; see [20,21] and [9]. Let us proceed \nin the following way. If c: [0, l] -+ M is a continuous path, find in [0, l] a \nfinite number of partition points a, = 0, al ,..., a,-, , a, = 1, such that for \n1 < i < n, the image of the ith subinterval c([ui-r , U~]) is contained in the \ndomain K of some chart vr: < + H. Then c belongs to Lr2( [0, 11, M) if and \nonly if (dldt) qi 0 c E L2([ai, , ai]; H) for 1 < i < n. Moreover, we may define \na neighbourhood of c in Lr2([0, 11, M) as th e set of continuons paths c’ such \nthat ~‘([a~-~ , ui]) C K for 1 < i < n and \n< c. (6.1) \nWe endow Lr2([0, l] ; M) with the topology defined by all such neighbour- \nhoods, for E > 0, and we state a preliminary lemma: \n"
+        }
+      ]
+    },
+    {
+      "id": "n0135",
+      "label": "变分积分泛函的增长与可积性假设",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "变分积分泛函所处的 Sobolev 空间",
+      "source_text": "Consider a borelian function f: 52 x lLP -+ R such that, for almost every \nXEQ \nf(X, 5) 3 0, V[ E UP, (4.12) \n.$ Htf(x, 5) is a P-function, (4.13) \nIfE’(% 01 d a + b I 5 v-l, v!$ E UP, (4.14) \nwhere a and b are given constants. \nMake one more easy assumption \nSW, E We*“: 1 f(x, grad w,,(x)) dx < + co. \n",
+      "source_page": 13,
+      "source_statement": "Consider a borelian function f: 52 x lLP -+ R such that, for almost every \nXEQ \nf(X, 5) 3 0, V[ E UP, (4.12) \n.$ Htf(x, 5) is a P-function, (4.13) \nIfE’(% 01 d a + b I 5 v-l, v!$ E UP, (4.14) \nwhere a and b are given constants. \nMake one more easy assumption \nSW, E We*“: 1 f(x, grad w,,(x)) dx < + co.",
+      "canonical_statement": "Consider a borelian function f: 52 x lLP -+ R such that, for almost every \nXEQ \nf(X, 5) 3 0, V[ E UP, (4.12) \n.$ Htf(x, 5) is a P-function, (4.13) \nIfE’(% 01 d a + b I 5 v-l, v!$ E UP, (4.14) \nwhere a and b are given constants. \nMake one more easy assumption \nSW, E We*“: 1 f(x, grad w,,(x)) dx < + co.",
+      "mathematical_statement": "Consider a borelian function f: 52 x lLP -+ R such that, for almost every \nXEQ \nf(X, 5) 3 0, V[ E UP, (4.12) \n.$ Htf(x, 5) is a P-function, (4.13) \nIfE’(% 01 d a + b I 5 v-l, v!$ E UP, (4.14) \nwhere a and b are given constants. \nMake one more easy assumption \nSW, E We*“: 1 f(x, grad w,,(x)) dx < + co.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "在区域 Ω 上取 Borel 函数 f: Ω×R^N→R，指数 p∈(1,+∞)，a、b 为给定常数；有限能量条件要求存在 w_0∈W_0^{1,p}(Ω)，使积分有限。",
+      "source_spans": [
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 9,
+          "start_offset": 16,
+          "end_offset": 320,
+          "text": "Consider a borelian function f: 52 x lLP -+ R such that, for almost every \nXEQ \nf(X, 5) 3 0, V[ E UP, (4.12) \n.$ Htf(x, 5) is a P-function, (4.13) \nIfE’(% 01 d a + b I 5 v-l, v!$ E UP, (4.14) \nwhere a and b are given constants. \nMake one more easy assumption \nSW, E We*“: 1 f(x, grad w,,(x)) dx < + co. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0136",
+      "label": "Krasnoselskii 连续性定理",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "全局",
+      "source_text": "It remains to prove the continuity of the mapping u -+F’(u). A theorem \nof Krasnoselski [17, Chapt. I, Theorem 2.11 states that, under hypothesis \n(4.14), the mapping \n11 I-+ (W%> (*, grad 4.)) (4.26) \nis continuous fromLP(SZ) intoL*(Q) (l/p + l/q = 1). Moreover, the mapping \n",
+      "source_page": 14,
+      "source_statement": "It remains to prove the continuity of the mapping u -+F’(u). A theorem \nof Krasnoselski [17, Chapt. I, Theorem 2.11 states that, under hypothesis \n(4.14), the mapping \n11 I-+ (W%> (*, grad 4.)) (4.26) \nis continuous fromLP(SZ) intoL*(Q) (l/p + l/q = 1). Moreover, the mapping",
+      "canonical_statement": "It remains to prove the continuity of the mapping u -+F’(u). A theorem \nof Krasnoselski [17, Chapt. I, Theorem 2.11 states that, under hypothesis \n(4.14), the mapping \n11 I-+ (W%> (*, grad 4.)) (4.26) \nis continuous fromLP(SZ) intoL*(Q) (l/p + l/q = 1). Moreover, the mapping",
+      "mathematical_statement": "It remains to prove the continuity of the mapping u -+F’(u). A theorem \nof Krasnoselski [17, Chapt. I, Theorem 2.11 states that, under hypothesis \n(4.14), the mapping \n11 I-+ (W%> (*, grad 4.)) (4.26) \nis continuous fromLP(SZ) intoL*(Q) (l/p + l/q = 1). Moreover, the mapping",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "变分积分泛函的连续可微性论证；需满足本文假设 (4.14)。",
+      "source_spans": [
+        {
+          "page": 14,
+          "role": "statement",
+          "start_line": 16,
+          "end_line": 20,
+          "start_offset": 609,
+          "end_offset": 886,
+          "text": "It remains to prove the continuity of the mapping u -+F’(u). A theorem \nof Krasnoselski [17, Chapt. I, Theorem 2.11 states that, under hypothesis \n(4.14), the mapping \n11 I-+ (W%> (*, grad 4.)) (4.26) \nis continuous fromLP(SZ) intoL*(Q) (l/p + l/q = 1). Moreover, the mapping \n"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_n0001",
+      "inputs": [
+        "n0006",
+        "n0011",
+        "n0012",
+        "n0013",
+        "n0014"
+      ],
+      "outputs": [
+        "n0001"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 1
+    },
+    {
+      "id": "e_n0006",
+      "inputs": [
+        "n0130",
+        "n0131"
+      ],
+      "outputs": [
+        "n0006"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 2
+    },
+    {
+      "id": "e_n0007",
+      "inputs": [],
+      "outputs": [
+        "n0007"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 2
+    },
+    {
+      "id": "e_n0008",
+      "inputs": [],
+      "outputs": [
+        "n0008"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 2
+    },
+    {
+      "id": "e_n0011",
+      "inputs": [],
+      "outputs": [
+        "n0011"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0012",
+      "inputs": [
+        "n0006"
+      ],
+      "outputs": [
+        "n0012"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0013",
+      "inputs": [
+        "n0006",
+        "n0011",
+        "n0012"
+      ],
+      "outputs": [
+        "n0013"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0014",
+      "inputs": [
+        "n0012",
+        "n0013"
+      ],
+      "outputs": [
+        "n0014"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0016",
+      "inputs": [],
+      "outputs": [
+        "n0016"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0017",
+      "inputs": [
+        "n0001"
+      ],
+      "outputs": [
+        "n0017"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0024",
+      "inputs": [
+        "n0017"
+      ],
+      "outputs": [
+        "n0024"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0027",
+      "inputs": [
+        "n0024"
+      ],
+      "outputs": [
+        "n0027"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0031",
+      "inputs": [
+        "n0027"
+      ],
+      "outputs": [
+        "n0031"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0034",
+      "inputs": [],
+      "outputs": [
+        "n0034"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0035",
+      "inputs": [
+        "n0001",
+        "n0039",
+        "n0042",
+        "n0034"
+      ],
+      "outputs": [
+        "n0035"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0039",
+      "inputs": [
+        "n0034"
+      ],
+      "outputs": [
+        "n0039"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 8
+    },
+    {
+      "id": "e_n0042",
+      "inputs": [
+        "n0039"
+      ],
+      "outputs": [
+        "n0042"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 8
+    },
+    {
+      "id": "e_n0054",
+      "inputs": [
+        "n0035"
+      ],
+      "outputs": [
+        "n0054"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0061",
+      "inputs": [
+        "n0024"
+      ],
+      "outputs": [
+        "n0061"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 12
+    },
+    {
+      "id": "e_n0064",
+      "inputs": [
+        "n0135",
+        "n0136"
+      ],
+      "outputs": [
+        "n0064"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 13
+    },
+    {
+      "id": "e_n0074",
+      "inputs": [
+        "n0064",
+        "n0024",
+        "n0054"
+      ],
+      "outputs": [
+        "n0074"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 15
+    },
+    {
+      "id": "e_n0076",
+      "inputs": [
+        "n0001"
+      ],
+      "outputs": [
+        "n0076"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 16
+    },
+    {
+      "id": "e_n0081",
+      "inputs": [],
+      "outputs": [
+        "n0081"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 18
+    },
+    {
+      "id": "e_n0082",
+      "inputs": [],
+      "outputs": [
+        "n0082"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 18
+    },
+    {
+      "id": "e_n0085",
+      "inputs": [
+        "n0129"
+      ],
+      "outputs": [
+        "n0085"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 21
+    },
+    {
+      "id": "e_n0089",
+      "inputs": [
+        "n0076",
+        "n0082",
+        "n0085"
+      ],
+      "outputs": [
+        "n0089"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 22
+    },
+    {
+      "id": "e_n0106",
+      "inputs": [
+        "n0109",
+        "n0110",
+        "n0116",
+        "n0001",
+        "n0124",
+        "n0119"
+      ],
+      "outputs": [
+        "n0106"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 25
+    },
+    {
+      "id": "e_n0109",
+      "inputs": [],
+      "outputs": [
+        "n0109"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 26
+    },
+    {
+      "id": "e_n0110",
+      "inputs": [],
+      "outputs": [
+        "n0110"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 26
+    },
+    {
+      "id": "e_n0116",
+      "inputs": [
+        "n0110"
+      ],
+      "outputs": [
+        "n0116"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 26
+    },
+    {
+      "id": "e_n0119",
+      "inputs": [],
+      "outputs": [
+        "n0119"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 27
+    },
+    {
+      "id": "e_n0124",
+      "inputs": [],
+      "outputs": [
+        "n0124"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 28
+    },
+    {
+      "id": "e_n0128",
+      "inputs": [
+        "n0076"
+      ],
+      "outputs": [
+        "n0128"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 17
+    },
+    {
+      "id": "e_n0129",
+      "inputs": [],
+      "outputs": [
+        "n0129"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 16
+    },
+    {
+      "id": "e_n0130",
+      "inputs": [
+        "n0007",
+        "n0008"
+      ],
+      "outputs": [
+        "n0130"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 2
+    },
+    {
+      "id": "e_n0131",
+      "inputs": [],
+      "outputs": [
+        "n0131"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 2
+    },
+    {
+      "id": "e_n0134",
+      "inputs": [],
+      "outputs": [
+        "n0134"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 18
+    },
+    {
+      "id": "e_n0135",
+      "inputs": [],
+      "outputs": [
+        "n0135"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 13
+    },
+    {
+      "id": "e_n0136",
+      "inputs": [],
+      "outputs": [
+        "n0136"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 14
+    }
+  ]
+}

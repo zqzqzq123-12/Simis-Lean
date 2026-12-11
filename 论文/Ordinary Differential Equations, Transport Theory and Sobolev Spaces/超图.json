@@ -1,0 +1,1221 @@
+{
+  "title": "Ordinary Differential Equations, Transport Theory and Sobolev Spaces",
+  "nodes": [
+    {
+      "id": "n0001",
+      "label": "自治常微分方程初值问题",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "一般背景",
+      "source_text": "f( = b(X) for tER, X(0) = x~ N (1) \n",
+      "source_page": 1,
+      "source_statement": "f( = b(X) for tER, X(0) = x~ N (1)",
+      "canonical_statement": "f( = b(X) for tER, X(0) = x~ N (1)",
+      "mathematical_statement": "f( = b(X) for tER, X(0) = x~ N (1)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "自治向量场 b。",
+      "source_spans": [
+        {
+          "page": 1,
+          "role": "statement",
+          "start_line": 33,
+          "end_line": 33,
+          "start_offset": 1984,
+          "end_offset": 2020,
+          "text": "f( = b(X) for tER, X(0) = x~ N (1) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0017",
+      "label": "重整化解的定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "输运方程(11)",
+      "source_text": "We now turn to the notion of renormalized solutions of (11). We will say that \nu6L~(O, T; L ~ is a renormalized solution of (1 l) if the following holds \nOtfl(u ) - b\" Vff(u) + cuff'(u) = 0 in (0, T)  ~N (30) \nfor all ffe C~(~), ff and fl'(1 + Itl) -x are bounded on ~ and fl vanishes near 0. We \nwill call such functions ff admissible functions. Observe that these conditions imply \nthat \nfl(u) and ufl'(u)~L~(O, T;L~(~N)). \nAnd, of course, u E L ~ (0, T; L ~ will be a renormalized solution of(l l) correspond- \ning to the initial condition u ~ (given) in L ~ if ff(u) solves (30) with fl(u ~ as initial \n",
+      "source_page": 11,
+      "source_statement": "We now turn to the notion of renormalized solutions of (11). We will say that \nu6L~(O, T; L ~ is a renormalized solution of (1 l) if the following holds \nOtfl(u ) - b\" Vff(u) + cuff'(u) = 0 in (0, T)  ~N (30) \nfor all ffe C~(~), ff and fl'(1 + Itl) -x are bounded on ~ and fl vanishes near 0. We \nwill call such functions ff admissible functions. Observe that these conditions imply \nthat \nfl(u) and ufl'(u)~L~(O, T;L~(~N)). \nAnd, of course, u E L ~ (0, T; L ~ will be a renormalized solution of(l l) correspond- \ning to the initial condition u ~ (given) in L ~ if ff(u) solves (30) with fl(u ~ as initial",
+      "canonical_statement": "We now turn to the notion of renormalized solutions of (11). We will say that \nu6L~(O, T; L ~ is a renormalized solution of (1 l) if the following holds \nOtfl(u ) - b\" Vff(u) + cuff'(u) = 0 in (0, T)  ~N (30) \nfor all ffe C~(~), ff and fl'(1 + Itl) -x are bounded on ~ and fl vanishes near 0. We \nwill call such functions ff admissible functions. Observe that these conditions imply \nthat \nfl(u) and ufl'(u)~L~(O, T;L~(~N)). \nAnd, of course, u E L ~ (0, T; L ~ will be a renormalized solution of(l l) correspond- \ning to the initial condition u ~ (given) in L ~ if ff(u) solves (30) with fl(u ~ as initial",
+      "mathematical_statement": "We now turn to the notion of renormalized solutions of (11). We will say that \nu6L~(O, T; L ~ is a renormalized solution of (1 l) if the following holds \nOtfl(u ) - b\" Vff(u) + cuff'(u) = 0 in (0, T)  ~N (30) \nfor all ffe C~(~), ff and fl'(1 + Itl) -x are bounded on ~ and fl vanishes near 0. We \nwill call such functions ff admissible functions. Observe that these conditions imply \nthat \nfl(u) and ufl'(u)~L~(O, T;L~(~N)). \nAnd, of course, u E L ~ (0, T; L ~ will be a renormalized solution of(l l) correspond- \ning to the initial condition u ~ (given) in L ~ if ff(u) solves (30) with fl(u ~ as initial",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "针对方程(11)；u属于文中定义的局部L∞时空函数类。可容许函数满足文中列出的光滑性、有界性及在0附近消失条件；带初值的定义另要求各可容许函数复合后的初值为给定初值的复合。",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 8,
+          "end_line": 16,
+          "start_offset": 530,
+          "end_offset": 1138,
+          "text": "We now turn to the notion of renormalized solutions of (11). We will say that \nu6L~(O, T; L ~ is a renormalized solution of (1 l) if the following holds \nOtfl(u ) - b\" Vff(u) + cuff'(u) = 0 in (0, T)  ~N (30) \nfor all ffe C~(~), ff and fl'(1 + Itl) -x are bounded on ~ and fl vanishes near 0. We \nwill call such functions ff admissible functions. Observe that these conditions imply \nthat \nfl(u) and ufl'(u)~L~(O, T;L~(~N)). \nAnd, of course, u E L ~ (0, T; L ~ will be a renormalized solution of(l l) correspond- \ning to the initial condition u ~ (given) in L ~ if ff(u) solves (30) with fl(u ~ as initial \n"
+        }
+      ]
+    },
+    {
+      "id": "n0018",
+      "label": "重整化解的一致性、存在唯一性",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "输运方程；有限时间区间",
+      "source_text": "Theorem 11.3. We assume (*) and (**). \n1) (Consistency). Let u6L~(0, T;LV(~N)) and let b~Ll(0, T;Lp(~N)) with \n1 < p < ~. Ifu is a renormalized solution of(11), then u is a solution of(l 1). Ifu is a \nsolution of (11) and b ~ L 1(0, T; W~J(~N)), then u is a renormalized solution. \n2) (Existence and uniqueness). Let u~176 then there exists a unique \nrenormalized solution u of (11) in L~(O, T; L~ corresponding to the initial \ncondition u ~ Furthermore, u6C([O, T];L~ u6C([0, T];LP(RN)) if \nu~ ~ LP(~ N) for some 1 < p < ~ and \nueL~(O, T; L~(RN)) c~ C([0, T]; Lfoc(~N)) (Vp < ~) if u~ \nFinally, the following identity holds for all fl6 C(~) bounded and vanishing near 0 \nd ~ ff(u)dx+ ~ cuff'(u)+divbff(u)dx 0, a.e. on(0, T). (31) dt ~= ~= \nThe next result is a stability result which corresponds to the case when c = 0. \nWe will indicate briefly after the proof of all these results how stability results may \nbe obtained in the general case by a simple trick (reducing the general case to the \ncase when e = 0). \n",
+      "source_page": 11,
+      "source_statement": "Theorem 11.3. We assume (*) and (**). \n1) (Consistency). Let u6L~(0, T;LV(~N)) and let b~Ll(0, T;Lp(~N)) with \n1 < p < ~. Ifu is a renormalized solution of(11), then u is a solution of(l 1). Ifu is a \nsolution of (11) and b ~ L 1(0, T; W~J(~N)), then u is a renormalized solution. \n2) (Existence and uniqueness). Let u~176 then there exists a unique \nrenormalized solution u of (11) in L~(O, T; L~ corresponding to the initial \ncondition u ~ Furthermore, u6C([O, T];L~ u6C([0, T];LP(RN)) if \nu~ ~ LP(~ N) for some 1 < p < ~ and \nueL~(O, T; L~(RN)) c~ C([0, T]; Lfoc(~N)) (Vp < ~) if u~ \nFinally, the following identity holds for all fl6 C(~) bounded and vanishing near 0 \nd ~ ff(u)dx+ ~ cuff'(u)+divbff(u)dx 0, a.e. on(0, T). (31) dt ~= ~= \nThe next result is a stability result which corresponds to the case when c = 0. \nWe will indicate briefly after the proof of all these results how stability results may \nbe obtained in the general case by a simple trick (reducing the general case to the \ncase when e = 0).",
+      "canonical_statement": "Theorem 11.3. We assume (*) and (**). \n1) (Consistency). Let u6L~(0, T;LV(~N)) and let b~Ll(0, T;Lp(~N)) with \n1 < p < ~. Ifu is a renormalized solution of(11), then u is a solution of(l 1). Ifu is a \nsolution of (11) and b ~ L 1(0, T; W~J(~N)), then u is a renormalized solution. \n2) (Existence and uniqueness). Let u~176 then there exists a unique \nrenormalized solution u of (11) in L~(O, T; L~ corresponding to the initial \ncondition u ~ Furthermore, u6C([O, T];L~ u6C([0, T];LP(RN)) if \nu~ ~ LP(~ N) for some 1 < p < ~ and \nueL~(O, T; L~(RN)) c~ C([0, T]; Lfoc(~N)) (Vp < ~) if u~ \nFinally, the following identity holds for all fl6 C(~) bounded and vanishing near 0 \nd ~ ff(u)dx+ ~ cuff'(u)+divbff(u)dx 0, a.e. on(0, T). (31) dt ~= ~= \nThe next result is a stability result which corresponds to the case when c = 0. \nWe will indicate briefly after the proof of all these results how stability results may \nbe obtained in the general case by a simple trick (reducing the general case to the \ncase when e = 0).",
+      "mathematical_statement": "Theorem 11.3. We assume (*) and (**). \n1) (Consistency). Let u6L~(0, T;LV(~N)) and let b~Ll(0, T;Lp(~N)) with \n1 < p < ~. Ifu is a renormalized solution of(11), then u is a solution of(l 1). Ifu is a \nsolution of (11) and b ~ L 1(0, T; W~J(~N)), then u is a renormalized solution. \n2) (Existence and uniqueness). Let u~176 then there exists a unique \nrenormalized solution u of (11) in L~(O, T; L~ corresponding to the initial \ncondition u ~ Furthermore, u6C([O, T];L~ u6C([0, T];LP(RN)) if \nu~ ~ LP(~ N) for some 1 < p < ~ and \nueL~(O, T; L~(RN)) c~ C([0, T]; Lfoc(~N)) (Vp < ~) if u~ \nFinally, the following identity holds for all fl6 C(~) bounded and vanishing near 0 \nd ~ ff(u)dx+ ~ cuff'(u)+divbff(u)dx 0, a.e. on(0, T). (31) dt ~= ~= \nThe next result is a stability result which corresponds to the case when c = 0. \nWe will indicate briefly after the proof of all these results how stability results may \nbe obtained in the general case by a simple trick (reducing the general case to the \ncase when e = 0).",
+      "dependencies": [
+        "n0017"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "输运方程 (11)，有限时间区间 (0,T)，假设 (*)、(**)；重整化解及初值按 (30) 的定义理解。",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 19,
+          "end_line": 40,
+          "start_offset": 1282,
+          "end_offset": 2773,
+          "text": "We will prove Theorems II.3 and Theorem II.4 in several steps: first of all, we \nprove part 1) of Theorem II.3 and the uniqueness statement of part 2) in the case \nwhen c = 0. Then, we will prove Theorem II.4 in two steps. Next, we prove the \nexistence statement of part 2) in Theorem II.3. Finally, we will explain how to \nrecover the general case from the case when c = 0. \nStep 1. In order to prove part 1) of Theorem II.3, we first recall that solutions of \n(11) (in distributions sense) are renormalized solutions of (11) when b~Ll(0, T; \nW1j), a fact which has been shown already (see Corollary II.2 and (24) in \nparticular). Next, if u is a renormalized solution of(11) and u E L ~ (0, T; L p) then u is \na solution of (11): indeed, one just needs to choose a sequence of admissible \nfunctions ft, such that \n[fl,(t)l ~ It] and ft, ~ t uniformly on compact sets of ~. n \nThen, (11) follows from (30) by easy measure theory considerations. \nNext, the uniqueness assertion in part 2) of Theorem II.3 also follows from \nTheorem II.2 when c -- 0 since fl(u) is then a solution of (11) in L~(0, T; L 1 c~ L~176 \nTherefore, fl(u) is unique and since this holds for all admissible fl we deduce easily \nthat \nuloo>lul>o = vl| a.e., 1,= o = lv=oa.e., \nlu= = lv= \ni.e. u = v a.e., if u, v are two renormalized solutions. Observe also that all the \ncontinuity in time statements and the identity (31) contained in part 2) of Theorem \n11.3 follow in the same way from Corollaries II.1 and 11.2."
+        },
+        {
+          "page": 16,
+          "role": "proof",
+          "start_line": 7,
+          "end_line": 16,
+          "start_offset": 398,
+          "end_offset": 965,
+          "text": "Step 5. Reduction to the case when c = 0 \nLet aeLl(0, T; L~(~N)). In view of (*) and (**), there exists a unique solution \n---b'Vq~=a on (0, T) x~N, 4~]t=o=0On ~u (41) & \n(see Corollary II.1 and II.2). \nThen, the reduction of the general case to the case when c = 0 follows \n.immediately from the following. \nLemma II.2. Let (b,c) satisfy (*) and (**). Let u~ ~ Then, u~L~(O, T;L ~ \nis a renormalized solution of (11)for the initial condition u ~ if and only if e-~u is \na renormalized solution of (11) with (b, c) replaced by (b, a+c)for the initial \ncondition Uo. \n"
+        },
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 18,
+          "end_line": 32,
+          "start_offset": 1204,
+          "end_offset": 2219,
+          "text": "Theorem 11.3. We assume (*) and (**). \n1) (Consistency). Let u6L~(0, T;LV(~N)) and let b~Ll(0, T;Lp(~N)) with \n1 < p < ~. Ifu is a renormalized solution of(11), then u is a solution of(l 1). Ifu is a \nsolution of (11) and b ~ L 1(0, T; W~J(~N)), then u is a renormalized solution. \n2) (Existence and uniqueness). Let u~176 then there exists a unique \nrenormalized solution u of (11) in L~(O, T; L~ corresponding to the initial \ncondition u ~ Furthermore, u6C([O, T];L~ u6C([0, T];LP(RN)) if \nu~ ~ LP(~ N) for some 1 < p < ~ and \nueL~(O, T; L~(RN)) c~ C([0, T]; Lfoc(~N)) (Vp < ~) if u~ \nFinally, the following identity holds for all fl6 C(~) bounded and vanishing near 0 \nd ~ ff(u)dx+ ~ cuff'(u)+divbff(u)dx 0, a.e. on(0, T). (31) dt ~= ~= \nThe next result is a stability result which corresponds to the case when c = 0. \nWe will indicate briefly after the proof of all these results how stability results may \nbe obtained in the general case by a simple trick (reducing the general case to the \ncase when e = 0). \n"
+        }
+      ]
+    },
+    {
+      "id": "n0019",
+      "label": "重整化解的稳定性",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "输运方程；有限时间区间",
+      "source_text": "Theorem 11.4. (Stability). Let b,, c,~L~(0, T; L~oc) be such that \ndivb. ELl(0, T;Llo~) and b,,c,,divb, converges as n goes to ~ to b, 0, divb \n(respectively) in LI(0, T; Llto~) where b satisfies (*) and (**) (with e = 0). Let u ~ be a \nbounded sequence in L~(0, T; L ~ such that u = is a renormalized solution of(11) with \n0 (b, c) replaced by (b., c.) corresponding to an initial condition u ~ E L ~ Assume that u, \nconverges in L~ as n goes to oo to some u~ ~ L ~",
+      "source_page": 11,
+      "source_statement": "Theorem 11.4. (Stability). Let b,, c,~L~(0, T; L~oc) be such that \ndivb. ELl(0, T;Llo~) and b,,c,,divb, converges as n goes to ~ to b, 0, divb \n(respectively) in LI(0, T; Llto~) where b satisfies (*) and (**) (with e = 0). Let u ~ be a \nbounded sequence in L~(0, T; L ~ such that u = is a renormalized solution of(11) with \n0 (b, c) replaced by (b., c.) corresponding to an initial condition u ~ E L ~ Assume that u, \nconverges in L~ as n goes to oo to some u~ ~ L ~",
+      "canonical_statement": "Theorem 11.4. (Stability). Let b,, c,~L~(0, T; L~oc) be such that \ndivb. ELl(0, T;Llo~) and b,,c,,divb, converges as n goes to ~ to b, 0, divb \n(respectively) in LI(0, T; Llto~) where b satisfies (*) and (**) (with e = 0). Let u ~ be a \nbounded sequence in L~(0, T; L ~ such that u = is a renormalized solution of(11) with \n0 (b, c) replaced by (b., c.) corresponding to an initial condition u ~ E L ~ Assume that u, \nconverges in L~ as n goes to oo to some u~ ~ L ~",
+      "mathematical_statement": "Theorem 11.4. (Stability). Let b,, c,~L~(0, T; L~oc) be such that \ndivb. ELl(0, T;Llo~) and b,,c,,divb, converges as n goes to ~ to b, 0, divb \n(respectively) in LI(0, T; Llto~) where b satisfies (*) and (**) (with e = 0). Let u ~ be a \nbounded sequence in L~(0, T; L ~ such that u = is a renormalized solution of(11) with \n0 (b, c) replaced by (b., c.) corresponding to an initial condition u ~ E L ~ Assume that u, \nconverges in L~ as n goes to oo to some u~ ~ L ~",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "有限时间区间 (0,T)；极限系数满足 (*)、(**) 且 c=0；具体收敛及紧性假设见定理 II.4。",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 19,
+          "end_line": 23,
+          "start_offset": 1282,
+          "end_offset": 1658,
+          "text": "We will prove Theorems II.3 and Theorem II.4 in several steps: first of all, we \nprove part 1) of Theorem II.3 and the uniqueness statement of part 2) in the case \nwhen c = 0. Then, we will prove Theorem II.4 in two steps. Next, we prove the \nexistence statement of part 2) in Theorem II.3. Finally, we will explain how to \nrecover the general case from the case when c = 0. \n"
+        },
+        {
+          "page": 13,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 35,
+          "start_offset": 74,
+          "end_offset": 2165,
+          "text": "Step 2. Pointwise stability \nWe now wish to show, under the assumptions of part 1) of Theorem II.4, that u. \nconverges a.e. on (0, T) x ~N to u or that for any admissible fl, fl(u.) converges a.e. \non (0, T)  ~ to fl(u). We thus fix such a/3 and denote by v. = fl(u.). Observe that \nv. is bounded in L~(0, T; L 1 c~ L ~) and solves \n0v. \n& b.\" Vxv. + c.u.fl'(u.) = 0 in (0, T) x ~N (32) \no fl(u~ Remarking that f12 is still admissible, using the definition while v. It = o = v. = \nof renormalized solutions, we see that w. = v 2 ~L~(0, T; L 1 ~ L ~) solves \n~w. b.\" Vxw. + 2c.u.v.fl'(u.) = 0 in (0, T)  ~N (33) \nc~t \nand %1, = o = (v~ 2. \nWithout loss of generality, we may assume that v. and w. converge weakly (say \nin L~'((O, T) x ~N) *) to v and weLl'(O, T; L 1 ~L~(~)) which are solutions of \n(11) (in distributions sense) in view of the assumed convergences of b\", c\", div b\". In \naddition, v and w correspond respectively to the initial conditions fl(u ~ and/3(u~ 2 \no converges to u ~ in L~ since u. \nThen, in view of part 1) of Theorem II.3, v is a renormalized solution of(1 I) and \nthus v 2 is a solution of (11) corresponding to the initial condition (v~ 2 =/3(u~ \nindeed, recall that c -- 0 here and that one just has to let the admissible nonlinearity \nin (30) go to t 2. Therefore, by the uniqueness result Theorem II.2, v 2 - w. But this \nmeans that \nv, 2 --* v 2 weakly in L~176 T) x ~N)_ . \nhence v. converges in L2(0, T; L2oc) to v, therefore in measure. Recalling that \nv. =/3(u.) and /3 is an arbitrary admissible function, we see easily by varying/3 \namong a countable collection of such admissible functions flk such that \n/3k=O if Itl _-<~, 0<B~,(t) if It[>~ \n/3;,(0(1 + Itl)-1, /3k are bounded on R \nthat u, has to converge in measure to some u. But then v, has to converge to fl(u). \nHence v =/3(u) and u is a renormalized solution of(11) corresponding to the initial \ncondition u ~ (and thus is unique). \nStep 3. Conclusion of the proof of Theorem 11.4 \nThere only remains to show that convergences are uniform in t and global when the \ndata converge globally. \n"
+        },
+        {
+          "page": 14,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 35,
+          "start_offset": 33,
+          "end_offset": 2251,
+          "text": "converge respectively to fl(u) and 7(u) in LP(O, T; Lfor for all 1 ~ p < ~ where \n7 =/12. Furthermore, choosing qSg as in the proof of Theorem II.2, we see that \nd ~ 2(u,)(ORdX + ~ {c.u,y,(u,)+divb,y(u,)}4oR+y(u,)b.V(aRd x O. dt ~ ~ \nAnd one deduces easily that \nd [ 7(u\")ORdx--* ~ {divb~gR + b'VOR})'(u)dx in L~(0, T). n ~N \nTherefore, since u is a renormalized solution of (11), \nfl(u.)~(o,,dx --, ~ fl(ufcbRax, n Nr,\" NN uniformly in [0, T] \nand \nfl(u.(t.))2(ORdX+ ~ fl(u(t))2dPRdX, if t,~t in [0, T]. (34) \nN N NN \nOn the other hand, for any bounded ball BR, one checks easily using (30) that fl(u,) \nis relatively compact in C([0, T]; H-S(Bg)) for some large s > 0 (independent of n). \nTherefore, if t, V t in [0, T], fl(u,(t,)) 7 fl(u(t)) in H-S(BR) for all R < o% and thus \nweakly in L2(BR). Then, in view of (34), fl(u.(t.))~ fl(u(t)) in L2(BR). Since \nfl(u)eC([O, T]; LP) (v 1 __< p < oo), this implies that fl(u.) ~ fl(u) in C([0, T]; L2oc). \nOne proves in a similar fashion the remaining assertions of Theorem II.4 \nconcerning the L p convergences at least when p > 1 replacing fl(u,) 2 by [u,[ p, or the \nglobal convergences (again when p > 1). One just has to notice that when c, = 0, L p \nbounds may be obtained using (31) to deduce \nd I {(lu,,L--2)+AM} pdx <= C I {(lu.l -2)+ AM} pdx dt ~N R~ \nwhich yields a L~(0, T; L p) bound upon letting 2 go to 0 and M go to ~. \nThere just remains to show the local and global convergences in L 1. In both \ncases, observing that u;, u,- are also renormalized solutions, we deduce that we \nmay assume without loss of generality that u., u are nonnegative. Next, by the \nconvergences proved above, we see that in the local situation \n(U.--2)+A M ~(u--2)+/\\M in C([0, T]; Lion) (35) \nfor all 2 > 0, M < oo. But then the assumption on weak L]oc compactness implies \nthat, for all R < oo, we have \nsup~ lu.llI..I>>_Mdx~O asM~+~. (36) \nt, n B R \nCombining (35) and (36), it is easy to deduce the convergence in C([0, T]; L~o~). \nIn the global situation, we want to show that, for any sequence t. in [0, T] \nconverging to some t, u.(t.) converges in L 1 to u(t). This is clearly enough since \nueC([-0, T]; L1). Since u. converges to u in C([0, T]; L~ we already know that"
+        },
+        {
+          "page": 15,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 16,
+          "start_offset": 74,
+          "end_offset": 756,
+          "text": "u,(t.) converges to u(t) in measure or to simplify the presentation almost every- \nwhere (extract a subsequence if necessary). On the other hand, because of (31), we \nhave \ntn \ne-\"\"\")u.(t,)dx+ ~ ~ {c.+divb.+a'(t)}e-a~~ dtdx=O (37) \ne-~ dx + i ~ {divb + a' } e-~ dt dx = 0 t3S) \n[~N 0 ~N \nfor any function a ~ W L ~ (0, T). And we choose a such that \na(O)=O,a'(t)+c,+divb,>O a.e. on (0, T) R N. \nThen, by Fatou's lemma (recalling that u,, u > 0), we deduce that \nu.(t.)dx ~ ~ u(t)dx. ~N ~N \nAnd recalling a standard exercise in measure theory we conclude: \n(39) \nlu.(t.) - u(t)l dx = ~ u.(t.) - u(t)dx + 2 ~ (u.(t.) - u(t))- dx \nand (u,(t,)- u(t))- ~ 0 in L 1 by Lebesgue's lemma. \n"
+        },
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 33,
+          "end_line": 38,
+          "start_offset": 2219,
+          "end_offset": 2685,
+          "text": "Theorem 11.4. (Stability). Let b,, c,~L~(0, T; L~oc) be such that \ndivb. ELl(0, T;Llo~) and b,,c,,divb, converges as n goes to ~ to b, 0, divb \n(respectively) in LI(0, T; Llto~) where b satisfies (*) and (**) (with e = 0). Let u ~ be a \nbounded sequence in L~(0, T; L ~ such that u = is a renormalized solution of(11) with \n0 (b, c) replaced by (b., c.) corresponding to an initial condition u ~ E L ~ Assume that u, \nconverges in L~ as n goes to oo to some u~ ~ L ~"
+        }
+      ]
+    },
+    {
+      "id": "n0027",
+      "label": "输运方程对偶公式",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "输运方程",
+      "source_text": "a \n~-b.V~+c~fl'(~) = r~ in (0, T) x R N , (46) \n",
+      "source_page": 19,
+      "source_statement": "a \n~-b.V~+c~fl'(~) = r~ in (0, T) x R N , (46)",
+      "canonical_statement": "a \n~-b.V~+c~fl'(~) = r~ in (0, T) x R N , (46)",
+      "mathematical_statement": "a \n~-b.V~+c~fl'(~) = r~ in (0, T) x R N , (46)",
+      "dependencies": [
+        "n0017"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "(b,c) 满足 (*)、(**)，1<p≤∞，q=p/(p−1)，u、v 为相应重整化解。",
+      "source_spans": [
+        {
+          "page": 19,
+          "role": "proof",
+          "start_line": 18,
+          "end_line": 41,
+          "start_offset": 923,
+          "end_offset": 1891,
+          "text": "Proof Formally, the above result is nothing but an integration by parts and so we \nneed to justify once more these formal manipulations. To this end, we take an \nadmissible function fl and use the regularizing result Theorem II.1 to deduce \na \n~-b.V~+c~fl'(~) = r~ in (0, T) x R N , (46) \n~?tg~ - b- Vg~ - (c + div b) vfl'(v) = s~ +f in (0, T) x NN (47) \nwhere ~i = fl(u), 17= fl(v), ~= 6*p~, ~ = O*p~ and r~, s~0 in LI(0, T; L~o~). \nIntroducing ~b R as in the proof of Theorem II.2, we may now multiply (46) by g~b R, \nintegrate by parts and use (47) to deduce \nT \na~(r)g~(r)~Rdx- ~ g~(O)g~(O)r~gdx = ~ I (f + s~)~gdtdx + \nT \n+ ~ I r~rS~b, - bVqSR~g ~ + (c + div b)vfl'(v)O.~.(o~ dt dx + \n0 NN \nT \n- I I C6fl'(6)O~4)R + div b U~V~4)R dt dx. \n0 ~u \nThen, we may let e go to 0 and then argue as in the proof of Theorem II.2 letting R \ngo to oo to obtain \nT \nI n(T)~(r)dx - I ~(0)~(0) = I S f6 + (c + div b)vfl'(v)~ + NN NN 0 N N \nT \n-- ~ ~ c~fl'(O)g+ divbOgdtdx . \n0 NN"
+        },
+        {
+          "page": 20,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 3,
+          "start_offset": 0,
+          "end_offset": 163,
+          "text": "530 R.J. DiPerna and P.L. Lions \nFinally, in order to conclude we just have to let fl converge to ill(t) = t (imposing \nthat ]fl(t)[ < t, Ifl'(t)[ _-< 1 on R). A \n"
+        },
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 21,
+          "end_line": 22,
+          "start_offset": 1164,
+          "end_offset": 1212,
+          "text": "a \n~-b.V~+c~fl'(~) = r~ in (0, T) x R N , (46) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0029",
+      "label": "散度自由自治场假设",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "自治散度自由情形",
+      "source_text": "b ~ wlio~ 1 (~N), div b = 0 a.e. on ~N , (48) \n",
+      "source_page": 22,
+      "source_statement": "b ~ wlio~ 1 (~N), div b = 0 a.e. on ~N , (48)",
+      "canonical_statement": "b ~ wlio~ 1 (~N), div b = 0 a.e. on ~N , (48)",
+      "mathematical_statement": "b ~ wlio~ 1 (~N), div b = 0 a.e. on ~N , (48)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "自治向量场；与 (49) 的增长条件共同用于定理 III.1。",
+      "source_spans": [
+        {
+          "page": 22,
+          "role": "statement",
+          "start_line": 5,
+          "end_line": 5,
+          "start_offset": 206,
+          "end_offset": 253,
+          "text": "b ~ wlio~ 1 (~N), div b = 0 a.e. on ~N , (48) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0032",
+      "label": "散度自由自治方程的流存在唯一性",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "自治散度自由情形",
+      "source_text": "satisfying (51), (52), (53). In addition, X satisfies \nri(X)c Lloc(~u; C([~)), for all admissible ri (54) \n",
+      "source_page": 23,
+      "source_statement": "satisfying (51), (52), (53). In addition, X satisfies \nri(X)c Lloc(~u; C([~)), for all admissible ri (54)",
+      "canonical_statement": "satisfying (51), (52), (53). In addition, X satisfies \nri(X)c Lloc(~u; C([~)), for all admissible ri (54)",
+      "mathematical_statement": "satisfying (51), (52), (53). In addition, X satisfies \nri(X)c Lloc(~u; C([~)), for all admissible ri (54)",
+      "dependencies": [
+        "n0029",
+        "n0073",
+        "n0019",
+        "n0018"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "假设 (48)、(49)；结论包含 (51)–(55)，(50) 仅用于额外正则性。\n原文沿用的对象：n0001",
+      "source_spans": [
+        {
+          "page": 23,
+          "role": "context",
+          "start_line": 9,
+          "end_line": 30,
+          "start_offset": 555,
+          "end_offset": 1885,
+          "text": "Proof. Step 1 (Existence) \nWe regularize b as usual: set b~ = b \f9 Pc. By Cauchy-Lipschitz theorem, there exists \na unique smooth map X~ on R  R u satisfying \n0X~ -b(X~) on Rx~N, X~l,:o=X on ~N. (56) ?,t \nIn addition, (51) and (53) hold for X~ (of course (53) holds now everywhere) and for \neach u~ ~ (or in s u~ is the unique (renormalized) solution of \n~u~ -b,'Vu~ in ~x~N, u,l,=o=U~ on ~N. (57) 0t \nIn particular, X~ solves \n0X~ -b~'VX~ in ~x~N, X~l,=o=X on~N. (58) at \nNext, choosing rio(Z) = z(1 + IzI2) -1/2 Log(1 + ]z] 2) for ze ~?e we deduce that \n~rio(X~) = b~'V(rio(X~)) = Vrio(X,)'b(X~) in IR x RN. (59) \nSince ]Vrio(z)'b(z)] < C ]b(z)J we deduce from (49) and (51) that : 1 + ]zl' \nc~ ~(rio(X~)) is bounded in L~~ L* + L ~176 and belongs \nto a relatively compact set of L~176 - T, T; L~(BR)) (VR, T< oo) (60) \nIn particular, rio(X~) is bounded in L~176 L~or \nWe may then use the stability results to deduce that X~ converges as e goes to 0, \nin C([- T, T]; Lff (V Te (0, m)) to X which satisfies (52). In addition, choosing first \nu ~ in ~(~N), using the stability results and then approximating general u ~ in L ~ we \nsee that for all u ~ e L ~ (or/7), u~ is the unique renormalized solution of(l 1) with \nc _= 0 for the initial condition u ~ In particular, we deduce that for all u ~ e ~(~N) \nS u~ t,x))dx= ~ u~ Vt~"
+        },
+        {
+          "page": 24,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 31,
+          "start_offset": 0,
+          "end_offset": 1514,
+          "text": "534 R.J. DiPerna and P.L. Lions \ntherefore (51) holds. The uniqueness of renormalized solutions also yields the group \nproperty (53). \nBecause of (51), (52) yields \n0 O-~fl(X)eL~(N; L 1 + L ~) . (61) \nSince L~(I~; L 1 + L ~) ~ L~oc(Nu; L~oc(N)), we deduce that \nfl(X)eL]oc(~u; W~gc'(~)) ~ L~oc(~u; C(~)). \nThen, (60) also yields \n0 L ~ ~flo(X) e L'~ (N; +L ~ ) (62) \nL 1 t~N. from which we deduce as above that flo(X)e ~oc~ , C(R)). In particular, for \nalmost all x sN N, po(X)~C(N) and since t ~~Log(1 +t 2) is strictly \nx/l+t ~ \nincreasing on [0, oo) we deduce that X \f9 C(N). \nNext, we show the claim contained in (55) about the time continuity of b(X) for \nalmost all x e NN. In order to do so, we first choose t) s C ~ (N) such that 0 > 0 on R, \n0 is even and \ntp(lzl)lDb=(z)[ <= fl2(z)eLl+(~N), for all ~e[0, 1] (63) \n[~P'(Iz[)l [b~l Log(1 + Ibm{) < fl~(z)eL~+(~u), for all ~e[0, 13. (64) \nThe existence of such a qJ is a simple consequence of the fact that Db e L~or ~) and N \nthus Ibl eL~- 1 (~u) by Sobolev embeddings therefore Ib[ Log(1 + ]bl)eL~or \nThen, we compute \n{ ~,(X=)~o(b=(X=))} = b~ \"Vq, iX=)~o(b=(X=)) \n+ t~(X~).Vflo(b=(X~))\" nb=(X~)'b~(X=) \ntherefore in view of (63) and (64) \n~ {tp(X~)flo(b~(X=))} < fl(X~) \nwhere fl(z) = fl~ + f12 6L~+(~N) . Since X~ is measure preserving, this yields \n~{O(X=)flo(b=(X~))} is bounded in L~(N; L ~) and belongs \nto a relatively weakly compact set of L~(-T, T; L ~ (B~))(u R, T < oo). \nThen, letting e go to 0, we deduce \n0 Ot {O(X)fl~ e L~(~; L 1 (~u)) (65)"
+        },
+        {
+          "page": 25,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 33,
+          "start_offset": 0,
+          "end_offset": 1737,
+          "text": "Ordinary differential equations, transport theory and Sobolev spaces 535 \nand exactly as before we deduce that, for almost all xe~ N, tp(X)flo(b(X)) is \ncontinuous on R and thus, in view of the previous proofs, b(X) is continuous on R. \nAt this stage, proving that the ODE holds for almost all x ~ ~N is easy: use (52) \nin integral form, let fl go to the identity mapping, use the a.e. in x temporal \ncontinuity to deduce the integral form of the equation... \nWe conclude Step 1 by showing that XeL~'or C(~))if b satisfies (50) i.e. \nb = b I + b 2 where b~ eLP([~N), b2(1 + Ixl)-* ~ L~(~N). Then, we have ifp < oc (the \ncase p = c~ is easier) \n~X~ _ b~(X~) + b~(X~) & \nhence \nor setting Y~ = e - o [X~l \nc~t = \n~ Y~ <Ce ~176 \nLetting e, go to 0, we find that \n~7 < Ce-C' + e C'lb~(X)L. \n-c, X e N. Lfo~(~N; C(~)) and our claim is proven. In particular e I I Lfor , W)o'S(~)) \nObserve that the above proof also yields \nX ~ Lfo~(~N; W~od(R)) \f9 (66) \nStep 2. (Uniqueness) \nIn order to prove uniqueness, we just have to prove that, if X satisfies the \nconditions listed in the uniqueness statement and if Uo ~ ~(~u), then uo(X(t, x)) is \nthe solution of (11) with c = 0 corresponding to the initial condition u o. Since Uo is \narbitrary, this yields of course the uniqueness. Hence, we set u(t, x) = uo(X(t, x)) \nand we wish to show that u--which belongs to C(~; Lfoc(~N)) for all 1 < p < oo \nand to L~176 LP(~N)) for all 1 < p < c~ -- satisfies (11) in distributions sense. \nIn order to do so, we write for all ~(~N), h>0, t~ \n1 ah(t) = j\" ~ {u(t + h, x)- u(t, x) } q,(x) dx ~N \n1 \n= ~ ~{uo(X(t + h, x))- uo(X(t, x))} O(x)dx ~N \nand since X satisfies the group property, we deduce \n1 &(t) = ~ ~{uo(X(t, X(h, x))) - uo(X(t, x))} q,(x)dx. ~N"
+        },
+        {
+          "page": 26,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 26,
+          "start_offset": 0,
+          "end_offset": 1020,
+          "text": "536 R.J. DiPerna and P.L. Lions \nAnd using the group property and the measure invariance of X(h), this yields \nAh(t) = ~ u(t, z) {O(X (-h, z))-0(z)} dz. (67) \nNN \nNext, we observe that b(X)'Vtp(X)~L~(R; L 1) and that for all admissible func- \ntions fl \n~O(fl(X)) = Vt)(fl(X))'Dfl(X)'b(X) on I~ x NN \nand letting fl converge to the identity map (as we did several times before) we \ndeduce \n~tO(X) = b(X)'Vtk(X) on N x NN. \nIn particular, we have \nh \nO(X (- h, z)) - t)(z) = - y b(X (-a, z))\" V O(X (-a, z))dz . \n0 \nInserting this expression in (67) and using once more the group property and the \nmeasure invariance of X(a) we finally obtain \nAh(t) = -- y {b(x)'VO(x)}\" ~! u(t +a, x)- u(t,x)da dx . \nN N \nSince b'VOeL ~, u is bounded in L~(N;L~(NN)) and ueC(N;Lfor (for \n1 =< p < oo), we deduce from this expression that \nAh(t) ,--* -- S b(x)'VO(x)u(t, x)dx uniformly for t bounded. \nNN \nSince, on the other hand, we have obviously \nAh(t) , ~ S u(t, x)O(x)dx in ~'(N), \n~N \nwe finally obtain the desired equation (1 i). \n"
+        },
+        {
+          "page": 25,
+          "role": "context",
+          "start_line": 21,
+          "end_line": 33,
+          "start_offset": 949,
+          "end_offset": 1737,
+          "text": "Step 2. (Uniqueness) \nIn order to prove uniqueness, we just have to prove that, if X satisfies the \nconditions listed in the uniqueness statement and if Uo ~ ~(~u), then uo(X(t, x)) is \nthe solution of (11) with c = 0 corresponding to the initial condition u o. Since Uo is \narbitrary, this yields of course the uniqueness. Hence, we set u(t, x) = uo(X(t, x)) \nand we wish to show that u--which belongs to C(~; Lfoc(~N)) for all 1 < p < oo \nand to L~176 LP(~N)) for all 1 < p < c~ -- satisfies (11) in distributions sense. \nIn order to do so, we write for all ~(~N), h>0, t~ \n1 ah(t) = j\" ~ {u(t + h, x)- u(t, x) } q,(x) dx ~N \n1 \n= ~ ~{uo(X(t + h, x))- uo(X(t, x))} O(x)dx ~N \nand since X satisfies the group property, we deduce \n1 &(t) = ~ ~{uo(X(t, X(h, x))) - uo(X(t, x))} q,(x)dx. ~N"
+        },
+        {
+          "page": 23,
+          "role": "statement",
+          "start_line": 3,
+          "end_line": 4,
+          "start_offset": 157,
+          "end_offset": 264,
+          "text": "satisfying (51), (52), (53). In addition, X satisfies \nri(X)c Lloc(~u; C([~)), for all admissible ri (54) \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0001",
+          "quote": "Proof. Step 1 (Existence) \nWe regularize b as usual: set b~ = b \n9 Pc. By Cauchy-Lipschitz theorem, there exists \na unique smooth map X~ on R  R u satisfying \n0X~ -b(X~) on Rx~N, X~l,:o=X on ~N. (56) ?,t \nIn addition, (51) and (53) hold for X~ (of course (53) holds now everywhere) and for \neach u~ ~ (or in s u~ is the unique (renormalized) solution of \n~u~ -b,'Vu~ in ~x~N, u,l,=o=U~ on ~N. (57) 0t \nIn particular, X~ solves \n0X~ -b~'VX~ in ~x~N, X~l,=o=X on~N. (58) at \nNext, choosing rio(Z) = z(1 + IzI2) -1/2 Log(1 + ]z] 2) for ze ~?e we deduce that \n~rio(X~) = b~'V(rio(X~)) = Vrio(X,)'b(X~) in IR x RN. (59) \nSince ]Vrio(z)'b(z)] < C ]b(z)J we deduce from (49) and (51) that : 1 + ]zl' \nc~ ~(rio(X~)) is bounded in L~~ L* + L ~176 and belongs \nto a relatively compact set of L~176 - T, T; L~(BR)) (VR, T< oo) (60) \nIn particular, rio(X~) is bounded in L~176 L~or \nWe may then use the stability results to deduce that X~ converges as e goes to 0, \nin C([- T, T]; Lff (V Te (0, m)) to X which satisfies (52). In addition, choosing first \nu ~ in ~(~N), using the stability results and then approximating general u ~ in L ~ we \nsee that for all u ~ e L ~ (or/7), u~ is the unique renormalized solution of(l 1) with \nc _= 0 for the initial condition u ~ In particular, we deduce that for all u ~ e ~(~N) \nS u~ t,x))dx= ~ u~ Vt~",
+          "evidence": {
+            "page": 23,
+            "start_line": 9,
+            "end_line": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0041",
+      "label": "一般自治方程的流存在唯一性",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "一般自治情形",
+      "source_text": "At this stage, proving that the ODE holds for almost all x ~ ~N is easy: use (52) \n",
+      "source_page": 25,
+      "source_statement": "At this stage, proving that the ODE holds for almost all x ~ ~N is easy: use (52)",
+      "canonical_statement": "At this stage, proving that the ODE holds for almost all x ~ ~N is easy: use (52)",
+      "mathematical_statement": "At this stage, proving that the ODE holds for almost all x ~ ~N is easy: use (52)",
+      "dependencies": [
+        "n0045",
+        "n0073",
+        "n0032",
+        "n0019"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "(70)、(49)；压缩常数可取小于 N‖div b‖∞。\n原文沿用的对象：n0001",
+      "source_spans": [
+        {
+          "page": 23,
+          "role": "proof",
+          "start_line": 9,
+          "end_line": 30,
+          "start_offset": 555,
+          "end_offset": 1885,
+          "text": "Proof. Step 1 (Existence) \nWe regularize b as usual: set b~ = b \f9 Pc. By Cauchy-Lipschitz theorem, there exists \na unique smooth map X~ on R  R u satisfying \n0X~ -b(X~) on Rx~N, X~l,:o=X on ~N. (56) ?,t \nIn addition, (51) and (53) hold for X~ (of course (53) holds now everywhere) and for \neach u~ ~ (or in s u~ is the unique (renormalized) solution of \n~u~ -b,'Vu~ in ~x~N, u,l,=o=U~ on ~N. (57) 0t \nIn particular, X~ solves \n0X~ -b~'VX~ in ~x~N, X~l,=o=X on~N. (58) at \nNext, choosing rio(Z) = z(1 + IzI2) -1/2 Log(1 + ]z] 2) for ze ~?e we deduce that \n~rio(X~) = b~'V(rio(X~)) = Vrio(X,)'b(X~) in IR x RN. (59) \nSince ]Vrio(z)'b(z)] < C ]b(z)J we deduce from (49) and (51) that : 1 + ]zl' \nc~ ~(rio(X~)) is bounded in L~~ L* + L ~176 and belongs \nto a relatively compact set of L~176 - T, T; L~(BR)) (VR, T< oo) (60) \nIn particular, rio(X~) is bounded in L~176 L~or \nWe may then use the stability results to deduce that X~ converges as e goes to 0, \nin C([- T, T]; Lff (V Te (0, m)) to X which satisfies (52). In addition, choosing first \nu ~ in ~(~N), using the stability results and then approximating general u ~ in L ~ we \nsee that for all u ~ e L ~ (or/7), u~ is the unique renormalized solution of(l 1) with \nc _= 0 for the initial condition u ~ In particular, we deduce that for all u ~ e ~(~N) \nS u~ t,x))dx= ~ u~ Vt~"
+        },
+        {
+          "page": 24,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 31,
+          "start_offset": 0,
+          "end_offset": 1514,
+          "text": "534 R.J. DiPerna and P.L. Lions \ntherefore (51) holds. The uniqueness of renormalized solutions also yields the group \nproperty (53). \nBecause of (51), (52) yields \n0 O-~fl(X)eL~(N; L 1 + L ~) . (61) \nSince L~(I~; L 1 + L ~) ~ L~oc(Nu; L~oc(N)), we deduce that \nfl(X)eL]oc(~u; W~gc'(~)) ~ L~oc(~u; C(~)). \nThen, (60) also yields \n0 L ~ ~flo(X) e L'~ (N; +L ~ ) (62) \nL 1 t~N. from which we deduce as above that flo(X)e ~oc~ , C(R)). In particular, for \nalmost all x sN N, po(X)~C(N) and since t ~~Log(1 +t 2) is strictly \nx/l+t ~ \nincreasing on [0, oo) we deduce that X \f9 C(N). \nNext, we show the claim contained in (55) about the time continuity of b(X) for \nalmost all x e NN. In order to do so, we first choose t) s C ~ (N) such that 0 > 0 on R, \n0 is even and \ntp(lzl)lDb=(z)[ <= fl2(z)eLl+(~N), for all ~e[0, 1] (63) \n[~P'(Iz[)l [b~l Log(1 + Ibm{) < fl~(z)eL~+(~u), for all ~e[0, 13. (64) \nThe existence of such a qJ is a simple consequence of the fact that Db e L~or ~) and N \nthus Ibl eL~- 1 (~u) by Sobolev embeddings therefore Ib[ Log(1 + ]bl)eL~or \nThen, we compute \n{ ~,(X=)~o(b=(X=))} = b~ \"Vq, iX=)~o(b=(X=)) \n+ t~(X~).Vflo(b=(X~))\" nb=(X~)'b~(X=) \ntherefore in view of (63) and (64) \n~ {tp(X~)flo(b~(X=))} < fl(X~) \nwhere fl(z) = fl~ + f12 6L~+(~N) . Since X~ is measure preserving, this yields \n~{O(X=)flo(b=(X~))} is bounded in L~(N; L ~) and belongs \nto a relatively weakly compact set of L~(-T, T; L ~ (B~))(u R, T < oo). \nThen, letting e go to 0, we deduce \n0 Ot {O(X)fl~ e L~(~; L 1 (~u)) (65)"
+        },
+        {
+          "page": 25,
+          "role": "proof",
+          "start_line": 21,
+          "end_line": 33,
+          "start_offset": 949,
+          "end_offset": 1737,
+          "text": "Step 2. (Uniqueness) \nIn order to prove uniqueness, we just have to prove that, if X satisfies the \nconditions listed in the uniqueness statement and if Uo ~ ~(~u), then uo(X(t, x)) is \nthe solution of (11) with c = 0 corresponding to the initial condition u o. Since Uo is \narbitrary, this yields of course the uniqueness. Hence, we set u(t, x) = uo(X(t, x)) \nand we wish to show that u--which belongs to C(~; Lfoc(~N)) for all 1 < p < oo \nand to L~176 LP(~N)) for all 1 < p < c~ -- satisfies (11) in distributions sense. \nIn order to do so, we write for all ~(~N), h>0, t~ \n1 ah(t) = j\" ~ {u(t + h, x)- u(t, x) } q,(x) dx ~N \n1 \n= ~ ~{uo(X(t + h, x))- uo(X(t, x))} O(x)dx ~N \nand since X satisfies the group property, we deduce \n1 &(t) = ~ ~{uo(X(t, X(h, x))) - uo(X(t, x))} q,(x)dx. ~N"
+        },
+        {
+          "page": 27,
+          "role": "context",
+          "start_line": 18,
+          "end_line": 29,
+          "start_offset": 718,
+          "end_offset": 1411,
+          "text": "Theorem III.2. We assume (70) and (49). Then, the same conclusions as in Theorem \nIII.1 hold provided condition (51) is replaced by (71). \nRemark. The unique solution X(t, x) satisfies in fact (71) with C o < N div b lit ~(w~Nj. \nProof of Theorem 111.2. Step 1 of the proof of Theorem III.1 may be repeated \nwithout any changes; however, the uniqueness proof (step 2) has to be modified a \nbit. If we follow the proof given in step 2 (keeping the same notations) and use (71) \ninstead of (51), we obtain for all t~ E, h > 0, r e c~(E N) \n1 z)) dz <- ~ u(t,X(h,x))O(x)dx- ~ u(t,x)r = h ~ ~ \n< C(ec~ 1)114'IIL, I~N) \nand from this, we deduce letting h go to 0 \nOu \n__ _ div(bu)eL~(N; L~(EN)) ; &"
+        },
+        {
+          "page": 28,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 28,
+          "start_offset": 0,
+          "end_offset": 1269,
+          "text": "538 R.J. DiPerna and P.L. Lions \n1 i b(X(--~r, z))'VO(X(-a, z))d~r is bounded in L 1, uni- (observe indeed that ~ o \n0u \nformly integrable and converges in L~o c to b(z).Vtp(z)). Therefore, if we set F = -- c~t \n-b.Vu, we already know that FEL~(N; L~(NN)) and we want to show that F \nvanishes. \nWe then use the regularizing result (Theorem ILl) to deduce that \nc3u~ \n0t~-b'Vu~=F+r~ in NxNN \nwhere r~ V 0 in L~oc(N x NN). Then, we introduce ~bn as in the proof of Theorem II.2 \nand we observe that \n0 ~(u~4)n)-b'V(u~d~n)= F +r~-b'V4)R inNxNN. \nUsing the regularity of u~ (and (52)), it is now easy to integrate this equation \"along \nthe characteristics X\" in order to find \n(qSau~)(t, X(-t, x))- ((aRu~)(x, 0) = i { qSR(F + r~)- b'V(~Ru~} (a, X(-a, x))da \n0 \na.e. xeNN, for allte~. \nWe then let e go to 0, using (71), and we obtain \n(c~nu)(t, X(-t, x)) - ((o,u)(x, 0) = i {~bRr - bVq~Ru}( a, X(--~r, x))dcr . \n0 \nThen, letting R go to oo, using (71) and (49), this yields \nt \nu(t, X(-t, x)) - u(x, O) = ~ F(a, X(-a, x))da a.e. xe NN, for all te N . \n0 \nBut the left-hand side vanishes, therefore we have \nF(t,X(-t,x))=O a.e. xeN u, for all teN. \nAnd using once more (71), we finally obtain that F vanishes a.e. on ~ x Ns, \nconcluding thus the proof of Theorem III.2. A \n"
+        },
+        {
+          "page": 28,
+          "role": "context",
+          "start_line": 7,
+          "end_line": 28,
+          "start_offset": 295,
+          "end_offset": 1269,
+          "text": "We then use the regularizing result (Theorem ILl) to deduce that \nc3u~ \n0t~-b'Vu~=F+r~ in NxNN \nwhere r~ V 0 in L~oc(N x NN). Then, we introduce ~bn as in the proof of Theorem II.2 \nand we observe that \n0 ~(u~4)n)-b'V(u~d~n)= F +r~-b'V4)R inNxNN. \nUsing the regularity of u~ (and (52)), it is now easy to integrate this equation \"along \nthe characteristics X\" in order to find \n(qSau~)(t, X(-t, x))- ((aRu~)(x, 0) = i { qSR(F + r~)- b'V(~Ru~} (a, X(-a, x))da \n0 \na.e. xeNN, for allte~. \nWe then let e go to 0, using (71), and we obtain \n(c~nu)(t, X(-t, x)) - ((o,u)(x, 0) = i {~bRr - bVq~Ru}( a, X(--~r, x))dcr . \n0 \nThen, letting R go to oo, using (71) and (49), this yields \nt \nu(t, X(-t, x)) - u(x, O) = ~ F(a, X(-a, x))da a.e. xe NN, for all te N . \n0 \nBut the left-hand side vanishes, therefore we have \nF(t,X(-t,x))=O a.e. xeN u, for all teN. \nAnd using once more (71), we finally obtain that F vanishes a.e. on ~ x Ns, \nconcluding thus the proof of Theorem III.2. A \n"
+        },
+        {
+          "page": 25,
+          "role": "statement",
+          "start_line": 4,
+          "end_line": 4,
+          "start_offset": 237,
+          "end_offset": 320,
+          "text": "At this stage, proving that the ODE holds for almost all x ~ ~N is easy: use (52) \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0001",
+          "quote": "Theorem III.2. We assume (70) and (49). Then, the same conclusions as in Theorem \nIII.1 hold provided condition (51) is replaced by (71). \nRemark. The unique solution X(t, x) satisfies in fact (71) with C o < N div b lit ~(w~Nj. \nProof of Theorem 111.2. Step 1 of the proof of Theorem III.1 may be repeated \nwithout any changes; however, the uniqueness proof (step 2) has to be modified a \nbit. If we follow the proof given in step 2 (keeping the same notations) and use (71) \ninstead of (51), we obtain for all t~ E, h > 0, r e c~(E N) \n1 z)) dz <- ~ u(t,X(h,x))O(x)dx- ~ u(t,x)r = h ~ ~ \n< C(ec~ 1)114'IIL, I~N) \nand from this, we deduce letting h go to 0 \nOu \n__ _ div(bu)eL~(N; L~(EN)) ; &",
+          "evidence": {
+            "page": 27,
+            "start_line": 18,
+            "end_line": 29
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0045",
+      "label": "一般自治场正则性假设",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "一般自治情形",
+      "source_text": "e-C~ <= 2oX(t) __< eC~ for all ten (71) \n",
+      "source_page": 27,
+      "source_statement": "e-C~ <= 2oX(t) __< eC~ for all ten (71)",
+      "canonical_statement": "e-C~ <= 2oX(t) __< eC~ for all ten (71)",
+      "mathematical_statement": "e-C~ <= 2oX(t) __< eC~ for all ten (71)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "需与增长条件 (49) 配合；散度有界给出压缩因子。",
+      "source_spans": [
+        {
+          "page": 27,
+          "role": "statement",
+          "start_line": 13,
+          "end_line": 13,
+          "start_offset": 552,
+          "end_offset": 593,
+          "text": "e-C~ <= 2oX(t) __< eC~ for all ten (71) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0051",
+      "label": "时间依赖向量场的流存在唯一性",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "时间依赖情形",
+      "source_text": "0 \n~sfl(X )= Dfl(X)'b(s,X) on (0, oo) xNU, fl(X)ls=,=fl(x)on Nu, (77) \n",
+      "source_page": 29,
+      "source_statement": "0 \n~sfl(X )= Dfl(X)'b(s,X) on (0, oo) xNU, fl(X)ls=,=fl(x)on Nu, (77)",
+      "canonical_statement": "0 \n~sfl(X )= Dfl(X)'b(s,X) on (0, oo) xNU, fl(X)ls=,=fl(x)on Nu, (77)",
+      "mathematical_statement": "0 \n~sfl(X )= Dfl(X)'b(s,X) on (0, oo) xNU, fl(X)ls=,=fl(x)on Nu, (77)",
+      "dependencies": [
+        "n0076"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "时间依赖向量场 b=b(t,x) 满足正文中的 (*)、(**)，时间 t,s>0；流为 X(s,t,x)。\n原文沿用的对象：n0078",
+      "source_spans": [
+        {
+          "page": 30,
+          "role": "proof",
+          "start_line": 8,
+          "end_line": 10,
+          "start_offset": 337,
+          "end_offset": 523,
+          "text": "We skip the proof of this result since it mimicks the proofs made in the \npreceding sections, keeping track carefully of the t-dependence (or s-dependence) \nusing the stability result. \n"
+        },
+        {
+          "page": 29,
+          "role": "context",
+          "start_line": 19,
+          "end_line": 24,
+          "start_offset": 1029,
+          "end_offset": 1385,
+          "text": "b(s,X) LI(O ,T;LI+L~) (VT< oo) and thus we will In view of (74) and (**), 1~ ~ \ndefine solutions of (73) in a similar way than in the preceding sections namely the \nfollowing should hold for all admissible functions and for all t > 0 \n0 \n~sfl(X )= Dfl(X)'b(s,X) on (0, oo) xNU, fl(X)ls=,=fl(x)on Nu, (77) \nwhere the equation holds in distributions sense. \n"
+        },
+        {
+          "page": 29,
+          "role": "context",
+          "start_line": 28,
+          "end_line": 32,
+          "start_offset": 1609,
+          "end_offset": 1916,
+          "text": "Theorem III.2. We assume that b satisfies (*) and (**). Then, there exists a unique \nXsC(D; L) u satisfying (74), (76) and (77). In addition, if u~ ~ (or L), u(s, t, x) \n= u~ x)) is, for all s > O, the unique renormalized solution in C([0, oo); L ~ of \n?u \n~t +b'Vxu=O in (O, oo) x~U, ult=s=u~ on ~u. (78) \n"
+        },
+        {
+          "page": 29,
+          "role": "statement",
+          "start_line": 22,
+          "end_line": 23,
+          "start_offset": 1264,
+          "end_offset": 1335,
+          "text": "0 \n~sfl(X )= Dfl(X)'b(s,X) on (0, oo) xNU, fl(X)ls=,=fl(x)on Nu, (77) \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0078",
+          "quote": "b(s,X) LI(O ,T;LI+L~) (VT< oo) and thus we will In view of (74) and (**), 1~ ~ \ndefine solutions of (73) in a similar way than in the preceding sections namely the \nfollowing should hold for all admissible functions and for all t > 0 \n0 \n~sfl(X )= Dfl(X)'b(s,X) on (0, oo) xNU, fl(X)ls=,=fl(x)on Nu, (77) \nwhere the equation holds in distributions sense. ",
+          "evidence": {
+            "page": 29,
+            "start_line": 19,
+            "end_line": 24
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0065",
+      "label": "小黏性近似解的强收敛",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "小黏性近似；有限时间区间",
+      "source_text": "Theorem IV.I. Assume that b satisfies (*) and (**). Let u~L~(0, T; L 1 c~ L ~') be a o solution of (96) (in distributions sense) corresponding to an initial condition u~. \nAssume that u ~ converges in LP(~ N) to u~ for some pc(l, oo). Then, uE converges in \nC([0, T]; LP(~N)) to the renormalized solution of (l 1) (with c = O) corresponding to \nthe initial condition u ~ \n",
+      "source_page": 34,
+      "source_statement": "Theorem IV.I. Assume that b satisfies (*) and (**). Let u~L~(0, T; L 1 c~ L ~') be a o solution of (96) (in distributions sense) corresponding to an initial condition u~. \nAssume that u ~ converges in LP(~ N) to u~ for some pc(l, oo). Then, uE converges in \nC([0, T]; LP(~N)) to the renormalized solution of (l 1) (with c = O) corresponding to \nthe initial condition u ~",
+      "canonical_statement": "Theorem IV.I. Assume that b satisfies (*) and (**). Let u~L~(0, T; L 1 c~ L ~') be a o solution of (96) (in distributions sense) corresponding to an initial condition u~. \nAssume that u ~ converges in LP(~ N) to u~ for some pc(l, oo). Then, uE converges in \nC([0, T]; LP(~N)) to the renormalized solution of (l 1) (with c = O) corresponding to \nthe initial condition u ~",
+      "mathematical_statement": "Theorem IV.I. Assume that b satisfies (*) and (**). Let u~L~(0, T; L 1 c~ L ~') be a o solution of (96) (in distributions sense) corresponding to an initial condition u~. \nAssume that u ~ converges in LP(~ N) to u~ for some pc(l, oo). Then, uE converges in \nC([0, T]; LP(~N)) to the renormalized solution of (l 1) (with c = O) corresponding to \nthe initial condition u ~",
+      "dependencies": [
+        "n0079",
+        "n0080",
+        "n0081",
+        "n0067"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "有限时间区间；b 满足 (*)、(**)；u^ε 是方程 (96) 对应初值 u^ε 的分布解，并且 u^ε 的初值在某个 1<p<∞ 的 L^p 空间收敛。\n原文沿用的对象：n0017",
+      "source_spans": [
+        {
+          "page": 34,
+          "role": "proof",
+          "start_line": 8,
+          "end_line": 32,
+          "start_offset": 535,
+          "end_offset": 1979,
+          "text": "Proof. The proof follows the argument introduced in the proof of Theorem II.4. \nWe first observe that we may still apply the regularizing result Theorem II.1 \nsince its proof carries over without modifications. Then, this shows that u~ = u~ \f9 p6 \nsatisfies \ncguf c3t eAu~ b \" Vu~ ~ L 1 BR) (for all R < ~) (97) .... r~70 in ((0, T) \nIn particular, choosing cut-off functions ~b g as we did several times before and \nmultiplying (97) by C~g[U~J2 6 ~- 1 u~, 6 for some ~ > 0, we find \n0{ 1 ~ } ,Vu~, tu~, c~2dx+ ~+l ~)2lu~lCt+ldx +g,O~ ~ 6 2 6 c t-1 \n~N \ndivblu~l~+lr ~ 6 6~ 2 + ~ ~-~ = r~(uE) ~gdx-- ~ 2b'V(aa(U~)'Ogdx+ ~u ~u ~N \nUsing Cauchy-Schwarz inequality, we deduce for all v ~ (0, ~) \n0 { 1 ~N 2 61~+'dx}+@x-v)~ lVu,]2]u:[~-lflp2dx+ \n, ~N \n~divb \n~-I lull 4'R+Ib'V4'RI -[V,;bRI {u~[ dx + u~ ~+~ c~2dx < ~ Ir~l ~= 2 lu e6~xl (~R2 _[_ E: 2 ~zt+l ~-~-1 ~N V \nLetting 6 go to 0, R go to ~, this yields: {u~[~'- ~/2 u~ ~ L 2(0, T; H~(~N)) for all c~ > 0 \nand choosing ~ = p- 1 \n~ lu~lPdx+ ~ (divb)lu~lPdx <0. (98) ~t ~ ~r \nIn particular, u~ is bounded in L~'(0, T; L~(~s)). \nNext, we show that u~ converges weakly in L~176 T; LP(~N)) to the renormal- \nized solution u of(11). To this end, we use a duality argument: we first observe that \ncopying the proofs of Proposition II.1, Theorems II.1 and II.2, we obtain in \nparticular the existence and uniqueness for every Z ~ ~ ((0, T) x ~) of a solution of \n-8r162162 on(0, T) x~ ~, r N (99) ~t"
+        },
+        {
+          "page": 35,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 31,
+          "start_offset": 0,
+          "end_offset": 1537,
+          "text": "Ordinary differential equations, transport theory and Sobolev spaces 545 \nFurthermore, ~b~ e C([0, T]; Lq([~N)) ~ L ~ (0, T; L ~ (RN)) (for all q ~ [1, oc)) and we \nhave \nT T \nI I u~O~dtdx- ~ u~ = ~ ~ u~zdtdx. (100) \n0 ~N ~' 0 ~N \nNext, the arguments given above show that ~ is bounded in L~(0, T; Lq(~N)) for \nall 1 =< q =< oo. Then, passing weakly to the limit in (99) and using the uniqueness \nresults of section H, we deduce that ~ converges weakly in L~(0, 7\"; Lq(NN)) \n(1 < q < oo) to the solution ~ ~ C([0, T]; Lq(NN)) c~ L ~ (0, T; L~(NN)) \n(V1 =<q< oo) \n-'~0-div(b0)=z in(0, T) xR s, ~,j,=r=0onN N . (101) c~t \nTo prove strong convergence, we first observe that the same proof as the one used \nto show (98) yields \n~ [O~[qdx- ~ (q- 1)divblO~lqdx <= O, (102) \nwhile we already know (see section II) that ~ satisfies \ne ~ l~lqdx - y (q-l)divblO[ qdx _-O. (103) \nOt RN NN \nThis, exactly as we did in the proof of the stability result Theorem II.4, implies that \n0~ converges to 0 in C([0, T]; Lq(RN)) for all 1 < q < ~. \nNow, ifu, converges weakly in L~(0, T; LP(~N)) to some u, we may pass to the \nlimit in (100) and we deduce \nT T T \n~ u~bdtdx-~ I u~ dtdx = ~ ~ uzdtdx. (104) \n0 ~u 0 ~u 0 ~N \nAnd by the results of section II.5, we know that u is the unique renormalized \nsolution of (11) with c = 0, for the initial condition u ~ \nThe proof of the strong convergence follows then from (98) and the fact that u \nsatisfies \n~ lu[Pdx+ ~ (divb)lulPdx O, C~t ~N ~N \nby the same arguments as those used in the proof of Theorem II.4. \n"
+        },
+        {
+          "page": 34,
+          "role": "context",
+          "start_line": 24,
+          "end_line": 32,
+          "start_offset": 1400,
+          "end_offset": 1979,
+          "text": "Letting 6 go to 0, R go to ~, this yields: {u~[~'- ~/2 u~ ~ L 2(0, T; H~(~N)) for all c~ > 0 \nand choosing ~ = p- 1 \n~ lu~lPdx+ ~ (divb)lu~lPdx <0. (98) ~t ~ ~r \nIn particular, u~ is bounded in L~'(0, T; L~(~s)). \nNext, we show that u~ converges weakly in L~176 T; LP(~N)) to the renormal- \nized solution u of(11). To this end, we use a duality argument: we first observe that \ncopying the proofs of Proposition II.1, Theorems II.1 and II.2, we obtain in \nparticular the existence and uniqueness for every Z ~ ~ ((0, T) x ~) of a solution of \n-8r162162 on(0, T) x~ ~, r N (99) ~t"
+        },
+        {
+          "page": 35,
+          "role": "context",
+          "start_line": 13,
+          "end_line": 31,
+          "start_offset": 620,
+          "end_offset": 1537,
+          "text": "To prove strong convergence, we first observe that the same proof as the one used \nto show (98) yields \n~ [O~[qdx- ~ (q- 1)divblO~lqdx <= O, (102) \nwhile we already know (see section II) that ~ satisfies \ne ~ l~lqdx - y (q-l)divblO[ qdx _-O. (103) \nOt RN NN \nThis, exactly as we did in the proof of the stability result Theorem II.4, implies that \n0~ converges to 0 in C([0, T]; Lq(RN)) for all 1 < q < ~. \nNow, ifu, converges weakly in L~(0, T; LP(~N)) to some u, we may pass to the \nlimit in (100) and we deduce \nT T T \n~ u~bdtdx-~ I u~ dtdx = ~ ~ uzdtdx. (104) \n0 ~u 0 ~u 0 ~N \nAnd by the results of section II.5, we know that u is the unique renormalized \nsolution of (11) with c = 0, for the initial condition u ~ \nThe proof of the strong convergence follows then from (98) and the fact that u \nsatisfies \n~ lu[Pdx+ ~ (divb)lulPdx O, C~t ~N ~N \nby the same arguments as those used in the proof of Theorem II.4. \n"
+        },
+        {
+          "page": 34,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 5,
+          "start_offset": 33,
+          "end_offset": 405,
+          "text": "Theorem IV.I. Assume that b satisfies (*) and (**). Let u~L~(0, T; L 1 c~ L ~') be a o solution of (96) (in distributions sense) corresponding to an initial condition u~. \nAssume that u ~ converges in LP(~ N) to u~ for some pc(l, oo). Then, uE converges in \nC([0, T]; LP(~N)) to the renormalized solution of (l 1) (with c = O) corresponding to \nthe initial condition u ~ \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0017",
+          "quote": "Letting 6 go to 0, R go to ~, this yields: {u~[~'- ~/2 u~ ~ L 2(0, T; H~(~N)) for all c~ > 0 \nand choosing ~ = p- 1 \n~ lu~lPdx+ ~ (divb)lu~lPdx <0. (98) ~t ~ ~r \nIn particular, u~ is bounded in L~'(0, T; L~(~s)). \nNext, we show that u~ converges weakly in L~176 T; LP(~N)) to the renormal- \nized solution u of(11). To this end, we use a duality argument: we first observe that \ncopying the proofs of Proposition II.1, Theorems II.1 and II.2, we obtain in \nparticular the existence and uniqueness for every Z ~ ~ ((0, T) x ~) of a solution of \n-8r162162 on(0, T) x~ ~, r N (99) ~t",
+          "evidence": {
+            "page": 34,
+            "start_line": 24,
+            "end_line": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0066",
+      "label": "近似解的 q-能量不等式",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "小黏性近似；有限时间区间",
+      "source_text": "to show (98) yields \n~ [O~[qdx- ~ (q- 1)divblO~lqdx <= O, (102) \n",
+      "source_page": 35,
+      "source_statement": "to show (98) yields \n~ [O~[qdx- ~ (q- 1)divblO~lqdx <= O, (102)",
+      "canonical_statement": "to show (98) yields \n~ [O~[qdx- ~ (q- 1)divblO~lqdx <= O, (102)",
+      "mathematical_statement": "to show (98) yields \n~ [O~[qdx- ~ (q- 1)divblO~lqdx <= O, (102)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "小黏性正则化方程；q>1；向量场 b 及其散度沿用本节假设。",
+      "source_spans": [
+        {
+          "page": 35,
+          "role": "statement",
+          "start_line": 14,
+          "end_line": 15,
+          "start_offset": 703,
+          "end_offset": 768,
+          "text": "to show (98) yields \n~ [O~[qdx- ~ (q- 1)divblO~lqdx <= O, (102) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0067",
+      "label": "对偶恒等式（104）",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "小黏性近似；有限时间区间",
+      "source_text": "limit in (100) and we deduce \nT T T \n~ u~bdtdx-~ I u~ dtdx = ~ ~ uzdtdx. (104) \n",
+      "source_page": 35,
+      "source_statement": "limit in (100) and we deduce \nT T T \n~ u~bdtdx-~ I u~ dtdx = ~ ~ uzdtdx. (104)",
+      "canonical_statement": "limit in (100) and we deduce \nT T T \n~ u~bdtdx-~ I u~ dtdx = ~ ~ uzdtdx. (104)",
+      "mathematical_statement": "limit in (100) and we deduce \nT T T \n~ u~bdtdx-~ I u~ dtdx = ~ ~ uzdtdx. (104)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "小黏性近似及有限时间区间；对偶测试函数解（99），近似解满足（100），极限方程为（11）且 c=0。",
+      "source_spans": [
+        {
+          "page": 35,
+          "role": "proof",
+          "start_line": 7,
+          "end_line": 12,
+          "start_offset": 231,
+          "end_offset": 620,
+          "text": "Next, the arguments given above show that ~ is bounded in L~(0, T; Lq(~N)) for \nall 1 =< q =< oo. Then, passing weakly to the limit in (99) and using the uniqueness \nresults of section H, we deduce that ~ converges weakly in L~(0, 7\"; Lq(NN)) \n(1 < q < oo) to the solution ~ ~ C([0, T]; Lq(NN)) c~ L ~ (0, T; L~(NN)) \n(V1 =<q< oo) \n-'~0-div(b0)=z in(0, T) xR s, ~,j,=r=0onN N . (101) c~t \n"
+        },
+        {
+          "page": 35,
+          "role": "proof",
+          "start_line": 21,
+          "end_line": 27,
+          "start_offset": 1027,
+          "end_offset": 1340,
+          "text": "Now, ifu, converges weakly in L~(0, T; LP(~N)) to some u, we may pass to the \nlimit in (100) and we deduce \nT T T \n~ u~bdtdx-~ I u~ dtdx = ~ ~ uzdtdx. (104) \n0 ~u 0 ~u 0 ~N \nAnd by the results of section II.5, we know that u is the unique renormalized \nsolution of (11) with c = 0, for the initial condition u ~ \n"
+        },
+        {
+          "page": 35,
+          "role": "statement",
+          "start_line": 22,
+          "end_line": 24,
+          "start_offset": 1105,
+          "end_offset": 1185,
+          "text": "limit in (100) and we deduce \nT T T \n~ u~bdtdx-~ I u~ dtdx = ~ ~ uzdtdx. (104) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0073",
+      "label": "自治场增长条件",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "自治情形",
+      "source_text": "b -- ~ L~ + L~176 . (49) \n1 + Ixl \n",
+      "source_page": 22,
+      "source_statement": "b -- ~ L~ + L~176 . (49) \n1 + Ixl",
+      "canonical_statement": "b -- ~ L~ + L~176 . (49) \n1 + Ixl",
+      "mathematical_statement": "b -- ~ L~ + L~176 . (49) \n1 + Ixl",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第 III.1 节的自治向量场；该条件在第 III.2 节继续使用。",
+      "source_spans": [
+        {
+          "page": 22,
+          "role": "statement",
+          "start_line": 6,
+          "end_line": 7,
+          "start_offset": 253,
+          "end_offset": 288,
+          "text": "b -- ~ L~ + L~176 . (49) \n1 + Ixl \n"
+        }
+      ]
+    },
+    {
+      "id": "n0075",
+      "label": "一般自治流稳定性",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "一般自治流；有限时间区间",
+      "source_text": "Corollary III.1. Let b,~ L~o r be such that div b, E L~o c and b,, div b, converye as n \ngoes to b, div b in L~o~ (respectively) where b satisfies (70) and (49). Assume that there \nexists X,e C(R; L) N such that,.for any Uo ~(RN), uo(X,(t, x)) is a renormalized \nsolution of \n~?U._b..Vu, =O in ~x ~N, u,[,=o =Uo On ~N. (72) \n",
+      "source_page": 28,
+      "source_statement": "Corollary III.1. Let b,~ L~o r be such that div b, E L~o c and b,, div b, converye as n \ngoes to b, div b in L~o~ (respectively) where b satisfies (70) and (49). Assume that there \nexists X,e C(R; L) N such that,.for any Uo ~(RN), uo(X,(t, x)) is a renormalized \nsolution of \n~?U._b..Vu, =O in ~x ~N, u,[,=o =Uo On ~N. (72)",
+      "canonical_statement": "Corollary III.1. Let b,~ L~o r be such that div b, E L~o c and b,, div b, converye as n \ngoes to b, div b in L~o~ (respectively) where b satisfies (70) and (49). Assume that there \nexists X,e C(R; L) N such that,.for any Uo ~(RN), uo(X,(t, x)) is a renormalized \nsolution of \n~?U._b..Vu, =O in ~x ~N, u,[,=o =Uo On ~N. (72)",
+      "mathematical_statement": "Corollary III.1. Let b,~ L~o r be such that div b, E L~o c and b,, div b, converye as n \ngoes to b, div b in L~o~ (respectively) where b satisfies (70) and (49). Assume that there \nexists X,e C(R; L) N such that,.for any Uo ~(RN), uo(X,(t, x)) is a renormalized \nsolution of \n~?U._b..Vu, =O in ~x ~N, u,[,=o =Uo On ~N. (72)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "一般自治情形；b 满足 (70)、(49)，X_n 为给定的流映射，输运解按 (72) 理解。",
+      "source_spans": [
+        {
+          "page": 28,
+          "role": "proof",
+          "start_line": 29,
+          "end_line": 38,
+          "start_offset": 1269,
+          "end_offset": 1881,
+          "text": "Using the stability results proven in section II.3, we immediately deduce the \nCorollary III.1. Let b,~ L~o r be such that div b, E L~o c and b,, div b, converye as n \ngoes to b, div b in L~o~ (respectively) where b satisfies (70) and (49). Assume that there \nexists X,e C(R; L) N such that,.for any Uo ~(RN), uo(X,(t, x)) is a renormalized \nsolution of \n~?U._b..Vu, =O in ~x ~N, u,[,=o =Uo On ~N. (72) \nOt \nThen, for all T~(O, oo), X, converges in C([-T, +T];L) N to the mapping \nX ~ C(N, L) N satisfying (71), (52), (53). In addition, X, converges to X un!formlyfor t \nbounded, in measure for x bounded in R N."
+        },
+        {
+          "page": 28,
+          "role": "statement",
+          "start_line": 30,
+          "end_line": 34,
+          "start_offset": 1348,
+          "end_offset": 1673,
+          "text": "Corollary III.1. Let b,~ L~o r be such that div b, E L~o c and b,, div b, converye as n \ngoes to b, div b in L~o~ (respectively) where b satisfies (70) and (49). Assume that there \nexists X,e C(R; L) N such that,.for any Uo ~(RN), uo(X,(t, x)) is a renormalized \nsolution of \n~?U._b..Vu, =O in ~x ~N, u,[,=o =Uo On ~N. (72) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0076",
+      "label": "时间依赖向量场的适用条件",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "时间依赖情形；有限时间区间",
+      "source_text": "We now consider general vector fields b = b(t, x) which satisfy (,) and (**) for all \nT<oo. Then, we want to solve for all t>0, xeR N the following ordinary \ndifferential equation \n~X -b(s,X) for s>t, Xls=~=x (73) 0s \nand thus X is a function of(s, t, x):X = X(s, t, x). The mapping X will belong to \nC(D; L) where D = [0, oo) x [0, oo). \n",
+      "source_page": 29,
+      "source_statement": "We now consider general vector fields b = b(t, x) which satisfy (,) and (**) for all \nT<oo. Then, we want to solve for all t>0, xeR N the following ordinary \ndifferential equation \n~X -b(s,X) for s>t, Xls=~=x (73) 0s \nand thus X is a function of(s, t, x):X = X(s, t, x). The mapping X will belong to \nC(D; L) where D = [0, oo) x [0, oo).",
+      "canonical_statement": "We now consider general vector fields b = b(t, x) which satisfy (,) and (**) for all \nT<oo. Then, we want to solve for all t>0, xeR N the following ordinary \ndifferential equation \n~X -b(s,X) for s>t, Xls=~=x (73) 0s \nand thus X is a function of(s, t, x):X = X(s, t, x). The mapping X will belong to \nC(D; L) where D = [0, oo) x [0, oo).",
+      "mathematical_statement": "We now consider general vector fields b = b(t, x) which satisfy (,) and (**) for all \nT<oo. Then, we want to solve for all t>0, xeR N the following ordinary \ndifferential equation \n~X -b(s,X) for s>t, Xls=~=x (73) 0s \nand thus X is a function of(s, t, x):X = X(s, t, x). The mapping X will belong to \nC(D; L) where D = [0, oo) x [0, oo).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "时间依赖向量场 b=b(t,x)，每个有限 T 上适用。",
+      "source_spans": [
+        {
+          "page": 29,
+          "role": "statement",
+          "start_line": 5,
+          "end_line": 10,
+          "start_offset": 255,
+          "end_offset": 594,
+          "text": "We now consider general vector fields b = b(t, x) which satisfy (,) and (**) for all \nT<oo. Then, we want to solve for all t>0, xeR N the following ordinary \ndifferential equation \n~X -b(s,X) for s>t, Xls=~=x (73) 0s \nand thus X is a function of(s, t, x):X = X(s, t, x). The mapping X will belong to \nC(D; L) where D = [0, oo) x [0, oo). \n"
+        }
+      ]
+    },
+    {
+      "id": "n0078",
+      "label": "时间依赖流的弱方程定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "时间依赖情形",
+      "source_text": "b(s,X) LI(O ,T;LI+L~) (VT< oo) and thus we will In view of (74) and (**), 1~ ~ \ndefine solutions of (73) in a similar way than in the preceding sections namely the \nfollowing should hold for all admissible functions and for all t > 0 \n0 \n~sfl(X )= Dfl(X)'b(s,X) on (0, oo) xNU, fl(X)ls=,=fl(x)on Nu, (77) \nwhere the equation holds in distributions sense. \n",
+      "source_page": 29,
+      "source_statement": "b(s,X) LI(O ,T;LI+L~) (VT< oo) and thus we will In view of (74) and (**), 1~ ~ \ndefine solutions of (73) in a similar way than in the preceding sections namely the \nfollowing should hold for all admissible functions and for all t > 0 \n0 \n~sfl(X )= Dfl(X)'b(s,X) on (0, oo) xNU, fl(X)ls=,=fl(x)on Nu, (77) \nwhere the equation holds in distributions sense.",
+      "canonical_statement": "b(s,X) LI(O ,T;LI+L~) (VT< oo) and thus we will In view of (74) and (**), 1~ ~ \ndefine solutions of (73) in a similar way than in the preceding sections namely the \nfollowing should hold for all admissible functions and for all t > 0 \n0 \n~sfl(X )= Dfl(X)'b(s,X) on (0, oo) xNU, fl(X)ls=,=fl(x)on Nu, (77) \nwhere the equation holds in distributions sense.",
+      "mathematical_statement": "b(s,X) LI(O ,T;LI+L~) (VT< oo) and thus we will In view of (74) and (**), 1~ ~ \ndefine solutions of (73) in a similar way than in the preceding sections namely the \nfollowing should hold for all admissible functions and for all t > 0 \n0 \n~sfl(X )= Dfl(X)'b(s,X) on (0, oo) xNU, fl(X)ls=,=fl(x)on Nu, (77) \nwhere the equation holds in distributions sense.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "时间依赖向量场 b(s,x)；X(s,t,x) 满足 (73)，且采用文中前述的可容许函数类。",
+      "source_spans": [
+        {
+          "page": 29,
+          "role": "statement",
+          "start_line": 19,
+          "end_line": 24,
+          "start_offset": 1029,
+          "end_offset": 1385,
+          "text": "b(s,X) LI(O ,T;LI+L~) (VT< oo) and thus we will In view of (74) and (**), 1~ ~ \ndefine solutions of (73) in a similar way than in the preceding sections namely the \nfollowing should hold for all admissible functions and for all t > 0 \n0 \n~sfl(X )= Dfl(X)'b(s,X) on (0, oo) xNU, fl(X)ls=,=fl(x)on Nu, (77) \nwhere the equation holds in distributions sense. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0079",
+      "label": "小黏性近似解的 p-能量界",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "小黏性近似；有限时间区间",
+      "source_text": "Letting 6 go to 0, R go to ~, this yields: {u~[~'- ~/2 u~ ~ L 2(0, T; H~(~N)) for all c~ > 0 \nand choosing ~ = p- 1 \n~ lu~lPdx+ ~ (divb)lu~lPdx <0. (98) ~t ~ ~r \nIn particular, u~ is bounded in L~'(0, T; L~(~s)). \n",
+      "source_page": 34,
+      "source_statement": "Letting 6 go to 0, R go to ~, this yields: {u~[~'- ~/2 u~ ~ L 2(0, T; H~(~N)) for all c~ > 0 \nand choosing ~ = p- 1 \n~ lu~lPdx+ ~ (divb)lu~lPdx <0. (98) ~t ~ ~r \nIn particular, u~ is bounded in L~'(0, T; L~(~s)).",
+      "canonical_statement": "Letting 6 go to 0, R go to ~, this yields: {u~[~'- ~/2 u~ ~ L 2(0, T; H~(~N)) for all c~ > 0 \nand choosing ~ = p- 1 \n~ lu~lPdx+ ~ (divb)lu~lPdx <0. (98) ~t ~ ~r \nIn particular, u~ is bounded in L~'(0, T; L~(~s)).",
+      "mathematical_statement": "Letting 6 go to 0, R go to ~, this yields: {u~[~'- ~/2 u~ ~ L 2(0, T; H~(~N)) for all c~ > 0 \nand choosing ~ = p- 1 \n~ lu~lPdx+ ~ (divb)lu~lPdx <0. (98) ~t ~ ~r \nIn particular, u~ is bounded in L~'(0, T; L~(~s)).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "方程 (96) 的小黏性近似解 u_e；有限时间区间 (0,T)，b 满足文中输运理论假设。",
+      "source_spans": [
+        {
+          "page": 34,
+          "role": "proof",
+          "start_line": 8,
+          "end_line": 27,
+          "start_offset": 535,
+          "end_offset": 1614,
+          "text": "Proof. The proof follows the argument introduced in the proof of Theorem II.4. \nWe first observe that we may still apply the regularizing result Theorem II.1 \nsince its proof carries over without modifications. Then, this shows that u~ = u~ \f9 p6 \nsatisfies \ncguf c3t eAu~ b \" Vu~ ~ L 1 BR) (for all R < ~) (97) .... r~70 in ((0, T) \nIn particular, choosing cut-off functions ~b g as we did several times before and \nmultiplying (97) by C~g[U~J2 6 ~- 1 u~, 6 for some ~ > 0, we find \n0{ 1 ~ } ,Vu~, tu~, c~2dx+ ~+l ~)2lu~lCt+ldx +g,O~ ~ 6 2 6 c t-1 \n~N \ndivblu~l~+lr ~ 6 6~ 2 + ~ ~-~ = r~(uE) ~gdx-- ~ 2b'V(aa(U~)'Ogdx+ ~u ~u ~N \nUsing Cauchy-Schwarz inequality, we deduce for all v ~ (0, ~) \n0 { 1 ~N 2 61~+'dx}+@x-v)~ lVu,]2]u:[~-lflp2dx+ \n, ~N \n~divb \n~-I lull 4'R+Ib'V4'RI -[V,;bRI {u~[ dx + u~ ~+~ c~2dx < ~ Ir~l ~= 2 lu e6~xl (~R2 _[_ E: 2 ~zt+l ~-~-1 ~N V \nLetting 6 go to 0, R go to ~, this yields: {u~[~'- ~/2 u~ ~ L 2(0, T; H~(~N)) for all c~ > 0 \nand choosing ~ = p- 1 \n~ lu~lPdx+ ~ (divb)lu~lPdx <0. (98) ~t ~ ~r \nIn particular, u~ is bounded in L~'(0, T; L~(~s)). \n"
+        },
+        {
+          "page": 34,
+          "role": "statement",
+          "start_line": 24,
+          "end_line": 27,
+          "start_offset": 1400,
+          "end_offset": 1614,
+          "text": "Letting 6 go to 0, R go to ~, this yields: {u~[~'- ~/2 u~ ~ L 2(0, T; H~(~N)) for all c~ > 0 \nand choosing ~ = p- 1 \n~ lu~lPdx+ ~ (divb)lu~lPdx <0. (98) ~t ~ ~r \nIn particular, u~ is bounded in L~'(0, T; L~(~s)). \n"
+        }
+      ]
+    },
+    {
+      "id": "n0080",
+      "label": "对偶恒等式（104）",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "小黏性近似；有限时间区间",
+      "source_text": "Now, ifu, converges weakly in L~(0, T; LP(~N)) to some u, we may pass to the \nlimit in (100) and we deduce \nT T T \n~ u~bdtdx-~ I u~ dtdx = ~ ~ uzdtdx. (104) \n0 ~u 0 ~u 0 ~N \nAnd by the results of section II.5, we know that u is the unique renormalized \nsolution of (11) with c = 0, for the initial condition u ~ \n",
+      "source_page": 35,
+      "source_statement": "Next, the arguments given above show that ~ is bounded in L~(0, T; Lq(~N)) for \nall 1 =< q =< oo. Then, passing weakly to the limit in (99) and using the uniqueness \nresults of section H, we deduce that ~ converges weakly in L~(0, 7\"; Lq(NN)) \n(1 < q < oo) to the solution ~ ~ C([0, T]; Lq(NN)) c~ L ~ (0, T; L~(NN)) \n(V1 =<q< oo) \n-'~0-div(b0)=z in(0, T) xR s, ~,j,=r=0onN N . (101) c~t\nNow, ifu, converges weakly in L~(0, T; LP(~N)) to some u, we may pass to the \nlimit in (100) and we deduce \nT T T \n~ u~bdtdx-~ I u~ dtdx = ~ ~ uzdtdx. (104) \n0 ~u 0 ~u 0 ~N \nAnd by the results of section II.5, we know that u is the unique renormalized \nsolution of (11) with c = 0, for the initial condition u ~",
+      "canonical_statement": "Next, the arguments given above show that ~ is bounded in L~(0, T; Lq(~N)) for \nall 1 =< q =< oo. Then, passing weakly to the limit in (99) and using the uniqueness \nresults of section H, we deduce that ~ converges weakly in L~(0, 7\"; Lq(NN)) \n(1 < q < oo) to the solution ~ ~ C([0, T]; Lq(NN)) c~ L ~ (0, T; L~(NN)) \n(V1 =<q< oo) \n-'~0-div(b0)=z in(0, T) xR s, ~,j,=r=0onN N . (101) c~t\nNow, ifu, converges weakly in L~(0, T; LP(~N)) to some u, we may pass to the \nlimit in (100) and we deduce \nT T T \n~ u~bdtdx-~ I u~ dtdx = ~ ~ uzdtdx. (104) \n0 ~u 0 ~u 0 ~N \nAnd by the results of section II.5, we know that u is the unique renormalized \nsolution of (11) with c = 0, for the initial condition u ~",
+      "mathematical_statement": "Next, the arguments given above show that ~ is bounded in L~(0, T; Lq(~N)) for \nall 1 =< q =< oo. Then, passing weakly to the limit in (99) and using the uniqueness \nresults of section H, we deduce that ~ converges weakly in L~(0, 7\"; Lq(NN)) \n(1 < q < oo) to the solution ~ ~ C([0, T]; Lq(NN)) c~ L ~ (0, T; L~(NN)) \n(V1 =<q< oo) \n-'~0-div(b0)=z in(0, T) xR s, ~,j,=r=0onN N . (101) c~t\nNow, ifu, converges weakly in L~(0, T; LP(~N)) to some u, we may pass to the \nlimit in (100) and we deduce \nT T T \n~ u~bdtdx-~ I u~ dtdx = ~ ~ uzdtdx. (104) \n0 ~u 0 ~u 0 ~N \nAnd by the results of section II.5, we know that u is the unique renormalized \nsolution of (11) with c = 0, for the initial condition u ~",
+      "dependencies": [
+        "n0018",
+        "n0017",
+        "n0079",
+        "n0067"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "小黏性近似解及其弱极限；输运方程（11），黏性参数取零。",
+      "source_spans": [
+        {
+          "page": 34,
+          "role": "proof",
+          "start_line": 28,
+          "end_line": 32,
+          "start_offset": 1614,
+          "end_offset": 1979,
+          "text": "Next, we show that u~ converges weakly in L~176 T; LP(~N)) to the renormal- \nized solution u of(11). To this end, we use a duality argument: we first observe that \ncopying the proofs of Proposition II.1, Theorems II.1 and II.2, we obtain in \nparticular the existence and uniqueness for every Z ~ ~ ((0, T) x ~) of a solution of \n-8r162162 on(0, T) x~ ~, r N (99) ~t"
+        },
+        {
+          "page": 35,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 12,
+          "start_offset": 0,
+          "end_offset": 620,
+          "text": "Ordinary differential equations, transport theory and Sobolev spaces 545 \nFurthermore, ~b~ e C([0, T]; Lq([~N)) ~ L ~ (0, T; L ~ (RN)) (for all q ~ [1, oc)) and we \nhave \nT T \nI I u~O~dtdx- ~ u~ = ~ ~ u~zdtdx. (100) \n0 ~N ~' 0 ~N \nNext, the arguments given above show that ~ is bounded in L~(0, T; Lq(~N)) for \nall 1 =< q =< oo. Then, passing weakly to the limit in (99) and using the uniqueness \nresults of section H, we deduce that ~ converges weakly in L~(0, 7\"; Lq(NN)) \n(1 < q < oo) to the solution ~ ~ C([0, T]; Lq(NN)) c~ L ~ (0, T; L~(NN)) \n(V1 =<q< oo) \n-'~0-div(b0)=z in(0, T) xR s, ~,j,=r=0onN N . (101) c~t \n"
+        },
+        {
+          "page": 35,
+          "role": "statement",
+          "start_line": 21,
+          "end_line": 27,
+          "start_offset": 1027,
+          "end_offset": 1340,
+          "text": "Now, ifu, converges weakly in L~(0, T; LP(~N)) to some u, we may pass to the \nlimit in (100) and we deduce \nT T T \n~ u~bdtdx-~ I u~ dtdx = ~ ~ uzdtdx. (104) \n0 ~u 0 ~u 0 ~N \nAnd by the results of section II.5, we know that u is the unique renormalized \nsolution of (11) with c = 0, for the initial condition u ~ \n"
+        },
+        {
+          "page": 35,
+          "role": "statement",
+          "start_line": 7,
+          "end_line": 12,
+          "start_offset": 231,
+          "end_offset": 620,
+          "text": "Next, the arguments given above show that ~ is bounded in L~(0, T; Lq(~N)) for \nall 1 =< q =< oo. Then, passing weakly to the limit in (99) and using the uniqueness \nresults of section H, we deduce that ~ converges weakly in L~(0, 7\"; Lq(NN)) \n(1 < q < oo) to the solution ~ ~ C([0, T]; Lq(NN)) c~ L ~ (0, T; L~(NN)) \n(V1 =<q< oo) \n-'~0-div(b0)=z in(0, T) xR s, ~,j,=r=0onN N . (101) c~t \n"
+        }
+      ]
+    },
+    {
+      "id": "n0081",
+      "label": "能量比较与对偶识别推出强收敛",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "小黏性近似；有限时间区间",
+      "source_text": "To prove strong convergence, we first observe that the same proof as the one used \nto show (98) yields \n~ [O~[qdx- ~ (q- 1)divblO~lqdx <= O, (102) \nwhile we already know (see section II) that ~ satisfies \ne ~ l~lqdx - y (q-l)divblO[ qdx _-O. (103) \nOt RN NN \nThis, exactly as we did in the proof of the stability result Theorem II.4, implies that \n0~ converges to 0 in C([0, T]; Lq(RN)) for all 1 < q < ~. \n",
+      "source_page": 35,
+      "source_statement": "To prove strong convergence, we first observe that the same proof as the one used \nto show (98) yields \n~ [O~[qdx- ~ (q- 1)divblO~lqdx <= O, (102) \nwhile we already know (see section II) that ~ satisfies \ne ~ l~lqdx - y (q-l)divblO[ qdx _-O. (103) \nOt RN NN \nThis, exactly as we did in the proof of the stability result Theorem II.4, implies that \n0~ converges to 0 in C([0, T]; Lq(RN)) for all 1 < q < ~.\nThe proof of the strong convergence follows then from (98) and the fact that u \nsatisfies \n~ lu[Pdx+ ~ (divb)lulPdx O, C~t ~N ~N \nby the same arguments as those used in the proof of Theorem II.4.",
+      "canonical_statement": "To prove strong convergence, we first observe that the same proof as the one used \nto show (98) yields \n~ [O~[qdx- ~ (q- 1)divblO~lqdx <= O, (102) \nwhile we already know (see section II) that ~ satisfies \ne ~ l~lqdx - y (q-l)divblO[ qdx _-O. (103) \nOt RN NN \nThis, exactly as we did in the proof of the stability result Theorem II.4, implies that \n0~ converges to 0 in C([0, T]; Lq(RN)) for all 1 < q < ~.\nThe proof of the strong convergence follows then from (98) and the fact that u \nsatisfies \n~ lu[Pdx+ ~ (divb)lulPdx O, C~t ~N ~N \nby the same arguments as those used in the proof of Theorem II.4.",
+      "mathematical_statement": "To prove strong convergence, we first observe that the same proof as the one used \nto show (98) yields \n~ [O~[qdx- ~ (q- 1)divblO~lqdx <= O, (102) \nwhile we already know (see section II) that ~ satisfies \ne ~ l~lqdx - y (q-l)divblO[ qdx _-O. (103) \nOt RN NN \nThis, exactly as we did in the proof of the stability result Theorem II.4, implies that \n0~ converges to 0 in C([0, T]; Lq(RN)) for all 1 < q < ~.\nThe proof of the strong convergence follows then from (98) and the fact that u \nsatisfies \n~ lu[Pdx+ ~ (divb)lulPdx O, C~t ~N ~N \nby the same arguments as those used in the proof of Theorem II.4.",
+      "dependencies": [
+        "n0079",
+        "n0066",
+        "n0080",
+        "n0067",
+        "n0019"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "小黏性正则化解；有限时间区间；输运方程 (11) 的极限系数取 c=0，初值为给定初值。\n原文沿用的对象：n0017",
+      "source_spans": [
+        {
+          "page": 35,
+          "role": "context",
+          "start_line": 13,
+          "end_line": 31,
+          "start_offset": 620,
+          "end_offset": 1537,
+          "text": "To prove strong convergence, we first observe that the same proof as the one used \nto show (98) yields \n~ [O~[qdx- ~ (q- 1)divblO~lqdx <= O, (102) \nwhile we already know (see section II) that ~ satisfies \ne ~ l~lqdx - y (q-l)divblO[ qdx _-O. (103) \nOt RN NN \nThis, exactly as we did in the proof of the stability result Theorem II.4, implies that \n0~ converges to 0 in C([0, T]; Lq(RN)) for all 1 < q < ~. \nNow, ifu, converges weakly in L~(0, T; LP(~N)) to some u, we may pass to the \nlimit in (100) and we deduce \nT T T \n~ u~bdtdx-~ I u~ dtdx = ~ ~ uzdtdx. (104) \n0 ~u 0 ~u 0 ~N \nAnd by the results of section II.5, we know that u is the unique renormalized \nsolution of (11) with c = 0, for the initial condition u ~ \nThe proof of the strong convergence follows then from (98) and the fact that u \nsatisfies \n~ lu[Pdx+ ~ (divb)lulPdx O, C~t ~N ~N \nby the same arguments as those used in the proof of Theorem II.4. \n"
+        },
+        {
+          "page": 35,
+          "role": "statement",
+          "start_line": 13,
+          "end_line": 20,
+          "start_offset": 620,
+          "end_offset": 1027,
+          "text": "To prove strong convergence, we first observe that the same proof as the one used \nto show (98) yields \n~ [O~[qdx- ~ (q- 1)divblO~lqdx <= O, (102) \nwhile we already know (see section II) that ~ satisfies \ne ~ l~lqdx - y (q-l)divblO[ qdx _-O. (103) \nOt RN NN \nThis, exactly as we did in the proof of the stability result Theorem II.4, implies that \n0~ converges to 0 in C([0, T]; Lq(RN)) for all 1 < q < ~. \n"
+        },
+        {
+          "page": 35,
+          "role": "statement",
+          "start_line": 28,
+          "end_line": 31,
+          "start_offset": 1340,
+          "end_offset": 1537,
+          "text": "The proof of the strong convergence follows then from (98) and the fact that u \nsatisfies \n~ lu[Pdx+ ~ (divb)lulPdx O, C~t ~N ~N \nby the same arguments as those used in the proof of Theorem II.4. \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0017",
+          "quote": "To prove strong convergence, we first observe that the same proof as the one used \nto show (98) yields \n~ [O~[qdx- ~ (q- 1)divblO~lqdx <= O, (102) \nwhile we already know (see section II) that ~ satisfies \ne ~ l~lqdx - y (q-l)divblO[ qdx _-O. (103) \nOt RN NN \nThis, exactly as we did in the proof of the stability result Theorem II.4, implies that \n0~ converges to 0 in C([0, T]; Lq(RN)) for all 1 < q < ~. \nNow, ifu, converges weakly in L~(0, T; LP(~N)) to some u, we may pass to the \nlimit in (100) and we deduce \nT T T \n~ u~bdtdx-~ I u~ dtdx = ~ ~ uzdtdx. (104) \n0 ~u 0 ~u 0 ~N \nAnd by the results of section II.5, we know that u is the unique renormalized \nsolution of (11) with c = 0, for the initial condition u ~ \nThe proof of the strong convergence follows then from (98) and the fact that u \nsatisfies \n~ lu[Pdx+ ~ (divb)lulPdx O, C~t ~N ~N \nby the same arguments as those used in the proof of Theorem II.4. ",
+          "evidence": {
+            "page": 35,
+            "start_line": 13,
+            "end_line": 31
+          }
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_n0001",
+      "inputs": [],
+      "outputs": [
+        "n0001"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 1
+    },
+    {
+      "id": "e_n0017",
+      "inputs": [],
+      "outputs": [
+        "n0017"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 11
+    },
+    {
+      "id": "e_n0018",
+      "inputs": [
+        "n0017"
+      ],
+      "outputs": [
+        "n0018"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 11
+    },
+    {
+      "id": "e_n0019",
+      "inputs": [],
+      "outputs": [
+        "n0019"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 11
+    },
+    {
+      "id": "e_n0027",
+      "inputs": [
+        "n0017"
+      ],
+      "outputs": [
+        "n0027"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 19
+    },
+    {
+      "id": "e_n0029",
+      "inputs": [],
+      "outputs": [
+        "n0029"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 22
+    },
+    {
+      "id": "e_n0032",
+      "inputs": [
+        "n0029",
+        "n0073",
+        "n0019",
+        "n0018"
+      ],
+      "outputs": [
+        "n0032"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 23
+    },
+    {
+      "id": "e_n0041",
+      "inputs": [
+        "n0045",
+        "n0073",
+        "n0032",
+        "n0019"
+      ],
+      "outputs": [
+        "n0041"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 25
+    },
+    {
+      "id": "e_n0045",
+      "inputs": [],
+      "outputs": [
+        "n0045"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 27
+    },
+    {
+      "id": "e_n0051",
+      "inputs": [
+        "n0076"
+      ],
+      "outputs": [
+        "n0051"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 29
+    },
+    {
+      "id": "e_n0065",
+      "inputs": [
+        "n0079",
+        "n0080",
+        "n0081",
+        "n0067"
+      ],
+      "outputs": [
+        "n0065"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 34
+    },
+    {
+      "id": "e_n0066",
+      "inputs": [],
+      "outputs": [
+        "n0066"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 35
+    },
+    {
+      "id": "e_n0067",
+      "inputs": [],
+      "outputs": [
+        "n0067"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 35
+    },
+    {
+      "id": "e_n0073",
+      "inputs": [],
+      "outputs": [
+        "n0073"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 22
+    },
+    {
+      "id": "e_n0075",
+      "inputs": [],
+      "outputs": [
+        "n0075"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 28
+    },
+    {
+      "id": "e_n0076",
+      "inputs": [],
+      "outputs": [
+        "n0076"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 29
+    },
+    {
+      "id": "e_n0078",
+      "inputs": [],
+      "outputs": [
+        "n0078"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 29
+    },
+    {
+      "id": "e_n0079",
+      "inputs": [],
+      "outputs": [
+        "n0079"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 34
+    },
+    {
+      "id": "e_n0080",
+      "inputs": [
+        "n0018",
+        "n0017",
+        "n0079",
+        "n0067"
+      ],
+      "outputs": [
+        "n0080"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 35
+    },
+    {
+      "id": "e_n0081",
+      "inputs": [
+        "n0079",
+        "n0066",
+        "n0080",
+        "n0067",
+        "n0019"
+      ],
+      "outputs": [
+        "n0081"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 35
+    }
+  ]
+}

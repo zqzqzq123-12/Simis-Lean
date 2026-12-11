@@ -1,0 +1,2488 @@
+{
+  "title": "Spherical Codes and Designs",
+  "nodes": [
+    {
+      "id": "n0002",
+      "label": "多项式族定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "DEFINITION 2.3.\nk\nRk(x):= L Qj(x),\n1=0\nlk/2J\nCk(x):= L Qk-2j(X).\n1=0\nApart from a constant, Rk(x) is the Jacobi polynomial P/t+1,/l)(x), with p. =\n!(d - 3), whereas Ck(x) is the usual Gegenbauer polynomial Ce/2(x). From\nthe definitions the following theorem is easily proved.\n",
+      "source_page": 3,
+      "source_statement": "DEFINITION 2.3.\nk\nRk(x):= L Qj(x),\n1=0\nlk/2J\nCk(x):= L Qk-2j(X).\n1=0\nApart from a constant, Rk(x) is the Jacobi polynomial P/t+1,/l)(x), with p. =\n!(d - 3), whereas Ck(x) is the usual Gegenbauer polynomial Ce/2(x). From\nthe definitions the following theorem is easily proved.",
+      "canonical_statement": "DEFINITION 2.3.\nk\nRk(x):= L Qj(x),\n1=0\nlk/2J\nCk(x):= L Qk-2j(X).\n1=0\nApart from a constant, Rk(x) is the Jacobi polynomial P/t+1,/l)(x), with p. =\n!(d - 3), whereas Ck(x) is the usual Gegenbauer polynomial Ce/2(x). From\nthe definitions the following theorem is easily proved.",
+      "mathematical_statement": "DEFINITION 2.3.\nk\nRk(x):= L Qj(x),\n1=0\nlk/2J\nCk(x):= L Qk-2j(X).\n1=0\nApart from a constant, Rk(x) is the Jacobi polynomial P/t+1,/l)(x), with p. =\n!(d - 3), whereas Ck(x) is the usual Gegenbauer polynomial Ce/2(x). From\nthe definitions the following theorem is easily proved.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "采用定义2.1中的 Q_k。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 13,
+          "end_line": 22,
+          "start_offset": 511,
+          "end_offset": 787,
+          "text": "DEFINITION 2.3.\nk\nRk(x):= L Qj(x),\n1=0\nlk/2J\nCk(x):= L Qk-2j(X).\n1=0\nApart from a constant, Rk(x) is the Jacobi polynomial P/t+1,/l)(x), with p. =\n!(d - 3), whereas Ck(x) is the usual Gegenbauer polynomial Ce/2(x). From\nthe definitions the following theorem is easily proved.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0003",
+      "label": "多项式取值与正交性",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 2.4.\nQk(l) = (d + k - 1) _(d + k - 3),\nd-l d-I\nRk(l) = (d + k - I) + (d + k - 2),\nd-I d-I\n(\nd + k - 1)Ck(l) = ,for k ~ 1.d-l\nThe Gegenbauer polynomials are orthogonal polynomials, that is,\nfl Qk(X)Qj(x)(l - x2Yd-a)J2 dx = adQk(I)Bk.h\nwhere ad is some positive constant, and 0k,1 is the Kronecker symbol. To any\npolynomials F(x), G(x) E lR[x] we associate their Gegenbauerexpansions\n'\"F(x) = L fkQk(x),\nk=O\n'\"G(x) = L gkQk(X),\nk=O",
+      "source_page": 3,
+      "source_statement": "THEOREM 2.4.\nQk(l) = (d + k - 1) _(d + k - 3),\nd-l d-I\nRk(l) = (d + k - I) + (d + k - 2),\nd-I d-I\n(\nd + k - 1)Ck(l) = ,for k ~ 1.d-l\nThe Gegenbauer polynomials are orthogonal polynomials, that is,\nfl Qk(X)Qj(x)(l - x2Yd-a)J2 dx = adQk(I)Bk.h\nwhere ad is some positive constant, and 0k,1 is the Kronecker symbol. To any\npolynomials F(x), G(x) E lR[x] we associate their Gegenbauerexpansions\n'\"F(x) = L fkQk(x),\nk=O\n'\"G(x) = L gkQk(X),\nk=O",
+      "canonical_statement": "THEOREM 2.4.\nQk(l) = (d + k - 1) _(d + k - 3),\nd-l d-I\nRk(l) = (d + k - I) + (d + k - 2),\nd-I d-I\n(\nd + k - 1)Ck(l) = ,for k ~ 1.d-l\nThe Gegenbauer polynomials are orthogonal polynomials, that is,\nfl Qk(X)Qj(x)(l - x2Yd-a)J2 dx = adQk(I)Bk.h\nwhere ad is some positive constant, and 0k,1 is the Kronecker symbol. To any\npolynomials F(x), G(x) E lR[x] we associate their Gegenbauerexpansions\n'\"F(x) = L fkQk(x),\nk=O\n'\"G(x) = L gkQk(X),\nk=O",
+      "mathematical_statement": "THEOREM 2.4.\nQk(l) = (d + k - 1) _(d + k - 3),\nd-l d-I\nRk(l) = (d + k - I) + (d + k - 2),\nd-I d-I\n(\nd + k - 1)Ck(l) = ,for k ~ 1.d-l\nThe Gegenbauer polynomials are orthogonal polynomials, that is,\nfl Qk(X)Qj(x)(l - x2Yd-a)J2 dx = adQk(I)Bk.h\nwhere ad is some positive constant, and 0k,1 is the Kronecker symbol. To any\npolynomials F(x), G(x) E lR[x] we associate their Gegenbauerexpansions\n'\"F(x) = L fkQk(x),\nk=O\n'\"G(x) = L gkQk(X),\nk=O",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "球面维数 d；正交测度为原文所示权函数。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 37,
+          "start_offset": 787,
+          "end_offset": 1224,
+          "text": "THEOREM 2.4.\nQk(l) = (d + k - 1) _(d + k - 3),\nd-l d-I\nRk(l) = (d + k - I) + (d + k - 2),\nd-I d-I\n(\nd + k - 1)Ck(l) = ,for k ~ 1.d-l\nThe Gegenbauer polynomials are orthogonal polynomials, that is,\nfl Qk(X)Qj(x)(l - x2Yd-a)J2 dx = adQk(I)Bk.h\nwhere ad is some positive constant, and 0k,1 is the Kronecker symbol. To any\npolynomials F(x), G(x) E lR[x] we associate their Gegenbauerexpansions\n'\"F(x) = L fkQk(x),\nk=O\n'\"G(x) = L gkQk(X),\nk=O"
+        }
+      ]
+    },
+    {
+      "id": "n0004",
+      "label": "多项式乘积展开",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "LEMMA 2.5. Let QI(x)Qlx) = Ll~/oq,,(i,j)Q,,(x). Then\nqo(i,j) = QI(I)OI,i and q,,(i,j) ~ 0\nfor all i,j, k, with 'q,,(i,j) > 0 if and only if Ii - jl ~ k ~ i + j and k ==\ni + j(mod 2).\n",
+      "source_page": 4,
+      "source_statement": "LEMMA 2.5. Let QI(x)Qlx) = Ll~/oq,,(i,j)Q,,(x). Then\nqo(i,j) = QI(I)OI,i and q,,(i,j) ~ 0\nfor all i,j, k, with 'q,,(i,j) > 0 if and only if Ii - jl ~ k ~ i + j and k ==\ni + j(mod 2).",
+      "canonical_statement": "LEMMA 2.5. Let QI(x)Qlx) = Ll~/oq,,(i,j)Q,,(x). Then\nqo(i,j) = QI(I)OI,i and q,,(i,j) ~ 0\nfor all i,j, k, with 'q,,(i,j) > 0 if and only if Ii - jl ~ k ~ i + j and k ==\ni + j(mod 2).",
+      "mathematical_statement": "LEMMA 2.5. Let QI(x)Qlx) = Ll~/oq,,(i,j)Q,,(x). Then\nqo(i,j) = QI(I)OI,i and q,,(i,j) ~ 0\nfor all i,j, k, with 'q,,(i,j) > 0 if and only if Ii - jl ~ k ~ i + j and k ==\ni + j(mod 2).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "展开 Q_iQ_j；系数记 q_k(i,j)。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 5,
+          "end_line": 8,
+          "start_offset": 248,
+          "end_offset": 431,
+          "text": "LEMMA 2.5. Let QI(x)Qlx) = Ll~/oq,,(i,j)Q,,(x). Then\nqo(i,j) = QI(I)OI,i and q,,(i,j) ~ 0\nfor all i,j, k, with 'q,,(i,j) > 0 if and only if Ii - jl ~ k ~ i + j and k ==\ni + j(mod 2).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0005",
+      "label": "乘积对系数符号的保持",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "LEMMA 2.6. Let G(x) = QI(x)F(x)/QI(I) for some lEN. Then\ngo = ft, 01\"erif\" ~ 0)) ~ 01ker\".(g\" ~ 0)).\n",
+      "source_page": 4,
+      "source_statement": "LEMMA 2.6. Let G(x) = QI(x)F(x)/QI(I) for some lEN. Then\ngo = ft, 01\"erif\" ~ 0)) ~ 01ker\".(g\" ~ 0)).",
+      "canonical_statement": "LEMMA 2.6. Let G(x) = QI(x)F(x)/QI(I) for some lEN. Then\ngo = ft, 01\"erif\" ~ 0)) ~ 01ker\".(g\" ~ 0)).",
+      "mathematical_statement": "LEMMA 2.6. Let G(x) = QI(x)F(x)/QI(I) for some lEN. Then\ngo = ft, 01\"erif\" ~ 0)) ~ 01ker\".(g\" ~ 0)).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G(x)=Q_l(x)F(x)/Q_l(1)。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 9,
+          "end_line": 10,
+          "start_offset": 431,
+          "end_offset": 532,
+          "text": "LEMMA 2.6. Let G(x) = QI(x)F(x)/QI(I) for some lEN. Then\ngo = ft, 01\"erif\" ~ 0)) ~ 01ker\".(g\" ~ 0)).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0006",
+      "label": "乘以自变量的系数凸组合",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "LEMMA 2.7. Let G(x) = xF(x) for some lEN. Then, for each kEN, the\nnumber g\" is a convex linear combination, with strictly positive coefficients, of\nthe numbersfk+I_2f,Jor i = 0, I, ... , min(l, Li(k + 1)1).\n",
+      "source_page": 4,
+      "source_statement": "LEMMA 2.7. Let G(x) = xF(x) for some lEN. Then, for each kEN, the\nnumber g\" is a convex linear combination, with strictly positive coefficients, of\nthe numbersfk+I_2f,Jor i = 0, I, ... , min(l, Li(k + 1)1).",
+      "canonical_statement": "LEMMA 2.7. Let G(x) = xF(x) for some lEN. Then, for each kEN, the\nnumber g\" is a convex linear combination, with strictly positive coefficients, of\nthe numbersfk+I_2f,Jor i = 0, I, ... , min(l, Li(k + 1)1).",
+      "mathematical_statement": "LEMMA 2.7. Let G(x) = xF(x) for some lEN. Then, for each kEN, the\nnumber g\" is a convex linear combination, with strictly positive coefficients, of\nthe numbersfk+I_2f,Jor i = 0, I, ... , min(l, Li(k + 1)1).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G(x)=xF(x)。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 15,
+          "start_offset": 739,
+          "end_offset": 824,
+          "text": "Proof. .By induction with respect to I. For I = 1 we have\ng\" = Ad\"-l + (I - Ak)fk+l'\n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 11,
+          "end_line": 13,
+          "start_offset": 532,
+          "end_offset": 739,
+          "text": "LEMMA 2.7. Let G(x) = xF(x) for some lEN. Then, for each kEN, the\nnumber g\" is a convex linear combination, with strictly positive coefficients, of\nthe numbersfk+I_2f,Jor i = 0, I, ... , min(l, Li(k + 1)1).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0007",
+      "label": "齐次多项式分解",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 3.1.\nIk/2)\nHom(k) = L Harm(k - 2i),\n1=0\n\"Hom(k) EB Hom(k - I) = L Harm(i).\n1=0\nThe linear space of the second line consists of all functions on !la repre-",
+      "source_page": 4,
+      "source_statement": "THEOREM 3.1.\nIk/2)\nHom(k) = L Harm(k - 2i),\n1=0\n\"Hom(k) EB Hom(k - I) = L Harm(i).\n1=0\nThe linear space of the second line consists of all functions on !la repre-\nSPHERICAL CODES AND DESIGNS 367\nsented by (not necessarily homogeneous) polynomials of total degree ~ kin\nd variables. For the dimensions we have, cf. [15] and Theorem 2.4,",
+      "canonical_statement": "THEOREM 3.1.\nIk/2)\nHom(k) = L Harm(k - 2i),\n1=0\n\"Hom(k) EB Hom(k - I) = L Harm(i).\n1=0\nThe linear space of the second line consists of all functions on !la repre-\nSPHERICAL CODES AND DESIGNS 367\nsented by (not necessarily homogeneous) polynomials of total degree ~ kin\nd variables. For the dimensions we have, cf. [15] and Theorem 2.4,",
+      "mathematical_statement": "THEOREM 3.1.\nIk/2)\nHom(k) = L Harm(k - 2i),\n1=0\n\"Hom(k) EB Hom(k - I) = L Harm(i).\n1=0\nThe linear space of the second line consists of all functions on !la repre-\nSPHERICAL CODES AND DESIGNS 367\nsented by (not necessarily homogeneous) polynomials of total degree ~ kin\nd variables. For the dimensions we have, cf. [15] and Theorem 2.4,",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "d维变量；Hom(k) 与 Harm(k) 如正文定义。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 30,
+          "end_line": 36,
+          "start_offset": 1528,
+          "end_offset": 1690,
+          "text": "THEOREM 3.1.\nIk/2)\nHom(k) = L Harm(k - 2i),\n1=0\n\"Hom(k) EB Hom(k - I) = L Harm(i).\n1=0\nThe linear space of the second line consists of all functions on !la repre-"
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 3,
+          "start_offset": 0,
+          "end_offset": 173,
+          "text": "SPHERICAL CODES AND DESIGNS 367\nsented by (not necessarily homogeneous) polynomials of total degree ~ kin\nd variables. For the dimensions we have, cf. [15] and Theorem 2.4,\n"
+        }
+      ]
+    },
+    {
+      "id": "n0008",
+      "label": "齐次与调和多项式空间的维数",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 3.2.\ndim Hom(k) = C,,(l), dim Harm(k) = Q,,(I),\ndim Hom(k) ffi Hom(k - 1) = R,,(l).\nThe addition formula relates the Gegenbauer polynomial Q,,(x), and any\northogonal basis {W\".l; i = 1,2, ... , Q,,(I)} of Harm(k), with norm W\".l =\nw~f2, as follows, cf. [1], [2], [15].\n",
+      "source_page": 5,
+      "source_statement": "THEOREM 3.2.\ndim Hom(k) = C,,(l), dim Harm(k) = Q,,(I),\ndim Hom(k) ffi Hom(k - 1) = R,,(l).\nThe addition formula relates the Gegenbauer polynomial Q,,(x), and any\northogonal basis {W\".l; i = 1,2, ... , Q,,(I)} of Harm(k), with norm W\".l =\nw~f2, as follows, cf. [1], [2], [15].",
+      "canonical_statement": "THEOREM 3.2.\ndim Hom(k) = C,,(l), dim Harm(k) = Q,,(I),\ndim Hom(k) ffi Hom(k - 1) = R,,(l).\nThe addition formula relates the Gegenbauer polynomial Q,,(x), and any\northogonal basis {W\".l; i = 1,2, ... , Q,,(I)} of Harm(k), with norm W\".l =\nw~f2, as follows, cf. [1], [2], [15].",
+      "mathematical_statement": "THEOREM 3.2.\ndim Hom(k) = C,,(l), dim Harm(k) = Q,,(I),\ndim Hom(k) ffi Hom(k - 1) = R,,(l).\nThe addition formula relates the Gegenbauer polynomial Q,,(x), and any\northogonal basis {W\".l; i = 1,2, ... , Q,,(I)} of Harm(k), with norm W\".l =\nw~f2, as follows, cf. [1], [2], [15].",
+      "dependencies": [
+        "n0007",
+        "n0003"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "在 d 维欧氏空间的单位球面上，Hom(k) 为次数 k 的齐次多项式限制空间，Harm(k) 为其中调和多项式限制空间；维数公式按正文的记号表述。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 4,
+          "end_line": 9,
+          "start_offset": 173,
+          "end_offset": 450,
+          "text": "THEOREM 3.2.\ndim Hom(k) = C,,(l), dim Harm(k) = Q,,(I),\ndim Hom(k) ffi Hom(k - 1) = R,,(l).\nThe addition formula relates the Gegenbauer polynomial Q,,(x), and any\northogonal basis {W\".l; i = 1,2, ... , Q,,(I)} of Harm(k), with norm W\".l =\nw~f2, as follows, cf. [1], [2], [15].\n"
+        }
+      ]
+    },
+    {
+      "id": "n0009",
+      "label": "加法公式",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 3.3.\nQk(1)\n2: Wk.M)Wk.klJ) = Q,,«g,7}»);\n1=1\n",
+      "source_page": 5,
+      "source_statement": "THEOREM 3.3.\nQk(1)\n2: Wk.M)Wk.klJ) = Q,,«g,7}»);\n1=1",
+      "canonical_statement": "THEOREM 3.3.\nQk(1)\n2: Wk.M)Wk.klJ) = Q,,«g,7}»);\n1=1",
+      "mathematical_statement": "THEOREM 3.3.\nQk(1)\n2: Wk.M)Wk.klJ) = Q,,«g,7}»);\n1=1",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "Harm(k) 的正交基按正文归一化。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 10,
+          "end_line": 13,
+          "start_offset": 450,
+          "end_offset": 503,
+          "text": "THEOREM 3.3.\nQk(1)\n2: Wk.M)Wk.klJ) = Q,,«g,7}»);\n1=1\n"
+        }
+      ]
+    },
+    {
+      "id": "n0010",
+      "label": "特征矩阵定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "DEFINITION 3.4. For any finite non-empty set Xc !1a of size n, for any\northogonal basis {Wk.tl of Harm(k), with norm Wk.l = w~f2, and for any\nfixed numbering of these, the n x Q,,(l) matrix\nSEX, iE{I, 2, ... , Q,,(I)},\nis called the kth characteristic matrix. Thus, Ho is the all-one vector of size n.\n",
+      "source_page": 5,
+      "source_statement": "DEFINITION 3.4. For any finite non-empty set Xc !1a of size n, for any\northogonal basis {Wk.tl of Harm(k), with norm Wk.l = w~f2, and for any\nfixed numbering of these, the n x Q,,(l) matrix\nSEX, iE{I, 2, ... , Q,,(I)},\nis called the kth characteristic matrix. Thus, Ho is the all-one vector of size n.",
+      "canonical_statement": "DEFINITION 3.4. For any finite non-empty set Xc !1a of size n, for any\northogonal basis {Wk.tl of Harm(k), with norm Wk.l = w~f2, and for any\nfixed numbering of these, the n x Q,,(l) matrix\nSEX, iE{I, 2, ... , Q,,(I)},\nis called the kth characteristic matrix. Thus, Ho is the all-one vector of size n.",
+      "mathematical_statement": "DEFINITION 3.4. For any finite non-empty set Xc !1a of size n, for any\northogonal basis {Wk.tl of Harm(k), with norm Wk.l = w~f2, and for any\nfixed numbering of these, the n x Q,,(l) matrix\nSEX, iE{I, 2, ... , Q,,(I)},\nis called the kth characteristic matrix. Thus, Ho is the all-one vector of size n.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "有限非空球面集及 Harm(k) 正交基。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 14,
+          "end_line": 18,
+          "start_offset": 503,
+          "end_offset": 805,
+          "text": "DEFINITION 3.4. For any finite non-empty set Xc !1a of size n, for any\northogonal basis {Wk.tl of Harm(k), with norm Wk.l = w~f2, and for any\nfixed numbering of these, the n x Q,,(l) matrix\nSEX, iE{I, 2, ... , Q,,(I)},\nis called the kth characteristic matrix. Thus, Ho is the all-one vector of size n.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0011",
+      "label": "距离矩阵定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "DEFINITION 3.5. For any Xc !1a of size n, and for any ex E IR, -1 ~\nex ~ 1, the n x n distance matrix Da is defined by its elements Da(g,7}) = 1\nfor <g,7}) = ex, and D,.(g,7}) = 0 otherwise, for g,7} E X. The sum of the\nelements of Da is denoted by da•\n",
+      "source_page": 5,
+      "source_statement": "DEFINITION 3.5. For any Xc !1a of size n, and for any ex E IR, -1 ~\nex ~ 1, the n x n distance matrix Da is defined by its elements Da(g,7}) = 1\nfor <g,7}) = ex, and D,.(g,7}) = 0 otherwise, for g,7} E X. The sum of the\nelements of Da is denoted by da•",
+      "canonical_statement": "DEFINITION 3.5. For any Xc !1a of size n, and for any ex E IR, -1 ~\nex ~ 1, the n x n distance matrix Da is defined by its elements Da(g,7}) = 1\nfor <g,7}) = ex, and D,.(g,7}) = 0 otherwise, for g,7} E X. The sum of the\nelements of Da is denoted by da•",
+      "mathematical_statement": "DEFINITION 3.5. For any Xc !1a of size n, and for any ex E IR, -1 ~\nex ~ 1, the n x n distance matrix Da is defined by its elements Da(g,7}) = 1\nfor <g,7}) = ex, and D,.(g,7}) = 0 otherwise, for g,7} E X. The sum of the\nelements of Da is denoted by da•",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "有限球面集 X，内积参数在 [-1,1]。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 19,
+          "end_line": 22,
+          "start_offset": 805,
+          "end_offset": 1058,
+          "text": "DEFINITION 3.5. For any Xc !1a of size n, and for any ex E IR, -1 ~\nex ~ 1, the n x n distance matrix Da is defined by its elements Da(g,7}) = 1\nfor <g,7}) = ex, and D,.(g,7}) = 0 otherwise, for g,7} E X. The sum of the\nelements of Da is denoted by da•\n"
+        }
+      ]
+    },
+    {
+      "id": "n0012",
+      "label": "特征矩阵乘积公式",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 3.6. Let Xc !1a, and let A' be a finite set containing all inner\nproducts of the vectors of X. Then\nH\"HJ = 2: Q,,(ex)Da,\ncreA'\nwhere the Q,,(x) are the Gegenbauer polynomials, Hk the characteristic matrices,\nand Da the distance matrices.\n",
+      "source_page": 5,
+      "source_statement": "THEOREM 3.6. Let Xc !1a, and let A' be a finite set containing all inner\nproducts of the vectors of X. Then\nH\"HJ = 2: Q,,(ex)Da,\ncreA'\nwhere the Q,,(x) are the Gegenbauer polynomials, Hk the characteristic matrices,\nand Da the distance matrices.",
+      "canonical_statement": "THEOREM 3.6. Let Xc !1a, and let A' be a finite set containing all inner\nproducts of the vectors of X. Then\nH\"HJ = 2: Q,,(ex)Da,\ncreA'\nwhere the Q,,(x) are the Gegenbauer polynomials, Hk the characteristic matrices,\nand Da the distance matrices.",
+      "mathematical_statement": "THEOREM 3.6. Let Xc !1a, and let A' be a finite set containing all inner\nproducts of the vectors of X. Then\nH\"HJ = 2: Q,,(ex)Da,\ncreA'\nwhere the Q,,(x) are the Gegenbauer polynomials, Hk the characteristic matrices,\nand Da the distance matrices.",
+      "dependencies": [
+        "n0009"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "有限球面集 X；A' 包含 X 中所有向量内积。\n原文沿用的对象：n0010、n0011",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "context",
+          "start_line": 29,
+          "end_line": 31,
+          "start_offset": 1304,
+          "end_offset": 1413,
+          "text": "Proof. The addition formula 3.3 and Definition 3.4 yield\nHkHl = [Qk«g, '1»)]~.n~x,\nNow apply Definition 3.5.\n"
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 28,
+          "start_offset": 1058,
+          "end_offset": 1304,
+          "text": "THEOREM 3.6. Let Xc !1a, and let A' be a finite set containing all inner\nproducts of the vectors of X. Then\nH\"HJ = 2: Q,,(ex)Da,\ncreA'\nwhere the Q,,(x) are the Gegenbauer polynomials, Hk the characteristic matrices,\nand Da the distance matrices.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0010",
+          "quote": "Proof. The addition formula 3.3 and Definition 3.4 yield\nHkHl = [Qk«g, '1»)]~.n~x,\nNow apply Definition 3.5.",
+          "evidence": {
+            "page": 5,
+            "start_line": 29,
+            "end_line": 31
+          }
+        },
+        {
+          "id": "n0011",
+          "quote": "Proof. The addition formula 3.3 and Definition 3.4 yield\nHkHl = [Qk«g, '1»)]~.n~x,\nNow apply Definition 3.5.",
+          "evidence": {
+            "page": 5,
+            "start_line": 29,
+            "end_line": 31
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0013",
+      "label": "特征矩阵乘积公式的求和推论",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "COROLLARY 3.7.\nIIHlH ol12 = 2: Qk(ex)da·\naeA'",
+      "source_page": 5,
+      "source_statement": "COROLLARY 3.7.\nIIHlH ol12 = 2: Qk(ex)da·\naeA'",
+      "canonical_statement": "COROLLARY 3.7.\nIIHlH ol12 = 2: Qk(ex)da·\naeA'",
+      "mathematical_statement": "COROLLARY 3.7.\nIIHlH ol12 = 2: Qk(ex)da·\naeA'",
+      "dependencies": [
+        "n0012"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "使用特征矩阵、距离矩阵、Gegenbauer 多项式及相应距离层记号。",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 3,
+          "start_offset": 48,
+          "end_offset": 132,
+          "text": "Proof. In the formula of Theorem 3.6, take the sum of the elements of the\nmatrices.\n"
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 32,
+          "end_line": 34,
+          "start_offset": 1413,
+          "end_offset": 1458,
+          "text": "COROLLARY 3.7.\nIIHlH ol12 = 2: Qk(ex)da·\naeA'"
+        }
+      ]
+    },
+    {
+      "id": "n0014",
+      "label": "多项式矩阵求和恒等式",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "COROLLARY 3.8. For any polynomial F(x), with Gegenbauer coefficients\nfO,/1> ... , the following holds:\n<Xl\nfon2 + 2: fkllH[Holl 2 = 2: F(a)da•\nk=l 'leA'\n",
+      "source_page": 6,
+      "source_statement": "COROLLARY 3.8. For any polynomial F(x), with Gegenbauer coefficients\nfO,/1> ... , the following holds:\n<Xl\nfon2 + 2: fkllH[Holl 2 = 2: F(a)da•\nk=l 'leA'",
+      "canonical_statement": "COROLLARY 3.8. For any polynomial F(x), with Gegenbauer coefficients\nfO,/1> ... , the following holds:\n<Xl\nfon2 + 2: fkllH[Holl 2 = 2: F(a)da•\nk=l 'leA'",
+      "mathematical_statement": "COROLLARY 3.8. For any polynomial F(x), with Gegenbauer coefficients\nfO,/1> ... , the following holds:\n<Xl\nfon2 + 2: fkllH[Holl 2 = 2: F(a)da•\nk=l 'leA'",
+      "dependencies": [
+        "n0012"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "任意多项式 F 及其 Gegenbauer 系数。",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "proof",
+          "start_line": 9,
+          "end_line": 13,
+          "start_offset": 285,
+          "end_offset": 433,
+          "text": "Proof. Use F(x) = iJkQk(X) with Theorem 3.6 so as to obtain\n<Xl\n2: fkHkHl = 2: F(a)D a,\nk=O 'lEA'\nand take the sum of the elements of the matrices.\n"
+        },
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 4,
+          "end_line": 8,
+          "start_offset": 132,
+          "end_offset": 285,
+          "text": "COROLLARY 3.8. For any polynomial F(x), with Gegenbauer coefficients\nfO,/1> ... , the following holds:\n<Xl\nfon2 + 2: fkllH[Holl 2 = 2: F(a)da•\nk=l 'leA'\n"
+        }
+      ]
+    },
+    {
+      "id": "n0015",
+      "label": "特征矩阵差的范数恒等式",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "LEMMA 3.9.\nI+i\nIIHTHi - n!ll.fI12 = 2: qk(i,j)IIH[H oI12,\nk=l\nwhere qk(i, j) is as in Lemma 2.5, and !lId denotes the appropriate zero matrix\nfor i =1= j and unit matrix for i = j.\n",
+      "source_page": 6,
+      "source_statement": "LEMMA 3.9.\nI+i\nIIHTHi - n!ll.fI12 = 2: qk(i,j)IIH[H oI12,\nk=l\nwhere qk(i, j) is as in Lemma 2.5, and !lId denotes the appropriate zero matrix\nfor i =1= j and unit matrix for i = j.",
+      "canonical_statement": "LEMMA 3.9.\nI+i\nIIHTHi - n!ll.fI12 = 2: qk(i,j)IIH[H oI12,\nk=l\nwhere qk(i, j) is as in Lemma 2.5, and !lId denotes the appropriate zero matrix\nfor i =1= j and unit matrix for i = j.",
+      "mathematical_statement": "LEMMA 3.9.\nI+i\nIIHTHi - n!ll.fI12 = 2: qk(i,j)IIH[H oI12,\nk=l\nwhere qk(i, j) is as in Lemma 2.5, and !lId denotes the appropriate zero matrix\nfor i =1= j and unit matrix for i = j.",
+      "dependencies": [
+        "n0052",
+        "n0004"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用引理 2.5 的系数 q_k(i,j)；δ_{ij} 表示 i≠j 时的适当零矩阵、i=j 时的单位矩阵。",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "proof",
+          "start_line": 20,
+          "end_line": 20,
+          "start_offset": 614,
+          "end_offset": 650,
+          "text": "Proof. We refer to [11], Lemma 4.5.\n"
+        },
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 14,
+          "end_line": 19,
+          "start_offset": 433,
+          "end_offset": 614,
+          "text": "LEMMA 3.9.\nI+i\nIIHTHi - n!ll.fI12 = 2: qk(i,j)IIH[H oI12,\nk=l\nwhere qk(i, j) is as in Lemma 2.5, and !lId denotes the appropriate zero matrix\nfor i =1= j and unit matrix for i = j.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0016",
+      "label": "球面 A 码定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "DEFINITION 4.1. Let A be a subset of the interval [-1,1[. A spherical\nA-code, for short an A-code, is a non-empty subset X of the unit sphere in\nIRa, satisfying <g, '7J> E A, for all g =1= '7J E X.\nThus, an A-code is a set of unit vectors with angles from the prescribed set\narc cos A, or a set of points on na with distances from the prescribed set\n(2(1 - A))1/2. We shall use the notation A' := A v {I}.\n",
+      "source_page": 6,
+      "source_statement": "DEFINITION 4.1. Let A be a subset of the interval [-1,1[. A spherical\nA-code, for short an A-code, is a non-empty subset X of the unit sphere in\nIRa, satisfying <g, '7J> E A, for all g =1= '7J E X.\nThus, an A-code is a set of unit vectors with angles from the prescribed set\narc cos A, or a set of points on na with distances from the prescribed set\n(2(1 - A))1/2. We shall use the notation A' := A v {I}.",
+      "canonical_statement": "DEFINITION 4.1. Let A be a subset of the interval [-1,1[. A spherical\nA-code, for short an A-code, is a non-empty subset X of the unit sphere in\nIRa, satisfying <g, '7J> E A, for all g =1= '7J E X.\nThus, an A-code is a set of unit vectors with angles from the prescribed set\narc cos A, or a set of points on na with distances from the prescribed set\n(2(1 - A))1/2. We shall use the notation A' := A v {I}.",
+      "mathematical_statement": "DEFINITION 4.1. Let A be a subset of the interval [-1,1[. A spherical\nA-code, for short an A-code, is a non-empty subset X of the unit sphere in\nIRa, satisfying <g, '7J> E A, for all g =1= '7J E X.\nThus, an A-code is a set of unit vectors with angles from the prescribed set\narc cos A, or a set of points on na with distances from the prescribed set\n(2(1 - A))1/2. We shall use the notation A' := A v {I}.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "A 为 [-1,1[ 的子集；点为单位球面向量。",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 22,
+          "end_line": 27,
+          "start_offset": 669,
+          "end_offset": 1075,
+          "text": "DEFINITION 4.1. Let A be a subset of the interval [-1,1[. A spherical\nA-code, for short an A-code, is a non-empty subset X of the unit sphere in\nIRa, satisfying <g, '7J> E A, for all g =1= '7J E X.\nThus, an A-code is a set of unit vectors with angles from the prescribed set\narc cos A, or a set of points on na with distances from the prescribed set\n(2(1 - A))1/2. We shall use the notation A' := A v {I}.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0017",
+      "label": "相容多项式定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "DEFINITION 4.2. A polynomial F(x) E IR[x] is compatible with the set A if\nVaEA(F(a) ~ 0).\n",
+      "source_page": 6,
+      "source_statement": "DEFINITION 4.2. A polynomial F(x) E IR[x] is compatible with the set A if\nVaEA(F(a) ~ 0).",
+      "canonical_statement": "DEFINITION 4.2. A polynomial F(x) E IR[x] is compatible with the set A if\nVaEA(F(a) ~ 0).",
+      "mathematical_statement": "DEFINITION 4.2. A polynomial F(x) E IR[x] is compatible with the set A if\nVaEA(F(a) ~ 0).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "A 为内积集合。",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 28,
+          "end_line": 29,
+          "start_offset": 1075,
+          "end_offset": 1165,
+          "text": "DEFINITION 4.2. A polynomial F(x) E IR[x] is compatible with the set A if\nVaEA(F(a) ~ 0).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0018",
+      "label": "球面码线性规划界",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 4.3. Let F(x), with Gegenbauer coefficients fo > 0 and fk ~ 0,\nfor all k, be compatible with the set A. Then the cardinality n of any A-code X\nsatisfies\nn ~ F(1)/fo'\nEquality holds if and only if, for all g =1= '1 E X, and for all k ~ 1,\nF«t, '1») = 0, fkHlHo = O.\n",
+      "source_page": 6,
+      "source_statement": "THEOREM 4.3. Let F(x), with Gegenbauer coefficients fo > 0 and fk ~ 0,\nfor all k, be compatible with the set A. Then the cardinality n of any A-code X\nsatisfies\nn ~ F(1)/fo'\nEquality holds if and only if, for all g =1= '1 E X, and for all k ~ 1,\nF«t, '1») = 0, fkHlHo = O.",
+      "canonical_statement": "THEOREM 4.3. Let F(x), with Gegenbauer coefficients fo > 0 and fk ~ 0,\nfor all k, be compatible with the set A. Then the cardinality n of any A-code X\nsatisfies\nn ~ F(1)/fo'\nEquality holds if and only if, for all g =1= '1 E X, and for all k ~ 1,\nF«t, '1») = 0, fkHlHo = O.",
+      "mathematical_statement": "THEOREM 4.3. Let F(x), with Gegenbauer coefficients fo > 0 and fk ~ 0,\nfor all k, be compatible with the set A. Then the cardinality n of any A-code X\nsatisfies\nn ~ F(1)/fo'\nEquality holds if and only if, for all g =1= '1 E X, and for all k ~ 1,\nF«t, '1») = 0, fkHlHo = O.",
+      "dependencies": [
+        "n0014"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "F 的 Gegenbauer 系数为 f_k；X 是 A 码。\n原文沿用的对象：n0016、n0017",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "context",
+          "start_line": 36,
+          "end_line": 36,
+          "start_offset": 1438,
+          "end_offset": 1509,
+          "text": "Proof. This is an immediate consequence of Corollary 3.8, since d1 = n."
+        },
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 34,
+          "start_offset": 0,
+          "end_offset": 1766,
+          "text": "SPHERICAL CODES AND DESIGNS 369\n~XAMPLE 4.4. For given fl, with -1 ~ fl < 0, let A be any subset of the\nnterval [-1, fl]. The polynomial F(x) = x - fl is compatible with A, and\nro = -fl > 0,11 = lid> o. Hence Theorem 4.3 applies, yielding n ~ 1 ­\nI/fl. An A-code of given dimension r ~ d achieves this bound if and only if\nit is an r-dimensional regular simplex, with fl = -Ilr.\nEXAMPLE 4.5. For given IX and fl, with\n-1 ~ IX ~ fl < 1, IX + {3 ~ 0, a{3 > -lid,\nlet A be any subset of [a, {3]. Then the polynomial F(x) = (x - a)(x - {3) has\nthe Gegenbauer coefficients\n10 = IX{3 + lid, 11 = -(a + {3)/d, 12 = 2ld(d + 2),\nwhich are non-negative. Application of Theorem 4.3 yields\nn ~ d(l - a)(l - f3)1(1 + da{3)\nfor any A-code X. In addition, equality is only possible if A contains IX and {3,\nand if X is an {~, {3}-code.\nIn the special case {3 = - a, the lines spanned by the vectors of an {a, f1}-code\nconstitute a set of equiangular lines in lReI. The sets achieving the above bound\nare equivalent to the regular 2-graphs, cf. [24], [26]. Also, the case of {a, {3}­\ncodes with a + fl < 0 leads to equiangular lines, now in lReI+1. Indeed, cf.\n[19], since a + {3 < 0 we may determine Rand cp such that\n1 - a = R2(1 - cos cp), 1 - fl = R2(1 + cos cp), R > 1,\no< cp < 'If.\nNow define Y c: lReI+l as follows\nY = {R-l«R 2 - 1)1/2, ~); geX}.\nClearly, Y is a {± cos cp}-codeon 04+1. Hence it carries a set of equiangular\nlines with the angle cp.\nEXAMPLE 4.6. For a given {3, with 0 ~ {3 < d- 1I2, let A be any subset of\n[-1, ,8]. Define\nIX:= -(1 + {3)/(I + df3),\nsa -1 ~ a < O. The polynomial\nF(x);= (x - IX)2(X - {3)\nis compatible with A, and has non-negative Gegenbauer coefficients with\nfa > O. Application of Theorem 4.3 yields\nn ~ d(l - {3)(2 + (d + 1){3)/(1 - df32)"
+        },
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 30,
+          "end_line": 35,
+          "start_offset": 1165,
+          "end_offset": 1438,
+          "text": "THEOREM 4.3. Let F(x), with Gegenbauer coefficients fo > 0 and fk ~ 0,\nfor all k, be compatible with the set A. Then the cardinality n of any A-code X\nsatisfies\nn ~ F(1)/fo'\nEquality holds if and only if, for all g =1= '1 E X, and for all k ~ 1,\nF«t, '1») = 0, fkHlHo = O.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0016",
+          "quote": "Proof. This is an immediate consequence of Corollary 3.8, since d1 = n.",
+          "evidence": {
+            "page": 6,
+            "start_line": 36,
+            "end_line": 36
+          }
+        },
+        {
+          "id": "n0017",
+          "quote": "Proof. This is an immediate consequence of Corollary 3.8, since d1 = n.",
+          "evidence": {
+            "page": 6,
+            "start_line": 36,
+            "end_line": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0019",
+      "label": "球面码绝对界",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 4.8. For given s = IAI < etJ, the cardinality 12 of any A-code X\nsatisfies n ~ R.(I).\n",
+      "source_page": 8,
+      "source_statement": "THEOREM 4.8. For given s = IAI < etJ, the cardinality 12 of any A-code X\nsatisfies n ~ R.(I).",
+      "canonical_statement": "THEOREM 4.8. For given s = IAI < etJ, the cardinality 12 of any A-code X\nsatisfies n ~ R.(I).",
+      "mathematical_statement": "THEOREM 4.8. For given s = IAI < etJ, the cardinality 12 of any A-code X\nsatisfies n ~ R.(I).",
+      "dependencies": [
+        "n0008",
+        "n0007"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "\\(A\\subseteq[-1,1[\\)，\\(X\\) 是球面 \\(A\\)-码，\\(|A|=s\\)；\\(R_s(1)\\) 表示文中定义的维数表达式。\n原文沿用的对象：n0016",
+      "source_spans": [
+        {
+          "page": 8,
+          "role": "proof",
+          "start_line": 21,
+          "end_line": 34,
+          "start_offset": 1067,
+          "end_offset": 1696,
+          "text": "Proof. Cf. [16]. For A we define the annihilator polynomial\nF(x):= n (x - «)/(1 - 0:).\na\",A\nFor any 'I'] e X we define the function Fn: !ld -)0 IR by\nFnW:= F«g,7]»), gE !ld'\nThus Fn belongs to the linear space Hom(s) ® Hom(s - I), which has the\ndimension R.(I). By definition we have\nF7I(g) = S:.n, for all g E X,\nso that the functions Fn are linearly independent. Hence their number n = IXI\ncannot exceed the dimension of the linear space, which proves the'theorem.\nEXAMPLE 4.9. For s = I we have n ~ d + I, with equality if and only if\nX is a regular d-simplex, as in Example 4.4.\nEXAMPLE 4.10. For s = 2 we have\nn ~ id(d + 3)."
+        },
+        {
+          "page": 9,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 9,
+          "start_offset": 0,
+          "end_offset": 420,
+          "text": "SPHERICAL CODES AND DESIGNS\nExamples meeting the bound exist for\n371\nd = 2, n = 5; d = 6, n = 27; d = 22, n = 275.\nIndeed, the following numbers of equiangular lines exist [17]:\nIn each case we consider, with respect to a unit vector along anyone line,\nthe unit vectors at an obtuse angle along the other lines. These vectors\ndetermine a space of one dimension less, and provide the announced examples,\ncf. Example 4.5.\n"
+        },
+        {
+          "page": 8,
+          "role": "context",
+          "start_line": 21,
+          "end_line": 30,
+          "start_offset": 1067,
+          "end_offset": 1534,
+          "text": "Proof. Cf. [16]. For A we define the annihilator polynomial\nF(x):= n (x - «)/(1 - 0:).\na\",A\nFor any 'I'] e X we define the function Fn: !ld -)0 IR by\nFnW:= F«g,7]»), gE !ld'\nThus Fn belongs to the linear space Hom(s) ® Hom(s - I), which has the\ndimension R.(I). By definition we have\nF7I(g) = S:.n, for all g E X,\nso that the functions Fn are linearly independent. Hence their number n = IXI\ncannot exceed the dimension of the linear space, which proves the'theorem.\n"
+        },
+        {
+          "page": 8,
+          "role": "statement",
+          "start_line": 19,
+          "end_line": 20,
+          "start_offset": 973,
+          "end_offset": 1067,
+          "text": "THEOREM 4.8. For given s = IAI < etJ, the cardinality 12 of any A-code X\nsatisfies n ~ R.(I).\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0016",
+          "quote": "Proof. Cf. [16]. For A we define the annihilator polynomial\nF(x):= n (x - «)/(1 - 0:).\na\",A\nFor any 'I'] e X we define the function Fn: !ld -)0 IR by\nFnW:= F«g,7]»), gE !ld'\nThus Fn belongs to the linear space Hom(s) ® Hom(s - I), which has the\ndimension R.(I). By definition we have\nF7I(g) = S:.n, for all g E X,\nso that the functions Fn are linearly independent. Hence their number n = IXI\ncannot exceed the dimension of the linear space, which proves the'theorem.",
+          "evidence": {
+            "page": 8,
+            "start_line": 21,
+            "end_line": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0021",
+      "label": "正则图谱界",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 4.11. A regular graph on n verIices, whose (0, I)-adjacency malrix\nL has Ihe smallesl eigenvalue < -1 of mulliplic(ly n - d, salisfies\nn ~ !d(d + 1) .:... 1.\n",
+      "source_page": 9,
+      "source_statement": "THEOREM 4.11. A regular graph on n verIices, whose (0, I)-adjacency malrix\nL has Ihe smallesl eigenvalue < -1 of mulliplic(ly n - d, salisfies\nn ~ !d(d + 1) .:... 1.",
+      "canonical_statement": "THEOREM 4.11. A regular graph on n verIices, whose (0, I)-adjacency malrix\nL has Ihe smallesl eigenvalue < -1 of mulliplic(ly n - d, salisfies\nn ~ !d(d + 1) .:... 1.",
+      "mathematical_statement": "THEOREM 4.11. A regular graph on n verIices, whose (0, I)-adjacency malrix\nL has Ihe smallesl eigenvalue < -1 of mulliplic(ly n - d, salisfies\nn ~ !d(d + 1) .:... 1.",
+      "dependencies": [
+        "n0019"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "正则图的 (0,1) 邻接矩阵，最小特征值及其重数按定理条件。",
+      "source_spans": [
+        {
+          "page": 9,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 26,
+          "start_offset": 634,
+          "end_offset": 1283,
+          "text": "Proof Let 'k be the valency, and Athe smallest eigenvalue of L. Then\nk-AG := L - >.I - --Jn\nis positive semi-definite of rank ~ d - 1. Hence G is the Gram matrix of n\nvectors in 1R<!-1 of equal length with three distinct inner products. Theorem\n4.8 applies with s = 2, hence\nn ~ ( d ) + (d - 1) = !d(d + 1) _ 1.\nd-2 d-2\nEXAMPLE 4.12. There are no strongly regular graphs with\nn = 28, k = 18, Al = 4, A2 = -2;\nn = 276, k = 165, Al = 27, A2 = -3,\nwhere, in both cases, k, Al and A2 are the eigenvalues of L. This is well known\nfor the 28-graph, but' new for the 276-graph (Scott [23] showed the non­\nexistence of rank 3 graphs with these parameters).\n"
+        },
+        {
+          "page": 9,
+          "role": "statement",
+          "start_line": 11,
+          "end_line": 13,
+          "start_offset": 468,
+          "end_offset": 634,
+          "text": "THEOREM 4.11. A regular graph on n verIices, whose (0, I)-adjacency malrix\nL has Ihe smallesl eigenvalue < -1 of mulliplic(ly n - d, salisfies\nn ~ !d(d + 1) .:... 1.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0022",
+      "label": "球面设计定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "DEFINITION 5.1. A finite non-empty set Xc n<! is a spherical I-design,\nfor short a I-design, for some lEN if the following holds for k = 0, 1, ... , I:\n'VVEllOm(k>'V TEO(<!> ( 2: VeT,) = 2: vw)·\n~EX ~EX",
+      "source_page": 9,
+      "source_statement": "DEFINITION 5.1. A finite non-empty set Xc n<! is a spherical I-design,\nfor short a I-design, for some lEN if the following holds for k = 0, 1, ... , I:\n'VVEllOm(k>'V TEO(<!> ( 2: VeT,) = 2: vw)·\n~EX ~EX",
+      "canonical_statement": "DEFINITION 5.1. A finite non-empty set Xc n<! is a spherical I-design,\nfor short a I-design, for some lEN if the following holds for k = 0, 1, ... , I:\n'VVEllOm(k>'V TEO(<!> ( 2: VeT,) = 2: vw)·\n~EX ~EX",
+      "mathematical_statement": "DEFINITION 5.1. A finite non-empty set Xc n<! is a spherical I-design,\nfor short a I-design, for some lEN if the following holds for k = 0, 1, ... , I:\n'VVEllOm(k>'V TEO(<!> ( 2: VeT,) = 2: vw)·\n~EX ~EX",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "有限非空球面集；k=0,…,t。",
+      "source_spans": [
+        {
+          "page": 9,
+          "role": "statement",
+          "start_line": 28,
+          "end_line": 31,
+          "start_offset": 1304,
+          "end_offset": 1506,
+          "text": "DEFINITION 5.1. A finite non-empty set Xc n<! is a spherical I-design,\nfor short a I-design, for some lEN if the following holds for k = 0, 1, ... , I:\n'VVEllOm(k>'V TEO(<!> ( 2: VeT,) = 2: vw)·\n~EX ~EX"
+        }
+      ]
+    },
+    {
+      "id": "n0024",
+      "label": "设计的调和判据",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 5.2. A finite set Xc !la is a t-design if and only if\n2: ww = 0\n(eX\nt\nfor all WE 2: Harm(k).\nk=l\n",
+      "source_page": 10,
+      "source_statement": "THEOREM 5.2. A finite set Xc !la is a t-design if and only if\n2: ww = 0\n(eX\nt\nfor all WE 2: Harm(k).\nk=l",
+      "canonical_statement": "THEOREM 5.2. A finite set Xc !la is a t-design if and only if\n2: ww = 0\n(eX\nt\nfor all WE 2: Harm(k).\nk=l",
+      "mathematical_statement": "THEOREM 5.2. A finite set Xc !la is a t-design if and only if\n2: ww = 0\n(eX\nt\nfor all WE 2: Harm(k).\nk=l",
+      "dependencies": [
+        "n0007"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "有限球面集 X。\n原文沿用的对象：n0022",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "context",
+          "start_line": 4,
+          "end_line": 11,
+          "start_offset": 175,
+          "end_offset": 770,
+          "text": "Definition 5.1 amounts to requiring that the kth moments of X are constants\nwith respect to orthogonal transformations, for k = 0, 1, ... , t. Thus, a\nI-design is a set Xc !la whose centre of mass is the centre of !la, and for\na 2-design, in addition, the inertia ellipsoid is a sphere. Another way to\nexpress the t-design property requires that, for k = 0, 1, ... , t,\nthat is, that the kth moments of TX equal the corresponding kth moments of\n!la, for all T E Oed). Since for any V E Harm(k), with k ~ 1, the above\nintegral vanishes, Theorem 3.1 implies the following criterion for t-designs.\n"
+        },
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 12,
+          "end_line": 17,
+          "start_offset": 770,
+          "end_offset": 875,
+          "text": "THEOREM 5.2. A finite set Xc !la is a t-design if and only if\n2: ww = 0\n(eX\nt\nfor all WE 2: Harm(k).\nk=l\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0022",
+          "quote": "Definition 5.1 amounts to requiring that the kth moments of X are constants",
+          "evidence": {
+            "page": 10,
+            "start_line": 4,
+            "end_line": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0025",
+      "label": "设计的特征矩阵判据",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 5.3. A finite set Xc !la is a t-design if and only if its charac­\nteristic matrices satisfy anyone of the following conditions:\n(i) H[Ho = 0 for k = 1,2, ... , t, or\n(ii) H[H, = n!:l.k,h for 0 ~ k + I ~ t.\n",
+      "source_page": 10,
+      "source_statement": "THEOREM 5.3. A finite set Xc !la is a t-design if and only if its charac­\nteristic matrices satisfy anyone of the following conditions:\n(i) H[Ho = 0 for k = 1,2, ... , t, or\n(ii) H[H, = n!:l.k,h for 0 ~ k + I ~ t.",
+      "canonical_statement": "THEOREM 5.3. A finite set Xc !la is a t-design if and only if its charac­\nteristic matrices satisfy anyone of the following conditions:\n(i) H[Ho = 0 for k = 1,2, ... , t, or\n(ii) H[H, = n!:l.k,h for 0 ~ k + I ~ t.",
+      "mathematical_statement": "THEOREM 5.3. A finite set Xc !la is a t-design if and only if its charac­\nteristic matrices satisfy anyone of the following conditions:\n(i) H[Ho = 0 for k = 1,2, ... , t, or\n(ii) H[H, = n!:l.k,h for 0 ~ k + I ~ t.",
+      "dependencies": [
+        "n0024",
+        "n0015"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "特征矩阵按定义3.4；矩阵条件的范围如原定理。\n原文沿用的对象：n0010",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "proof",
+          "start_line": 22,
+          "end_line": 27,
+          "start_offset": 1089,
+          "end_offset": 1439,
+          "text": "Proof The equivalence of Definition 5.1 and (i) follows from Theorem\n5.2 and Definition 3.4. The equivalence of (i) and (ii) follows from Lemma 3.9.\nRemark 5.4. For t ~ 2, let e := Ltl2J and r:= e - (-IY. Then\nHlH. = nl and HlH, = 0\nare necessary and sufficient conditions for a t-design. This is a consequence\nof Theorem 5.3 and Lemmas 2.5 and 3.9.\n"
+        },
+        {
+          "page": 10,
+          "role": "context",
+          "start_line": 22,
+          "end_line": 23,
+          "start_offset": 1089,
+          "end_offset": 1238,
+          "text": "Proof The equivalence of Definition 5.1 and (i) follows from Theorem\n5.2 and Definition 3.4. The equivalence of (i) and (ii) follows from Lemma 3.9.\n"
+        },
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 18,
+          "end_line": 21,
+          "start_offset": 875,
+          "end_offset": 1089,
+          "text": "THEOREM 5.3. A finite set Xc !la is a t-design if and only if its charac­\nteristic matrices satisfy anyone of the following conditions:\n(i) H[Ho = 0 for k = 1,2, ... , t, or\n(ii) H[H, = n!:l.k,h for 0 ~ k + I ~ t.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0010",
+          "quote": "Proof The equivalence of Definition 5.1 and (i) follows from Theorem\n5.2 and Definition 3.4. The equivalence of (i) and (ii) follows from Lemma 3.9.",
+          "evidence": {
+            "page": 10,
+            "start_line": 22,
+            "end_line": 23
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0026",
+      "label": "A码的设计非负和判据",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 5.5. For any A-code X, let A' = A U {I} and let da denote the\nsum of the elements of the distance matrix Da • Then\nL daQk(a) ~ 0,\naeA'\nand equality holds for k = 1, 2, ... , t if and only if X is at-design.\n",
+      "source_page": 10,
+      "source_statement": "THEOREM 5.5. For any A-code X, let A' = A U {I} and let da denote the\nsum of the elements of the distance matrix Da • Then\nL daQk(a) ~ 0,\naeA'\nand equality holds for k = 1, 2, ... , t if and only if X is at-design.",
+      "canonical_statement": "THEOREM 5.5. For any A-code X, let A' = A U {I} and let da denote the\nsum of the elements of the distance matrix Da • Then\nL daQk(a) ~ 0,\naeA'\nand equality holds for k = 1, 2, ... , t if and only if X is at-design.",
+      "mathematical_statement": "THEOREM 5.5. For any A-code X, let A' = A U {I} and let da denote the\nsum of the elements of the distance matrix Da • Then\nL daQk(a) ~ 0,\naeA'\nand equality holds for k = 1, 2, ... , t if and only if X is at-design.",
+      "dependencies": [
+        "n0013",
+        "n0025"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "A' = A∪{1}，d_a 为距离矩阵元素和。",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "proof",
+          "start_line": 33,
+          "end_line": 33,
+          "start_offset": 1654,
+          "end_offset": 1696,
+          "text": "Proof Apply Corollary 3.7 and Theorem 5.3."
+        },
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 36,
+          "start_offset": 0,
+          "end_offset": 1863,
+          "text": "SPHERICAL CODES AND DESIGNS\nEXAMPLE 5.6. Remark 5.4 says that 2-designs X are characterized by\nH[H1 = 0 and H[H1 = nI.\nNow observe that the n x d characteristic matrix HI satisfies\nH1H[ = d L apa = d Gram(X).\n(tEA'\n373\nHence X is a I-design if and only if the Gram matrix Gram(X) of its inner\nproducts has vanishing row sums. The second condition for Xto be a 2-design\namounts to the following: Gram(X) has two eigenvalues, namely nld and 0,\nthe vectors of X span IRd and may be viewed as the orthogonal projections\ninto IRa of n orthogonal vectors of length vnld in n-space, cf. [6], [12].\nExamples for such sets X are abundant; for instance, any spanning set of\nunit vectors along equiangular lines which correspond to a regular 2-graph.\nHowever, such a set only yields a 2-design ifit is a I-design; we refer to [24],\n[25] for many examples of this situation.\nEXAMPLE 5.7. A set X is antipodalwhenever\nV~EX( - gEX).\nObviously, antipodal A-codes provide I-designs, since\nA'(X) = -A'(X), da = d_ a, L daQia) = 0 for odd k.\naeA'\nThe antipodal codes on na are in I-I correspondence with the sets of lines\nthrough the origin of IRd, the subject of [II]. An antipodal code on na is a\n3-design if and only if the Gram matrix of a spanning set of vectors of the\ncorresponding set of lines has two eigenvalues. This yields many examples\nfor 3-designs; for instance, the antipodal codes corresponding to regular\n2-graphs, cf. [24], [26]. For d = 3 the six vertices of the octahedron, and also\nthe eight vertices of the cube, provide a 3-design.\nEXAMPLE 5.8. For a 5-design Theorem 5.5 requires\nL aida = 0 for i = I, 3, 5,\ncteA'\nand\nFor d = 3, the 12 vertices of the icosahedron, and also the 20 vertices of the\ndodecahedron, provide a 5-design. Further examples are given in subsequent\nsections.\nRemark 5.9. The analogy with the classical t-designs, cf. [14], [5], [27],"
+        },
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 28,
+          "end_line": 32,
+          "start_offset": 1439,
+          "end_offset": 1654,
+          "text": "THEOREM 5.5. For any A-code X, let A' = A U {I} and let da denote the\nsum of the elements of the distance matrix Da • Then\nL daQk(a) ~ 0,\naeA'\nand equality holds for k = 1, 2, ... , t if and only if X is at-design.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0027",
+      "label": "设计基数界与等号条件",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 5.10. Let F(x), with Gegenbauer coefficients fo > 0 and fk ~ 0\nfor all k > t, satisfy F(1) > 0 and F(a) ~ 0 for all aE [-1,1]. Then the\ncardinality of any t-design X satisfies\nn ~ F(I)/fo.\nEquality holds if and only if, for all ~ =F 7] E X, and for all k :> t,\nF«~, 7]» = 0, fkH[Ho = O.\n",
+      "source_page": 12,
+      "source_statement": "THEOREM 5.10. Let F(x), with Gegenbauer coefficients fo > 0 and fk ~ 0\nfor all k > t, satisfy F(1) > 0 and F(a) ~ 0 for all aE [-1,1]. Then the\ncardinality of any t-design X satisfies\nn ~ F(I)/fo.\nEquality holds if and only if, for all ~ =F 7] E X, and for all k :> t,\nF«~, 7]» = 0, fkH[Ho = O.",
+      "canonical_statement": "THEOREM 5.10. Let F(x), with Gegenbauer coefficients fo > 0 and fk ~ 0\nfor all k > t, satisfy F(1) > 0 and F(a) ~ 0 for all aE [-1,1]. Then the\ncardinality of any t-design X satisfies\nn ~ F(I)/fo.\nEquality holds if and only if, for all ~ =F 7] E X, and for all k :> t,\nF«~, 7]» = 0, fkH[Ho = O.",
+      "mathematical_statement": "THEOREM 5.10. Let F(x), with Gegenbauer coefficients fo > 0 and fk ~ 0\nfor all k > t, satisfy F(1) > 0 and F(a) ~ 0 for all aE [-1,1]. Then the\ncardinality of any t-design X satisfies\nn ~ F(I)/fo.\nEquality holds if and only if, for all ~ =F 7] E X, and for all k :> t,\nF«~, 7]» = 0, fkH[Ho = O.",
+      "dependencies": [
+        "n0025",
+        "n0014"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "F 的 Gegenbauer 系数 f0>0，f_k≥0（k>t）。",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 31,
+          "end_line": 31,
+          "start_offset": 1694,
+          "end_offset": 1757,
+          "text": "Proof. This is a consequence of Theorem 5.3 and Corollary 3.8.\n"
+        },
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 25,
+          "end_line": 30,
+          "start_offset": 1399,
+          "end_offset": 1694,
+          "text": "THEOREM 5.10. Let F(x), with Gegenbauer coefficients fo > 0 and fk ~ 0\nfor all k > t, satisfy F(1) > 0 and F(a) ~ 0 for all aE [-1,1]. Then the\ncardinality of any t-design X satisfies\nn ~ F(I)/fo.\nEquality holds if and only if, for all ~ =F 7] E X, and for all k :> t,\nF«~, 7]» = 0, fkH[Ho = O.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0028",
+      "label": "偶强度设计的绝对界",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 5.11. Let X be a (2e)-design. Then\nn = IXI ~ Re(1)·\nEquality holds if and only if A(X) consists of the zeros of Re(x).",
+      "source_page": 12,
+      "source_statement": "THEOREM 5.11. Let X be a (2e)-design. Then\nn = IXI ~ Re(1)·\nEquality holds if and only if A(X) consists of the zeros of Re(x).\nSPHERICAL CODES AND DESIGNS 375",
+      "canonical_statement": "THEOREM 5.11. Let X be a (2e)-design. Then\nn = IXI ~ Re(1)·\nEquality holds if and only if A(X) consists of the zeros of Re(x).\nSPHERICAL CODES AND DESIGNS 375",
+      "mathematical_statement": "THEOREM 5.11. Let X be a (2e)-design. Then\nn = IXI ~ Re(1)·\nEquality holds if and only if A(X) consists of the zeros of Re(x).\nSPHERICAL CODES AND DESIGNS 375",
+      "dependencies": [
+        "n0027",
+        "n0003",
+        "n0019"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X 为球面 (2e)-设计。\n原文沿用的对象：n0002",
+      "source_spans": [
+        {
+          "page": 13,
+          "role": "context",
+          "start_line": 2,
+          "end_line": 7,
+          "start_offset": 32,
+          "end_offset": 407,
+          "text": "Proof Apply Theorem 5.10 for F(x) = (R.(x))2. It is easily verified, by use\nof the orthogonality relations for Gegenbauer polynomials and Theorem 2.4,\nthat the bound specializes to\nwith equality if and only if all elements of A(X) arc zeros of F(x). Now it\nreadily follows from Theorem 4.8 that n = R.(l) implies IA(X)I ~ e, so that\nA(X) must consist of the e zeros of F(x).\n"
+        },
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 32,
+          "end_line": 34,
+          "start_offset": 1757,
+          "end_offset": 1883,
+          "text": "THEOREM 5.11. Let X be a (2e)-design. Then\nn = IXI ~ Re(1)·\nEquality holds if and only if A(X) consists of the zeros of Re(x)."
+        },
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 1,
+          "start_offset": 0,
+          "end_offset": 32,
+          "text": "SPHERICAL CODES AND DESIGNS 375\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0002",
+          "quote": "Proof Apply Theorem 5.10 for F(x) = (R.(x))2. It is easily verified, by use\nof the orthogonality relations for Gegenbauer polynomials and Theorem 2.4,\nthat the bound specializes to\nwith equality if and only if all elements of A(X) arc zeros of F(x). Now it\nreadily follows from Theorem 4.8 that n = R.(l) implies IA(X)I ~ e, so that\nA(X) must consist of the e zeros of F(x).",
+          "evidence": {
+            "page": 13,
+            "start_line": 2,
+            "end_line": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0029",
+      "label": "奇强度设计的绝对界",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 5.12. Let X be a (2e + I)-design, Then\nn = IXI ~ 2C.(I).\nEquality holds if and only ifA(X) consist of -1 and the zeros of C.(X). More­\nover, in the case of equality X is amipodal.\n",
+      "source_page": 13,
+      "source_statement": "THEOREM 5.12. Let X be a (2e + I)-design, Then\nn = IXI ~ 2C.(I).\nEquality holds if and only ifA(X) consist of -1 and the zeros of C.(X). More­\nover, in the case of equality X is amipodal.",
+      "canonical_statement": "THEOREM 5.12. Let X be a (2e + I)-design, Then\nn = IXI ~ 2C.(I).\nEquality holds if and only ifA(X) consist of -1 and the zeros of C.(X). More­\nover, in the case of equality X is amipodal.",
+      "mathematical_statement": "THEOREM 5.12. Let X be a (2e + I)-design, Then\nn = IXI ~ 2C.(I).\nEquality holds if and only ifA(X) consist of -1 and the zeros of C.(X). More­\nover, in the case of equality X is amipodal.",
+      "dependencies": [
+        "n0027",
+        "n0028",
+        "n0051"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X 为球面 (2e+1)-设计。\n原文沿用的对象：n0002",
+      "source_spans": [
+        {
+          "page": 13,
+          "role": "context",
+          "start_line": 12,
+          "end_line": 20,
+          "start_offset": 595,
+          "end_offset": 1252,
+          "text": "Proof Apply Theorem 5.10 for F(x) = (x + 1)(C.(x))2, then the lower\nbound specializes to 2C.(I), and the desired result about A(X) is proved by\nan argument similar to that of Theorem 5.11. In order to prove the last\nstatement, we define Y to be the set of the lines carried by the vectors of X.\nClearly IXI ~ 21 YI, with equality if and only if X is antipodal. If IXI =\n2C.(l), then from C.( -x) = (_l)ec.(x) it follows that (A(X))2 has cardin­\nality reJ21 + 1 and contains 0 whenever e is odd. Therefore, the absolute\nbound for systems of lines [11] yields 1YI ~ C.(I), whence IXI = 2 IYI =\n2C.(l), so that X is antipodal (and Y meets the absolute bound).\n"
+        },
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 8,
+          "end_line": 11,
+          "start_offset": 407,
+          "end_offset": 595,
+          "text": "THEOREM 5.12. Let X be a (2e + I)-design, Then\nn = IXI ~ 2C.(I).\nEquality holds if and only ifA(X) consist of -1 and the zeros of C.(X). More­\nover, in the case of equality X is amipodal.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0002",
+          "quote": "Proof Apply Theorem 5.10 for F(x) = (x + 1)(C.(x))2, then the lower\nbound specializes to 2C.(I), and the desired result about A(X) is proved by\nan argument similar to that of Theorem 5.11. In order to prove the last\nstatement, we define Y to be the set of the lines carried by the vectors of X.\nClearly IXI ~ 21 YI, with equality if and only if X is antipodal. If IXI =\n2C.(l), then from C.( -x) = (_l)ec.(x) it follows that (A(X))2 has cardin­\nality reJ21 + 1 and contains 0 whenever e is odd. Therefore, the absolute\nbound for systems of lines [11] yields 1YI ~ C.(I), whence IXI = 2 IYI =\n2C.(l), so that X is antipodal (and Y meets the absolute bound).",
+          "evidence": {
+            "page": 13,
+            "start_line": 12,
+            "end_line": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0030",
+      "label": "紧设计定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "DEFINITION 5.13. A t-design is called tight ifany of the bounds mentioned\nin Theorems 5.11 and 5.12 is attained.\nClearly, a tight t-design cannot be a (t + I)-design. We conclude this\nsection by some preliminary examples of tight t-designs.\nEXAMPLE 5.14. For d = 2 and any t, a tight t-design is nothing but a\nregular (t + 1)-gon.\nEXAMPLE 5.15. For any d, the d + 1 vertices of a regular simplex in IR.d\nprovide a tight 2-design. The 2d vertices of the cross polytope (the generaliza­\ntion of the octahedron) provide a tight 3·design. Notice that the 2d vertices\nof the cube also provide a 3-design (not a 4-design), but not a tight 3-design\nfor d ~ 3.\nEXAMPLE 5.16. For d = 3 the icosahedron is the only tight 5-design.",
+      "source_page": 13,
+      "source_statement": "DEFINITION 5.13. A t-design is called tight ifany of the bounds mentioned\nin Theorems 5.11 and 5.12 is attained.\nClearly, a tight t-design cannot be a (t + I)-design. We conclude this\nsection by some preliminary examples of tight t-designs.\nEXAMPLE 5.14. For d = 2 and any t, a tight t-design is nothing but a\nregular (t + 1)-gon.\nEXAMPLE 5.15. For any d, the d + 1 vertices of a regular simplex in IR.d\nprovide a tight 2-design. The 2d vertices of the cross polytope (the generaliza­\ntion of the octahedron) provide a tight 3·design. Notice that the 2d vertices\nof the cube also provide a 3-design (not a 4-design), but not a tight 3-design\nfor d ~ 3.\nEXAMPLE 5.16. For d = 3 the icosahedron is the only tight 5-design.",
+      "canonical_statement": "DEFINITION 5.13. A t-design is called tight ifany of the bounds mentioned\nin Theorems 5.11 and 5.12 is attained.\nClearly, a tight t-design cannot be a (t + I)-design. We conclude this\nsection by some preliminary examples of tight t-designs.\nEXAMPLE 5.14. For d = 2 and any t, a tight t-design is nothing but a\nregular (t + 1)-gon.\nEXAMPLE 5.15. For any d, the d + 1 vertices of a regular simplex in IR.d\nprovide a tight 2-design. The 2d vertices of the cross polytope (the generaliza­\ntion of the octahedron) provide a tight 3·design. Notice that the 2d vertices\nof the cube also provide a 3-design (not a 4-design), but not a tight 3-design\nfor d ~ 3.\nEXAMPLE 5.16. For d = 3 the icosahedron is the only tight 5-design.",
+      "mathematical_statement": "DEFINITION 5.13. A t-design is called tight ifany of the bounds mentioned\nin Theorems 5.11 and 5.12 is attained.\nClearly, a tight t-design cannot be a (t + I)-design. We conclude this\nsection by some preliminary examples of tight t-designs.\nEXAMPLE 5.14. For d = 2 and any t, a tight t-design is nothing but a\nregular (t + 1)-gon.\nEXAMPLE 5.15. For any d, the d + 1 vertices of a regular simplex in IR.d\nprovide a tight 2-design. The 2d vertices of the cross polytope (the generaliza­\ntion of the octahedron) provide a tight 3·design. Notice that the 2d vertices\nof the cube also provide a 3-design (not a 4-design), but not a tight 3-design\nfor d ~ 3.\nEXAMPLE 5.16. For d = 3 the icosahedron is the only tight 5-design.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "t-设计。",
+      "source_spans": [
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 21,
+          "end_line": 32,
+          "start_offset": 1252,
+          "end_offset": 1972,
+          "text": "DEFINITION 5.13. A t-design is called tight ifany of the bounds mentioned\nin Theorems 5.11 and 5.12 is attained.\nClearly, a tight t-design cannot be a (t + I)-design. We conclude this\nsection by some preliminary examples of tight t-designs.\nEXAMPLE 5.14. For d = 2 and any t, a tight t-design is nothing but a\nregular (t + 1)-gon.\nEXAMPLE 5.15. For any d, the d + 1 vertices of a regular simplex in IR.d\nprovide a tight 2-design. The 2d vertices of the cross polytope (the generaliza­\ntion of the octahedron) provide a tight 3·design. Notice that the 2d vertices\nof the cube also provide a 3-design (not a 4-design), but not a tight 3-design\nfor d ~ 3.\nEXAMPLE 5.16. For d = 3 the icosahedron is the only tight 5-design."
+        }
+      ]
+    },
+    {
+      "id": "n0031",
+      "label": "球面构形定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "DEFINITION 6.1. A (spherical) (d, n, s, t)-configuration is a set Xc Qd of\ncardinality n, which is a t-design and an A-code with IAI = s.\nGiven Xc Qd, IXI = n, we denote by s(X) and t(X) the minimum sand\nthe maximum t for which X is a (d, n, s, t)-configuration. Theorem 6.5 will\nprovide a criterion for an A-code to be a t-design, in terms of the Gegenbauer\ncoefficients fo, f1> ... , I. of an annihilator F(x) of degree s for the set A.\n",
+      "source_page": 14,
+      "source_statement": "DEFINITION 6.1. A (spherical) (d, n, s, t)-configuration is a set Xc Qd of\ncardinality n, which is a t-design and an A-code with IAI = s.\nGiven Xc Qd, IXI = n, we denote by s(X) and t(X) the minimum sand\nthe maximum t for which X is a (d, n, s, t)-configuration. Theorem 6.5 will\nprovide a criterion for an A-code to be a t-design, in terms of the Gegenbauer\ncoefficients fo, f1> ... , I. of an annihilator F(x) of degree s for the set A.",
+      "canonical_statement": "DEFINITION 6.1. A (spherical) (d, n, s, t)-configuration is a set Xc Qd of\ncardinality n, which is a t-design and an A-code with IAI = s.\nGiven Xc Qd, IXI = n, we denote by s(X) and t(X) the minimum sand\nthe maximum t for which X is a (d, n, s, t)-configuration. Theorem 6.5 will\nprovide a criterion for an A-code to be a t-design, in terms of the Gegenbauer\ncoefficients fo, f1> ... , I. of an annihilator F(x) of degree s for the set A.",
+      "mathematical_statement": "DEFINITION 6.1. A (spherical) (d, n, s, t)-configuration is a set Xc Qd of\ncardinality n, which is a t-design and an A-code with IAI = s.\nGiven Xc Qd, IXI = n, we denote by s(X) and t(X) the minimum sand\nthe maximum t for which X is a (d, n, s, t)-configuration. Theorem 6.5 will\nprovide a criterion for an A-code to be a t-design, in terms of the Gegenbauer\ncoefficients fo, f1> ... , I. of an annihilator F(x) of degree s for the set A.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "|A|=s。",
+      "source_spans": [
+        {
+          "page": 14,
+          "role": "statement",
+          "start_line": 3,
+          "end_line": 8,
+          "start_offset": 90,
+          "end_offset": 529,
+          "text": "DEFINITION 6.1. A (spherical) (d, n, s, t)-configuration is a set Xc Qd of\ncardinality n, which is a t-design and an A-code with IAI = s.\nGiven Xc Qd, IXI = n, we denote by s(X) and t(X) the minimum sand\nthe maximum t for which X is a (d, n, s, t)-configuration. Theorem 6.5 will\nprovide a criterion for an A-code to be a t-design, in terms of the Gegenbauer\ncoefficients fo, f1> ... , I. of an annihilator F(x) of degree s for the set A.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0032",
+      "label": "消去多项式定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "DEFINITION 6.2. F(x) E lR[x] is an annihilator polynomial for a finite set\nA =f 0 with 1 1= A if\nF(l) = 1, YaeiF(a) = 0).\n",
+      "source_page": 14,
+      "source_statement": "DEFINITION 6.2. F(x) E lR[x] is an annihilator polynomial for a finite set\nA =f 0 with 1 1= A if\nF(l) = 1, YaeiF(a) = 0).",
+      "canonical_statement": "DEFINITION 6.2. F(x) E lR[x] is an annihilator polynomial for a finite set\nA =f 0 with 1 1= A if\nF(l) = 1, YaeiF(a) = 0).",
+      "mathematical_statement": "DEFINITION 6.2. F(x) E lR[x] is an annihilator polynomial for a finite set\nA =f 0 with 1 1= A if\nF(l) = 1, YaeiF(a) = 0).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "有限非空 A⊂[-1,1[。",
+      "source_spans": [
+        {
+          "page": 14,
+          "role": "statement",
+          "start_line": 9,
+          "end_line": 11,
+          "start_offset": 529,
+          "end_offset": 651,
+          "text": "DEFINITION 6.2. F(x) E lR[x] is an annihilator polynomial for a finite set\nA =f 0 with 1 1= A if\nF(l) = 1, YaeiF(a) = 0).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0033",
+      "label": "消去多项式系数恒等式",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "LEMMA 6.3. Let X be an A-code, and let G(x) be an annihilator for A with\nGegenballer coefficients go, g1> .... Then\n00\nn(1 - ngo) = 2: gk\\lHtfH k\\l2.\nkcl\n",
+      "source_page": 14,
+      "source_statement": "LEMMA 6.3. Let X be an A-code, and let G(x) be an annihilator for A with\nGegenballer coefficients go, g1> .... Then\n00\nn(1 - ngo) = 2: gk\\lHtfH k\\l2.\nkcl",
+      "canonical_statement": "LEMMA 6.3. Let X be an A-code, and let G(x) be an annihilator for A with\nGegenballer coefficients go, g1> .... Then\n00\nn(1 - ngo) = 2: gk\\lHtfH k\\l2.\nkcl",
+      "mathematical_statement": "LEMMA 6.3. Let X be an A-code, and let G(x) be an annihilator for A with\nGegenballer coefficients go, g1> .... Then\n00\nn(1 - ngo) = 2: gk\\lHtfH k\\l2.\nkcl",
+      "dependencies": [
+        "n0014"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X 为 A 码，G 为 A 的消去多项式。\n原文沿用的对象：n0032",
+      "source_spans": [
+        {
+          "page": 14,
+          "role": "context",
+          "start_line": 17,
+          "end_line": 17,
+          "start_offset": 805,
+          "end_offset": 832,
+          "text": "Proof Apply Corollary 3.8.\n"
+        },
+        {
+          "page": 14,
+          "role": "statement",
+          "start_line": 12,
+          "end_line": 16,
+          "start_offset": 651,
+          "end_offset": 805,
+          "text": "LEMMA 6.3. Let X be an A-code, and let G(x) be an annihilator for A with\nGegenballer coefficients go, g1> .... Then\n00\nn(1 - ngo) = 2: gk\\lHtfH k\\l2.\nkcl\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0032",
+          "quote": "Proof Apply Corollary 3.8.",
+          "evidence": {
+            "page": 14,
+            "start_line": 17,
+            "end_line": 17
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0034",
+      "label": "消去多项式系数与最大码",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 6.4. Let X be an A-code, IXI = n, IAI = s. The Gegenballer\ncoefficients of an annihilator F(x) of degree s for A satisfy\n(YO'iI .. s(f; ~ 0» => (YO':;'I.:;.s(fi ~ 1{n».\nIf, in addition, Ii = l{n for some j ~ s, then X is an A-code of maximum\ncardinality.\n",
+      "source_page": 14,
+      "source_statement": "THEOREM 6.4. Let X be an A-code, IXI = n, IAI = s. The Gegenballer\ncoefficients of an annihilator F(x) of degree s for A satisfy\n(YO'iI .. s(f; ~ 0» => (YO':;'I.:;.s(fi ~ 1{n».\nIf, in addition, Ii = l{n for some j ~ s, then X is an A-code of maximum\ncardinality.",
+      "canonical_statement": "THEOREM 6.4. Let X be an A-code, IXI = n, IAI = s. The Gegenballer\ncoefficients of an annihilator F(x) of degree s for A satisfy\n(YO'iI .. s(f; ~ 0» => (YO':;'I.:;.s(fi ~ 1{n».\nIf, in addition, Ii = l{n for some j ~ s, then X is an A-code of maximum\ncardinality.",
+      "mathematical_statement": "THEOREM 6.4. Let X be an A-code, IXI = n, IAI = s. The Gegenballer\ncoefficients of an annihilator F(x) of degree s for A satisfy\n(YO'iI .. s(f; ~ 0» => (YO':;'I.:;.s(fi ~ 1{n».\nIf, in addition, Ii = l{n for some j ~ s, then X is an A-code of maximum\ncardinality.",
+      "dependencies": [
+        "n0005",
+        "n0033",
+        "n0018"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X 为 A 码，|X|=n，|A|=s，F 为次数 s 的消去多项式。\n原文沿用的对象：n0032",
+      "source_spans": [
+        {
+          "page": 14,
+          "role": "context",
+          "start_line": 23,
+          "end_line": 28,
+          "start_offset": 1095,
+          "end_offset": 1407,
+          "text": "Proof For any fixed j E {O, 1, ... , s}, define\nG(x):= F(x)Qix){Qil).\nClearly, G(x) is an annihilator for A. Lemma 2.6 implies that go = Ii and\ngk ~ °for all k. Hence Lemma 6.3 yields 1 - nli = I - ngo ~ 0. If equality\nholds, then the bound of Theorem 4.3 is attained, and X is an A-code of\nmaximum cardinality.\n"
+        },
+        {
+          "page": 14,
+          "role": "statement",
+          "start_line": 18,
+          "end_line": 22,
+          "start_offset": 832,
+          "end_offset": 1095,
+          "text": "THEOREM 6.4. Let X be an A-code, IXI = n, IAI = s. The Gegenballer\ncoefficients of an annihilator F(x) of degree s for A satisfy\n(YO'iI .. s(f; ~ 0» => (YO':;'I.:;.s(fi ~ 1{n».\nIf, in addition, Ii = l{n for some j ~ s, then X is an A-code of maximum\ncardinality.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0032",
+          "quote": "Proof For any fixed j E {O, 1, ... , s}, define\nG(x):= F(x)Qix){Qil).\nClearly, G(x) is an annihilator for A. Lemma 2.6 implies that go = Ii and\ngk ~ °for all k. Hence Lemma 6.3 yields 1 - nli = I - ngo ~ 0. If equality\nholds, then the bound of Theorem 4.3 is attained, and X is an A-code of\nmaximum cardinality.",
+          "evidence": {
+            "page": 14,
+            "start_line": 23,
+            "end_line": 28
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0035",
+      "label": "系数刻画设计强度",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 6.5. Let X be an A-code, with IXI = n, IAI = s, and let F(x)\nbe an annihilator of degree s for A with Gegenbauer coefficients fo, fl' ... , I..\nIf X is a t-design with t ~ s, then fo = fl = ... = ft-. = l{n. Conversely, if\nfo = fl = ... =!r = l{n, and!r+l > 0, .. .,1. > Ofor some r ~ s, then X is\nan (r + s)-design.\n",
+      "source_page": 14,
+      "source_statement": "THEOREM 6.5. Let X be an A-code, with IXI = n, IAI = s, and let F(x)\nbe an annihilator of degree s for A with Gegenbauer coefficients fo, fl' ... , I..\nIf X is a t-design with t ~ s, then fo = fl = ... = ft-. = l{n. Conversely, if\nfo = fl = ... =!r = l{n, and!r+l > 0, .. .,1. > Ofor some r ~ s, then X is\nan (r + s)-design.",
+      "canonical_statement": "THEOREM 6.5. Let X be an A-code, with IXI = n, IAI = s, and let F(x)\nbe an annihilator of degree s for A with Gegenbauer coefficients fo, fl' ... , I..\nIf X is a t-design with t ~ s, then fo = fl = ... = ft-. = l{n. Conversely, if\nfo = fl = ... =!r = l{n, and!r+l > 0, .. .,1. > Ofor some r ~ s, then X is\nan (r + s)-design.",
+      "mathematical_statement": "THEOREM 6.5. Let X be an A-code, with IXI = n, IAI = s, and let F(x)\nbe an annihilator of degree s for A with Gegenbauer coefficients fo, fl' ... , I..\nIf X is a t-design with t ~ s, then fo = fl = ... = ft-. = l{n. Conversely, if\nfo = fl = ... =!r = l{n, and!r+l > 0, .. .,1. > Ofor some r ~ s, then X is\nan (r + s)-design.",
+      "dependencies": [
+        "n0025",
+        "n0005",
+        "n0006",
+        "n0033"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X 为 A 码且 F 为 A 的次数 s 消去多项式。\n原文沿用的对象：n0032",
+      "source_spans": [
+        {
+          "page": 14,
+          "role": "context",
+          "start_line": 34,
+          "end_line": 35,
+          "start_offset": 1732,
+          "end_offset": 1831,
+          "text": "Proof First, suppose X is a t-design with t ~ s. For any fixed j = 0,\n1, ... , t - s the polynomial"
+        },
+        {
+          "page": 15,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 8,
+          "start_offset": 0,
+          "end_offset": 431,
+          "text": "SPHERICAL CODES AND DESIGNS 377\nis an annihilator for A of degree j + s ~ t. Hence Theorem 5.3 and Lemma\n6.3 yield 0 = 1 - ngo = 1 - nfj, by use of Lemma 2.6. Conversely, let us\nconsider the annihilator\nG(x) := x'F(x)\nfor A of degree r + s. AssumingJo = ... = Ir = l/n and allli > 0, we con­\nclude from Lemma 2.7 that go = l/n, gk > 0 for 0 ~ k ~ r + s. Lemma 6.3\nimplies HlHo = 0 for 1 ~ k ~ r + s, whence X is an (r + s)-design.\n"
+        },
+        {
+          "page": 15,
+          "role": "context",
+          "start_line": 2,
+          "end_line": 8,
+          "start_offset": 32,
+          "end_offset": 431,
+          "text": "is an annihilator for A of degree j + s ~ t. Hence Theorem 5.3 and Lemma\n6.3 yield 0 = 1 - ngo = 1 - nfj, by use of Lemma 2.6. Conversely, let us\nconsider the annihilator\nG(x) := x'F(x)\nfor A of degree r + s. AssumingJo = ... = Ir = l/n and allli > 0, we con­\nclude from Lemma 2.7 that go = l/n, gk > 0 for 0 ~ k ~ r + s. Lemma 6.3\nimplies HlHo = 0 for 1 ~ k ~ r + s, whence X is an (r + s)-design.\n"
+        },
+        {
+          "page": 14,
+          "role": "statement",
+          "start_line": 29,
+          "end_line": 33,
+          "start_offset": 1407,
+          "end_offset": 1732,
+          "text": "THEOREM 6.5. Let X be an A-code, with IXI = n, IAI = s, and let F(x)\nbe an annihilator of degree s for A with Gegenbauer coefficients fo, fl' ... , I..\nIf X is a t-design with t ~ s, then fo = fl = ... = ft-. = l{n. Conversely, if\nfo = fl = ... =!r = l{n, and!r+l > 0, .. .,1. > Ofor some r ~ s, then X is\nan (r + s)-design.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0032",
+          "quote": "Proof First, suppose X is a t-design with t ~ s. For any fixed j = 0,\n1, ... , t - s the polynomial",
+          "evidence": {
+            "page": 14,
+            "start_line": 34,
+            "end_line": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0036",
+      "label": "构形强度与规模界",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 6.6. Any (d, n, s, t)-configuration X satisfies\nt ~ 2s and 11 ~ R.(l).\nIJt = 2s, or ifn = R.(l), then X is a tight (2s)-design.\n",
+      "source_page": 15,
+      "source_statement": "THEOREM 6.6. Any (d, n, s, t)-configuration X satisfies\nt ~ 2s and 11 ~ R.(l).\nIJt = 2s, or ifn = R.(l), then X is a tight (2s)-design.",
+      "canonical_statement": "THEOREM 6.6. Any (d, n, s, t)-configuration X satisfies\nt ~ 2s and 11 ~ R.(l).\nIJt = 2s, or ifn = R.(l), then X is a tight (2s)-design.",
+      "mathematical_statement": "THEOREM 6.6. Any (d, n, s, t)-configuration X satisfies\nt ~ 2s and 11 ~ R.(l).\nIJt = 2s, or ifn = R.(l), then X is a tight (2s)-design.",
+      "dependencies": [
+        "n0034",
+        "n0035",
+        "n0028",
+        "n0019"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "球面 (d,n,s,t)-构形。\n原文沿用的对象：n0031、n0032",
+      "source_spans": [
+        {
+          "page": 15,
+          "role": "context",
+          "start_line": 12,
+          "end_line": 22,
+          "start_offset": 567,
+          "end_offset": 1041,
+          "text": "Proof. Let F(x) be the annihilator of degree s for A. We first apply Theorem\n6.5. If t ~ s, thenli_. #- 0, hence t - s ~ s. This proves t ~ 2s. In the case\nof equality Theorem 5.11 implies 11 ~ Rs(l), whence n = R.(l) by Theorem\n4.8, and X is <: tight (2s)-design. For the second part of the theorem we\nobserve that Theorem 3.6 implies\n•\nLJkHkHl = I.\nk=O\nHence the n x Rs(l)-matrix\nH:= [Ho H 1 ••• Hsl\nhas rank n, proving once again 11 ~ R.(l), cf. Theorem 4.8. Now suppose\n"
+        },
+        {
+          "page": 15,
+          "role": "statement",
+          "start_line": 9,
+          "end_line": 11,
+          "start_offset": 431,
+          "end_offset": 567,
+          "text": "THEOREM 6.6. Any (d, n, s, t)-configuration X satisfies\nt ~ 2s and 11 ~ R.(l).\nIJt = 2s, or ifn = R.(l), then X is a tight (2s)-design.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0031",
+          "quote": "Proof. Let F(x) be the annihilator of degree s for A. We first apply Theorem\n6.5. If t ~ s, thenli_. #- 0, hence t - s ~ s. This proves t ~ 2s. In the case\nof equality Theorem 5.11 implies 11 ~ Rs(l), whence n = R.(l) by Theorem\n4.8, and X is <: tight (2s)-design. For the second part of the theorem we\nobserve that Theorem 3.6 implies\n•\nLJkHkHl = I.\nk=O\nHence the n x Rs(l)-matrix\nH:= [Ho H 1 ••• Hsl\nhas rank n, proving once again 11 ~ R.(l), cf. Theorem 4.8. Now suppose",
+          "evidence": {
+            "page": 15,
+            "start_line": 12,
+            "end_line": 22
+          }
+        },
+        {
+          "id": "n0032",
+          "quote": "Proof. Let F(x) be the annihilator of degree s for A. We first apply Theorem\n6.5. If t ~ s, thenli_. #- 0, hence t - s ~ s. This proves t ~ 2s. In the case\nof equality Theorem 5.11 implies 11 ~ Rs(l), whence n = R.(l) by Theorem\n4.8, and X is <: tight (2s)-design. For the second part of the theorem we\nobserve that Theorem 3.6 implies\n•\nLJkHkHl = I.\nk=O\nHence the n x Rs(l)-matrix\nH:= [Ho H 1 ••• Hsl\nhas rank n, proving once again 11 ~ R.(l), cf. Theorem 4.8. Now suppose",
+          "evidence": {
+            "page": 15,
+            "start_line": 12,
+            "end_line": 22
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0037",
+      "label": "反足构形界与紧性",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 6.8. Any (d, n, s, t)-configuration X, which is an A-code with\nA' = -A', IAI = s, satisfies\nt ~ 2s - 1 and n ~ 2Cs _ 1(I).\n1ft = 2s - 1, or ifn = 2Cs - 1(1), then X is all antipodal tight (2s - I)-design.\n",
+      "source_page": 16,
+      "source_statement": "THEOREM 6.8. Any (d, n, s, t)-configuration X, which is an A-code with\nA' = -A', IAI = s, satisfies\nt ~ 2s - 1 and n ~ 2Cs _ 1(I).\n1ft = 2s - 1, or ifn = 2Cs - 1(1), then X is all antipodal tight (2s - I)-design.",
+      "canonical_statement": "THEOREM 6.8. Any (d, n, s, t)-configuration X, which is an A-code with\nA' = -A', IAI = s, satisfies\nt ~ 2s - 1 and n ~ 2Cs _ 1(I).\n1ft = 2s - 1, or ifn = 2Cs - 1(1), then X is all antipodal tight (2s - I)-design.",
+      "mathematical_statement": "THEOREM 6.8. Any (d, n, s, t)-configuration X, which is an A-code with\nA' = -A', IAI = s, satisfies\nt ~ 2s - 1 and n ~ 2Cs _ 1(I).\n1ft = 2s - 1, or ifn = 2Cs - 1(1), then X is all antipodal tight (2s - I)-design.",
+      "dependencies": [
+        "n0051",
+        "n0036",
+        "n0029",
+        "n0035"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "(d,n,s,t)-构形，A'=-A'，|A|=s。\n原文沿用的对象：n0031、n0032",
+      "source_spans": [
+        {
+          "page": 16,
+          "role": "proof",
+          "start_line": 6,
+          "end_line": 20,
+          "start_offset": 262,
+          "end_offset": 1053,
+          "text": "Proof. Applying the absolute bound [11] to the set Y of the lines carried\nby the vectors of X we obtain\nn = IXI ~ 21 YI ~ 2Cs - 1(l).\nThis also proves t ~ 2s - 1, since t = 2s is excluded by Theorem 6.6. If\nt = 2s - 1, then Theorem 5.12 implies 11 ~ 2Cs - 1(I), which yields n =\n2Cs - 1(1), and Xis antipodal. Now suppose n = 2CS _ 1(1), then by the above\ninequality X is antipodal and Y attains the absolute bound for sets of lines.\nIt follows from [II], theorem 6.1, that the annihilator F(x) of degree s for A\nis given by\ns-l\nnF(x) = (1 + x)CS _ 1(x) = L Qk(X) + AsQ,(X),\nk=O\ncf. Definitions 2.1 and 2.3. Therefore, Theorem 6.5 implies that X is a\n(2s - I)-design. Now the theorem is proved. Sections 8 and 9 contain\nexamples of (2s - I)-designs which are not antipodal, hence not tight.\n"
+        },
+        {
+          "page": 16,
+          "role": "context",
+          "start_line": 6,
+          "end_line": 19,
+          "start_offset": 262,
+          "end_offset": 982,
+          "text": "Proof. Applying the absolute bound [11] to the set Y of the lines carried\nby the vectors of X we obtain\nn = IXI ~ 21 YI ~ 2Cs - 1(l).\nThis also proves t ~ 2s - 1, since t = 2s is excluded by Theorem 6.6. If\nt = 2s - 1, then Theorem 5.12 implies 11 ~ 2Cs - 1(I), which yields n =\n2Cs - 1(1), and Xis antipodal. Now suppose n = 2CS _ 1(1), then by the above\ninequality X is antipodal and Y attains the absolute bound for sets of lines.\nIt follows from [II], theorem 6.1, that the annihilator F(x) of degree s for A\nis given by\ns-l\nnF(x) = (1 + x)CS _ 1(x) = L Qk(X) + AsQ,(X),\nk=O\ncf. Definitions 2.1 and 2.3. Therefore, Theorem 6.5 implies that X is a\n(2s - I)-design. Now the theorem is proved. Sections 8 and 9 contain\n"
+        },
+        {
+          "page": 16,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 5,
+          "start_offset": 49,
+          "end_offset": 262,
+          "text": "THEOREM 6.8. Any (d, n, s, t)-configuration X, which is an A-code with\nA' = -A', IAI = s, satisfies\nt ~ 2s - 1 and n ~ 2Cs _ 1(I).\n1ft = 2s - 1, or ifn = 2Cs - 1(1), then X is all antipodal tight (2s - I)-design.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0031",
+          "quote": "Proof. Applying the absolute bound [11] to the set Y of the lines carried\nby the vectors of X we obtain\nn = IXI ~ 21 YI ~ 2Cs - 1(l).\nThis also proves t ~ 2s - 1, since t = 2s is excluded by Theorem 6.6. If\nt = 2s - 1, then Theorem 5.12 implies 11 ~ 2Cs - 1(I), which yields n =\n2Cs - 1(1), and Xis antipodal. Now suppose n = 2CS _ 1(1), then by the above\ninequality X is antipodal and Y attains the absolute bound for sets of lines.\nIt follows from [II], theorem 6.1, that the annihilator F(x) of degree s for A\nis given by\ns-l\nnF(x) = (1 + x)CS _ 1(x) = L Qk(X) + AsQ,(X),\nk=O\ncf. Definitions 2.1 and 2.3. Therefore, Theorem 6.5 implies that X is a\n(2s - I)-design. Now the theorem is proved. Sections 8 and 9 contain",
+          "evidence": {
+            "page": 16,
+            "start_line": 6,
+            "end_line": 19
+          }
+        },
+        {
+          "id": "n0032",
+          "quote": "Proof. Applying the absolute bound [11] to the set Y of the lines carried\nby the vectors of X we obtain\nn = IXI ~ 21 YI ~ 2Cs - 1(l).\nThis also proves t ~ 2s - 1, since t = 2s is excluded by Theorem 6.6. If\nt = 2s - 1, then Theorem 5.12 implies 11 ~ 2Cs - 1(I), which yields n =\n2Cs - 1(1), and Xis antipodal. Now suppose n = 2CS _ 1(1), then by the above\ninequality X is antipodal and Y attains the absolute bound for sets of lines.\nIt follows from [II], theorem 6.1, that the annihilator F(x) of degree s for A\nis given by\ns-l\nnF(x) = (1 + x)CS _ 1(x) = L Qk(X) + AsQ,(X),\nk=O\ncf. Definitions 2.1 and 2.3. Therefore, Theorem 6.5 implies that X is a\n(2s - I)-design. Now the theorem is proved. Sections 8 and 9 contain",
+          "evidence": {
+            "page": 16,
+            "start_line": 6,
+            "end_line": 19
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0038",
+      "label": "层集记号定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "DEFINITION 7.1.\nV\"EA.v~EX(V,,(g):= Ig E X: <g, 0 = a}/),\nV\".PEA.v~.nEx(P\".IM, 7]):= Ig EX: <g,~) = a, <7], 0 = ,8}/).\n",
+      "source_page": 16,
+      "source_statement": "DEFINITION 7.1.\nV\"EA.v~EX(V,,(g):= Ig E X: <g, 0 = a}/),\nV\".PEA.v~.nEx(P\".IM, 7]):= Ig EX: <g,~) = a, <7], 0 = ,8}/).",
+      "canonical_statement": "DEFINITION 7.1.\nV\"EA.v~EX(V,,(g):= Ig E X: <g, 0 = a}/),\nV\".PEA.v~.nEx(P\".IM, 7]):= Ig EX: <g,~) = a, <7], 0 = ,8}/).",
+      "mathematical_statement": "DEFINITION 7.1.\nV\"EA.v~EX(V,,(g):= Ig E X: <g, 0 = a}/),\nV\".PEA.v~.nEx(P\".IM, 7]):= Ig EX: <g,~) = a, <7], 0 = ,8}/).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "点集 X 与内积参数。",
+      "source_spans": [
+        {
+          "page": 16,
+          "role": "statement",
+          "start_line": 24,
+          "end_line": 26,
+          "start_offset": 1204,
+          "end_offset": 1322,
+          "text": "DEFINITION 7.1.\nV\"EA.v~EX(V,,(g):= Ig E X: <g, 0 = a}/),\nV\".PEA.v~.nEx(P\".IM, 7]):= Ig EX: <g,~) = a, <7], 0 = ,8}/).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0039",
+      "label": "距离不变与关联方案定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "DEFINITION 7.2. X is distance invariant if, for all a E A', the valency v,,(g)\nis independent of gE X. X carries an s(X)-class association scheme if, for all\na,,8 E A', the intersection number Pa.s<g, 7]) depends only on <g, 7]).\nThus, the association schemes of Bose and Mesner, cf. [4], [7], [13], are\nspecialized to the present situation. It is interesting to point out that any\n",
+      "source_page": 16,
+      "source_statement": "DEFINITION 7.2. X is distance invariant if, for all a E A', the valency v,,(g)\nis independent of gE X. X carries an s(X)-class association scheme if, for all\na,,8 E A', the intersection number Pa.s<g, 7]) depends only on <g, 7]).\nThus, the association schemes of Bose and Mesner, cf. [4], [7], [13], are\nspecialized to the present situation. It is interesting to point out that any",
+      "canonical_statement": "DEFINITION 7.2. X is distance invariant if, for all a E A', the valency v,,(g)\nis independent of gE X. X carries an s(X)-class association scheme if, for all\na,,8 E A', the intersection number Pa.s<g, 7]) depends only on <g, 7]).\nThus, the association schemes of Bose and Mesner, cf. [4], [7], [13], are\nspecialized to the present situation. It is interesting to point out that any",
+      "mathematical_statement": "DEFINITION 7.2. X is distance invariant if, for all a E A', the valency v,,(g)\nis independent of gE X. X carries an s(X)-class association scheme if, for all\na,,8 E A', the intersection number Pa.s<g, 7]) depends only on <g, 7]).\nThus, the association schemes of Bose and Mesner, cf. [4], [7], [13], are\nspecialized to the present situation. It is interesting to point out that any",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "使用 A' 和层集交数。",
+      "source_spans": [
+        {
+          "page": 16,
+          "role": "statement",
+          "start_line": 27,
+          "end_line": 31,
+          "start_offset": 1322,
+          "end_offset": 1704,
+          "text": "DEFINITION 7.2. X is distance invariant if, for all a E A', the valency v,,(g)\nis independent of gE X. X carries an s(X)-class association scheme if, for all\na,,8 E A', the intersection number Pa.s<g, 7]) depends only on <g, 7]).\nThus, the association schemes of Bose and Mesner, cf. [4], [7], [13], are\nspecialized to the present situation. It is interesting to point out that any\n"
+        }
+      ]
+    },
+    {
+      "id": "n0040",
+      "label": "构形交数线性方程",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "LEMMA 7.3. For 0 ~ i + j ~ t, and for fixed y:= <g,7]), the intersection\nnumbers Pa.B(g,7]) of a (d, n, s, t)-configuration satisfy the linear equation\n2: a'f3!Pa.B(g,7])= nF,.h) - y - y' + °l.Y·aP.eA\n",
+      "source_page": 17,
+      "source_statement": "LEMMA 7.3. For 0 ~ i + j ~ t, and for fixed y:= <g,7]), the intersection\nnumbers Pa.B(g,7]) of a (d, n, s, t)-configuration satisfy the linear equation\n2: a'f3!Pa.B(g,7])= nF,.h) - y - y' + °l.Y·aP.eA",
+      "canonical_statement": "LEMMA 7.3. For 0 ~ i + j ~ t, and for fixed y:= <g,7]), the intersection\nnumbers Pa.B(g,7]) of a (d, n, s, t)-configuration satisfy the linear equation\n2: a'f3!Pa.B(g,7])= nF,.h) - y - y' + °l.Y·aP.eA",
+      "mathematical_statement": "LEMMA 7.3. For 0 ~ i + j ~ t, and for fixed y:= <g,7]), the intersection\nnumbers Pa.B(g,7]) of a (d, n, s, t)-configuration satisfy the linear equation\n2: a'f3!Pa.B(g,7])= nF,.h) - y - y' + °l.Y·aP.eA",
+      "dependencies": [
+        "n0025",
+        "n0012"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "固定内积 y；0≤i+j≤t。\n原文沿用的对象：n0038",
+      "source_spans": [
+        {
+          "page": 17,
+          "role": "context",
+          "start_line": 12,
+          "end_line": 20,
+          "start_offset": 419,
+          "end_offset": 881,
+          "text": "Proof. By use of Theorem 5.3, part (ii), the t-design property implies\n(±fi.kH\"Hl) (i h.\"HkHl) = ~ m'J..i)fi.di.\"HkH[.k=O \"=0 k=O\nWe rewrite this by use of the addition formula which by Theorem 3.6 reads\nHkHl = [Q,,«g, 7]»)h.~eX'\nEquate the (g, 7])-entries on both sides of the formula above, and use the\ndefinition of/\"\", then\n2: a'f3Jpa.Ba, 7]) = nF',i«g, 7]»).a,/JeA'\nThis leads to the desired formula since, for <g, 7]) = y,\nPa,la, 7]) = Pl.a(g, 7]) = Oa,y.\n"
+        },
+        {
+          "page": 17,
+          "role": "statement",
+          "start_line": 9,
+          "end_line": 11,
+          "start_offset": 218,
+          "end_offset": 419,
+          "text": "LEMMA 7.3. For 0 ~ i + j ~ t, and for fixed y:= <g,7]), the intersection\nnumbers Pa.B(g,7]) of a (d, n, s, t)-configuration satisfy the linear equation\n2: a'f3!Pa.B(g,7])= nF,.h) - y - y' + °l.Y·aP.eA\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0038",
+          "quote": "Proof. By use of Theorem 5.3, part (ii), the t-design property implies\n(±fi.kH\"Hl) (i h.\"HkHl) = ~ m'J..i)fi.di.\"HkH[.k=O \"=0 k=O\nWe rewrite this by use of the addition formula which by Theorem 3.6 reads\nHkHl = [Q,,«g, 7]»)h.~eX'\nEquate the (g, 7])-entries on both sides of the formula above, and use the\ndefinition of/\"\", then\n2: a'f3Jpa.Ba, 7]) = nF',i«g, 7]»).a,/JeA'\nThis leads to the desired formula since, for <g, 7]) = y,\nPa,la, 7]) = Pl.a(g, 7]) = Oa,y.",
+          "evidence": {
+            "page": 17,
+            "start_line": 12,
+            "end_line": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0041",
+      "label": "构形的距离不变与关联方案",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 7.4. Let X be a (d, n, s, t)-configuration. 1ft ~ s - 1, then X is\ndistance invariant. If t ~ 2s - 2, then X carries an s(X)-class association\nscheme. If t ~ 2s - 3, then,Jor any fixed <g, 7]) = y, the intersectiollnumbers\nPa.BCg,7])are uniquely determined by Py.y(g,7]).\n",
+      "source_page": 17,
+      "source_statement": "THEOREM 7.4. Let X be a (d, n, s, t)-configuration. 1ft ~ s - 1, then X is\ndistance invariant. If t ~ 2s - 2, then X carries an s(X)-class association\nscheme. If t ~ 2s - 3, then,Jor any fixed <g, 7]) = y, the intersectiollnumbers\nPa.BCg,7])are uniquely determined by Py.y(g,7]).",
+      "canonical_statement": "THEOREM 7.4. Let X be a (d, n, s, t)-configuration. 1ft ~ s - 1, then X is\ndistance invariant. If t ~ 2s - 2, then X carries an s(X)-class association\nscheme. If t ~ 2s - 3, then,Jor any fixed <g, 7]) = y, the intersectiollnumbers\nPa.BCg,7])are uniquely determined by Py.y(g,7]).",
+      "mathematical_statement": "THEOREM 7.4. Let X be a (d, n, s, t)-configuration. 1ft ~ s - 1, then X is\ndistance invariant. If t ~ 2s - 2, then X carries an s(X)-class association\nscheme. If t ~ 2s - 3, then,Jor any fixed <g, 7]) = y, the intersectiollnumbers\nPa.BCg,7])are uniquely determined by Py.y(g,7]).",
+      "dependencies": [
+        "n0040"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "(d,n,s,t)-构形。\n原文沿用的对象：n0039",
+      "source_spans": [
+        {
+          "page": 17,
+          "role": "context",
+          "start_line": 25,
+          "end_line": 35,
+          "start_offset": 1161,
+          "end_offset": 1824,
+          "text": "Proof. Suppose t ~ s - I, and apply Lemma 7.3 for j = 0, g = 7], y = I:\n2: a'va(g) = nF,.o(l) - I; 0 ~ i ~ s - l.\naeA\nThis linear system of s equations with s unknowns va(g) has a Varidermonde,\nhence non-singular, matrix. Therefore, the valencies are uniquely determined,\nand are independent of g.\nNext suppose t ~ 2s - 2. Now Lemma 7.3 yields a linear system of S2\nequations for 0 ~ i, j ~ s - I, with S2 unknowns Pa,BCg, 7]). The matrix of\nthis system is the direct product of two Vandermonde matrices, hence is\nnon-singular. Therefore, for fixed y = <g,7]), the intersection numbers are\nuniquely determined. The third part of the theorem is proved analogously."
+        },
+        {
+          "page": 17,
+          "role": "statement",
+          "start_line": 21,
+          "end_line": 24,
+          "start_offset": 881,
+          "end_offset": 1161,
+          "text": "THEOREM 7.4. Let X be a (d, n, s, t)-configuration. 1ft ~ s - 1, then X is\ndistance invariant. If t ~ 2s - 2, then X carries an s(X)-class association\nscheme. If t ~ 2s - 3, then,Jor any fixed <g, 7]) = y, the intersectiollnumbers\nPa.BCg,7])are uniquely determined by Py.y(g,7]).\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0039",
+          "quote": "Proof. Suppose t ~ s - I, and apply Lemma 7.3 for j = 0, g = 7], y = I:\n2: a'va(g) = nF,.o(l) - I; 0 ~ i ~ s - l.\naeA\nThis linear system of s equations with s unknowns va(g) has a Varidermonde,\nhence non-singular, matrix. Therefore, the valencies are uniquely determined,\nand are independent of g.\nNext suppose t ~ 2s - 2. Now Lemma 7.3 yields a linear system of S2\nequations for 0 ~ i, j ~ s - I, with S2 unknowns Pa,BCg, 7]). The matrix of\nthis system is the direct product of two Vandermonde matrices, hence is\nnon-singular. Therefore, for fixed y = <g,7]), the intersection numbers are\nuniquely determined. The third part of the theorem is proved analogously.",
+          "evidence": {
+            "page": 17,
+            "start_line": 25,
+            "end_line": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0042",
+      "label": "紧设计导出关联方案",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 7.5. Any tight t-design carries an soc/ass association scheme, with\ns = ftj2].\n",
+      "source_page": 18,
+      "source_statement": "THEOREM 7.5. Any tight t-design carries an soc/ass association scheme, with\ns = ftj2].",
+      "canonical_statement": "THEOREM 7.5. Any tight t-design carries an soc/ass association scheme, with\ns = ftj2].",
+      "mathematical_statement": "THEOREM 7.5. Any tight t-design carries an soc/ass association scheme, with\ns = ftj2].",
+      "dependencies": [
+        "n0028",
+        "n0029",
+        "n0041"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "球面上的紧 t-设计；s=⌊t/2⌋。\n原文沿用的对象：n0030",
+      "source_spans": [
+        {
+          "page": 18,
+          "role": "proof",
+          "start_line": 4,
+          "end_line": 11,
+          "start_offset": 136,
+          "end_offset": 560,
+          "text": "Proof. Apply Theorems 5.11, 5.12 and 7.4.\nRemark 7.6. For t(X) ~ 2s(X) - 2, the Bose-Mesner algebra of the\nassociation scheme is easily described [7]. It is generated by I and the pairwise\northogonal idempotent matrices\nk = 0, 1, ... , s(X) - 1.\nThis allows us to give explicit formulae for the eigenvalues of the association\nscheme, cf. Example 8.4 below.\nWe conclude this section with the following non-existence theorem.\n"
+        },
+        {
+          "page": 18,
+          "role": "context",
+          "start_line": 2,
+          "end_line": 4,
+          "start_offset": 49,
+          "end_offset": 178,
+          "text": "THEOREM 7.5. Any tight t-design carries an soc/ass association scheme, with\ns = ftj2].\nProof. Apply Theorems 5.11, 5.12 and 7.4.\n"
+        },
+        {
+          "page": 18,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 3,
+          "start_offset": 49,
+          "end_offset": 136,
+          "text": "THEOREM 7.5. Any tight t-design carries an soc/ass association scheme, with\ns = ftj2].\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0030",
+          "quote": "THEOREM 7.5. Any tight t-design carries an soc/ass association scheme, with\ns = ftj2].\nProof. Apply Theorems 5.11, 5.12 and 7.4.",
+          "evidence": {
+            "page": 18,
+            "start_line": 2,
+            "end_line": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0043",
+      "label": "紧六设计非存在性",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 7.7. The only tight 6-design is the regular heptagon in 1R2.\n",
+      "source_page": 18,
+      "source_statement": "THEOREM 7.7. The only tight 6-design is the regular heptagon in 1R2.",
+      "canonical_statement": "THEOREM 7.7. The only tight 6-design is the regular heptagon in 1R2.",
+      "mathematical_statement": "THEOREM 7.7. The only tight 6-design is the regular heptagon in 1R2.",
+      "dependencies": [
+        "n0042",
+        "n0028"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "球面紧 6-设计。\n原文沿用的对象：n0030",
+      "source_spans": [
+        {
+          "page": 18,
+          "role": "proof",
+          "start_line": 13,
+          "end_line": 30,
+          "start_offset": 629,
+          "end_offset": 1820,
+          "text": "Proof. For d = 2, the only tight t-designs are the regular (t + 1)-gons. So\nwe have to show that the existence of ,a- 6-design X end' with d ~ 3 and\nn = Ra(I), leads to a contradiction. By Theorem 7.5 the set X is an A-code\nof degree s(X) = IA(X)I = 3 which carries a 3-class association scheme. For\nd ~ 3, the eigenvalues of the association scheme are integers, since for d ~ 3\nthe multiplicities Qk(l) are distinct. This implies that the elements ex, fl, y of\nA(X) are rational. On the other hand, by Theorem 5.11, these ex, fl, yare\nthe zeros of the polynomial\nRa(x) = id((d + 2)(d + 4)xa + 3(d + 2)x2 - 3(d + 2)x - 3),\nand it is not difficult to show that any rational zero of R3(x) is the inverse\nof an integer. We now use an argument devised by van Lint [18] in the\ntheory of perfect codes. By straightforward verification it follows that\nRa(-lj(d, + 2)) > 0, Ra(-lj(d + 3)) < O.\nHence RaCx) has a zero between - l/(d + 2) and - l/(d + 3), which obviously\ncannot be the inverse of an integer. This contradiction proves the theorem.\nThe present theorem, and Examples 4.9, 4.10 and 6.7, suggest the following:\nCONJECTURE 7.8. There exist no tight (2e)-designs in nd for d ~ 3 and\ne ~ 3.\n"
+        },
+        {
+          "page": 18,
+          "role": "context",
+          "start_line": 13,
+          "end_line": 27,
+          "start_offset": 629,
+          "end_offset": 1667,
+          "text": "Proof. For d = 2, the only tight t-designs are the regular (t + 1)-gons. So\nwe have to show that the existence of ,a- 6-design X end' with d ~ 3 and\nn = Ra(I), leads to a contradiction. By Theorem 7.5 the set X is an A-code\nof degree s(X) = IA(X)I = 3 which carries a 3-class association scheme. For\nd ~ 3, the eigenvalues of the association scheme are integers, since for d ~ 3\nthe multiplicities Qk(l) are distinct. This implies that the elements ex, fl, y of\nA(X) are rational. On the other hand, by Theorem 5.11, these ex, fl, yare\nthe zeros of the polynomial\nRa(x) = id((d + 2)(d + 4)xa + 3(d + 2)x2 - 3(d + 2)x - 3),\nand it is not difficult to show that any rational zero of R3(x) is the inverse\nof an integer. We now use an argument devised by van Lint [18] in the\ntheory of perfect codes. By straightforward verification it follows that\nRa(-lj(d, + 2)) > 0, Ra(-lj(d + 3)) < O.\nHence RaCx) has a zero between - l/(d + 2) and - l/(d + 3), which obviously\ncannot be the inverse of an integer. This contradiction proves the theorem.\n"
+        },
+        {
+          "page": 18,
+          "role": "statement",
+          "start_line": 12,
+          "end_line": 12,
+          "start_offset": 560,
+          "end_offset": 629,
+          "text": "THEOREM 7.7. The only tight 6-design is the regular heptagon in 1R2.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0030",
+          "quote": "Proof. For d = 2, the only tight t-designs are the regular (t + 1)-gons. So\nwe have to show that the existence of ,a- 6-design X end' with d ~ 3 and\nn = Ra(I), leads to a contradiction. By Theorem 7.5 the set X is an A-code\nof degree s(X) = IA(X)I = 3 which carries a 3-class association scheme. For\nd ~ 3, the eigenvalues of the association scheme are integers, since for d ~ 3\nthe multiplicities Qk(l) are distinct. This implies that the elements ex, fl, y of\nA(X) are rational. On the other hand, by Theorem 5.11, these ex, fl, yare\nthe zeros of the polynomial\nRa(x) = id((d + 2)(d + 4)xa + 3(d + 2)x2 - 3(d + 2)x - 3),\nand it is not difficult to show that any rational zero of R3(x) is the inverse\nof an integer. We now use an argument devised by van Lint [18] in the\ntheory of perfect codes. By straightforward verification it follows that\nRa(-lj(d, + 2)) > 0, Ra(-lj(d + 3)) < O.\nHence RaCx) has a zero between - l/(d + 2) and - l/(d + 3), which obviously\ncannot be the inverse of an integer. This contradiction proves the theorem.",
+          "evidence": {
+            "page": 18,
+            "start_line": 13,
+            "end_line": 27
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0044",
+      "label": "派生码定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "DEFINITION 8.1. The derived code Z. of Z, with respect to e and to any\n£ E B*, is the set\nZe:= {~E 0a: (£, fv'l - £2) EZ}.\nClearly, Z. is an A-code on Oa with\nA = {(fi - £2)[(1 - £2): {3 E B*}.\nThe following theorem is the spherical analogue of the Assmus-Mattson\ntheorem on designs in codes [3], cf. also [8], theorem 5.3.\n",
+      "source_page": 19,
+      "source_statement": "DEFINITION 8.1. The derived code Z. of Z, with respect to e and to any\n£ E B*, is the set\nZe:= {~E 0a: (£, fv'l - £2) EZ}.\nClearly, Z. is an A-code on Oa with\nA = {(fi - £2)[(1 - £2): {3 E B*}.\nThe following theorem is the spherical analogue of the Assmus-Mattson\ntheorem on designs in codes [3], cf. also [8], theorem 5.3.",
+      "canonical_statement": "DEFINITION 8.1. The derived code Z. of Z, with respect to e and to any\n£ E B*, is the set\nZe:= {~E 0a: (£, fv'l - £2) EZ}.\nClearly, Z. is an A-code on Oa with\nA = {(fi - £2)[(1 - £2): {3 E B*}.\nThe following theorem is the spherical analogue of the Assmus-Mattson\ntheorem on designs in codes [3], cf. also [8], theorem 5.3.",
+      "mathematical_statement": "DEFINITION 8.1. The derived code Z. of Z, with respect to e and to any\n£ E B*, is the set\nZe:= {~E 0a: (£, fv'l - £2) EZ}.\nClearly, Z. is an A-code on Oa with\nA = {(fi - £2)[(1 - £2): {3 E B*}.\nThe following theorem is the spherical analogue of the Assmus-Mattson\ntheorem on designs in codes [3], cf. also [8], theorem 5.3.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "Z⊂球面，指定 e 与层参数。",
+      "source_spans": [
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 4,
+          "end_line": 10,
+          "start_offset": 140,
+          "end_offset": 464,
+          "text": "DEFINITION 8.1. The derived code Z. of Z, with respect to e and to any\n£ E B*, is the set\nZe:= {~E 0a: (£, fv'l - £2) EZ}.\nClearly, Z. is an A-code on Oa with\nA = {(fi - £2)[(1 - £2): {3 E B*}.\nThe following theorem is the spherical analogue of the Assmus-Mattson\ntheorem on designs in codes [3], cf. also [8], theorem 5.3.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0045",
+      "label": "球面派生设计定理",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 8.2. Let Z C Oa+ h containing e, be a t-design and a B-code, with\n1 ~ s* ~ t + 1. Then any non-empty derived Z. C 0a, with respect to e and\nto £ E B*, is a (t + 1 - s*)-design.\n",
+      "source_page": 19,
+      "source_statement": "THEOREM 8.2. Let Z C Oa+ h containing e, be a t-design and a B-code, with\n1 ~ s* ~ t + 1. Then any non-empty derived Z. C 0a, with respect to e and\nto £ E B*, is a (t + 1 - s*)-design.",
+      "canonical_statement": "THEOREM 8.2. Let Z C Oa+ h containing e, be a t-design and a B-code, with\n1 ~ s* ~ t + 1. Then any non-empty derived Z. C 0a, with respect to e and\nto £ E B*, is a (t + 1 - s*)-design.",
+      "mathematical_statement": "THEOREM 8.2. Let Z C Oa+ h containing e, be a t-design and a B-code, with\n1 ~ s* ~ t + 1. Then any non-empty derived Z. C 0a, with respect to e and\nto £ E B*, is a (t + 1 - s*)-design.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "Z⊂S^{a+1} 含 e；B* 为 B 去掉 −1，s*=|B*|；派生码按定义8.1取与 e、ξ 对应的截面。\n原文沿用的对象：n0044",
+      "source_spans": [
+        {
+          "page": 19,
+          "role": "context",
+          "start_line": 14,
+          "end_line": 27,
+          "start_offset": 649,
+          "end_offset": 1295,
+          "text": "Proof Define 0 by 0 = 1 if( -e) E Z and 0 = 0 if( -e) rf:Z. For any r with\no ~ r ~ t + l' - s*, any FT E Homir), and any k with r ~ k ~ t, define\nGT • k E Homa+l(k) by\nGT.km = Gr•k(£; TJ):= ek-rFT('T]) = £k-r(1 - £2)'/2FT(~)'\nfor ~ E 0a. Then\n2: GT.km - GT.k(e) - oGr.k(-e) = 2 ek- T(1 - £2),/2 2 FTW·\ntez .eB' ~ez.\nAny T E Oed) induces an orthogonal transformation of Oa+ 1 fixing e which,\napplied to Z, leaves the left-hand side invariant, since Z is a t-design. There­\nfore, the right-hand side\n2 ek - T(1 - £2),/2 2 Fr(~)\n.eB' ~.TZ.\nis independent of T E Oed). For k = r, r + 1, ... , r - 1 + s*, this yields s*\nequations for the s* unknowns\n"
+        },
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 11,
+          "end_line": 13,
+          "start_offset": 464,
+          "end_offset": 649,
+          "text": "THEOREM 8.2. Let Z C Oa+ h containing e, be a t-design and a B-code, with\n1 ~ s* ~ t + 1. Then any non-empty derived Z. C 0a, with respect to e and\nto £ E B*, is a (t + 1 - s*)-design.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0044",
+          "quote": "Proof Define 0 by 0 = 1 if( -e) E Z and 0 = 0 if( -e) rf:Z. For any r with\no ~ r ~ t + l' - s*, any FT E Homir), and any k with r ~ k ~ t, define\nGT • k E Homa+l(k) by\nGT.km = Gr•k(£; TJ):= ek-rFT('T]) = £k-r(1 - £2)'/2FT(~)'\nfor ~ E 0a. Then\n2: GT.km - GT.k(e) - oGr.k(-e) = 2 ek- T(1 - £2),/2 2 FTW·\ntez .eB' ~ez.\nAny T E Oed) induces an orthogonal transformation of Oa+ 1 fixing e which,\napplied to Z, leaves the left-hand side invariant, since Z is a t-design. There­\nfore, the right-hand side\n2 ek - T(1 - £2),/2 2 Fr(~)\n.eB' ~.TZ.\nis independent of T E Oed). For k = r, r + 1, ... , r - 1 + s*, this yields s*\nequations for the s* unknowns",
+          "evidence": {
+            "page": 19,
+            "start_line": 14,
+            "end_line": 27
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0051",
+      "label": "反足构形界与紧性",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "Proof. Applying the absolute bound [11] to the set Y of the lines carried\nby the vectors of X we obtain\nn = IXI ~ 21 YI ~ 2Cs - 1(l).\nThis also proves t ~ 2s - 1, since t = 2s is excluded by Theorem 6.6. If\n",
+      "source_page": 16,
+      "source_statement": "Proof. Applying the absolute bound [11] to the set Y of the lines carried\nby the vectors of X we obtain\nn = IXI ~ 21 YI ~ 2Cs - 1(l).\nThis also proves t ~ 2s - 1, since t = 2s is excluded by Theorem 6.6. If",
+      "canonical_statement": "Proof. Applying the absolute bound [11] to the set Y of the lines carried\nby the vectors of X we obtain\nn = IXI ~ 21 YI ~ 2Cs - 1(l).\nThis also proves t ~ 2s - 1, since t = 2s is excluded by Theorem 6.6. If",
+      "mathematical_statement": "Proof. Applying the absolute bound [11] to the set Y of the lines carried\nby the vectors of X we obtain\nn = IXI ~ 21 YI ~ 2Cs - 1(l).\nThis also proves t ~ 2s - 1, since t = 2s is excluded by Theorem 6.6. If",
+      "dependencies": [
+        "n0036",
+        "n0053",
+        "n0035"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X 是 (d,n,s,t)-构形且为球面 A 码，A′=−A′ 且 |A|=s；采用文中 A 码、构形及消去多项式记号。\n原文沿用的对象：n0016、n0031",
+      "source_spans": [
+        {
+          "page": 16,
+          "role": "proof",
+          "start_line": 6,
+          "end_line": 19,
+          "start_offset": 262,
+          "end_offset": 982,
+          "text": "Proof. Applying the absolute bound [11] to the set Y of the lines carried\nby the vectors of X we obtain\nn = IXI ~ 21 YI ~ 2Cs - 1(l).\nThis also proves t ~ 2s - 1, since t = 2s is excluded by Theorem 6.6. If\nt = 2s - 1, then Theorem 5.12 implies 11 ~ 2Cs - 1(I), which yields n =\n2Cs - 1(1), and Xis antipodal. Now suppose n = 2CS _ 1(1), then by the above\ninequality X is antipodal and Y attains the absolute bound for sets of lines.\nIt follows from [II], theorem 6.1, that the annihilator F(x) of degree s for A\nis given by\ns-l\nnF(x) = (1 + x)CS _ 1(x) = L Qk(X) + AsQ,(X),\nk=O\ncf. Definitions 2.1 and 2.3. Therefore, Theorem 6.5 implies that X is a\n(2s - I)-design. Now the theorem is proved. Sections 8 and 9 contain\n"
+        },
+        {
+          "page": 16,
+          "role": "statement",
+          "start_line": 6,
+          "end_line": 9,
+          "start_offset": 262,
+          "end_offset": 469,
+          "text": "Proof. Applying the absolute bound [11] to the set Y of the lines carried\nby the vectors of X we obtain\nn = IXI ~ 21 YI ~ 2Cs - 1(l).\nThis also proves t ~ 2s - 1, since t = 2s is excluded by Theorem 6.6. If\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0016",
+          "quote": "Proof. Applying the absolute bound [11] to the set Y of the lines carried\nby the vectors of X we obtain\nn = IXI ~ 21 YI ~ 2Cs - 1(l).\nThis also proves t ~ 2s - 1, since t = 2s is excluded by Theorem 6.6. If",
+          "evidence": {
+            "page": 16,
+            "start_line": 6,
+            "end_line": 9
+          }
+        },
+        {
+          "id": "n0031",
+          "quote": "Proof. Applying the absolute bound [11] to the set Y of the lines carried\nby the vectors of X we obtain\nn = IXI ~ 21 YI ~ 2Cs - 1(l).\nThis also proves t ~ 2s - 1, since t = 2s is excluded by Theorem 6.6. If",
+          "evidence": {
+            "page": 16,
+            "start_line": 6,
+            "end_line": 9
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0052",
+      "label": "外部引理 [11, 引理 4.5]",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "外部结果",
+      "source_text": "Proof. We refer to [11], Lemma 4.5.\n",
+      "source_page": 6,
+      "source_statement": "Proof. We refer to [11], Lemma 4.5.",
+      "canonical_statement": "Proof. We refer to [11], Lemma 4.5.",
+      "mathematical_statement": "Proof. We refer to [11], Lemma 4.5.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "引用出现于本文引理 3.9 的证明中。",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 20,
+          "end_line": 20,
+          "start_offset": 614,
+          "end_offset": 650,
+          "text": "Proof. We refer to [11], Lemma 4.5.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0053",
+      "label": "直线集绝对界的等号刻画",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "外部结果",
+      "source_text": "It follows from [II], theorem 6.1, that the annihilator F(x) of degree s for A\nis given by\ns-l\nnF(x) = (1 + x)CS _ 1(x) = L Qk(X) + AsQ,(X),\nk=O\ncf. Definitions 2.1 and 2.3. Therefore, Theorem 6.5 implies that X is a\n",
+      "source_page": 16,
+      "source_statement": "It follows from [II], theorem 6.1, that the annihilator F(x) of degree s for A\nis given by\ns-l\nnF(x) = (1 + x)CS _ 1(x) = L Qk(X) + AsQ,(X),\nk=O\ncf. Definitions 2.1 and 2.3. Therefore, Theorem 6.5 implies that X is a",
+      "canonical_statement": "It follows from [II], theorem 6.1, that the annihilator F(x) of degree s for A\nis given by\ns-l\nnF(x) = (1 + x)CS _ 1(x) = L Qk(X) + AsQ,(X),\nk=O\ncf. Definitions 2.1 and 2.3. Therefore, Theorem 6.5 implies that X is a",
+      "mathematical_statement": "It follows from [II], theorem 6.1, that the annihilator F(x) of degree s for A\nis given by\ns-l\nnF(x) = (1 + x)CS _ 1(x) = L Qk(X) + AsQ,(X),\nk=O\ncf. Definitions 2.1 and 2.3. Therefore, Theorem 6.5 implies that X is a",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "用于反足构形 X 的直线集 Y；极值条件为 |Y|=C_{s-1}(1)。",
+      "source_spans": [
+        {
+          "page": 16,
+          "role": "statement",
+          "start_line": 13,
+          "end_line": 18,
+          "start_offset": 696,
+          "end_offset": 913,
+          "text": "It follows from [II], theorem 6.1, that the annihilator F(x) of degree s for A\nis given by\ns-l\nnF(x) = (1 + x)CS _ 1(x) = L Qk(X) + AsQ,(X),\nk=O\ncf. Definitions 2.1 and 2.3. Therefore, Theorem 6.5 implies that X is a\n"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_n0002",
+      "inputs": [],
+      "outputs": [
+        "n0002"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0003",
+      "inputs": [],
+      "outputs": [
+        "n0003"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0004",
+      "inputs": [],
+      "outputs": [
+        "n0004"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0005",
+      "inputs": [],
+      "outputs": [
+        "n0005"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0006",
+      "inputs": [],
+      "outputs": [
+        "n0006"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0007",
+      "inputs": [],
+      "outputs": [
+        "n0007"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0008",
+      "inputs": [
+        "n0007",
+        "n0003"
+      ],
+      "outputs": [
+        "n0008"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0009",
+      "inputs": [],
+      "outputs": [
+        "n0009"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0010",
+      "inputs": [],
+      "outputs": [
+        "n0010"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0011",
+      "inputs": [],
+      "outputs": [
+        "n0011"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0012",
+      "inputs": [
+        "n0009"
+      ],
+      "outputs": [
+        "n0012"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0013",
+      "inputs": [
+        "n0012"
+      ],
+      "outputs": [
+        "n0013"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0014",
+      "inputs": [
+        "n0012"
+      ],
+      "outputs": [
+        "n0014"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0015",
+      "inputs": [
+        "n0052",
+        "n0004"
+      ],
+      "outputs": [
+        "n0015"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0016",
+      "inputs": [],
+      "outputs": [
+        "n0016"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0017",
+      "inputs": [],
+      "outputs": [
+        "n0017"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0018",
+      "inputs": [
+        "n0014"
+      ],
+      "outputs": [
+        "n0018"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0019",
+      "inputs": [
+        "n0008",
+        "n0007"
+      ],
+      "outputs": [
+        "n0019"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 8
+    },
+    {
+      "id": "e_n0021",
+      "inputs": [
+        "n0019"
+      ],
+      "outputs": [
+        "n0021"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 9
+    },
+    {
+      "id": "e_n0022",
+      "inputs": [],
+      "outputs": [
+        "n0022"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 9
+    },
+    {
+      "id": "e_n0024",
+      "inputs": [
+        "n0007"
+      ],
+      "outputs": [
+        "n0024"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0025",
+      "inputs": [
+        "n0024",
+        "n0015"
+      ],
+      "outputs": [
+        "n0025"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0026",
+      "inputs": [
+        "n0013",
+        "n0025"
+      ],
+      "outputs": [
+        "n0026"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0027",
+      "inputs": [
+        "n0025",
+        "n0014"
+      ],
+      "outputs": [
+        "n0027"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 12
+    },
+    {
+      "id": "e_n0028",
+      "inputs": [
+        "n0027",
+        "n0003",
+        "n0019"
+      ],
+      "outputs": [
+        "n0028"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 12
+    },
+    {
+      "id": "e_n0029",
+      "inputs": [
+        "n0027",
+        "n0028",
+        "n0051"
+      ],
+      "outputs": [
+        "n0029"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 13
+    },
+    {
+      "id": "e_n0030",
+      "inputs": [],
+      "outputs": [
+        "n0030"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 13
+    },
+    {
+      "id": "e_n0031",
+      "inputs": [],
+      "outputs": [
+        "n0031"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 14
+    },
+    {
+      "id": "e_n0032",
+      "inputs": [],
+      "outputs": [
+        "n0032"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 14
+    },
+    {
+      "id": "e_n0033",
+      "inputs": [
+        "n0014"
+      ],
+      "outputs": [
+        "n0033"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 14
+    },
+    {
+      "id": "e_n0034",
+      "inputs": [
+        "n0005",
+        "n0033",
+        "n0018"
+      ],
+      "outputs": [
+        "n0034"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 14
+    },
+    {
+      "id": "e_n0035",
+      "inputs": [
+        "n0025",
+        "n0005",
+        "n0006",
+        "n0033"
+      ],
+      "outputs": [
+        "n0035"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 14
+    },
+    {
+      "id": "e_n0036",
+      "inputs": [
+        "n0034",
+        "n0035",
+        "n0028",
+        "n0019"
+      ],
+      "outputs": [
+        "n0036"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 15
+    },
+    {
+      "id": "e_n0037",
+      "inputs": [
+        "n0051",
+        "n0036",
+        "n0029",
+        "n0035"
+      ],
+      "outputs": [
+        "n0037"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 16
+    },
+    {
+      "id": "e_n0038",
+      "inputs": [],
+      "outputs": [
+        "n0038"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 16
+    },
+    {
+      "id": "e_n0039",
+      "inputs": [],
+      "outputs": [
+        "n0039"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 16
+    },
+    {
+      "id": "e_n0040",
+      "inputs": [
+        "n0025",
+        "n0012"
+      ],
+      "outputs": [
+        "n0040"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 17
+    },
+    {
+      "id": "e_n0041",
+      "inputs": [
+        "n0040"
+      ],
+      "outputs": [
+        "n0041"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 17
+    },
+    {
+      "id": "e_n0042",
+      "inputs": [
+        "n0028",
+        "n0029",
+        "n0041"
+      ],
+      "outputs": [
+        "n0042"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 18
+    },
+    {
+      "id": "e_n0043",
+      "inputs": [
+        "n0042",
+        "n0028"
+      ],
+      "outputs": [
+        "n0043"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 18
+    },
+    {
+      "id": "e_n0044",
+      "inputs": [],
+      "outputs": [
+        "n0044"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 19
+    },
+    {
+      "id": "e_n0045",
+      "inputs": [],
+      "outputs": [
+        "n0045"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 19
+    },
+    {
+      "id": "e_n0051",
+      "inputs": [
+        "n0036",
+        "n0053",
+        "n0035"
+      ],
+      "outputs": [
+        "n0051"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 16
+    },
+    {
+      "id": "e_n0052",
+      "inputs": [],
+      "outputs": [
+        "n0052"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0053",
+      "inputs": [],
+      "outputs": [
+        "n0053"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 16
+    }
+  ]
+}

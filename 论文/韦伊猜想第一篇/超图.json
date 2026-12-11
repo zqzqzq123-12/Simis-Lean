@@ -1,0 +1,1768 @@
+{
+  "title": "韦伊猜想第一篇",
+  "nodes": [
+    {
+      "id": "n0008",
+      "label": "Frobenius 特征值的权界",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "La suite de cet article est consacrée à la démonstration de (1.7).\n",
+      "source_page": 6,
+      "source_statement": "La suite de cet article est consacrée à la démonstration de (1.7).",
+      "canonical_statement": "La suite de cet article est consacrée à la démonstration de (1.7).",
+      "mathematical_statement": "La suite de cet article est consacrée à la démonstration de (1.7).",
+      "dependencies": [
+        "n0038"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X_0 是有限域上的光滑射影簇，X 为代数闭包上的扩张，辅助素数不同于特征。",
+      "source_spans": [
+        {
+          "page": 30,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 27,
+          "start_offset": 29,
+          "end_offset": 1504,
+          "text": "Prouvons déjà que (7.2) =>(i .7),. Pour X^ projective non singulière sur F et\ni un entier, il faut prouver l'assertion suivante :\nW(Xo^). Soit X déduit de Xo par extension des scalaires de F à Fg. Si a est une valeur\npropre de F* agissant sur H^X, Q^), alors a est un nombre algébrique dont tous les conjugués\ncomplexes., encore notés a, vérifient \\ a [ == ^/2.\na) Si Fçn est une extension de degré n de Fg, et que Xç/F^ se déduit de X()/F\npar extension des scalaires, alors W(XQ, i) équivaut à W(Xo, ï) : étendre les scalaires\nrevient à remplacer a par o^ et q par ^n.\n^ Si Xo est purement de dimension n, W(XQ, ï) équivaut à W(XQ, w—i) :\nceci résulte de la dualité de Poincaré.\nc) Si Xo est somme de variétés X^, W(XQ , i) équivaut à la conjonction des W(X^, i).\nd) Si XQ est purement dé dimension n, YQ une section hyperplane lisse de Xo,\net que i<n, alors W(Yp, i) =>W(XQ, i) : ceci résulte du théorème de Lefschetz faible.\nPour prouver les assertions W(Xo, i), on se ramène successivement :\n— par c), à supposer Xç purement d'une dimension n;\n— par b), à supposer de plus o^z^%;\n— par a) et d), à supposer de plus i==w;\n— par a) et c), à supposer de plus Xo absolument irréductible.\nCe cas est justiciable de (7.2).\n(7.3) Prouvons (7.2). Pour tout entier A, af est valeur propre de F* agissant\nsur H^X^, Q^) (formule de Kûnneth). Pour k pair, X^ est justiciable de (7.1), d'où\nkd 1 kd 1\n^^l^l^'2'\"2\nd_l_ d i_\net ^\"^H^2^.\nFaisant tendre k vers l'infini, on trouve (7.2).\n"
+        },
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 13,
+          "end_line": 13,
+          "start_offset": 803,
+          "end_offset": 870,
+          "text": "La suite de cet article est consacrée à la démonstration de (1.7).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0003",
+      "label": "行列式对数恒等式",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "2k\nT^.^^-T^,^\nest donc rationnel positif, et on applique (1.5.3).\n",
+      "source_page": 13,
+      "source_statement": "2k\nT^.^^-T^,^\nest donc rationnel positif, et on applique (1.5.3).",
+      "canonical_statement": "2k\nT^.^^-T^,^\nest donc rationnel positif, et on applique (1.5.3).",
+      "mathematical_statement": "2k\nT^.^^-T^,^\nest donc rationnel positif, et on applique (1.5.3).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "V 为有限维向量空间，F 为其 endomorphism；恒等式按形式幂级数理解。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "proof",
+          "start_line": 29,
+          "end_line": 31,
+          "start_offset": 1510,
+          "end_offset": 1647,
+          "text": "Pour F un endomorphisnie d'un espace vectoriel V, on a une identité de séries\nformelles\n(1.5.3) 4.log(det(i-F(, V)-^ S Tr(F», V)(\"Ût n>0\n"
+        },
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 20,
+          "end_line": 22,
+          "start_offset": 957,
+          "end_offset": 1023,
+          "text": "2k\nT^.^^-T^,^\nest donc rationnel positif, et on applique (1.5.3).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0004",
+      "label": "开曲线上上同调特征值的权界",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "局部：曲线上的开集",
+      "source_text": "LA CONJECTURE DE WEIL. 1 287\nLa valeur propre a apparaît donc déjà dans H^(U, ^r), et est justiciable de (3.8) :\n",
+      "source_page": 16,
+      "source_statement": "LA CONJECTURE DE WEIL. 1 287\nLa valeur propre a apparaît donc déjà dans H^(U, ^r), et est justiciable de (3.8) :",
+      "canonical_statement": "LA CONJECTURE DE WEIL. 1 287\nLa valeur propre a apparaît donc déjà dans H^(U, ^r), et est justiciable de (3.8) :",
+      "mathematical_statement": "LA CONJECTURE DE WEIL. 1 287\nLa valeur propre a apparaît donc déjà dans H^(U, ^r), et est justiciable de (3.8) :",
+      "dependencies": [
+        "n0028"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "采用第 3 节曲线、构造性 Q_l-层及其重量约定。",
+      "source_spans": [
+        {
+          "page": 15,
+          "role": "proof",
+          "start_line": 6,
+          "end_line": 23,
+          "start_offset": 186,
+          "end_offset": 1029,
+          "text": "La formule (i. 14.3) pour ^ se réduit à\nZ^o^o^-det^-F^ H^U, ^)).\nLe premier membre est une série formelle à coefficients rationnels, vu son développement\nen produit et l'hypothèse (iii). Le second membre est donc un polynôme à coefficients\nrationnels; i/oc en est racine. Ceci prouve déjà que a est algébrique. Pour achever la\ndémonstration, il suffit de vérifier que le produit infini qui définit Z(Uo,e^o, t) converge\n^-iabsolument (donc est non nul) pour |^|<y 2\nSoit N le rang de ^ et posons\ndet(i-F^^)=^n(i-a^).\nD'après (3.2)3 I^J ==?!y2- ^-<a convergence du produit infini Z résulte de celle de\nla série\nS|a,^'|.1,3;\nPour |^[=çr2 (s>o), on a\nSla^^^l^NS^-1-8.t,X X\nSur la droite affine, il y a f points à valeurs dans F^n, donc au plus (f1 points fermés\nde degré n. On a donc\ns&~l~e^s?n^n(~l~e)=s^ne<o^n n\nce qui achève la démonstration.\n"
+        },
+        {
+          "page": 16,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 8,
+          "start_offset": 0,
+          "end_offset": 263,
+          "text": "LA CONJECTURE DE WEIL. 1 287\nLa valeur propre a apparaît donc déjà dans H^(U, ^r), et est justiciable de (3.8) :\n3+l_^l\nH^? 2 2.\nLa dualité de Poincaré (2.12) assure que (^'^a\"1 est également valeur propre, d'où\nl'inégalité P+i , 1\nl^oc-1!^ 2 2\net le corollaire.\n"
+        },
+        {
+          "page": 16,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 2,
+          "start_offset": 0,
+          "end_offset": 113,
+          "text": "LA CONJECTURE DE WEIL. 1 287\nLa valeur propre a apparaît donc déjà dans H^(U, ^r), et est justiciable de (3.8) :\n"
+        }
+      ]
+    },
+    {
+      "id": "n0006",
+      "label": "经典局部 Lefschetz 公式",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "局部：复解析退化",
+      "source_text": "£: I->{±l},\net qu'on a .\nax==x si £(o)=i\n.ax==x±{x, 8)8 si £(o)=—i.\nLes signes db dans A) et B) sont les mêmes qu'en (4.1).\n",
+      "source_page": 18,
+      "source_statement": "£: I->{±l},\net qu'on a .\nax==x si £(o)=i\n.ax==x±{x, 8)8 si £(o)=—i.\nLes signes db dans A) et B) sont les mêmes qu'en (4.1).",
+      "canonical_statement": "£: I->{±l},\net qu'on a .\nax==x si £(o)=i\n.ax==x±{x, 8)8 si £(o)=—i.\nLes signes db dans A) et B) sont les mêmes qu'en (4.1).",
+      "mathematical_statement": "£: I->{±l},\net qu'on a .\nax==x si £(o)=i\n.ax==x±{x, 8)8 si £(o)=—i.\nLes signes db dans A) et B) sont les mêmes qu'en (4.1).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "复解析空间的一参数 proper 映射，唯一临界点为非退化二次点。",
+      "source_spans": [
+        {
+          "page": 18,
+          "role": "statement",
+          "start_line": 4,
+          "end_line": 8,
+          "start_offset": 144,
+          "end_offset": 268,
+          "text": "£: I->{±l},\net qu'on a .\nax==x si £(o)=i\n.ax==x±{x, 8)8 si £(o)=—i.\nLes signes db dans A) et B) sont les mêmes qu'en (4.1).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0027",
+      "label": "消失循环在单值群下共轭",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局：Lefschetz 铅笔",
+      "source_text": "de Ya; ne dépend pas de x. En particulier, les y^ sont conjugués entre eux. On lit sur (5.2.1)\n",
+      "source_page": 20,
+      "source_statement": "de Ya; ne dépend pas de x. En particulier, les y^ sont conjugués entre eux. On lit sur (5.2.1)",
+      "canonical_statement": "de Ya; ne dépend pas de x. En particulier, les y^ sont conjugués entre eux. On lit sur (5.2.1)",
+      "mathematical_statement": "de Ya; ne dépend pas de x. En particulier, les y^ sont conjugués entre eux. On lit sur (5.2.1)",
+      "dependencies": [
+        "n0006"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "一般 Lefschetz 铅笔及其有限临界值集合。",
+      "source_spans": [
+        {
+          "page": 20,
+          "role": "proof",
+          "start_line": 9,
+          "end_line": 21,
+          "start_offset": 250,
+          "end_offset": 1132,
+          "text": "On retrouve la situation de (5.1) en remplaçant P par une droite DcP et Y\npar g~l('D). On a S == D nX. D'après un théorème de Lefschetz, pour D assez générale,\nl'application\n7T,(D-S, U) -^ 7Ti(P-X, U)\n•^ ^\nest surjective. Il suffit donc de montrer que les ±85 sont conjugués sous 7Ci(P—X).•»<'\nPour x dans le lieu lisse de codimension i de X, soient ch un chemin de t à x dans^ S^ \\^ N-\"\nP—X, et ^ le lacet qui suit ch jusqu'au voisinage de X, tourne une fois autour de X,\npuis revient à t par ch. Les lacets Ya; (pour ch variable) sont conjugués entre eux. Puisque\nX est irréductible, deux points du lieu lisse de X peuvent toujours, dans X, être joints\npar un chemin qui ne quitte pas le lieu lisse. Il en résulte que la classe de conjugaison\nde Ya; ne dépend pas de x. En particulier, les y^ sont conjugués entre eux. On lit sur (5.2.1)\nque ceci implique la conjugaison des ±8g.\n"
+        },
+        {
+          "page": 20,
+          "role": "statement",
+          "start_line": 20,
+          "end_line": 20,
+          "start_offset": 995,
+          "end_offset": 1090,
+          "text": "de Ya; ne dépend pas de x. En particulier, les y^ sont conjugués entre eux. On lit sur (5.2.1)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0009",
+      "label": "单值作用的绝对不可约性",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局：Lefschetz 铅笔",
+      "source_text": "Y^-^=±(A:,8,)8,eF,\net 8^eF. D'après (5.4), tous les 8, sont alors dans F, et F=E. Ceci prouve (5.5).\n",
+      "source_page": 20,
+      "source_statement": "Y^-^=±(A:,8,)8,eF,\net 8^eF. D'après (5.4), tous les 8, sont alors dans F, et F=E. Ceci prouve (5.5).",
+      "canonical_statement": "Y^-^=±(A:,8,)8,eF,\net 8^eF. D'après (5.4), tous les 8, sont alors dans F, et F=E. Ceci prouve (5.5).",
+      "mathematical_statement": "Y^-^=±(A:,8,)8,eF,\net 8^eF. D'après (5.4), tous les 8, sont alors dans F, et F=E. Ceci prouve (5.5).",
+      "dependencies": [
+        "n0027",
+        "n0026"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "Lefschetz 铅笔的消失子空间 E 及交叉配对。",
+      "source_spans": [
+        {
+          "page": 20,
+          "role": "proof",
+          "start_line": 22,
+          "end_line": 26,
+          "start_offset": 1132,
+          "end_offset": 1445,
+          "text": "Corollaire (5.5). — U action de TT^U, u) sur E/(EnE1) est absolument irréductible.\nSoit FcE®C un sous-espace stable sous la monodromie. Si F 4: (E n E1) ® C, il\nexiste xeT et seS tels que {x, 8g) 4=0. On a alors\nY^-^=±(A:,8,)8,eF,\net 8^eF. D'après (5.4), tous les 8, sont alors dans F, et F=E. Ceci prouve (5.5).\n"
+        },
+        {
+          "page": 20,
+          "role": "statement",
+          "start_line": 25,
+          "end_line": 26,
+          "start_offset": 1344,
+          "end_offset": 1445,
+          "text": "Y^-^=±(A:,8,)8,eF,\net 8^eF. D'après (5.4), tous les 8, sont alors dans F, et F=E. Ceci prouve (5.5).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0010",
+      "label": "单值表示具有开像",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局：Lefschetz 铅笔",
+      "source_text": "dans Sp(^, ^)=Ker(H->Z) est ouverte (5.10).\n",
+      "source_page": 27,
+      "source_statement": "dans Sp(^, ^)=Ker(H->Z) est ouverte (5.10).",
+      "canonical_statement": "dans Sp(^, ^)=Ker(H->Z) est ouverte (5.10).",
+      "mathematical_statement": "dans Sp(^, ^)=Ker(H->Z) est ouverte (5.10).",
+      "dependencies": [
+        "n0009",
+        "n0042"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第 5 节的 Lefschetz 铅笔，排除特征二且维数为偶数的情形；商空间带非退化交替形式。",
+      "source_spans": [
+        {
+          "page": 22,
+          "role": "proof",
+          "start_line": 16,
+          "end_line": 37,
+          "start_offset": 751,
+          "end_offset": 2090,
+          "text": "Théorème (5.10) (Kajdan-Margulis). — L'image de p est ouverte.\nL'image de p est un sous-groupe compact, donc analytique Sadique, de\nSp(E/(EnE1), <{/). Il suffit de montrer que son algèbre de Lie fi est égale à\n5p(E/(EnE1), ^). L'analogue transcendant de cette algèbre de Lie est l'algèbre de Lie\nde l'adhérence de Zariski du groupe de monodromie.\nOn déduit de (5.8) que fi est engendrée par les transformations de carré nul\nN, : x^ (x, 8J8, (.yeS)\net que E/(EnE1) est une représentation absolument irréductible de fi. Le théorème\nrésulte du lemme suivant.\nLemme (5.11). — Soient V un espace vectoriel de dimension finie sur un corps k de carac-\ntéristique o, 4' une forme alternée non dégénérée et S, une sous-algèbre de Lie de 5p(V, ^). On suppose\nque :\n(i) V est une représentation simple de S.\n(ii) fi est engendrée par une famille d^ endomorphismes de V de la forme x\\->^(x, S) 8.\nAlors, fi=5p(V,^).\nOn peut supposer et on supposera que V, donc fi, est non nul. Soit WcV\nl'ensemble des 8eV tels que N(8) :x\\->^{x, 8)8 soit dans fi.\na) W est stable par homothétie (car fi est un sous-espace vectoriel de 9Ï(V)).\nb) Si 8eW, exp(XN(8)) est un automorphisme de (V, ^, fi), donc transforme W\nen lui-même. Si 8', 8\"eW, on a donc exp(ÀN(8/)) .87'=8\"+À^(8\",S/)8'eW; si\n^(87, 8/')4=Ô5 le sous-espace vectoriel tendu par 8' et 8\" est dans W.\n293"
+        },
+        {
+          "page": 23,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 6,
+          "start_offset": 18,
+          "end_offset": 364,
+          "text": "c) II en résulte que W est réunion de ses sous-espaces linéaires maximaux Wa, et\nque ceux-ci sont deux à deux orthogonaux. Chaque WQ( est dès lors stable sous les N(8)\n(8eW), donc stable sous fi. Vu l'hypothèse (i), W^==V et fi contient tous les N(S)\npour 8eV. On conclut en notant que l'algèbre de Lie 5p(V, ^) ^st engendrée par les\nN(8) (8eV).\n"
+        },
+        {
+          "page": 27,
+          "role": "statement",
+          "start_line": 12,
+          "end_line": 12,
+          "start_offset": 525,
+          "end_offset": 569,
+          "text": "dans Sp(^, ^)=Ker(H->Z) est ouverte (5.10).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0029",
+      "label": "超几何上同调的有理性",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局：铅笔局部系统",
+      "source_text": "Le H1 d'un faisceau constant sur P1 est nul, et il suffirait d'appliquer (6.3).\n",
+      "source_page": 29,
+      "source_statement": "Le H1 d'un faisceau constant sur P1 est nul, et il suffirait d'appliquer (6.3).",
+      "canonical_statement": "Le H1 d'un faisceau constant sur P1 est nul, et il suffirait d'appliquer (6.3).",
+      "mathematical_statement": "Le H1 d'un faisceau constant sur P1 est nul, et il suffirait d'appliquer (6.3).",
+      "dependencies": [
+        "n0010"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第 6 节定义的局部系统及其交替配对商；有限域上的 Lefschetz 铅笔。",
+      "source_spans": [
+        {
+          "page": 25,
+          "role": "proof",
+          "start_line": 16,
+          "end_line": 35,
+          "start_offset": 770,
+          "end_offset": 1952,
+          "text": "Posons ^==^/(^n^1), ^=^)/(<^n ^1) et appliquons (6.4) aux facteurs\nde Z^. On trouve qu'il existe des unités /-adiques o^ (i ^î<N) et (^. (i <J'<M) dans Q^\ntels que pour tout A:e|Uo|\nn(i-a^^)\n'^'^nt^i..)-\"\"-1'-'-'-'\net qu'en particulier le second membre est dans Q,(^). Si un a, coïncide avec un j^., il\nest loisible de supprimer simultanément cet oc^ de la liste des a et ce ^ de la liste des j3.\nOn peut donc supposer, et nous supposerons, que o^ =h (Bj pour tout i et tout j.\n(6.5) II suffit de prouver que les polynômes II (i—a^) et II (i—^t) sont à\ncoefficients rationnels, i.e. que la famille des oc^ (resp. la famille des [^.) est définie sur Q^.\nNous le déduirons des propositions suivantes.\nProposition (6.6). — Soient (y») (i^^P) ^ (8j) (i^iJ^iQJ deux familles funitês\nf-adiques dans Ç^{. On suppose que Y^+Sj. &' K est un ensemble fini assez grand d'entiers =+=i,\net L ^^ partie de densité o û^^ grande de |Uo[, ûZorj-, ji ;ce|Uo| vérifie k^degÇx) {pour tout\nAeK) et xfL, le dénominateur de\n(6.6.1) det(I-F^,^)^(I-Y^a;)^/^(I-Sde^)^,\n» j\nécrit sous forme irréductible, est H ( i — S^^).\nLa démonstration sera donnée en (6.10-13). D'après (6.7) ci-dessous, (6.6) fournit\n296"
+        },
+        {
+          "page": 26,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 32,
+          "start_offset": 924,
+          "end_offset": 2136,
+          "text": "Proposition (6.8). —Soient (y») (i^^P) et (8^.) (i:<7<QJ deux familles d'unités\np-adiques dans Q^, R(^) ==11 (i — y^) ^ S(^)==n(i--8^). Supposons que pour tout XG\\'\\JQ\\,\n11(1-8^^) ûîw<? l j\nn(i-y^)^).det(i-F:^^).\n^/orj S(^ Ay^ R(^).\nSupprimons des familles (vj et (8.) des paires d'éléments communs jusqu'à vérifier\nl'hypothèse de (6.6). Appliquons (6.6). Par hypothèse, les fractions rationnelles (6.6.1)\nsont des polynômes. Aucun 8 n'a donc subsisté, ce qui signifie que S{t) divise R(^).\nCette proposition fournit une caractérisation intrinsèque de R(^) en terme de la\nfamille de polynômes\n^(I-Y?e^).det(I-F:^^o)•i\nC'est le ppcm des polynômes S(^)==II(i—S.t) vérifiant l'hypothèse de (6.8).j\n(6.9) Prouvons (6.5) et donc (6.2) (modulo (6.6)). Faisons dans (6.6) (Y^)==(a^)\net (8.)=([3j). On trouve une caractérisation intrinsèque de la famille des (^ en terme\nde la famille de fractions rationnelles Z(X^, t) (^e|Uo|). Celles-ci étant dans Q,(^), la\nfamille des (3j est définie sur Q^.\nLes polynômes ^(I—a^g(a;^).det(I—F^,^) sont donc dans Q^]. La pro-\nposition (6.8) fournit une description intrinsèque de la famille des oc^ en terme de cette\nfamille de polynômes. La famille des o^ est donc définie sur Q^.\n"
+        },
+        {
+          "page": 27,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 26,
+          "start_offset": 19,
+          "end_offset": 1541,
+          "text": "Nous notons [L{g) le multiplicateur d'une similitude symplectique g. Soit\nHcZxCSp(J^)\nle sous-groupe défini par l'équation\nr'-^)\n{q étant une unité Sadique, ^eQ^ est défini pour tout yzeZ). Le fait que ^ soit à valeurs\ndans Q^(—^) s'exprime en disant que l'application de n^ dans ZxGSp, de coordonnées\nla projection canonique sur Z et p, se factorise par\nPi ^ 7ri(Uo,^)->H.\nLemme (6.11). — L'image H^ de pi ^ o^zw^ dans H.\nEn effet, TT^UO, u) se projette jzzr Z, et l'image de TT^U, ^)==Ker(7Ti(Uo, u)-^Z)\ndans Sp(^, ^)=Ker(H->Z) est ouverte (5.10).\nLemme (6.12). — Pour 8eQ^ une unité t-adique, l'ensemble Z (fc (n,g)e'H.^ tels que\n8n jo^ valeur propre de g est un fermé de mesure nulle.\nIl est clair que Z est fermé. Pour chaque neZ, soit CSp^ l'ensemble des\ngeCSp{^, ^) tels que ^{g^^q-^ et soit Z^ l'ensemble des ^eGSp^ tels que 8n soit\nvaleur propre de g. Alors, CSp^ est un espace homogène sous Sp, et on vérifie que Z^\nen est un sous-espace algébrique propre, donc de mesure o. D'après (6.11), H^ n {{n} X ZJ\nest donc de mesure o dans l'image inverse dans H^ de n, et on applique Fubini à la\nprojection H^-^Z.\n(6.13) Prouvons (6.6). Pour chaque i et j, l'ensemble des entiers n tels que\nY^=SJ1 est l'ensemble des multiples d'un entier fixe n^ (on n'exclut pas n^==o). Par\nhypothèse, n^ + i.\nD'après (6.12) et le théorème de densité de Gebotarev, l'ensemble des A;e|Uo|\ntels qu'un ^Qgw soit valeur propre de F^ agissant sur ^ est de densité o. On prend\npour K l'ensemble des n^ et pour L l'ensemble des x ci-dessus.\n"
+        },
+        {
+          "page": 29,
+          "role": "statement",
+          "start_line": 11,
+          "end_line": 11,
+          "start_offset": 517,
+          "end_offset": 597,
+          "text": "Le H1 d'un faisceau constant sur P1 est nul, et il suffirait d'appliquer (6.3).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0031",
+      "label": "超几何上同调的有理性",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局：铅笔局部系统",
+      "source_text": "(7. i.2') H^D,^^) -^(RV^) ->o,\n(7.1.3') o-^Hl(D,J^)-^Hl(D,J,(^/(^n^l)))\net on applique (6.3).\n",
+      "source_page": 29,
+      "source_statement": "(7. i.2') H^D,^^) -^(RV^) ->o,\n(7.1.3') o-^Hl(D,J^)-^Hl(D,J,(^/(^n^l)))\net on applique (6.3).",
+      "canonical_statement": "(7. i.2') H^D,^^) -^(RV^) ->o,\n(7.1.3') o-^Hl(D,J^)-^Hl(D,J,(^/(^n^l)))\net on applique (6.3).",
+      "mathematical_statement": "(7. i.2') H^D,^^) -^(RV^) ->o,\n(7.1.3') o-^Hl(D,J^)-^Hl(D,J,(^/(^n^l)))\net on applique (6.3).",
+      "dependencies": [
+        "n0029",
+        "n0004",
+        "n0006"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第 7 节的 Lefschetz 铅笔及其 Leray 谱序列；局部系统和消失循环沿用第 6 节记号。",
+      "source_spans": [
+        {
+          "page": 29,
+          "role": "proof",
+          "start_line": 9,
+          "end_line": 29,
+          "start_offset": 359,
+          "end_offset": 1635,
+          "text": "G) E^. Si on disposait du théorème de Lefschetz « difficile », on saurait que\nër\\ê1- est nul, et que R^Q^ est somme directe de j^S et d'un faisceau constant.\nLe H1 d'un faisceau constant sur P1 est nul, et il suffirait d'appliquer (6.3).\nFaute d'avoir déjà démontré Lefschetz « difficile », il nous va falloir\ndévisser. Si les cycles évanescents sont nuls, R^Q^ est constant ((5.8) b)) et\nE^ == o. On peut donc supposer, et on supposera, les cycles évanescents non nuls. Fil-\ntrons R^Q.^^^R71/»^ (5.8) par les sous-faisceaux^ et j,(^n^1). Si les\ncycles évanescents 8 ne sont pas dans <^n<?1, on dispose de suites exactes :\n(7.1.2) o—^^—^R^Q^-^ faisceau constant->o.\n(7.1.3) o-> faisceau constant ^(^n^l)-^J^^(^)/(^n^i))-»o.\nSi, à Dieu ne plaise, les S sont dans <^'n<?-1-, on a <?c<?1, et des Suites exactes :\n(7.1.4) o—^le faisceau constant ^^'-^R\"/,^ -> un faisceau y->o\n(7.1.5) Q->y->\\ç. faisceau constant j^j*^'-> (B Q^— rn)^ -^o.s £ S '\nDans le premier cas, les suites exactes longues de cohomologie fournissent\n(7. i.2') H^D,^^) -^(RV^) ->o,\n(7.1.3') o-^Hl(D,J^)-^Hl(D,J,(^/(^n^l)))\net on applique (6.3).\nDans le second cas, elles fournissent\n(7.1.4') o^H^D.R^^H^D;^),\n(7.1.5') © 0^-772)-^H^D.^-^o s G S\net on remarque que F agit sur Q^(%—m) par multiplication par q^2.\n"
+        },
+        {
+          "page": 29,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 25,
+          "start_offset": 1376,
+          "end_offset": 1470,
+          "text": "(7. i.2') H^D,^^) -^(RV^) ->o,\n(7.1.3') o-^Hl(D,J^)-^Hl(D,J,(^/(^n^l)))\net on applique (6.3).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0038",
+      "label": "任意维的 Frobenius 上同调界",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "Ce cas est justiciable de (7.2).\n",
+      "source_page": 30,
+      "source_statement": "Ce cas est justiciable de (7.2).",
+      "canonical_statement": "Ce cas est justiciable de (7.2).",
+      "mathematical_statement": "Ce cas est justiciable de (7.2).",
+      "dependencies": [
+        "n0031"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X_0 为有限域上的光滑射影簇，维数 d。",
+      "source_spans": [
+        {
+          "page": 30,
+          "role": "proof",
+          "start_line": 21,
+          "end_line": 27,
+          "start_offset": 1250,
+          "end_offset": 1504,
+          "text": "(7.3) Prouvons (7.2). Pour tout entier A, af est valeur propre de F* agissant\nsur H^X^, Q^) (formule de Kûnneth). Pour k pair, X^ est justiciable de (7.1), d'où\nkd 1 kd 1\n^^l^l^'2'\"2\nd_l_ d i_\net ^\"^H^2^.\nFaisant tendre k vers l'infini, on trouve (7.2).\n"
+        },
+        {
+          "page": 30,
+          "role": "statement",
+          "start_line": 20,
+          "end_line": 20,
+          "start_offset": 1217,
+          "end_offset": 1250,
+          "text": "Ce cas est justiciable de (7.2).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0014",
+      "label": "魏尔特征多项式定理",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Notre résultat principal est le suivant.\nThéorème (1.6). — Soit Xo une variété projective non singulière (== lisse) sur F . Pour\nchaque i, le polynôme caractéristique det(^. i—P, H^X, Q^)) est à coefficients entiers indépendants\nde i (^=t=^). Les racines complexes a de ce polynôme (les conjugués complexes des valeurs propres\nde F*) sont de valeur absolue \\ a | = q^.\n",
+      "source_page": 5,
+      "source_statement": "Notre résultat principal est le suivant.\nThéorème (1.6). — Soit Xo une variété projective non singulière (== lisse) sur F . Pour\nchaque i, le polynôme caractéristique det(^. i—P, H^X, Q^)) est à coefficients entiers indépendants\nde i (^=t=^). Les racines complexes a de ce polynôme (les conjugués complexes des valeurs propres\nde F*) sont de valeur absolue \\ a | = q^.",
+      "canonical_statement": "Notre résultat principal est le suivant.\nThéorème (1.6). — Soit Xo une variété projective non singulière (== lisse) sur F . Pour\nchaque i, le polynôme caractéristique det(^. i—P, H^X, Q^)) est à coefficients entiers indépendants\nde i (^=t=^). Les racines complexes a de ce polynôme (les conjugués complexes des valeurs propres\nde F*) sont de valeur absolue \\ a | = q^.",
+      "mathematical_statement": "Notre résultat principal est le suivant.\nThéorème (1.6). — Soit Xo une variété projective non singulière (== lisse) sur F . Pour\nchaque i, le polynôme caractéristique det(^. i—P, H^X, Q^)) est à coefficients entiers indépendants\nde i (^=t=^). Les racines complexes a de ce polynôme (les conjugués complexes des valeurs propres\nde F*) sont de valeur absolue \\ a | = q^.",
+      "dependencies": [
+        "n0008"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X_0 是有限域 F_q 上的光滑射影簇；i 为上同调次数，ℓ 为不同于特征 p 的辅助素数。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "proof",
+          "start_line": 18,
+          "end_line": 34,
+          "start_offset": 1004,
+          "end_offset": 2114,
+          "text": "Montrons déjà que (1.6) résulte du résultat apparemment plus faible suivant.\nLemme (1.7). — Pour chaque i, et chaque i^p^ les valeurs propres de l'endomorphisme F*\nde H^X, Q^) sont des nombres algébriques dont tous les conjugués complexes a sont de valeur\nabsolue \\ a [ == q^2.\nPreuve de (i. 7) => (i .6). — Regardons Z(Xo, t) comme une série formelle de terme\nconstant i, élément de Z[[t]] : ZÇXo^^Sa^. D'après (1.5.3), l'image de Z(Xo, t)u\ndans Q^[[^]] est le développement de Taylor d'une fraction rationnelle. Ceci signifie\nque pour N et M assez grands (^ les degrés des numérateurs et dénominateurs) les déter-\nminants de Hankel\nH,=det((^,^)o^.^) (À>N)\nsont nuls. Cette nullité est vraie dans Q^ si et seulement si elle l'est dans Q^; Z(Xo, t)\nest donc le développement en série de Taylor d'un élément de Q,(^). En d'autres termes,\nZ(Xo^)eZ[N]n%^)c%(<).\nÉcrivons Z(Xo, ^)=P/Q,, avec P, Qj=Z[t], premiers entre eux, et de terme constant\npositif. D'après un lemme de Fatou, que Z(Xo, t) soit dans Z[[^]] et de terme constant\nun implique que les termes constants de P et Q, sont i. Posons\nP^detÇi-F^H^X,^)).\n"
+        },
+        {
+          "page": 6,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 13,
+          "start_offset": 0,
+          "end_offset": 870,
+          "text": "LA CONJECTURE DE WEIL. 1 277\nD'après l'hypothèse (1.7), les P^ sont premiers entre eux. Le membre de droite de\n(1.5.4) est donc sous forme irréductible, et\nPW-.n.p^)t impair\nQ^)=HP^).» pair\nSoit K le sous-corps d'une clôture algébrique Q^ de Q^ engendré sur Q par les racines\nde R(^)==P(^)Q^). Les racines de P,(^) sont celles des racines de R(^) ayant la propriété\nque tous leurs conjugués complexes sont de valeur absolue çr~l/2. Cet ensemble est stable\nsous Gal(K/QJ. Le polynôme P^) est donc à coefficients rationnels. D'après le lemme\nde Gauss (ou parce que les racines de P,, étant racines de R(^,), sont des inverses d'entiers\nalgébriques), il est même à coefficients entiers. La description ci-dessus des racines de\nP^t) est indépendante de t\\ le polynôme P^) lui-même est donc indépendant de L\nLa suite de cet article est consacrée à la démonstration de (1.7).\n"
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 13,
+          "end_line": 17,
+          "start_offset": 635,
+          "end_offset": 1004,
+          "text": "Notre résultat principal est le suivant.\nThéorème (1.6). — Soit Xo une variété projective non singulière (== lisse) sur F . Pour\nchaque i, le polynôme caractéristique det(^. i—P, H^X, Q^)) est à coefficients entiers indépendants\nde i (^=t=^). Les racines complexes a de ce polynôme (les conjugués complexes des valeurs propres\nde F*) sont de valeur absolue \\ a | = q^.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0028",
+      "label": "辛单值假设下的权界",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "满足定理 3.2 假设的局部系统",
+      "source_text": "Théorème (3.2). — Faisons les hypothèses suivantes :\n(i) ^Q est muni d9 une forme bilinéaire alternée non dégénérée\n^: ^W^Q^-P) (i^Z).\n(ii) L'image de T^(U, u) dans GL(^) est un sous-groupe ouvert du groupe symplectique\nSpG^J.\n(iii) Pour tout XC\\UQ\\, le polynôme det(i—F^,^) est à coefficients rationnels.\nAlors, y est de poids p.\nOn peut supposer, et nous supposerons, que U est affine et que e^'4=o.\n",
+      "source_page": 13,
+      "source_statement": "Théorème (3.2). — Faisons les hypothèses suivantes :\n(i) ^Q est muni d9 une forme bilinéaire alternée non dégénérée\n^: ^W^Q^-P) (i^Z).\n(ii) L'image de T^(U, u) dans GL(^) est un sous-groupe ouvert du groupe symplectique\nSpG^J.\n(iii) Pour tout XC\\UQ\\, le polynôme det(i—F^,^) est à coefficients rationnels.\nAlors, y est de poids p.\nOn peut supposer, et nous supposerons, que U est affine et que e^'4=o.",
+      "canonical_statement": "Théorème (3.2). — Faisons les hypothèses suivantes :\n(i) ^Q est muni d9 une forme bilinéaire alternée non dégénérée\n^: ^W^Q^-P) (i^Z).\n(ii) L'image de T^(U, u) dans GL(^) est un sous-groupe ouvert du groupe symplectique\nSpG^J.\n(iii) Pour tout XC\\UQ\\, le polynôme det(i—F^,^) est à coefficients rationnels.\nAlors, y est de poids p.\nOn peut supposer, et nous supposerons, que U est affine et que e^'4=o.",
+      "mathematical_statement": "Théorème (3.2). — Faisons les hypothèses suivantes :\n(i) ^Q est muni d9 une forme bilinéaire alternée non dégénérée\n^: ^W^Q^-P) (i^Z).\n(ii) L'image de T^(U, u) dans GL(^) est un sous-groupe ouvert du groupe symplectique\nSpG^J.\n(iii) Pour tout XC\\UQ\\, le polynôme det(i—F^,^) est à coefficients rationnels.\nAlors, y est de poids p.\nOn peut supposer, et nous supposerons, que U est affine et que e^'4=o.",
+      "dependencies": [
+        "n0021",
+        "n0022",
+        "n0023",
+        "n0024"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第 3 节的局部系统及 Frobenius 记号；满足定理 3.2 的 (i)–(iii) 假设。",
+      "source_spans": [
+        {
+          "page": 13,
+          "role": "proof",
+          "start_line": 12,
+          "end_line": 22,
+          "start_offset": 595,
+          "end_offset": 1023,
+          "text": "On peut supposer, et nous supposerons, que U est affine et que e^'4=o.\n2k\nLemme (3.3). — Soit 2k un entier pair et notons ®<^o ^ puissance tensorielle (sè)1^®\nde y^. Pour XE\\'\\JQ\\, la dérivée logarithmique\nd 2k\n^^log(det(I-F^de^0^)-l)\nest une série formelle à coefficients rationnels positifs.\nL'hypothèse (iii) assure que, pour tout n, Tr(F^,e^o)eQ^. Le nombre\n2k\nT^.^^-T^,^\nest donc rationnel positif, et on applique (1.5.3).\n"
+        },
+        {
+          "page": 14,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 37,
+          "start_offset": 29,
+          "end_offset": 1582,
+          "text": "(3.7) Pour chaque partition P de [i, 2k] en parties à deux éléments {^Ja} (^a^a)?\non définit\n2k\n^ : 0^0 -> Q,/(-AP) : ^i®.. -o^ ^ n^, ^j.oc\nSoit .y un point fermé de X. L'hypothèse (ii) assure que les coinvariants de TT^U, ù)\n2k 2k\ndans 0e^ sont les coinvariants dans ®<^ du groupe symplectique tout entier\n(TTi est Zariski-dense dans Sp). Soit ^ l'ensemble des partitions P. D'après H. Weyl\n(Thé classical groups^ Princeton University Press, chap. VI, §1)3 pour ^'c^ convenable,\ndépendant de dim(^), les ^p pour Pe^' définissent un isomorphisme\n2k 2k\n((S)^- (®^)sp ^ ^(-^r.\nSoit N le nombre d'éléments de 8^'. D'après (2.10), la formule ci-dessus donne\n2k\nH^U,®.^^-^-!)11.\n2k\nPuisque HÇ(U, 0^=0, la formule (1.14.3) se réduit à\nZfU §)^ n-det(I~F^Hl(u30^))Z(Uo, ^^o,î)—————(i_^P+i^N————•\nCette fonction Z est donc le développement en série de Taylor d'une fonction rationnelle\nn'ayant de pôle qu'en ^i/ç^34'1. Nous utiliserons seulement le fait que les pôles sont\nde valeur absolue if^'^1 dans C. Gela pourrait se déduire d'arguments généraux sur\nles groupes réductifs. Si a est une valeur propre de F^ sur^o, alors a^ est une valeur\n2k\npropre de F^. sur ®^o. Notons encore a un quelconque conjugué complexe de a. La\n2k\npuissance inverse i /oc^6^ est un pôle de detÇi—F^6^, ® SF}\"1. D'après (3.4) et\n(3.6)5 on a donc\nli/^-1-1!^!!^^!,\np+-l\nsoit H:^?! 2/c-\nFaisant tendre k vers l'infini, on trouve que\nH^2.\nPar ailleurs, l'existence de ^ assure que q^ a~1 est également valeur propre, d'où l'inégalité\nl^-1!^2\nsoit €i<.\\^\\-\nCeci achève la démonstration.\n"
+        },
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 5,
+          "end_line": 12,
+          "start_offset": 264,
+          "end_offset": 666,
+          "text": "Théorème (3.2). — Faisons les hypothèses suivantes :\n(i) ^Q est muni d9 une forme bilinéaire alternée non dégénérée\n^: ^W^Q^-P) (i^Z).\n(ii) L'image de T^(U, u) dans GL(^) est un sous-groupe ouvert du groupe symplectique\nSpG^J.\n(iii) Pour tout XC\\UQ\\, le polynôme det(i—F^,^) est à coefficients rationnels.\nAlors, y est de poids p.\nOn peut supposer, et nous supposerons, que U est affine et que e^'4=o.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0042",
+      "label": "辛李代数由秩一算子生成",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局：Lefschetz 铅笔的单值表示",
+      "source_text": "Lemme (5.11). — Soient V un espace vectoriel de dimension finie sur un corps k de carac-\ntéristique o, 4' une forme alternée non dégénérée et S, une sous-algèbre de Lie de 5p(V, ^). On suppose\nque :\n(i) V est une représentation simple de S.\n(ii) fi est engendrée par une famille d^ endomorphismes de V de la forme x\\->^(x, S) 8.\nAlors, fi=5p(V,^).\n",
+      "source_page": 22,
+      "source_statement": "Lemme (5.11). — Soient V un espace vectoriel de dimension finie sur un corps k de carac-\ntéristique o, 4' une forme alternée non dégénérée et S, une sous-algèbre de Lie de 5p(V, ^). On suppose\nque :\n(i) V est une représentation simple de S.\n(ii) fi est engendrée par une famille d^ endomorphismes de V de la forme x\\->^(x, S) 8.\nAlors, fi=5p(V,^).",
+      "canonical_statement": "Lemme (5.11). — Soient V un espace vectoriel de dimension finie sur un corps k de carac-\ntéristique o, 4' une forme alternée non dégénérée et S, une sous-algèbre de Lie de 5p(V, ^). On suppose\nque :\n(i) V est une représentation simple de S.\n(ii) fi est engendrée par une famille d^ endomorphismes de V de la forme x\\->^(x, S) 8.\nAlors, fi=5p(V,^).",
+      "mathematical_statement": "Lemme (5.11). — Soient V un espace vectoriel de dimension finie sur un corps k de carac-\ntéristique o, 4' une forme alternée non dégénérée et S, une sous-algèbre de Lie de 5p(V, ^). On suppose\nque :\n(i) V est une représentation simple de S.\n(ii) fi est engendrée par une famille d^ endomorphismes de V de la forme x\\->^(x, S) 8.\nAlors, fi=5p(V,^).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "V 为特征 0 域 k 上的有限维向量空间；⟨ , ⟩ 为非退化交错形式；S 为辛李代数的子代数。",
+      "source_spans": [
+        {
+          "page": 22,
+          "role": "proof",
+          "start_line": 31,
+          "end_line": 36,
+          "start_offset": 1655,
+          "end_offset": 2087,
+          "text": "On peut supposer et on supposera que V, donc fi, est non nul. Soit WcV\nl'ensemble des 8eV tels que N(8) :x\\->^{x, 8)8 soit dans fi.\na) W est stable par homothétie (car fi est un sous-espace vectoriel de 9Ï(V)).\nb) Si 8eW, exp(XN(8)) est un automorphisme de (V, ^, fi), donc transforme W\nen lui-même. Si 8', 8\"eW, on a donc exp(ÀN(8/)) .87'=8\"+À^(8\",S/)8'eW; si\n^(87, 8/')4=Ô5 le sous-espace vectoriel tendu par 8' et 8\" est dans W.\n"
+        },
+        {
+          "page": 23,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 6,
+          "start_offset": 18,
+          "end_offset": 364,
+          "text": "c) II en résulte que W est réunion de ses sous-espaces linéaires maximaux Wa, et\nque ceux-ci sont deux à deux orthogonaux. Chaque WQ( est dès lors stable sous les N(8)\n(8eW), donc stable sous fi. Vu l'hypothèse (i), W^==V et fi contient tous les N(S)\npour 8eV. On conclut en notant que l'algèbre de Lie 5p(V, ^) ^st engendrée par les\nN(8) (8eV).\n"
+        },
+        {
+          "page": 22,
+          "role": "statement",
+          "start_line": 25,
+          "end_line": 30,
+          "start_offset": 1307,
+          "end_offset": 1655,
+          "text": "Lemme (5.11). — Soient V un espace vectoriel de dimension finie sur un corps k de carac-\ntéristique o, 4' une forme alternée non dégénérée et S, une sous-algèbre de Lie de 5p(V, ^). On suppose\nque :\n(i) V est une représentation simple de S.\n(ii) fi est engendrée par une famille d^ endomorphismes de V de la forme x\\->^(x, S) 8.\nAlors, fi=5p(V,^).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0044",
+      "label": "光滑完全交的点数估计",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "有限域上的非奇异完全交",
+      "source_text": "Théorème (8.1). — Soit XçCP^4'1' une intersection complète non singulière sur F^, de\ndimension n et de multidegré (û?i, ..., dy). Soit b' le n^6 nombre de Betti des intersections complètes\nnon singulières complexes, de mêmes dimension et multidegré. Posons &===&' pour n impair, et\nb == b' — i pour n pair. Alors\n\\#X^)-#Pn(f,)\\<_b.qn^\nSoient X/F^ déduit de XQ, et Q^.-^ la droite dans HP^X, Q^) engendrée par\nla i^6 cup-puissance de la classe de cohomologie d'une section hyperplane. Sur cette\ndroite, F* agit par multiplication par q\\ La cohomologie de X est somme des Q^.^\n301",
+      "source_page": 30,
+      "source_statement": "Théorème (8.1). — Soit XçCP^4'1' une intersection complète non singulière sur F^, de\ndimension n et de multidegré (û?i, ..., dy). Soit b' le n^6 nombre de Betti des intersections complètes\nnon singulières complexes, de mêmes dimension et multidegré. Posons &===&' pour n impair, et\nb == b' — i pour n pair. Alors\n\\#X^)-#Pn(f,)\\<_b.qn^\nSoient X/F^ déduit de XQ, et Q^.-^ la droite dans HP^X, Q^) engendrée par\nla i^6 cup-puissance de la classe de cohomologie d'une section hyperplane. Sur cette\ndroite, F* agit par multiplication par q\\ La cohomologie de X est somme des Q^.^\n301\n302 PIERRE DELIGNE\n(o<^^7z) et de la partie primitive de I-P^X, Q^), de dimension b. D'après (i .5), il existe\ndonc b nombres algébriques 0^3 les valeurs propres de F* agissant sur cette cohomologie\nprimitive, tels que\n#Xo(F,)=J|^+(-i)»Sa,.\nD'après (1.7), [a,]^\"''2 et\n|#Xo(F,)-^P(F,)|=|#X,(F,)-^*|=|Sa,|^S|a,|==é.^2.",
+      "canonical_statement": "Théorème (8.1). — Soit XçCP^4'1' une intersection complète non singulière sur F^, de\ndimension n et de multidegré (û?i, ..., dy). Soit b' le n^6 nombre de Betti des intersections complètes\nnon singulières complexes, de mêmes dimension et multidegré. Posons &===&' pour n impair, et\nb == b' — i pour n pair. Alors\n\\#X^)-#Pn(f,)\\<_b.qn^\nSoient X/F^ déduit de XQ, et Q^.-^ la droite dans HP^X, Q^) engendrée par\nla i^6 cup-puissance de la classe de cohomologie d'une section hyperplane. Sur cette\ndroite, F* agit par multiplication par q\\ La cohomologie de X est somme des Q^.^\n301\n302 PIERRE DELIGNE\n(o<^^7z) et de la partie primitive de I-P^X, Q^), de dimension b. D'après (i .5), il existe\ndonc b nombres algébriques 0^3 les valeurs propres de F* agissant sur cette cohomologie\nprimitive, tels que\n#Xo(F,)=J|^+(-i)»Sa,.\nD'après (1.7), [a,]^\"''2 et\n|#Xo(F,)-^P(F,)|=|#X,(F,)-^*|=|Sa,|^S|a,|==é.^2.",
+      "mathematical_statement": "Théorème (8.1). — Soit XçCP^4'1' une intersection complète non singulière sur F^, de\ndimension n et de multidegré (û?i, ..., dy). Soit b' le n^6 nombre de Betti des intersections complètes\nnon singulières complexes, de mêmes dimension et multidegré. Posons &===&' pour n impair, et\nb == b' — i pour n pair. Alors\n\\#X^)-#Pn(f,)\\<_b.qn^\nSoient X/F^ déduit de XQ, et Q^.-^ la droite dans HP^X, Q^) engendrée par\nla i^6 cup-puissance de la classe de cohomologie d'une section hyperplane. Sur cette\ndroite, F* agit par multiplication par q\\ La cohomologie de X est somme des Q^.^\n301\n302 PIERRE DELIGNE\n(o<^^7z) et de la partie primitive de I-P^X, Q^), de dimension b. D'après (i .5), il existe\ndonc b nombres algébriques 0^3 les valeurs propres de F* agissant sur cette cohomologie\nprimitive, tels que\n#Xo(F,)=J|^+(-i)»Sa,.\nD'après (1.7), [a,]^\"''2 et\n|#Xo(F,)-^P(F,)|=|#X,(F,)-^*|=|Sa,|^S|a,|==é.^2.",
+      "dependencies": [
+        "n0017",
+        "n0014"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X_0 是有限域 \\(\\mathbb F_q\\) 上非奇异完全交，维数 n、次数多重度 \\((d_1,\\ldots,d_r)\\)；b 按定理陈述由相同维数和次数的复非奇异完全交的第 n Betti 数定义。",
+      "source_spans": [
+        {
+          "page": 30,
+          "role": "proof",
+          "start_line": 34,
+          "end_line": 37,
+          "start_offset": 1866,
+          "end_offset": 2109,
+          "text": "Soient X/F^ déduit de XQ, et Q^.-^ la droite dans HP^X, Q^) engendrée par\nla i^6 cup-puissance de la classe de cohomologie d'une section hyperplane. Sur cette\ndroite, F* agit par multiplication par q\\ La cohomologie de X est somme des Q^.^\n301"
+        },
+        {
+          "page": 31,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 7,
+          "start_offset": 19,
+          "end_offset": 318,
+          "text": "(o<^^7z) et de la partie primitive de I-P^X, Q^), de dimension b. D'après (i .5), il existe\ndonc b nombres algébriques 0^3 les valeurs propres de F* agissant sur cette cohomologie\nprimitive, tels que\n#Xo(F,)=J|^+(-i)»Sa,.\nD'après (1.7), [a,]^\"''2 et\n|#Xo(F,)-^P(F,)|=|#X,(F,)-^*|=|Sa,|^S|a,|==é.^2.\n"
+        },
+        {
+          "page": 30,
+          "role": "statement",
+          "start_line": 29,
+          "end_line": 37,
+          "start_offset": 1531,
+          "end_offset": 2109,
+          "text": "Théorème (8.1). — Soit XçCP^4'1' une intersection complète non singulière sur F^, de\ndimension n et de multidegré (û?i, ..., dy). Soit b' le n^6 nombre de Betti des intersections complètes\nnon singulières complexes, de mêmes dimension et multidegré. Posons &===&' pour n impair, et\nb == b' — i pour n pair. Alors\n\\#X^)-#Pn(f,)\\<_b.qn^\nSoient X/F^ déduit de XQ, et Q^.-^ la droite dans HP^X, Q^) engendrée par\nla i^6 cup-puissance de la classe de cohomologie d'une section hyperplane. Sur cette\ndroite, F* agit par multiplication par q\\ La cohomologie de X est somme des Q^.^\n301"
+        },
+        {
+          "page": 31,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 7,
+          "start_offset": 0,
+          "end_offset": 318,
+          "text": "302 PIERRE DELIGNE\n(o<^^7z) et de la partie primitive de I-P^X, Q^), de dimension b. D'après (i .5), il existe\ndonc b nombres algébriques 0^3 les valeurs propres de F* agissant sur cette cohomologie\nprimitive, tels que\n#Xo(F,)=J|^+(-i)»Sa,.\nD'après (1.7), [a,]^\"''2 et\n|#Xo(F,)-^P(F,)|=|#X,(F,)-^*|=|Sa,|^S|a,|==é.^2.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0053",
+      "label": "指数和估计",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局：有限域上的指数和",
+      "source_text": "L'application suivante m'a été suggérée par E. Bombieri.\nThéorème (8.4). — Soient Q un polynôme à n variables et de degré d sur F^, Q^ la partie\nhomogène de degré d de Q^et ^ : F^C* un caractère additif non trivial sur Fç. On suppose que :\n(i) d est premier à p;\n(ii) Uhypersurface Hg dans P^~1 définie par Q^ est lisse.\n302",
+      "source_page": 31,
+      "source_statement": "L'application suivante m'a été suggérée par E. Bombieri.\nThéorème (8.4). — Soient Q un polynôme à n variables et de degré d sur F^, Q^ la partie\nhomogène de degré d de Q^et ^ : F^C* un caractère additif non trivial sur Fç. On suppose que :\n(i) d est premier à p;\n(ii) Uhypersurface Hg dans P^~1 définie par Q^ est lisse.\n302\nLA CONJECTURE DE WEIL. 1 303\nAlors\n1 S ^Q^,...,^)!^-!)^2.\na;i,...,^etç",
+      "canonical_statement": "L'application suivante m'a été suggérée par E. Bombieri.\nThéorème (8.4). — Soient Q un polynôme à n variables et de degré d sur F^, Q^ la partie\nhomogène de degré d de Q^et ^ : F^C* un caractère additif non trivial sur Fç. On suppose que :\n(i) d est premier à p;\n(ii) Uhypersurface Hg dans P^~1 définie par Q^ est lisse.\n302\nLA CONJECTURE DE WEIL. 1 303\nAlors\n1 S ^Q^,...,^)!^-!)^2.\na;i,...,^etç",
+      "mathematical_statement": "L'application suivante m'a été suggérée par E. Bombieri.\nThéorème (8.4). — Soient Q un polynôme à n variables et de degré d sur F^, Q^ la partie\nhomogène de degré d de Q^et ^ : F^C* un caractère additif non trivial sur Fç. On suppose que :\n(i) d est premier à p;\n(ii) Uhypersurface Hg dans P^~1 définie par Q^ est lisse.\n302\nLA CONJECTURE DE WEIL. 1 303\nAlors\n1 S ^Q^,...,^)!^-!)^2.\na;i,...,^etç",
+      "dependencies": [
+        "n0018",
+        "n0002",
+        "n0020",
+        "n0008"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "Q 是 F_q 上 n 元、次数 d 的多项式；其最高次齐次部分定义的射影超曲面光滑，且 d 与特征 p 互素；ψ 为非平凡加性特征。",
+      "source_spans": [
+        {
+          "page": 33,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 5,
+          "start_offset": 18,
+          "end_offset": 312,
+          "text": "Déduisons (8.4) de (8.5). Soient JQ : XQ^ZQ et j : X<-^Z déduit par extension\ndes scalaires à F^. D'après (8.4.2)3 (i), et (i. 7) pour Zg, il suffit de prouver l'injectivité de\nH;(A, ^) ^ H:(X, ^)=H:(X, E,) ^ H^Z, E,).\nOn a Tr(ûu b)==- Tr(j\\G*auj^(s*b), donc cette injectivité résulte de (ii).\n"
+        },
+        {
+          "page": 31,
+          "role": "statement",
+          "start_line": 30,
+          "end_line": 35,
+          "start_offset": 1496,
+          "end_offset": 1820,
+          "text": "L'application suivante m'a été suggérée par E. Bombieri.\nThéorème (8.4). — Soient Q un polynôme à n variables et de degré d sur F^, Q^ la partie\nhomogène de degré d de Q^et ^ : F^C* un caractère additif non trivial sur Fç. On suppose que :\n(i) d est premier à p;\n(ii) Uhypersurface Hg dans P^~1 définie par Q^ est lisse.\n302"
+        },
+        {
+          "page": 32,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 4,
+          "start_offset": 0,
+          "end_offset": 71,
+          "text": "LA CONJECTURE DE WEIL. 1 303\nAlors\n1 S ^Q^,...,^)!^-!)^2.\na;i,...,^etç\n"
+        }
+      ]
+    },
+    {
+      "id": "n0002",
+      "label": "Artin–Schreier 特征层上同调性质",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Lemme (8.5). — (i) Pour j4=o, H^(A, e^) est nul pour i^n; pour i==n, cet espace\nde cohomologie est de dimension (ûf—i)^\n(ii) Pour j=f=o, le cup-produit\nH:(A, ^)®H:(A, ^-_,) ^ H^(A, E,) ^ E,(-»)\n^^ MH^ dualité parfaite.\n(iii) XQ ^^ un ouvert d'une variété projective non singulière ZQ.\n",
+      "source_page": 32,
+      "source_statement": "Lemme (8.5). — (i) Pour j4=o, H^(A, e^) est nul pour i^n; pour i==n, cet espace\nde cohomologie est de dimension (ûf—i)^\n(ii) Pour j=f=o, le cup-produit\nH:(A, ^)®H:(A, ^-_,) ^ H^(A, E,) ^ E,(-»)\n^^ MH^ dualité parfaite.\n(iii) XQ ^^ un ouvert d'une variété projective non singulière ZQ.",
+      "canonical_statement": "Lemme (8.5). — (i) Pour j4=o, H^(A, e^) est nul pour i^n; pour i==n, cet espace\nde cohomologie est de dimension (ûf—i)^\n(ii) Pour j=f=o, le cup-produit\nH:(A, ^)®H:(A, ^-_,) ^ H^(A, E,) ^ E,(-»)\n^^ MH^ dualité parfaite.\n(iii) XQ ^^ un ouvert d'une variété projective non singulière ZQ.",
+      "mathematical_statement": "Lemme (8.5). — (i) Pour j4=o, H^(A, e^) est nul pour i^n; pour i==n, cet espace\nde cohomologie est de dimension (ûf—i)^\n(ii) Pour j=f=o, le cup-produit\nH:(A, ^)®H:(A, ^-_,) ^ H^(A, E,) ^ E,(-»)\n^^ MH^ dualité parfaite.\n(iii) XQ ^^ un ouvert d'une variété projective non singulière ZQ.",
+      "dependencies": [
+        "n0005",
+        "n0007",
+        "n0011",
+        "n0013",
+        "n0015"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "Q 的次数为 d，d 与 p 互素，Q 的最高次齐次部分定义光滑超曲面；A 为仿射 n 空间，X 为 T^p-T=Q 的 Artin–Schreier 覆盖，e_j 为非平凡角色对应的秩一特征层。",
+      "source_spans": [
+        {
+          "page": 33,
+          "role": "proof",
+          "start_line": 7,
+          "end_line": 34,
+          "start_offset": 314,
+          "end_offset": 2127,
+          "text": "(8.6) Prouvons (8.5) (iii). Soient Pg l'espace projectif sur F^ complété de AQ\npar adjonction d'un hyperplan à l'infini Pô\", HoCPo° d'équation Q^=o et Yo le\nrevêtement de PQ normalisé de P() dans XQ.\nXo -^ Yo\n(8-6-1) \"l 1 Y Y\nAQ --> Pô <--. Pô00 ^-- Ho\nÉtudions YQ/PO près de l'infini, localement pour la topologie étale.\nLemme (8.7). — Yo est lisse en dehors de l'image réciproque de Ho.\nLe diviseur de la fonction rationnelle Q^sur PQ est somme de sa partie finie div(QJ^\net de (—d) fois l'hyperplan à l'infini. On a :\n(8.7.1) div(QJ=div(Q^-rfPo00\n, - div(QJ,nPo°=Ho.\nA distance finie, Yo = Xo est étale sur AQ, donc lisse. A l'infini, mais en dehors de l'image\nréciproque de Ho, il existe des coordonnées locales (^, . .., -?J telles que 0^=^^ (ceci\nutilise que (</,j&)==i). Dans ces coordonnées, Yo apparaît comme produit d'une courbe\net d'un espace lisse (correspondant aux coordonnées ^g, .. ., 2'J. Par normalité, il est lisse.\nLemme (8.8). — Au voisinage étale d'un point au-dessus de Ho, Yo est lisse sur une surface\nsingulière normale, toujours la même.\nOn peut cette fois trouver des coordonnées locales telles que O^^f^a- ^n effet,\npuisque Ho est lisse, div(QJ^ est lisse au voisinage de l'infini et coupe Po° transversalement.\nCette forme est indépendante du point choisi, et n'utilise que deux coordonnées, d'où\nl'assertion.\n(8.9) On sait que le procédé suivant (dû à Zariski) permet de résoudre les sin-\ngularités de surfaces : alternativement, on normalise et on éclate le lieu singulier (réduit).\nLes opérateurs en jeu commutent à la localisation étale et au produit par un espace\nlisse. Le procédé de Zariski permet donc encore de résoudre les singularités d'un espace\nqui, comme Yo, est, localement pour la topologie étale, lisse sur une surface. La résolution\nobtenue de Yo est le ZQ cherché.\n"
+        },
+        {
+          "page": 34,
+          "role": "proof",
+          "start_line": 10,
+          "end_line": 34,
+          "start_offset": 658,
+          "end_offset": 2436,
+          "text": "(8.10) Prouvons (8.5) (i), (ii). Ce sont des assertions géométriques; ceci nous per-\nmet de travailler dorénavant sur F . Soit S'l'espace affine sur F qui paramétrise les poly-\nnômes à n variables de degré ^d, et soit S l'ouvert de S' correspondant aux polynômes\ndont la partie homogène de degré d est de discriminant non nul. On note\nQ^geH°(S, ^g[A:i, . . ., ^J) le polynôme universel sur S, et Xg le revêtement galoisien\nétale de Ag=AnxS d'équation T^—T=Q^g, de groupe de Galois Zip. Soient\nPg^P^S l'espace projectifsur S complété de Ag et Yg le normalisé de Pg dans Xg. On\ndispose, sur S, d'un diagramme analogue à (8.6.1).\nLes expressions de Q^ en coordonnées locales données en (8.7) et (8.8) restent\nvalables dans la situation présente, avec paramètres, de sorte que, localement pour la\ntopologie étale sur Yg, Yg/S est isomorphe au produit de S (qui est lisse) avec une fibre.\nLa méthode canonique de résolution utilisée en (8. g) nous fournit une compactification\nrelative Zg/S de Xg/S, avec Zg—Xg un diviseur à croisements normaux relatifs sur S\nXg <=—> Zg\nAs -^ s\n(j^ propre et lisse, u plongement ouvert, Zg—Xg diviseur à croisements normaux relatifs).\nSoit y. a le E^-faisceau sur Ag déduit comme en (8.4) de Xg/Ag. On a\no,E^=®^g, donc\nR.V»),(E,)=eR^,g.\nLes propriétés de Zg assurent que les 'R*{fù)^'E^==R'f^{u^'E^) sont des faisceaux\nlocalement constants sur S. Dès lors, les Ka^g également sont localement constants.\nPuisque S est connexe, il suffit de prouver (8.5) (i), (ii) pour un polynôme Q^ particulier.\nOn prendra Q^= 2 x^. Ce polynôme vérifie la condition de non-singularité car Çd, p) = i.\nPour ce polynôme, les variables se séparent dans la somme exponentielle de (8.4).\nCeci correspond au fait que <^ est le produit tensoriel des images réciproques de\n"
+        },
+        {
+          "page": 35,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 25,
+          "start_offset": 0,
+          "end_offset": 1249,
+          "text": "3o6 PIERRE DELIGNE\nfaisceaux analogues e^1 sur les facteurs de dimension un A1 de A=A\\ Par la formule\nde Kùnneth\nH* (A, ^) = ® H*(A\\ y/-).\nCeci ramène la preuve de (8.5) (i), (ii) au cas où n=i et où Q^est x01.\n(8. n) Traitons ce cas particulier. Le revêtement X de A est irréductible, de\nsorte que pour î=o,2\nH:(A,E,)^H:(X,E,).\nPour i=+=i et j'=t=o, on a donc\nH:(A,^)=o.\nL'assertion (ii) résulte de (2.8) ou (2.12) et de ce que M,^==H,^. Pour prouver (i),\nil reste à vérifier que\nX,(A,^)=i-^.\nD'après la formule d'Euler-Poincaré (voir l'exposé Bourbaki 286 de février 1965, par\nM. Raynaud), ceci équivaut au lemme suivant.\nLemme (8.12). — Le conducteur de Swan de ^ à l'infini est égal à d.\nCet énoncé équivaut au suivant.\nLemme (8.13). — Soient k un corps fini de caractéristique p, jy^k[[x]] un élément de\nvaluation d première à p, L l'extension de K==A((A:)) engendré par les racines de TP—T^\"\"1\net ^ le caractère suivant de Gal(L/K) à valeurs dans Z,lp :\nX(or)=oT-T.\nAlors, ^ est de conducteur d-\\-i.\nPar extension du corps résiduel, on se ramène à supposer k algébriquement clos\nplutôt que fini, et on applique : J. P. Serre, Sur les corps locaux à corps résiduel algé-\nbriquement clos, Bull. Soc. Math. France, 89 (1961), p. 105-154, n° 4.4.\n"
+        },
+        {
+          "page": 32,
+          "role": "statement",
+          "start_line": 28,
+          "end_line": 33,
+          "start_offset": 1424,
+          "end_offset": 1709,
+          "text": "Lemme (8.5). — (i) Pour j4=o, H^(A, e^) est nul pour i^n; pour i==n, cet espace\nde cohomologie est de dimension (ûf—i)^\n(ii) Pour j=f=o, le cup-produit\nH:(A, ^)®H:(A, ^-_,) ^ H^(A, E,) ^ E,(-»)\n^^ MH^ dualité parfaite.\n(iii) XQ ^^ un ouvert d'une variété projective non singulière ZQ.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0005",
+      "label": "紧化覆盖在边界外光滑",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局：第 8 节 Artin–Schreier 覆盖",
+      "source_text": "Lemme (8.7). — Yo est lisse en dehors de l'image réciproque de Ho.\nLe diviseur de la fonction rationnelle Q^sur PQ est somme de sa partie finie div(QJ^\net de (—d) fois l'hyperplan à l'infini. On a :\n(8.7.1) div(QJ=div(Q^-rfPo00\n, - div(QJ,nPo°=Ho.\nA distance finie, Yo = Xo est étale sur AQ, donc lisse. A l'infini, mais en dehors de l'image\nréciproque de Ho, il existe des coordonnées locales (^, . .., -?J telles que 0^=^^ (ceci\nutilise que (</,j&)==i). Dans ces coordonnées, Yo apparaît comme produit d'une courbe\net d'un espace lisse (correspondant aux coordonnées ^g, .. ., 2'J. Par normalité, il est lisse.\n",
+      "source_page": 33,
+      "source_statement": "Lemme (8.7). — Yo est lisse en dehors de l'image réciproque de Ho.\nLe diviseur de la fonction rationnelle Q^sur PQ est somme de sa partie finie div(QJ^\net de (—d) fois l'hyperplan à l'infini. On a :\n(8.7.1) div(QJ=div(Q^-rfPo00\n, - div(QJ,nPo°=Ho.\nA distance finie, Yo = Xo est étale sur AQ, donc lisse. A l'infini, mais en dehors de l'image\nréciproque de Ho, il existe des coordonnées locales (^, . .., -?J telles que 0^=^^ (ceci\nutilise que (</,j&)==i). Dans ces coordonnées, Yo apparaît comme produit d'une courbe\net d'un espace lisse (correspondant aux coordonnées ^g, .. ., 2'J. Par normalité, il est lisse.",
+      "canonical_statement": "Lemme (8.7). — Yo est lisse en dehors de l'image réciproque de Ho.\nLe diviseur de la fonction rationnelle Q^sur PQ est somme de sa partie finie div(QJ^\net de (—d) fois l'hyperplan à l'infini. On a :\n(8.7.1) div(QJ=div(Q^-rfPo00\n, - div(QJ,nPo°=Ho.\nA distance finie, Yo = Xo est étale sur AQ, donc lisse. A l'infini, mais en dehors de l'image\nréciproque de Ho, il existe des coordonnées locales (^, . .., -?J telles que 0^=^^ (ceci\nutilise que (</,j&)==i). Dans ces coordonnées, Yo apparaît comme produit d'une courbe\net d'un espace lisse (correspondant aux coordonnées ^g, .. ., 2'J. Par normalité, il est lisse.",
+      "mathematical_statement": "Lemme (8.7). — Yo est lisse en dehors de l'image réciproque de Ho.\nLe diviseur de la fonction rationnelle Q^sur PQ est somme de sa partie finie div(QJ^\net de (—d) fois l'hyperplan à l'infini. On a :\n(8.7.1) div(QJ=div(Q^-rfPo00\n, - div(QJ,nPo°=Ho.\nA distance finie, Yo = Xo est étale sur AQ, donc lisse. A l'infini, mais en dehors de l'image\nréciproque de Ho, il existe des coordonnées locales (^, . .., -?J telles que 0^=^^ (ceci\nutilise que (</,j&)==i). Dans ces coordonnées, Yo apparaît comme produit d'une courbe\net d'un espace lisse (correspondant aux coordonnées ^g, .. ., 2'J. Par normalité, il est lisse.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用第 8 节设定：Q_d 的次数为 d，(d,p)=1；X_0 是 T^p−T=Q_d 定义的覆盖，P_0^n 是 A_0^n 的射影紧化，H_0 为无穷远超平面与最高次齐次部分 Q_d^h=0 的交，Y_0 是 P_0^n 在 X_0 中的归一化。",
+      "source_spans": [
+        {
+          "page": 33,
+          "role": "proof",
+          "start_line": 19,
+          "end_line": 22,
+          "start_offset": 884,
+          "end_offset": 1249,
+          "text": "A distance finie, Yo = Xo est étale sur AQ, donc lisse. A l'infini, mais en dehors de l'image\nréciproque de Ho, il existe des coordonnées locales (^, . .., -?J telles que 0^=^^ (ceci\nutilise que (</,j&)==i). Dans ces coordonnées, Yo apparaît comme produit d'une courbe\net d'un espace lisse (correspondant aux coordonnées ^g, .. ., 2'J. Par normalité, il est lisse.\n"
+        },
+        {
+          "page": 33,
+          "role": "statement",
+          "start_line": 14,
+          "end_line": 22,
+          "start_offset": 636,
+          "end_offset": 1249,
+          "text": "Lemme (8.7). — Yo est lisse en dehors de l'image réciproque de Ho.\nLe diviseur de la fonction rationnelle Q^sur PQ est somme de sa partie finie div(QJ^\net de (—d) fois l'hyperplan à l'infini. On a :\n(8.7.1) div(QJ=div(Q^-rfPo00\n, - div(QJ,nPo°=Ho.\nA distance finie, Yo = Xo est étale sur AQ, donc lisse. A l'infini, mais en dehors de l'image\nréciproque de Ho, il existe des coordonnées locales (^, . .., -?J telles que 0^=^^ (ceci\nutilise que (</,j&)==i). Dans ces coordonnées, Yo apparaît comme produit d'une courbe\net d'un espace lisse (correspondant aux coordonnées ^g, .. ., 2'J. Par normalité, il est lisse.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0007",
+      "label": "紧化处的局部曲面模型",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Lemme (8.8). — Au voisinage étale d'un point au-dessus de Ho, Yo est lisse sur une surface\nsingulière normale, toujours la même.\nOn peut cette fois trouver des coordonnées locales telles que O^^f^a- ^n effet,\npuisque Ho est lisse, div(QJ^ est lisse au voisinage de l'infini et coupe Po° transversalement.\nCette forme est indépendante du point choisi, et n'utilise que deux coordonnées, d'où\nl'assertion.\n",
+      "source_page": 33,
+      "source_statement": "Lemme (8.8). — Au voisinage étale d'un point au-dessus de Ho, Yo est lisse sur une surface\nsingulière normale, toujours la même.\nOn peut cette fois trouver des coordonnées locales telles que O^^f^a- ^n effet,\npuisque Ho est lisse, div(QJ^ est lisse au voisinage de l'infini et coupe Po° transversalement.\nCette forme est indépendante du point choisi, et n'utilise que deux coordonnées, d'où\nl'assertion.",
+      "canonical_statement": "Lemme (8.8). — Au voisinage étale d'un point au-dessus de Ho, Yo est lisse sur une surface\nsingulière normale, toujours la même.\nOn peut cette fois trouver des coordonnées locales telles que O^^f^a- ^n effet,\npuisque Ho est lisse, div(QJ^ est lisse au voisinage de l'infini et coupe Po° transversalement.\nCette forme est indépendante du point choisi, et n'utilise que deux coordonnées, d'où\nl'assertion.",
+      "mathematical_statement": "Lemme (8.8). — Au voisinage étale d'un point au-dessus de Ho, Yo est lisse sur une surface\nsingulière normale, toujours la même.\nOn peut cette fois trouver des coordonnées locales telles que O^^f^a- ^n effet,\npuisque Ho est lisse, div(QJ^ est lisse au voisinage de l'infini et coupe Po° transversalement.\nCette forme est indépendante du point choisi, et n'utilise que deux coordonnées, d'où\nl'assertion.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用 (8.4) 的 Artin–Schreier 覆盖及其射影紧化；边界由最高次齐次部分的零点给出，且该部分满足文中光滑性条件。",
+      "source_spans": [
+        {
+          "page": 33,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 28,
+          "start_offset": 1249,
+          "end_offset": 1653,
+          "text": "Lemme (8.8). — Au voisinage étale d'un point au-dessus de Ho, Yo est lisse sur une surface\nsingulière normale, toujours la même.\nOn peut cette fois trouver des coordonnées locales telles que O^^f^a- ^n effet,\npuisque Ho est lisse, div(QJ^ est lisse au voisinage de l'infini et coupe Po° transversalement.\nCette forme est indépendante du point choisi, et n'utilise que deux coordonnées, d'où\nl'assertion.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0011",
+      "label": "构造带正规交边界的紧化",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "(8.9) On sait que le procédé suivant (dû à Zariski) permet de résoudre les sin-\ngularités de surfaces : alternativement, on normalise et on éclate le lieu singulier (réduit).\nLes opérateurs en jeu commutent à la localisation étale et au produit par un espace\nlisse. Le procédé de Zariski permet donc encore de résoudre les singularités d'un espace\nqui, comme Yo, est, localement pour la topologie étale, lisse sur une surface. La résolution\nobtenue de Yo est le ZQ cherché.\n",
+      "source_page": 33,
+      "source_statement": "(8.9) On sait que le procédé suivant (dû à Zariski) permet de résoudre les sin-\ngularités de surfaces : alternativement, on normalise et on éclate le lieu singulier (réduit).\nLes opérateurs en jeu commutent à la localisation étale et au produit par un espace\nlisse. Le procédé de Zariski permet donc encore de résoudre les singularités d'un espace\nqui, comme Yo, est, localement pour la topologie étale, lisse sur une surface. La résolution\nobtenue de Yo est le ZQ cherché.\nproduit par un espace lisse. Raisonnant comme plus haut, et observant que (Yç, l'infini)\nest localement lisse sur un (S, T), on peut même trouver Zg tel que Zg—Xo soit un\ndiviseur à croisements normaux.",
+      "canonical_statement": "(8.9) On sait que le procédé suivant (dû à Zariski) permet de résoudre les sin-\ngularités de surfaces : alternativement, on normalise et on éclate le lieu singulier (réduit).\nLes opérateurs en jeu commutent à la localisation étale et au produit par un espace\nlisse. Le procédé de Zariski permet donc encore de résoudre les singularités d'un espace\nqui, comme Yo, est, localement pour la topologie étale, lisse sur une surface. La résolution\nobtenue de Yo est le ZQ cherché.\nproduit par un espace lisse. Raisonnant comme plus haut, et observant que (Yç, l'infini)\nest localement lisse sur un (S, T), on peut même trouver Zg tel que Zg—Xo soit un\ndiviseur à croisements normaux.",
+      "mathematical_statement": "(8.9) On sait que le procédé suivant (dû à Zariski) permet de résoudre les sin-\ngularités de surfaces : alternativement, on normalise et on éclate le lieu singulier (réduit).\nLes opérateurs en jeu commutent à la localisation étale et au produit par un espace\nlisse. Le procédé de Zariski permet donc encore de résoudre les singularités d'un espace\nqui, comme Yo, est, localement pour la topologie étale, lisse sur une surface. La résolution\nobtenue de Yo est le ZQ cherché.\nproduit par un espace lisse. Raisonnant comme plus haut, et observant que (Yç, l'infini)\nest localement lisse sur un (S, T), on peut même trouver Zg tel que Zg—Xo soit un\ndiviseur à croisements normaux.",
+      "dependencies": [
+        "n0005",
+        "n0007"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用 (8.4) 的 Artin–Schreier 覆盖及 (8.6) 的紧化记号；边界为无穷远除子。",
+      "source_spans": [
+        {
+          "page": 33,
+          "role": "statement",
+          "start_line": 29,
+          "end_line": 34,
+          "start_offset": 1653,
+          "end_offset": 2127,
+          "text": "(8.9) On sait que le procédé suivant (dû à Zariski) permet de résoudre les sin-\ngularités de surfaces : alternativement, on normalise et on éclate le lieu singulier (réduit).\nLes opérateurs en jeu commutent à la localisation étale et au produit par un espace\nlisse. Le procédé de Zariski permet donc encore de résoudre les singularités d'un espace\nqui, comme Yo, est, localement pour la topologie étale, lisse sur une surface. La résolution\nobtenue de Yo est le ZQ cherché.\n"
+        },
+        {
+          "page": 34,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 9,
+          "start_offset": 29,
+          "end_offset": 658,
+          "text": "Si T est une courbe sur une surface S, contenant le lieu singulier, et que T' est\nl'image réciproque de T dans la résolution de Zariski S' de S, on sait que si on éclate\nde façon itérée dans S' le lieu singulier (réduit) de (T')^? on obtient une surface S\"\ntelle que l'image réciproque réduite (T\")^ de T dans S\" soit un diviseur à croisements\nnormaux. A nouveau, les opérations en jeu commutent à la localisation étale et au\nproduit par un espace lisse. Raisonnant comme plus haut, et observant que (Yç, l'infini)\nest localement lisse sur un (S, T), on peut même trouver Zg tel que Zg—Xo soit un\ndiviseur à croisements normaux.\n"
+        },
+        {
+          "page": 34,
+          "role": "statement",
+          "start_line": 7,
+          "end_line": 9,
+          "start_offset": 455,
+          "end_offset": 658,
+          "text": "produit par un espace lisse. Raisonnant comme plus haut, et observant que (Yç, l'infini)\nest localement lisse sur un (S, T), on peut même trouver Zg tel que Zg—Xo soit un\ndiviseur à croisements normaux.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0013",
+      "label": "将 8.5(i)(ii) 归约到一维情形",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "(8.10) Prouvons (8.5) (i), (ii). Ce sont des assertions géométriques; ceci nous per-\nmet de travailler dorénavant sur F . Soit S'l'espace affine sur F qui paramétrise les poly-\nnômes à n variables de degré ^d, et soit S l'ouvert de S' correspondant aux polynômes\ndont la partie homogène de degré d est de discriminant non nul. On note\nQ^geH°(S, ^g[A:i, . . ., ^J) le polynôme universel sur S, et Xg le revêtement galoisien\nétale de Ag=AnxS d'équation T^—T=Q^g, de groupe de Galois Zip. Soient\nPg^P^S l'espace projectifsur S complété de Ag et Yg le normalisé de Pg dans Xg. On\ndispose, sur S, d'un diagramme analogue à (8.6.1).\nLes expressions de Q^ en coordonnées locales données en (8.7) et (8.8) restent\nvalables dans la situation présente, avec paramètres, de sorte que, localement pour la\ntopologie étale sur Yg, Yg/S est isomorphe au produit de S (qui est lisse) avec une fibre.\nLa méthode canonique de résolution utilisée en (8. g) nous fournit une compactification\nrelative Zg/S de Xg/S, avec Zg—Xg un diviseur à croisements normaux relatifs sur S\nXg <=—> Zg\nAs -^ s\n(j^ propre et lisse, u plongement ouvert, Zg—Xg diviseur à croisements normaux relatifs).\nSoit y. a le E^-faisceau sur Ag déduit comme en (8.4) de Xg/Ag. On a\no,E^=®^g, donc\nR.V»),(E,)=eR^,g.\nLes propriétés de Zg assurent que les 'R*{fù)^'E^==R'f^{u^'E^) sont des faisceaux\nlocalement constants sur S. Dès lors, les Ka^g également sont localement constants.\nPuisque S est connexe, il suffit de prouver (8.5) (i), (ii) pour un polynôme Q^ particulier.\n",
+      "source_page": 34,
+      "source_statement": "(8.10) Prouvons (8.5) (i), (ii). Ce sont des assertions géométriques; ceci nous per-\nmet de travailler dorénavant sur F . Soit S'l'espace affine sur F qui paramétrise les poly-\nnômes à n variables de degré ^d, et soit S l'ouvert de S' correspondant aux polynômes\ndont la partie homogène de degré d est de discriminant non nul. On note\nQ^geH°(S, ^g[A:i, . . ., ^J) le polynôme universel sur S, et Xg le revêtement galoisien\nétale de Ag=AnxS d'équation T^—T=Q^g, de groupe de Galois Zip. Soient\nPg^P^S l'espace projectifsur S complété de Ag et Yg le normalisé de Pg dans Xg. On\ndispose, sur S, d'un diagramme analogue à (8.6.1).\nLes expressions de Q^ en coordonnées locales données en (8.7) et (8.8) restent\nvalables dans la situation présente, avec paramètres, de sorte que, localement pour la\ntopologie étale sur Yg, Yg/S est isomorphe au produit de S (qui est lisse) avec une fibre.\nLa méthode canonique de résolution utilisée en (8. g) nous fournit une compactification\nrelative Zg/S de Xg/S, avec Zg—Xg un diviseur à croisements normaux relatifs sur S\nXg <=—> Zg\nAs -^ s\n(j^ propre et lisse, u plongement ouvert, Zg—Xg diviseur à croisements normaux relatifs).\nSoit y. a le E^-faisceau sur Ag déduit comme en (8.4) de Xg/Ag. On a\no,E^=®^g, donc\nR.V»),(E,)=eR^,g.\nLes propriétés de Zg assurent que les 'R*{fù)^'E^==R'f^{u^'E^) sont des faisceaux\nlocalement constants sur S. Dès lors, les Ka^g également sont localement constants.\nPuisque S est connexe, il suffit de prouver (8.5) (i), (ii) pour un polynôme Q^ particulier.",
+      "canonical_statement": "(8.10) Prouvons (8.5) (i), (ii). Ce sont des assertions géométriques; ceci nous per-\nmet de travailler dorénavant sur F . Soit S'l'espace affine sur F qui paramétrise les poly-\nnômes à n variables de degré ^d, et soit S l'ouvert de S' correspondant aux polynômes\ndont la partie homogène de degré d est de discriminant non nul. On note\nQ^geH°(S, ^g[A:i, . . ., ^J) le polynôme universel sur S, et Xg le revêtement galoisien\nétale de Ag=AnxS d'équation T^—T=Q^g, de groupe de Galois Zip. Soient\nPg^P^S l'espace projectifsur S complété de Ag et Yg le normalisé de Pg dans Xg. On\ndispose, sur S, d'un diagramme analogue à (8.6.1).\nLes expressions de Q^ en coordonnées locales données en (8.7) et (8.8) restent\nvalables dans la situation présente, avec paramètres, de sorte que, localement pour la\ntopologie étale sur Yg, Yg/S est isomorphe au produit de S (qui est lisse) avec une fibre.\nLa méthode canonique de résolution utilisée en (8. g) nous fournit une compactification\nrelative Zg/S de Xg/S, avec Zg—Xg un diviseur à croisements normaux relatifs sur S\nXg <=—> Zg\nAs -^ s\n(j^ propre et lisse, u plongement ouvert, Zg—Xg diviseur à croisements normaux relatifs).\nSoit y. a le E^-faisceau sur Ag déduit comme en (8.4) de Xg/Ag. On a\no,E^=®^g, donc\nR.V»),(E,)=eR^,g.\nLes propriétés de Zg assurent que les 'R*{fù)^'E^==R'f^{u^'E^) sont des faisceaux\nlocalement constants sur S. Dès lors, les Ka^g également sont localement constants.\nPuisque S est connexe, il suffit de prouver (8.5) (i), (ii) pour un polynôme Q^ particulier.",
+      "mathematical_statement": "(8.10) Prouvons (8.5) (i), (ii). Ce sont des assertions géométriques; ceci nous per-\nmet de travailler dorénavant sur F . Soit S'l'espace affine sur F qui paramétrise les poly-\nnômes à n variables de degré ^d, et soit S l'ouvert de S' correspondant aux polynômes\ndont la partie homogène de degré d est de discriminant non nul. On note\nQ^geH°(S, ^g[A:i, . . ., ^J) le polynôme universel sur S, et Xg le revêtement galoisien\nétale de Ag=AnxS d'équation T^—T=Q^g, de groupe de Galois Zip. Soient\nPg^P^S l'espace projectifsur S complété de Ag et Yg le normalisé de Pg dans Xg. On\ndispose, sur S, d'un diagramme analogue à (8.6.1).\nLes expressions de Q^ en coordonnées locales données en (8.7) et (8.8) restent\nvalables dans la situation présente, avec paramètres, de sorte que, localement pour la\ntopologie étale sur Yg, Yg/S est isomorphe au produit de S (qui est lisse) avec une fibre.\nLa méthode canonique de résolution utilisée en (8. g) nous fournit une compactification\nrelative Zg/S de Xg/S, avec Zg—Xg un diviseur à croisements normaux relatifs sur S\nXg <=—> Zg\nAs -^ s\n(j^ propre et lisse, u plongement ouvert, Zg—Xg diviseur à croisements normaux relatifs).\nSoit y. a le E^-faisceau sur Ag déduit comme en (8.4) de Xg/Ag. On a\no,E^=®^g, donc\nR.V»),(E,)=eR^,g.\nLes propriétés de Zg assurent que les 'R*{fù)^'E^==R'f^{u^'E^) sont des faisceaux\nlocalement constants sur S. Dès lors, les Ka^g également sont localement constants.\nPuisque S est connexe, il suffit de prouver (8.5) (i), (ii) pour un polynôme Q^ particulier.",
+      "dependencies": [
+        "n0005",
+        "n0007",
+        "n0011",
+        "n0015",
+        "n0016"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "有限域特征为 p；Q 的最高次齐次部分非奇异且 (d,p)=1。8.10 转至代数闭底域处理几何性质。",
+      "source_spans": [
+        {
+          "page": 34,
+          "role": "proof",
+          "start_line": 10,
+          "end_line": 33,
+          "start_offset": 658,
+          "end_offset": 2354,
+          "text": "(8.10) Prouvons (8.5) (i), (ii). Ce sont des assertions géométriques; ceci nous per-\nmet de travailler dorénavant sur F . Soit S'l'espace affine sur F qui paramétrise les poly-\nnômes à n variables de degré ^d, et soit S l'ouvert de S' correspondant aux polynômes\ndont la partie homogène de degré d est de discriminant non nul. On note\nQ^geH°(S, ^g[A:i, . . ., ^J) le polynôme universel sur S, et Xg le revêtement galoisien\nétale de Ag=AnxS d'équation T^—T=Q^g, de groupe de Galois Zip. Soient\nPg^P^S l'espace projectifsur S complété de Ag et Yg le normalisé de Pg dans Xg. On\ndispose, sur S, d'un diagramme analogue à (8.6.1).\nLes expressions de Q^ en coordonnées locales données en (8.7) et (8.8) restent\nvalables dans la situation présente, avec paramètres, de sorte que, localement pour la\ntopologie étale sur Yg, Yg/S est isomorphe au produit de S (qui est lisse) avec une fibre.\nLa méthode canonique de résolution utilisée en (8. g) nous fournit une compactification\nrelative Zg/S de Xg/S, avec Zg—Xg un diviseur à croisements normaux relatifs sur S\nXg <=—> Zg\nAs -^ s\n(j^ propre et lisse, u plongement ouvert, Zg—Xg diviseur à croisements normaux relatifs).\nSoit y. a le E^-faisceau sur Ag déduit comme en (8.4) de Xg/Ag. On a\no,E^=®^g, donc\nR.V»),(E,)=eR^,g.\nLes propriétés de Zg assurent que les 'R*{fù)^'E^==R'f^{u^'E^) sont des faisceaux\nlocalement constants sur S. Dès lors, les Ka^g également sont localement constants.\nPuisque S est connexe, il suffit de prouver (8.5) (i), (ii) pour un polynôme Q^ particulier.\nOn prendra Q^= 2 x^. Ce polynôme vérifie la condition de non-singularité car Çd, p) = i.\nPour ce polynôme, les variables se séparent dans la somme exponentielle de (8.4).\n"
+        },
+        {
+          "page": 35,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 25,
+          "start_offset": 19,
+          "end_offset": 1249,
+          "text": "faisceaux analogues e^1 sur les facteurs de dimension un A1 de A=A\\ Par la formule\nde Kùnneth\nH* (A, ^) = ® H*(A\\ y/-).\nCeci ramène la preuve de (8.5) (i), (ii) au cas où n=i et où Q^est x01.\n(8. n) Traitons ce cas particulier. Le revêtement X de A est irréductible, de\nsorte que pour î=o,2\nH:(A,E,)^H:(X,E,).\nPour i=+=i et j'=t=o, on a donc\nH:(A,^)=o.\nL'assertion (ii) résulte de (2.8) ou (2.12) et de ce que M,^==H,^. Pour prouver (i),\nil reste à vérifier que\nX,(A,^)=i-^.\nD'après la formule d'Euler-Poincaré (voir l'exposé Bourbaki 286 de février 1965, par\nM. Raynaud), ceci équivaut au lemme suivant.\nLemme (8.12). — Le conducteur de Swan de ^ à l'infini est égal à d.\nCet énoncé équivaut au suivant.\nLemme (8.13). — Soient k un corps fini de caractéristique p, jy^k[[x]] un élément de\nvaluation d première à p, L l'extension de K==A((A:)) engendré par les racines de TP—T^\"\"1\net ^ le caractère suivant de Gal(L/K) à valeurs dans Z,lp :\nX(or)=oT-T.\nAlors, ^ est de conducteur d-\\-i.\nPar extension du corps résiduel, on se ramène à supposer k algébriquement clos\nplutôt que fini, et on applique : J. P. Serre, Sur les corps locaux à corps résiduel algé-\nbriquement clos, Bull. Soc. Math. France, 89 (1961), p. 105-154, n° 4.4.\n"
+        },
+        {
+          "page": 34,
+          "role": "statement",
+          "start_line": 10,
+          "end_line": 31,
+          "start_offset": 658,
+          "end_offset": 2183,
+          "text": "(8.10) Prouvons (8.5) (i), (ii). Ce sont des assertions géométriques; ceci nous per-\nmet de travailler dorénavant sur F . Soit S'l'espace affine sur F qui paramétrise les poly-\nnômes à n variables de degré ^d, et soit S l'ouvert de S' correspondant aux polynômes\ndont la partie homogène de degré d est de discriminant non nul. On note\nQ^geH°(S, ^g[A:i, . . ., ^J) le polynôme universel sur S, et Xg le revêtement galoisien\nétale de Ag=AnxS d'équation T^—T=Q^g, de groupe de Galois Zip. Soient\nPg^P^S l'espace projectifsur S complété de Ag et Yg le normalisé de Pg dans Xg. On\ndispose, sur S, d'un diagramme analogue à (8.6.1).\nLes expressions de Q^ en coordonnées locales données en (8.7) et (8.8) restent\nvalables dans la situation présente, avec paramètres, de sorte que, localement pour la\ntopologie étale sur Yg, Yg/S est isomorphe au produit de S (qui est lisse) avec une fibre.\nLa méthode canonique de résolution utilisée en (8. g) nous fournit une compactification\nrelative Zg/S de Xg/S, avec Zg—Xg un diviseur à croisements normaux relatifs sur S\nXg <=—> Zg\nAs -^ s\n(j^ propre et lisse, u plongement ouvert, Zg—Xg diviseur à croisements normaux relatifs).\nSoit y. a le E^-faisceau sur Ag déduit comme en (8.4) de Xg/Ag. On a\no,E^=®^g, donc\nR.V»),(E,)=eR^,g.\nLes propriétés de Zg assurent que les 'R*{fù)^'E^==R'f^{u^'E^) sont des faisceaux\nlocalement constants sur S. Dès lors, les Ka^g également sont localement constants.\nPuisque S est connexe, il suffit de prouver (8.5) (i), (ii) pour un polynôme Q^ particulier.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0015",
+      "label": "一维 Artin–Schreier 特征的 Swan 导子",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局论证中的局部输入",
+      "source_text": "Lemme (8.12). — Le conducteur de Swan de ^ à l'infini est égal à d.\n",
+      "source_page": 35,
+      "source_statement": "Lemme (8.12). — Le conducteur de Swan de ^ à l'infini est égal à d.",
+      "canonical_statement": "Lemme (8.12). — Le conducteur de Swan de ^ à l'infini est égal à d.",
+      "mathematical_statement": "Lemme (8.12). — Le conducteur de Swan de ^ à l'infini est égal à d.",
+      "dependencies": [
+        "n0016"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "采用 (8.13) 的局部设定；8.12 将该局部特征的 Swan 导子确定为 d。",
+      "source_spans": [
+        {
+          "page": 35,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 25,
+          "start_offset": 494,
+          "end_offset": 1249,
+          "text": "D'après la formule d'Euler-Poincaré (voir l'exposé Bourbaki 286 de février 1965, par\nM. Raynaud), ceci équivaut au lemme suivant.\nLemme (8.12). — Le conducteur de Swan de ^ à l'infini est égal à d.\nCet énoncé équivaut au suivant.\nLemme (8.13). — Soient k un corps fini de caractéristique p, jy^k[[x]] un élément de\nvaluation d première à p, L l'extension de K==A((A:)) engendré par les racines de TP—T^\"\"1\net ^ le caractère suivant de Gal(L/K) à valeurs dans Z,lp :\nX(or)=oT-T.\nAlors, ^ est de conducteur d-\\-i.\nPar extension du corps résiduel, on se ramène à supposer k algébriquement clos\nplutôt que fini, et on applique : J. P. Serre, Sur les corps locaux à corps résiduel algé-\nbriquement clos, Bull. Soc. Math. France, 89 (1961), p. 105-154, n° 4.4.\n"
+        },
+        {
+          "page": 35,
+          "role": "statement",
+          "start_line": 16,
+          "end_line": 16,
+          "start_offset": 624,
+          "end_offset": 692,
+          "text": "Lemme (8.12). — Le conducteur de Swan de ^ à l'infini est égal à d.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0016",
+      "label": "一维 Artin–Schreier 特征的导子",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局论证中的局部输入",
+      "source_text": "Lemme (8.13). — Soient k un corps fini de caractéristique p, jy^k[[x]] un élément de\nvaluation d première à p, L l'extension de K==A((A:)) engendré par les racines de TP—T^\"\"1\net ^ le caractère suivant de Gal(L/K) à valeurs dans Z,lp :\nX(or)=oT-T.\nAlors, ^ est de conducteur d-\\-i.\n",
+      "source_page": 35,
+      "source_statement": "Lemme (8.13). — Soient k un corps fini de caractéristique p, jy^k[[x]] un élément de\nvaluation d première à p, L l'extension de K==A((A:)) engendré par les racines de TP—T^\"\"1\net ^ le caractère suivant de Gal(L/K) à valeurs dans Z,lp :\nX(or)=oT-T.\nAlors, ^ est de conducteur d-\\-i.",
+      "canonical_statement": "Lemme (8.13). — Soient k un corps fini de caractéristique p, jy^k[[x]] un élément de\nvaluation d première à p, L l'extension de K==A((A:)) engendré par les racines de TP—T^\"\"1\net ^ le caractère suivant de Gal(L/K) à valeurs dans Z,lp :\nX(or)=oT-T.\nAlors, ^ est de conducteur d-\\-i.",
+      "mathematical_statement": "Lemme (8.13). — Soient k un corps fini de caractéristique p, jy^k[[x]] un élément de\nvaluation d première à p, L l'extension de K==A((A:)) engendré par les racines de TP—T^\"\"1\net ^ le caractère suivant de Gal(L/K) à valeurs dans Z,lp :\nX(or)=oT-T.\nAlors, ^ est de conducteur d-\\-i.",
+      "dependencies": [
+        "n0025"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "k 为特征 p 的有限域；f∈k[[x]] 赋值为 d，且 p∤d；K=k((x))，L 由 T^p−T=f 的根生成，χ(σ)=σ(T)−T。",
+      "source_spans": [
+        {
+          "page": 35,
+          "role": "proof",
+          "start_line": 23,
+          "end_line": 25,
+          "start_offset": 1006,
+          "end_offset": 1249,
+          "text": "Par extension du corps résiduel, on se ramène à supposer k algébriquement clos\nplutôt que fini, et on applique : J. P. Serre, Sur les corps locaux à corps résiduel algé-\nbriquement clos, Bull. Soc. Math. France, 89 (1961), p. 105-154, n° 4.4.\n"
+        },
+        {
+          "page": 35,
+          "role": "statement",
+          "start_line": 18,
+          "end_line": 22,
+          "start_offset": 724,
+          "end_offset": 1006,
+          "text": "Lemme (8.13). — Soient k un corps fini de caractéristique p, jy^k[[x]] un élément de\nvaluation d première à p, L l'extension de K==A((A:)) engendré par les racines de TP—T^\"\"1\net ^ le caractère suivant de Gal(L/K) à valeurs dans Z,lp :\nX(or)=oT-T.\nAlors, ^ est de conducteur d-\\-i.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0017",
+      "label": "Décomposition primitive et réduction à la borne de poids",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Soient X/F^ déduit de XQ, et Q^.-^ la droite dans HP^X, Q^) engendrée par\nla i^6 cup-puissance de la classe de cohomologie d'une section hyperplane. Sur cette\ndroite, F* agit par multiplication par q\\ La cohomologie de X est somme des Q^.^\n301",
+      "source_page": 30,
+      "source_statement": "Soient X/F^ déduit de XQ, et Q^.-^ la droite dans HP^X, Q^) engendrée par\nla i^6 cup-puissance de la classe de cohomologie d'une section hyperplane. Sur cette\ndroite, F* agit par multiplication par q\\ La cohomologie de X est somme des Q^.^\n301\n(o<^^7z) et de la partie primitive de I-P^X, Q^), de dimension b. D'après (i .5), il existe\ndonc b nombres algébriques 0^3 les valeurs propres de F* agissant sur cette cohomologie\nprimitive, tels que\n#Xo(F,)=J|^+(-i)»Sa,.",
+      "canonical_statement": "Soient X/F^ déduit de XQ, et Q^.-^ la droite dans HP^X, Q^) engendrée par\nla i^6 cup-puissance de la classe de cohomologie d'une section hyperplane. Sur cette\ndroite, F* agit par multiplication par q\\ La cohomologie de X est somme des Q^.^\n301\n(o<^^7z) et de la partie primitive de I-P^X, Q^), de dimension b. D'après (i .5), il existe\ndonc b nombres algébriques 0^3 les valeurs propres de F* agissant sur cette cohomologie\nprimitive, tels que\n#Xo(F,)=J|^+(-i)»Sa,.",
+      "mathematical_statement": "Soient X/F^ déduit de XQ, et Q^.-^ la droite dans HP^X, Q^) engendrée par\nla i^6 cup-puissance de la classe de cohomologie d'une section hyperplane. Sur cette\ndroite, F* agit par multiplication par q\\ La cohomologie de X est somme des Q^.^\n301\n(o<^^7z) et de la partie primitive de I-P^X, Q^), de dimension b. D'après (i .5), il existe\ndonc b nombres algébriques 0^3 les valeurs propres de F* agissant sur cette cohomologie\nprimitive, tels que\n#Xo(F,)=J|^+(-i)»Sa,.",
+      "dependencies": [
+        "n0008"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X est déduit d’une variété sur F_q; b désigne la dimension de la partie primitive de la cohomologie considérée. Frobenius agit par q^i sur la droite engendrée par la i-ième puissance de la classe hyperplane.",
+      "source_spans": [
+        {
+          "page": 30,
+          "role": "statement",
+          "start_line": 34,
+          "end_line": 37,
+          "start_offset": 1866,
+          "end_offset": 2109,
+          "text": "Soient X/F^ déduit de XQ, et Q^.-^ la droite dans HP^X, Q^) engendrée par\nla i^6 cup-puissance de la classe de cohomologie d'une section hyperplane. Sur cette\ndroite, F* agit par multiplication par q\\ La cohomologie de X est somme des Q^.^\n301"
+        },
+        {
+          "page": 31,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 7,
+          "start_offset": 19,
+          "end_offset": 318,
+          "text": "(o<^^7z) et de la partie primitive de I-P^X, Q^), de dimension b. D'après (i .5), il existe\ndonc b nombres algébriques 0^3 les valeurs propres de F* agissant sur cette cohomologie\nprimitive, tels que\n#Xo(F,)=J|^+(-i)»Sa,.\nD'après (1.7), [a,]^\"''2 et\n|#Xo(F,)-^P(F,)|=|#X,(F,)-^*|=|Sa,|^S|a,|==é.^2.\n"
+        },
+        {
+          "page": 31,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 5,
+          "start_offset": 19,
+          "end_offset": 241,
+          "text": "(o<^^7z) et de la partie primitive de I-P^X, Q^), de dimension b. D'après (i .5), il existe\ndonc b nombres algébriques 0^3 les valeurs propres de F* agissant sur cette cohomologie\nprimitive, tels que\n#Xo(F,)=J|^+(-i)»Sa,.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0018",
+      "label": "指数和的上同调迹表达及特征层分解",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局：第 8 节 Artin–Schreier 指数和",
+      "source_text": "Soient E le corps des racines ^lèmes de l'unité et À une place finie de E première\nà p. Nous travaillerons en cohomologie À-adique. Pour jeZ/j&, soit e^ o le E^-système\nlocal de rang un sur AQ défini par Xg et ^(—JA*) : Z/j&-^E*-^E^ : on dispose de\ni :XO—^^Q et L(î*A:)=4'(—J1)^)- Notons sans o les objets déduits de AQ, XQ, ^o\npar extension des scalaires à F . La formule des traces (1.12.1) pour «^ ç s'écrit\n(8.4.2) S ^(Q(^, ...,^))==2(-iyTr(P,H:(A,^)).a;i,...,^£F^ »\nOn a (r,E^=©^, et donc\n(8.4.3) H:(X, %,)®^E,=©H:(A,^).\n",
+      "source_page": 32,
+      "source_statement": "Soient E le corps des racines ^lèmes de l'unité et À une place finie de E première\nà p. Nous travaillerons en cohomologie À-adique. Pour jeZ/j&, soit e^ o le E^-système\nlocal de rang un sur AQ défini par Xg et ^(—JA*) : Z/j&-^E*-^E^ : on dispose de\ni :XO—^^Q et L(î*A:)=4'(—J1)^)- Notons sans o les objets déduits de AQ, XQ, ^o\npar extension des scalaires à F . La formule des traces (1.12.1) pour «^ ç s'écrit\n(8.4.2) S ^(Q(^, ...,^))==2(-iyTr(P,H:(A,^)).a;i,...,^£F^ »\nOn a (r,E^=©^, et donc\n(8.4.3) H:(X, %,)®^E,=©H:(A,^).",
+      "canonical_statement": "Soient E le corps des racines ^lèmes de l'unité et À une place finie de E première\nà p. Nous travaillerons en cohomologie À-adique. Pour jeZ/j&, soit e^ o le E^-système\nlocal de rang un sur AQ défini par Xg et ^(—JA*) : Z/j&-^E*-^E^ : on dispose de\ni :XO—^^Q et L(î*A:)=4'(—J1)^)- Notons sans o les objets déduits de AQ, XQ, ^o\npar extension des scalaires à F . La formule des traces (1.12.1) pour «^ ç s'écrit\n(8.4.2) S ^(Q(^, ...,^))==2(-iyTr(P,H:(A,^)).a;i,...,^£F^ »\nOn a (r,E^=©^, et donc\n(8.4.3) H:(X, %,)®^E,=©H:(A,^).",
+      "mathematical_statement": "Soient E le corps des racines ^lèmes de l'unité et À une place finie de E première\nà p. Nous travaillerons en cohomologie À-adique. Pour jeZ/j&, soit e^ o le E^-système\nlocal de rang un sur AQ défini par Xg et ^(—JA*) : Z/j&-^E*-^E^ : on dispose de\ni :XO—^^Q et L(î*A:)=4'(—J1)^)- Notons sans o les objets déduits de AQ, XQ, ^o\npar extension des scalaires à F . La formule des traces (1.12.1) pour «^ ç s'écrit\n(8.4.2) S ^(Q(^, ...,^))==2(-iyTr(P,H:(A,^)).a;i,...,^£F^ »\nOn a (r,E^=©^, et donc\n(8.4.3) H:(X, %,)®^E,=©H:(A,^).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "有限域特征为 p；Q 为满足文中次数及非奇异条件的多项式，X_0 是 T^p-T=Q 的 Artin–Schreier 覆盖，e_ψ 为相应的秩一局部系统；ℓ-adic 系数域取特征根单位域在不整除 p 的有限处的完备化。",
+      "source_spans": [
+        {
+          "page": 32,
+          "role": "proof",
+          "start_line": 18,
+          "end_line": 27,
+          "start_offset": 757,
+          "end_offset": 1424,
+          "text": "Soient E le corps des racines ^lèmes de l'unité et À une place finie de E première\nà p. Nous travaillerons en cohomologie À-adique. Pour jeZ/j&, soit e^ o le E^-système\nlocal de rang un sur AQ défini par Xg et ^(—JA*) : Z/j&-^E*-^E^ : on dispose de\ni :XO—^^Q et L(î*A:)=4'(—J1)^)- Notons sans o les objets déduits de AQ, XQ, ^o\npar extension des scalaires à F . La formule des traces (1.12.1) pour «^ ç s'écrit\n(8.4.2) S ^(Q(^, ...,^))==2(-iyTr(P,H:(A,^)).a;i,...,^£F^ »\nOn a (r,E^=©^, et donc\n(8.4.3) H:(X, %,)®^E,=©H:(A,^).\nPour j==o, ^ est le faisceau constant E^; ce facteur correspond à l'inclusion, par\nimage réciproque, de la cohomologie de A dans celle de X.\n"
+        },
+        {
+          "page": 32,
+          "role": "statement",
+          "start_line": 18,
+          "end_line": 25,
+          "start_offset": 757,
+          "end_offset": 1283,
+          "text": "Soient E le corps des racines ^lèmes de l'unité et À une place finie de E première\nà p. Nous travaillerons en cohomologie À-adique. Pour jeZ/j&, soit e^ o le E^-système\nlocal de rang un sur AQ défini par Xg et ^(—JA*) : Z/j&-^E*-^E^ : on dispose de\ni :XO—^^Q et L(î*A:)=4'(—J1)^)- Notons sans o les objets déduits de AQ, XQ, ^o\npar extension des scalaires à F . La formule des traces (1.12.1) pour «^ ç s'écrit\n(8.4.2) S ^(Q(^, ...,^))==2(-iyTr(P,H:(A,^)).a;i,...,^£F^ »\nOn a (r,E^=©^, et donc\n(8.4.3) H:(X, %,)®^E,=©H:(A,^).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0020",
+      "label": "由特征层上同调推出指数和估计",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局：定理 (8.4) 的证明",
+      "source_text": "Déduisons (8.4) de (8.5). Soient JQ : XQ^ZQ et j : X<-^Z déduit par extension\ndes scalaires à F^. D'après (8.4.2)3 (i), et (i. 7) pour Zg, il suffit de prouver l'injectivité de\nH;(A, ^) ^ H:(X, ^)=H:(X, E,) ^ H^Z, E,).\nOn a Tr(ûu b)==- Tr(j\\G*auj^(s*b), donc cette injectivité résulte de (ii).\n",
+      "source_page": 33,
+      "source_statement": "Déduisons (8.4) de (8.5). Soient JQ : XQ^ZQ et j : X<-^Z déduit par extension\ndes scalaires à F^. D'après (8.4.2)3 (i), et (i. 7) pour Zg, il suffit de prouver l'injectivité de\nH;(A, ^) ^ H:(X, ^)=H:(X, E,) ^ H^Z, E,).\nOn a Tr(ûu b)==- Tr(j\\G*auj^(s*b), donc cette injectivité résulte de (ii).",
+      "canonical_statement": "Déduisons (8.4) de (8.5). Soient JQ : XQ^ZQ et j : X<-^Z déduit par extension\ndes scalaires à F^. D'après (8.4.2)3 (i), et (i. 7) pour Zg, il suffit de prouver l'injectivité de\nH;(A, ^) ^ H:(X, ^)=H:(X, E,) ^ H^Z, E,).\nOn a Tr(ûu b)==- Tr(j\\G*auj^(s*b), donc cette injectivité résulte de (ii).",
+      "mathematical_statement": "Déduisons (8.4) de (8.5). Soient JQ : XQ^ZQ et j : X<-^Z déduit par extension\ndes scalaires à F^. D'après (8.4.2)3 (i), et (i. 7) pour Zg, il suffit de prouver l'injectivité de\nH;(A, ^) ^ H:(X, ^)=H:(X, E,) ^ H^Z, E,).\nOn a Tr(ûu b)==- Tr(j\\G*auj^(s*b), donc cette injectivité résulte de (ii).",
+      "dependencies": [
+        "n0018",
+        "n0002",
+        "n0008"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用定理 (8.4) 的有限域、指数和及 Artin–Schreier 特征层记号；\\(j_0:X_0\\hookrightarrow Z_0\\) 是紧化的开浸入，\\(j\\) 是其基变换。",
+      "source_spans": [
+        {
+          "page": 33,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 5,
+          "start_offset": 18,
+          "end_offset": 312,
+          "text": "Déduisons (8.4) de (8.5). Soient JQ : XQ^ZQ et j : X<-^Z déduit par extension\ndes scalaires à F^. D'après (8.4.2)3 (i), et (i. 7) pour Zg, il suffit de prouver l'injectivité de\nH;(A, ^) ^ H:(X, ^)=H:(X, E,) ^ H^Z, E,).\nOn a Tr(ûu b)==- Tr(j\\G*auj^(s*b), donc cette injectivité résulte de (ii).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0021",
+      "label": "张量幂行列式对数导数的正系数性",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Lemme (3.3). — Soit 2k un entier pair et notons ®<^o ^ puissance tensorielle (sè)1^®\nde y^. Pour XE\\'\\JQ\\, la dérivée logarithmique\nd 2k\n^^log(det(I-F^de^0^)-l)\nest une série formelle à coefficients rationnels positifs.\n",
+      "source_page": 13,
+      "source_statement": "Lemme (3.3). — Soit 2k un entier pair et notons ®<^o ^ puissance tensorielle (sè)1^®\nde y^. Pour XE\\'\\JQ\\, la dérivée logarithmique\nd 2k\n^^log(det(I-F^de^0^)-l)\nest une série formelle à coefficients rationnels positifs.",
+      "canonical_statement": "Lemme (3.3). — Soit 2k un entier pair et notons ®<^o ^ puissance tensorielle (sè)1^®\nde y^. Pour XE\\'\\JQ\\, la dérivée logarithmique\nd 2k\n^^log(det(I-F^de^0^)-l)\nest une série formelle à coefficients rationnels positifs.",
+      "mathematical_statement": "Lemme (3.3). — Soit 2k un entier pair et notons ®<^o ^ puissance tensorielle (sè)1^®\nde y^. Pour XE\\'\\JQ\\, la dérivée logarithmique\nd 2k\n^^log(det(I-F^de^0^)-l)\nest une série formelle à coefficients rationnels positifs.",
+      "dependencies": [
+        "n0030",
+        "n0003"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "在定理 3.2 的假设下，U 可设为仿射且 e^{p}=0；2k 为偶整数，使用张量幂表示。",
+      "source_spans": [
+        {
+          "page": 13,
+          "role": "proof",
+          "start_line": 19,
+          "end_line": 22,
+          "start_offset": 889,
+          "end_offset": 1023,
+          "text": "L'hypothèse (iii) assure que, pour tout n, Tr(F^,e^o)eQ^. Le nombre\n2k\nT^.^^-T^,^\nest donc rationnel positif, et on applique (1.5.3).\n"
+        },
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 14,
+          "end_line": 18,
+          "start_offset": 669,
+          "end_offset": 889,
+          "text": "Lemme (3.3). — Soit 2k un entier pair et notons ®<^o ^ puissance tensorielle (sè)1^®\nde y^. Pour XE\\'\\JQ\\, la dérivée logarithmique\nd 2k\n^^log(det(I-F^de^0^)-l)\nest une série formelle à coefficients rationnels positifs.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0022",
+      "label": "局部因子的有理正系数性",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "Lemme (3.4). — Les facteurs locaux detÇi—F^^, 0^o)-1 sont des séries formelles\nà coefficients rationnels positifs.\n",
+      "source_page": 13,
+      "source_statement": "Lemme (3.4). — Les facteurs locaux detÇi—F^^, 0^o)-1 sont des séries formelles\nà coefficients rationnels positifs.",
+      "canonical_statement": "Lemme (3.4). — Les facteurs locaux detÇi—F^^, 0^o)-1 sont des séries formelles\nà coefficients rationnels positifs.",
+      "mathematical_statement": "Lemme (3.4). — Les facteurs locaux detÇi—F^^, 0^o)-1 sont des séries formelles\nà coefficients rationnels positifs.",
+      "dependencies": [
+        "n0021",
+        "n0003"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第 3 节的局部 Frobenius 行列式形式幂级数；按正文所述，其对数无常数项。",
+      "source_spans": [
+        {
+          "page": 13,
+          "role": "proof",
+          "start_line": 27,
+          "end_line": 29,
+          "start_offset": 1144,
+          "end_offset": 1319,
+          "text": "La série formelle log detÇi—F^^, ®^o)~1 est sans terme constant; d'après\n(3-3)5 ses coefficients sont ^.0$ les coefficients de son exponentielle sont donc également\npositifs.\n"
+        },
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 24,
+          "end_line": 25,
+          "start_offset": 1026,
+          "end_offset": 1141,
+          "text": "Lemme (3.4). — Les facteurs locaux detÇi—F^^, 0^o)-1 sont des séries formelles\nà coefficients rationnels positifs.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0023",
+      "label": "无穷乘积的收敛半径比较",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Lemme (3.5). — Soit ^==2]^^ une suite de séries formelles de terme constant un^n\net à coefficients réels positifs. On suppose que Perdre de f^ — i tend vers V infini avec î, et on pose\nf==îlf^. Alors, le rayon de convergence absolue de f^ est au moins égal à celui de f.\nSi y^Sû^, on a en effet a^<_a^.Tt\n",
+      "source_page": 13,
+      "source_statement": "Lemme (3.5). — Soit ^==2]^^ une suite de séries formelles de terme constant un^n\net à coefficients réels positifs. On suppose que Perdre de f^ — i tend vers V infini avec î, et on pose\nf==îlf^. Alors, le rayon de convergence absolue de f^ est au moins égal à celui de f.\nSi y^Sû^, on a en effet a^<_a^.Tt",
+      "canonical_statement": "Lemme (3.5). — Soit ^==2]^^ une suite de séries formelles de terme constant un^n\net à coefficients réels positifs. On suppose que Perdre de f^ — i tend vers V infini avec î, et on pose\nf==îlf^. Alors, le rayon de convergence absolue de f^ est au moins égal à celui de f.\nSi y^Sû^, on a en effet a^<_a^.Tt",
+      "mathematical_statement": "Lemme (3.5). — Soit ^==2]^^ une suite de séries formelles de terme constant un^n\net à coefficients réels positifs. On suppose que Perdre de f^ — i tend vers V infini avec î, et on pose\nf==îlf^. Alors, le rayon de convergence absolue de f^ est au moins égal à celui de f.\nSi y^Sû^, on a en effet a^<_a^.Tt",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "形式幂级数具有常数项 1 且实系数非负；因子阶随指标趋于无穷。",
+      "source_spans": [
+        {
+          "page": 13,
+          "role": "proof",
+          "start_line": 33,
+          "end_line": 33,
+          "start_offset": 1590,
+          "end_offset": 1624,
+          "text": "Si y^Sû^, on a en effet a^<_a^.Tt\n"
+        },
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 30,
+          "end_line": 33,
+          "start_offset": 1319,
+          "end_offset": 1624,
+          "text": "Lemme (3.5). — Soit ^==2]^^ une suite de séries formelles de terme constant un^n\net à coefficients réels positifs. On suppose que Perdre de f^ — i tend vers V infini avec î, et on pose\nf==îlf^. Alors, le rayon de convergence absolue de f^ est au moins égal à celui de f.\nSi y^Sû^, on a en effet a^<_a^.Tt\n"
+        }
+      ]
+    },
+    {
+      "id": "n0024",
+      "label": "亚纯函数的最小极点模比较",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Lemme (3.6). — Sous les hypothèses de (3.5)5 si f et les f^ sont les développements en série\nde Taylor de fonctions méromorphes, alors\ninf{|^||/(.)=a)}^inf{|^||^)=a)}.\nCes nombres sont en effet les rayons de convergence absolue.\n",
+      "source_page": 13,
+      "source_statement": "Lemme (3.6). — Sous les hypothèses de (3.5)5 si f et les f^ sont les développements en série\nde Taylor de fonctions méromorphes, alors\ninf{|^||/(.)=a)}^inf{|^||^)=a)}.\nCes nombres sont en effet les rayons de convergence absolue.",
+      "canonical_statement": "Lemme (3.6). — Sous les hypothèses de (3.5)5 si f et les f^ sont les développements en série\nde Taylor de fonctions méromorphes, alors\ninf{|^||/(.)=a)}^inf{|^||^)=a)}.\nCes nombres sont en effet les rayons de convergence absolue.",
+      "mathematical_statement": "Lemme (3.6). — Sous les hypothèses de (3.5)5 si f et les f^ sont les développements en série\nde Taylor de fonctions méromorphes, alors\ninf{|^||/(.)=a)}^inf{|^||^)=a)}.\nCes nombres sont en effet les rayons de convergence absolue.",
+      "dependencies": [
+        "n0023"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用引理 3.5：各级数常数项为 1、系数为实非负数，且乘积定义如该引理；此外假设乘积级数及各因子级数来自亚纯函数的 Taylor 展开。",
+      "source_spans": [
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 34,
+          "end_line": 37,
+          "start_offset": 1624,
+          "end_offset": 1853,
+          "text": "Lemme (3.6). — Sous les hypothèses de (3.5)5 si f et les f^ sont les développements en série\nde Taylor de fonctions méromorphes, alors\ninf{|^||/(.)=a)}^inf{|^||^)=a)}.\nCes nombres sont en effet les rayons de convergence absolue.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0025",
+      "label": "一维 Artin–Schreier 特征的导子",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "全局论证中的局部输入",
+      "source_text": "Par extension du corps résiduel, on se ramène à supposer k algébriquement clos\nplutôt que fini, et on applique : J. P. Serre, Sur les corps locaux à corps résiduel algé-\nbriquement clos, Bull. Soc. Math. France, 89 (1961), p. 105-154, n° 4.4.\n",
+      "source_page": 35,
+      "source_statement": "Par extension du corps résiduel, on se ramène à supposer k algébriquement clos\nplutôt que fini, et on applique : J. P. Serre, Sur les corps locaux à corps résiduel algé-\nbriquement clos, Bull. Soc. Math. France, 89 (1961), p. 105-154, n° 4.4.",
+      "canonical_statement": "Par extension du corps résiduel, on se ramène à supposer k algébriquement clos\nplutôt que fini, et on applique : J. P. Serre, Sur les corps locaux à corps résiduel algé-\nbriquement clos, Bull. Soc. Math. France, 89 (1961), p. 105-154, n° 4.4.",
+      "mathematical_statement": "Par extension du corps résiduel, on se ramène à supposer k algébriquement clos\nplutôt que fini, et on applique : J. P. Serre, Sur les corps locaux à corps résiduel algé-\nbriquement clos, Bull. Soc. Math. France, 89 (1961), p. 105-154, n° 4.4.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "k 为特征 p 的有限域；f∈k[[x]] 且赋值 d 与 p 互素；局部扩张由 T^p−T=f 给出。",
+      "source_spans": [
+        {
+          "page": 35,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 25,
+          "start_offset": 1006,
+          "end_offset": 1249,
+          "text": "Par extension du corps résiduel, on se ramène à supposer k algébriquement clos\nplutôt que fini, et on applique : J. P. Serre, Sur les corps locaux à corps résiduel algé-\nbriquement clos, Bull. Soc. Math. France, 89 (1961), p. 105-154, n° 4.4.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0026",
+      "label": "单值变换的消失循环公式",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "局部：Lefschetz 铅笔的中间上同调",
+      "source_text": "Pour i^=n, l'action de TT^U, u) sur H^X^, Z) est triviale. Pour i=n, on a\n(5.2.1) Ï^=^±(^8J8,.\nSoit E le sous-espace de I-l^X^, Q^) engendré par les 8g (partie évanescente de la\ncohomologie).\n",
+      "source_page": 19,
+      "source_statement": "Pour i^=n, l'action de TT^U, u) sur H^X^, Z) est triviale. Pour i=n, on a\n(5.2.1) Ï^=^±(^8J8,.\nSoit E le sous-espace de I-l^X^, Q^) engendré par les 8g (partie évanescente de la\ncohomologie).",
+      "canonical_statement": "Pour i^=n, l'action de TT^U, u) sur H^X^, Z) est triviale. Pour i=n, on a\n(5.2.1) Ï^=^±(^8J8,.\nSoit E le sous-espace de I-l^X^, Q^) engendré par les 8g (partie évanescente de la\ncohomologie).",
+      "mathematical_statement": "Pour i^=n, l'action de TT^U, u) sur H^X^, Z) est triviale. Pour i=n, on a\n(5.2.1) Ï^=^±(^8J8,.\nSoit E le sous-espace de I-l^X^, Q^) engendré par les 8g (partie évanescente de la\ncohomologie).",
+      "dependencies": [
+        "n0006"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第 5.2 节的 Lefschetz 铅笔；U=D−S，基点 u∈U，单值群由绕 S 中各点的回路生成，δ_s 为相应消失循环。",
+      "source_spans": [
+        {
+          "page": 19,
+          "role": "proof",
+          "start_line": 8,
+          "end_line": 16,
+          "start_offset": 343,
+          "end_offset": 928,
+          "text": "Pour chaque ^eS, la théorie de Lefschetz locale (4. i) s'applique donc à un petit\ndisque Dg autour de s et ày'^Dg).\n(5.2) On pose U==D—S. Soit ueU, et choisissons des lacets disjoints (Ys)ses\npartant de u^ avec Ys tournant une fois autour de s :\nCes lacets engendrent le groupe fondamental TT^U, u). Ce groupe agit sur H*(X^,Z),\nfibre en u du système local R^ZIU. D'après la théorie locale (4.1)3 à chaque seS\ncorrespond un cycle évanescent S^eH^X^Z); ces cycles dépendent du choix des Yg.\nPour i^=n, l'action de TT^U, u) sur H^X^, Z) est triviale. Pour i=n, on a\n(5.2.1) Ï^=^±(^8J8,.\n"
+        },
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 15,
+          "end_line": 18,
+          "start_offset": 833,
+          "end_offset": 1025,
+          "text": "Pour i^=n, l'action de TT^U, u) sur H^X^, Z) est triviale. Pour i=n, on a\n(5.2.1) Ï^=^±(^8J8,.\nSoit E le sous-espace de I-l^X^, Q^) engendré par les 8g (partie évanescente de la\ncohomologie).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0030",
+      "label": "迹差为正有理数",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "L'hypothèse (iii) assure que, pour tout n, Tr(F^,e^o)eQ^. Le nombre\n2k\nT^.^^-T^,^\nest donc rationnel positif, et on applique (1.5.3).\n",
+      "source_page": 13,
+      "source_statement": "L'hypothèse (iii) assure que, pour tout n, Tr(F^,e^o)eQ^. Le nombre\n2k\nT^.^^-T^,^\nest donc rationnel positif, et on applique (1.5.3).",
+      "canonical_statement": "L'hypothèse (iii) assure que, pour tout n, Tr(F^,e^o)eQ^. Le nombre\n2k\nT^.^^-T^,^\nest donc rationnel positif, et on applique (1.5.3).",
+      "mathematical_statement": "L'hypothèse (iii) assure que, pour tout n, Tr(F^,e^o)eQ^. Le nombre\n2k\nT^.^^-T^,^\nest donc rationnel positif, et on applique (1.5.3).",
+      "dependencies": [
+        "n0003"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用定理 3.2 的假设 (iii) 及其张量幂记号；取任意正整数 n。",
+      "source_spans": [
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 19,
+          "end_line": 22,
+          "start_offset": 889,
+          "end_offset": 1023,
+          "text": "L'hypothèse (iii) assure que, pour tout n, Tr(F^,e^o)eQ^. Le nombre\n2k\nT^.^^-T^,^\nest donc rationnel positif, et on applique (1.5.3).\n"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_n0008",
+      "inputs": [
+        "n0038"
+      ],
+      "outputs": [
+        "n0008"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0003",
+      "inputs": [],
+      "outputs": [
+        "n0003"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 13
+    },
+    {
+      "id": "e_n0004",
+      "inputs": [
+        "n0028"
+      ],
+      "outputs": [
+        "n0004"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 16
+    },
+    {
+      "id": "e_n0006",
+      "inputs": [],
+      "outputs": [
+        "n0006"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 18
+    },
+    {
+      "id": "e_n0027",
+      "inputs": [
+        "n0006"
+      ],
+      "outputs": [
+        "n0027"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 20
+    },
+    {
+      "id": "e_n0009",
+      "inputs": [
+        "n0027",
+        "n0026"
+      ],
+      "outputs": [
+        "n0009"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 20
+    },
+    {
+      "id": "e_n0010",
+      "inputs": [
+        "n0009",
+        "n0042"
+      ],
+      "outputs": [
+        "n0010"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 27
+    },
+    {
+      "id": "e_n0029",
+      "inputs": [
+        "n0010"
+      ],
+      "outputs": [
+        "n0029"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 29
+    },
+    {
+      "id": "e_n0031",
+      "inputs": [
+        "n0029",
+        "n0004",
+        "n0006"
+      ],
+      "outputs": [
+        "n0031"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 29
+    },
+    {
+      "id": "e_n0038",
+      "inputs": [
+        "n0031"
+      ],
+      "outputs": [
+        "n0038"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 30
+    },
+    {
+      "id": "e_n0014",
+      "inputs": [
+        "n0008"
+      ],
+      "outputs": [
+        "n0014"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0028",
+      "inputs": [
+        "n0021",
+        "n0022",
+        "n0023",
+        "n0024"
+      ],
+      "outputs": [
+        "n0028"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 13
+    },
+    {
+      "id": "e_n0042",
+      "inputs": [],
+      "outputs": [
+        "n0042"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 22
+    },
+    {
+      "id": "e_n0044",
+      "inputs": [
+        "n0017",
+        "n0014"
+      ],
+      "outputs": [
+        "n0044"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 30
+    },
+    {
+      "id": "e_n0053",
+      "inputs": [
+        "n0018",
+        "n0002",
+        "n0020",
+        "n0008"
+      ],
+      "outputs": [
+        "n0053"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 31
+    },
+    {
+      "id": "e_n0002",
+      "inputs": [
+        "n0005",
+        "n0007",
+        "n0011",
+        "n0013",
+        "n0015"
+      ],
+      "outputs": [
+        "n0002"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 32
+    },
+    {
+      "id": "e_n0005",
+      "inputs": [],
+      "outputs": [
+        "n0005"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 33
+    },
+    {
+      "id": "e_n0007",
+      "inputs": [],
+      "outputs": [
+        "n0007"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 33
+    },
+    {
+      "id": "e_n0011",
+      "inputs": [
+        "n0005",
+        "n0007"
+      ],
+      "outputs": [
+        "n0011"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 33
+    },
+    {
+      "id": "e_n0013",
+      "inputs": [
+        "n0005",
+        "n0007",
+        "n0011",
+        "n0015",
+        "n0016"
+      ],
+      "outputs": [
+        "n0013"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 34
+    },
+    {
+      "id": "e_n0015",
+      "inputs": [
+        "n0016"
+      ],
+      "outputs": [
+        "n0015"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 35
+    },
+    {
+      "id": "e_n0016",
+      "inputs": [
+        "n0025"
+      ],
+      "outputs": [
+        "n0016"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 35
+    },
+    {
+      "id": "e_n0017",
+      "inputs": [
+        "n0008"
+      ],
+      "outputs": [
+        "n0017"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 30
+    },
+    {
+      "id": "e_n0018",
+      "inputs": [],
+      "outputs": [
+        "n0018"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 32
+    },
+    {
+      "id": "e_n0020",
+      "inputs": [
+        "n0018",
+        "n0002",
+        "n0008"
+      ],
+      "outputs": [
+        "n0020"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 33
+    },
+    {
+      "id": "e_n0021",
+      "inputs": [
+        "n0030",
+        "n0003"
+      ],
+      "outputs": [
+        "n0021"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 13
+    },
+    {
+      "id": "e_n0022",
+      "inputs": [
+        "n0021",
+        "n0003"
+      ],
+      "outputs": [
+        "n0022"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 13
+    },
+    {
+      "id": "e_n0023",
+      "inputs": [],
+      "outputs": [
+        "n0023"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 13
+    },
+    {
+      "id": "e_n0024",
+      "inputs": [
+        "n0023"
+      ],
+      "outputs": [
+        "n0024"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 13
+    },
+    {
+      "id": "e_n0025",
+      "inputs": [],
+      "outputs": [
+        "n0025"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 35
+    },
+    {
+      "id": "e_n0026",
+      "inputs": [
+        "n0006"
+      ],
+      "outputs": [
+        "n0026"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 19
+    },
+    {
+      "id": "e_n0030",
+      "inputs": [
+        "n0003"
+      ],
+      "outputs": [
+        "n0030"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 13
+    }
+  ]
+}

@@ -1,0 +1,921 @@
+{
+  "title": "Holographic Derivation of Entanglement Entropy",
+  "nodes": [
+    {
+      "id": "n0003",
+      "label": "二维 CFT 零温区间熵",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "二维 CFT",
+      "source_text": "SA = c3 · log( Lπa sin( πlL)) , (1.3)\n",
+      "source_page": 1,
+      "source_statement": "SA = c3 · log( Lπa sin( πlL)) , (1.3)",
+      "canonical_statement": "SA = c3 · log( Lπa sin( πlL)) , (1.3)",
+      "mathematical_statement": "SA = c3 · log( Lπa sin( πlL)) , (1.3)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "区间长度 l、系统长度 L、UV 截断 a、中心荷 c。",
+      "source_spans": [
+        {
+          "page": 1,
+          "role": "statement",
+          "start_line": 58,
+          "end_line": 58,
+          "start_offset": 3232,
+          "end_offset": 3270,
+          "text": "SA = c3 · log( Lπa sin( πlL)) , (1.3)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0005",
+      "label": "全息面积公式",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "本文全息设定",
+      "source_text": "SA = Area of γA\n4G(d+2)N , (1.5)\n",
+      "source_page": 1,
+      "source_statement": "SA = Area of γA\n4G(d+2)N , (1.5)",
+      "canonical_statement": "SA = Area of γA\n4G(d+2)N , (1.5)",
+      "mathematical_statement": "SA = Area of γA\n4G(d+2)N , (1.5)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "CFT_{d+1} 在 R^{1,d} 或 R×S^d；A 的边界为 ∂A；γ_A 是 AdS_{d+2} 中静态 d 维极小曲面。",
+      "source_spans": [
+        {
+          "page": 1,
+          "role": "statement",
+          "start_line": 78,
+          "end_line": 79,
+          "start_offset": 4256,
+          "end_offset": 4289,
+          "text": "SA = Area of γA\n4G(d+2)N , (1.5)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0006",
+      "label": "AdS₃/CFT₂ 中心荷关系",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "AdS₃/CFT₂",
+      "source_text": "c = 3R\n2G(3)N . (2.1)\n",
+      "source_page": 2,
+      "source_statement": "c = 3R\n2G(3)N . (2.1)",
+      "canonical_statement": "c = 3R\n2G(3)N . (2.1)",
+      "mathematical_statement": "c = 3R\n2G(3)N . (2.1)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "AdS₃ 半径 R，三维牛顿常数 G_N^{(3)}。",
+      "source_spans": [
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 30,
+          "end_line": 31,
+          "start_offset": 873,
+          "end_offset": 895,
+          "text": "c = 3R\n2G(3)N . (2.1)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0007",
+      "label": "AdS₃ 全局坐标度规",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "AdS₃",
+      "source_text": "ds2 = R2(− cosh ρ2dt2 + dρ2 + sinh ρ2dθ2) . (2.2)\n",
+      "source_page": 2,
+      "source_statement": "ds2 = R2(− cosh ρ2dt2 + dρ2 + sinh ρ2dθ2) . (2.2)",
+      "canonical_statement": "ds2 = R2(− cosh ρ2dt2 + dρ2 + sinh ρ2dθ2) . (2.2)",
+      "mathematical_statement": "ds2 = R2(− cosh ρ2dt2 + dρ2 + sinh ρ2dθ2) . (2.2)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "坐标 (t,ρ,θ)，半径 R。",
+      "source_spans": [
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 33,
+          "end_line": 33,
+          "start_offset": 954,
+          "end_offset": 1004,
+          "text": "ds2 = R2(− cosh ρ2dt2 + dρ2 + sinh ρ2dθ2) . (2.2)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0008",
+      "label": "全局坐标截断与场论 UV 截断对应",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "AdS₃/CFT₂ 截断设定",
+      "source_text": "eρ0 ∼ L/a. (2.3)\n",
+      "source_page": 2,
+      "source_statement": "eρ0 ∼ L/a. (2.3)",
+      "canonical_statement": "eρ0 ∼ L/a. (2.3)",
+      "mathematical_statement": "eρ0 ∼ L/a. (2.3)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "AdS₃ 全局坐标截于 ρ≤ρ₀；L 为系统长度，a 为场论 UV 截断，比例忽略数值因子。",
+      "source_spans": [
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 41,
+          "end_line": 41,
+          "start_offset": 1398,
+          "end_offset": 1415,
+          "text": "eρ0 ∼ L/a. (2.3)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0009",
+      "label": "AdS₃ 全局坐标测地线距离",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "AdS₃ 全局坐标",
+      "source_text": "cosh\n( LγA\nR\n)\n= 1 + 2 sinh 2 ρ0 sin2 πlL . (2.4)\n",
+      "source_page": 2,
+      "source_statement": "cosh\n( LγA\nR\n)\n= 1 + 2 sinh 2 ρ0 sin2 πlL . (2.4)",
+      "canonical_statement": "cosh\n( LγA\nR\n)\n= 1 + 2 sinh 2 ρ0 sin2 πlL . (2.4)",
+      "mathematical_statement": "cosh\n( LγA\nR\n)\n= 1 + 2 sinh 2 ρ0 sin2 πlL . (2.4)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "静态端点角差 2πl/L，径向截断 ρ₀。",
+      "source_spans": [
+        {
+          "page": 2,
+          "role": "proof",
+          "start_line": 42,
+          "end_line": 53,
+          "start_offset": 1415,
+          "end_offset": 1844,
+          "text": "The (1+1)D spacetime for the CFT 2 is identiﬁed with\nthe cylinder ( t, θ) at the boundary ρ = ρ0. The subsys-\ntem A is the region 0 ≤ θ ≤ 2πl/L. Then γA in Eq. (1.5)\nis identiﬁed with the static geodesic that connects the\nboundary points θ = 0 and 2 πl/L with t ﬁxed, traveling\ninside AdS 3 (Fig. 1 (a)). With the cutoﬀ ρ0 introduced\nabove, the geodesic distance LγA is given by\ncosh\n( LγA\nR\n)\n= 1 + 2 sinh 2 ρ0 sin2 πlL . (2.4)\n"
+        },
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 49,
+          "end_line": 53,
+          "start_offset": 1794,
+          "end_offset": 1844,
+          "text": "cosh\n( LγA\nR\n)\n= 1 + 2 sinh 2 ρ0 sin2 πlL . (2.4)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0010",
+      "label": "AdS₃ 零温区间熵计算",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "二维零温区间",
+      "source_text": "SA ≃ R4G(3)N log(e2ρ0 sin2 πlL) = c3 log(eρ0 sin πlL) . (2.5)\n",
+      "source_page": 2,
+      "source_statement": "SA ≃ R4G(3)N log(e2ρ0 sin2 πlL) = c3 log(eρ0 sin πlL) . (2.5)",
+      "canonical_statement": "SA ≃ R4G(3)N log(e2ρ0 sin2 πlL) = c3 log(eρ0 sin πlL) . (2.5)",
+      "mathematical_statement": "SA ≃ R4G(3)N log(e2ρ0 sin2 πlL) = c3 log(eρ0 sin πlL) . (2.5)",
+      "dependencies": [
+        "n0009",
+        "n0006",
+        "n0005",
+        "n0008",
+        "n0003"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "全球 AdS₃；单区间；e^{ρ₀}≫1。",
+      "source_spans": [
+        {
+          "page": 2,
+          "role": "proof",
+          "start_line": 54,
+          "end_line": 58,
+          "start_offset": 1844,
+          "end_offset": 2109,
+          "text": "Assuming the large UV cutoﬀ eρ0 ≫ 1, the entropy\n(1.5) is expressed as follows, using Eq. (2.1)\nSA ≃ R4G(3)N log(e2ρ0 sin2 πlL) = c3 log(eρ0 sin πlL) . (2.5)\nThis entropy precisely coincides with the known CFT\nresult (1.3) after we remember the relation Eq. (2.3).\n"
+        },
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 56,
+          "end_line": 56,
+          "start_offset": 1940,
+          "end_offset": 2002,
+          "text": "SA ≃ R4G(3)N log(e2ρ0 sin2 πlL) = c3 log(eρ0 sin πlL) . (2.5)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0013",
+      "label": "欧几里得 BTZ 度规",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "有限温度 AdS₃/CFT₂",
+      "source_text": "ds2 = (r2 − r2+)dτ 2 + R2r2 − r2+ dr2 + r2dϕ2. (2.8)\n",
+      "source_page": 2,
+      "source_statement": "ds2 = (r2 − r2+)dτ 2 + R2r2 − r2+ dr2 + r2dϕ2. (2.8)",
+      "canonical_statement": "ds2 = (r2 − r2+)dτ 2 + R2r2 − r2+ dr2 + r2dϕ2. (2.8)",
+      "mathematical_statement": "ds2 = (r2 − r2+)dτ 2 + R2r2 − r2+ dr2 + r2dϕ2. (2.8)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "高温 β/L≪1，BTZ 参数 r_+；欧几里得时间及角坐标周期如正文所述。",
+      "source_spans": [
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 93,
+          "end_line": 93,
+          "start_offset": 3818,
+          "end_offset": 3871,
+          "text": "ds2 = (r2 − r2+)dτ 2 + R2r2 − r2+ dr2 + r2dϕ2. (2.8)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0014",
+      "label": "二维 CFT 有限温度区间熵",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "二维有限温度单区间",
+      "source_text": "SA(β) = c3 · log( βπa sinh( πlβ)) . (2.9)\n",
+      "source_page": 3,
+      "source_statement": "SA(β) = c3 · log( βπa sinh( πlβ)) . (2.9)",
+      "canonical_statement": "SA(β) = c3 · log( βπa sinh( πlβ)) . (2.9)",
+      "mathematical_statement": "SA(β) = c3 · log( βπa sinh( πlβ)) . (2.9)",
+      "dependencies": [
+        "n0013",
+        "n0005",
+        "n0006",
+        "n0003"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "无限长系统、高温 β/L≪1；区间长度 l，UV 截断 a。\n原文沿用的对象：n0007",
+      "source_spans": [
+        {
+          "page": 2,
+          "role": "context",
+          "start_line": 88,
+          "end_line": 105,
+          "start_offset": 3559,
+          "end_offset": 4474,
+          "text": "Next we turn to the entanglement entropy at ﬁnite\ntemperature. We assume the spacial length of the total\nsystem L is inﬁnitely long s.t. β/L ≪ 1. At high tem-\nperature, the gravity dual of the CFT is the Euclidean\nBTZ black hole [17] with the metric given by\nds2 = (r2 − r2+)dτ 2 + R2r2 − r2+ dr2 + r2dϕ2. (2.8)\nThe Euclidean time is compactiﬁed as τ ∼ τ + 2πRr+ to\nobtain a smooth geometry in addition to the periodicity\nϕ ∼ ϕ+2π. Looking at its boundary, we ﬁnd the relation\nβ\nL = Rr+ ≪ 1 between the CFT and the BTZ black hole.\nThe subsystem A is deﬁned by 0 ≤ ϕ ≤ 2πl/L at the\nboundary. Then we expect that the entropy can be com-\nputed from the geodesic distance between the boundary\npoints ϕ = 0, 2πl/L at a ﬁxed time. To ﬁnd the geodesic\nline, it is useful to remember the familiar fact that the\nEuclidean BTZ black hole at temperature TBT Z is equiv-\nalent to the thermal AdS 3 at temperature 1 /TBT Z. This"
+        },
+        {
+          "page": 3,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 18,
+          "start_offset": 2,
+          "end_offset": 612,
+          "text": "equivalence can be interpreted as a modular transfor-\nmation in the CFT side [18]. If we deﬁne the new co-\nordinates r = r+ cosh ρ, r +τ = Rθ, r +ϕ = Rt, then\nthe metric (2.8) indeed becomes the Euclidean version of\nAdS3 metric (2.2). Thus the geodesic distance can be\nfound in the same way as in Eq. (2.4) : cosh( LγA/R) =\n1 + 2 cosh 2 ρ0 sinh2\n(\nπl\nβ\n)\n, where the UV cutoﬀ is inter-\npreted as eρ0 ∼ β/a. Then the area law (1.5) reproduces\nthe known CFT result [10]\nSA(β) = c3 · log( βπa sinh( πlβ)) . (2.9)\nWe can extend these arguments to the multi interval\ncases and ﬁnd the same formula (2.7) as before.\n"
+        },
+        {
+          "page": 3,
+          "role": "context",
+          "start_line": 2,
+          "end_line": 16,
+          "start_offset": 2,
+          "end_offset": 512,
+          "text": "equivalence can be interpreted as a modular transfor-\nmation in the CFT side [18]. If we deﬁne the new co-\nordinates r = r+ cosh ρ, r +τ = Rθ, r +ϕ = Rt, then\nthe metric (2.8) indeed becomes the Euclidean version of\nAdS3 metric (2.2). Thus the geodesic distance can be\nfound in the same way as in Eq. (2.4) : cosh( LγA/R) =\n1 + 2 cosh 2 ρ0 sinh2\n(\nπl\nβ\n)\n, where the UV cutoﬀ is inter-\npreted as eρ0 ∼ β/a. Then the area law (1.5) reproduces\nthe known CFT result [10]\nSA(β) = c3 · log( βπa sinh( πlβ)) . (2.9)\n"
+        },
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 16,
+          "end_line": 16,
+          "start_offset": 470,
+          "end_offset": 512,
+          "text": "SA(β) = c3 · log( βπa sinh( πlβ)) . (2.9)\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0007",
+          "quote": "Next we turn to the entanglement entropy at ﬁnite\ntemperature. We assume the spacial length of the total\nsystem L is inﬁnitely long s.t. β/L ≪ 1. At high tem-\nperature, the gravity dual of the CFT is the Euclidean\nBTZ black hole [17] with the metric given by\nds2 = (r2 − r2+)dτ 2 + R2r2 − r2+ dr2 + r2dϕ2. (2.8)\nThe Euclidean time is compactiﬁed as τ ∼ τ + 2πRr+ to\nobtain a smooth geometry in addition to the periodicity\nϕ ∼ ϕ+2π. Looking at its boundary, we ﬁnd the relation\nβ\nL = Rr+ ≪ 1 between the CFT and the BTZ black hole.\nThe subsystem A is deﬁned by 0 ≤ ϕ ≤ 2πl/L at the\nboundary. Then we expect that the entropy can be com-\nputed from the geodesic distance between the boundary\npoints ϕ = 0, 2πl/L at a ﬁxed time. To ﬁnd the geodesic\nline, it is useful to remember the familiar fact that the\nEuclidean BTZ black hole at temperature TBT Z is equiv-\nalent to the thermal AdS 3 at temperature 1 /TBT Z. This",
+          "evidence": {
+            "page": 2,
+            "start_line": 88,
+            "end_line": 105
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0018",
+      "label": "Poincaré AdS_{d+2} 度规",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "高维 AdS",
+      "source_text": "ds2 = R2z−2(dz2 − dx20 +\nd∑\ni=1\ndx2i ). (3.1)\n",
+      "source_page": 3,
+      "source_statement": "ds2 = R2z−2(dz2 − dx20 +\nd∑\ni=1\ndx2i ). (3.1)",
+      "canonical_statement": "ds2 = R2z−2(dz2 − dx20 +\nd∑\ni=1\ndx2i ). (3.1)",
+      "mathematical_statement": "ds2 = R2z−2(dz2 − dx20 +\nd∑\ni=1\ndx2i ). (3.1)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "边界空间维数 d，径向坐标 z。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 54,
+          "end_line": 57,
+          "start_offset": 2009,
+          "end_offset": 2055,
+          "text": "ds2 = R2z−2(dz2 − dx20 +\nd∑\ni=1\ndx2i ). (3.1)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0019",
+      "label": "条带极小曲面面积",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "高维零温条带",
+      "source_text": "AreaAS = 2Rdd − 1( La)d−1− 2dπd/2Rdd − 1 ( Γ( d+12d )Γ( 12d ) )d( Ll)d−1,\n(3.2)\n",
+      "source_page": 3,
+      "source_statement": "AreaAS = 2Rdd − 1( La)d−1− 2dπd/2Rdd − 1 ( Γ( d+12d )Γ( 12d ) )d( Ll)d−1,\n(3.2)",
+      "canonical_statement": "AreaAS = 2Rdd − 1( La)d−1− 2dπd/2Rdd − 1 ( Γ( d+12d )Γ( 12d ) )d( Ll)d−1,\n(3.2)",
+      "mathematical_statement": "AreaAS = 2Rdd − 1( La)d−1− 2dπd/2Rdd − 1 ( Γ( d+12d )Γ( 12d ) )d( Ll)d−1,\n(3.2)",
+      "dependencies": [
+        "n0005"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "d≥2；条带宽 l、横向长度 L；边界 UV 截断 a。\n原文沿用的对象：n0018",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "proof",
+          "start_line": 53,
+          "end_line": 76,
+          "start_offset": 1961,
+          "end_offset": 2638,
+          "text": "We will work in the Poincare metric for AdS d+2\nds2 = R2z−2(dz2 − dx20 +\nd∑\ni=1\ndx2i ). (3.1)\nWe consider two examples for the shape of A. The ﬁrst\none is a straight belt AS = {xi|x1 ∈ [−l/2, l/2], x2,3,···,d ∈\nz\nx1\nz\nx1\nL\nxi>1\nl\n(a) (b) xi>1\nl\nFIG. 2: Minimal surfaces in AdS d+2: (a) AS and (b) AD.\n[−∞, ∞]} at the boundary z = 0 (Fig. 2 (a)). In\nthis case the minimal surface is deﬁned by dz/dx1 =√\nz2d∗ − z2d/zd, where z∗ is determined by l/2 =∫ z∗\n0 dzz d(z2d∗ − z2d)−1/2 = z∗√πΓ( d+12d )/Γ( 12d ). The areaof this minimal surface is\nAreaAS = 2Rdd − 1( La)d−1− 2dπd/2Rdd − 1 ( Γ( d+12d )Γ( 12d ) )d( Ll)d−1,\n(3.2)\nwhere L is the length of AS in the x2,3,··· ,d-direction.\n"
+        },
+        {
+          "page": 3,
+          "role": "context",
+          "start_line": 70,
+          "end_line": 76,
+          "start_offset": 2262,
+          "end_offset": 2638,
+          "text": "[−∞, ∞]} at the boundary z = 0 (Fig. 2 (a)). In\nthis case the minimal surface is deﬁned by dz/dx1 =√\nz2d∗ − z2d/zd, where z∗ is determined by l/2 =∫ z∗\n0 dzz d(z2d∗ − z2d)−1/2 = z∗√πΓ( d+12d )/Γ( 12d ). The areaof this minimal surface is\nAreaAS = 2Rdd − 1( La)d−1− 2dπd/2Rdd − 1 ( Γ( d+12d )Γ( 12d ) )d( Ll)d−1,\n(3.2)\nwhere L is the length of AS in the x2,3,··· ,d-direction.\n"
+        },
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 74,
+          "end_line": 75,
+          "start_offset": 2500,
+          "end_offset": 2580,
+          "text": "AreaAS = 2Rdd − 1( La)d−1− 2dπd/2Rdd − 1 ( Γ( d+12d )Γ( 12d ) )d( Ll)d−1,\n(3.2)\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0018",
+          "quote": "[−∞, ∞]} at the boundary z = 0 (Fig. 2 (a)). In\nthis case the minimal surface is deﬁned by dz/dx1 =√\nz2d∗ − z2d/zd, where z∗ is determined by l/2 =∫ z∗\n0 dzz d(z2d∗ − z2d)−1/2 = z∗√πΓ( d+12d )/Γ( 12d ). The areaof this minimal surface is\nAreaAS = 2Rdd − 1( La)d−1− 2dπd/2Rdd − 1 ( Γ( d+12d )Γ( 12d ) )d( Ll)d−1,\n(3.2)\nwhere L is the length of AS in the x2,3,··· ,d-direction.",
+          "evidence": {
+            "page": 3,
+            "start_line": 70,
+            "end_line": 76
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0020",
+      "label": "圆盘极小曲面面积",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "高维零温圆盘",
+      "source_text": "AreaAD = C\n∫ 1\na/l\ndy (1 − y2)(d−2)/2\nyd\n= p1 (l/a)d−1 + p3 (l/a)d−3 + · · · (3.3)\n",
+      "source_page": 3,
+      "source_statement": "AreaAD = C\n∫ 1\na/l\ndy (1 − y2)(d−2)/2\nyd\n= p1 (l/a)d−1 + p3 (l/a)d−3 + · · · (3.3)",
+      "canonical_statement": "AreaAD = C\n∫ 1\na/l\ndy (1 − y2)(d−2)/2\nyd\n= p1 (l/a)d−1 + p3 (l/a)d−3 + · · · (3.3)",
+      "mathematical_statement": "AreaAD = C\n∫ 1\na/l\ndy (1 − y2)(d−2)/2\nyd\n= p1 (l/a)d−1 + p3 (l/a)d−3 + · · · (3.3)",
+      "dependencies": [
+        "n0005"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "边界球半径 l，截断 a；系数依 d 的奇偶性而异。\n原文沿用的对象：n0018",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "context",
+          "start_line": 77,
+          "end_line": 92,
+          "start_offset": 2638,
+          "end_offset": 3158,
+          "text": "The second example is the disk AD deﬁned by AD =\n{xi|r ≤ l} (Fig. 2(b)) in the polar coordinate ∑i dx2i =\ndr2 + r2dΩ2d−1. The minimal surface is a d dimensional\nball Bd deﬁned by (2.10). Its area is\nAreaAD = C\n∫ 1\na/l\ndy (1 − y2)(d−2)/2\nyd\n= p1 (l/a)d−1 + p3 (l/a)d−3 + · · · (3.3)\n· · · +\n{ pd−1 (l/a) + pd + O(a/l), d : even ,\npd−2 (l/a)2 + q log (l/a) + O(1), d : odd,\nwhere C = 2 πd/2Rd/Γ(d/2) and p1/C = ( d − 1)−1 etc.\nFor d even, pd/C = (2√π)−1Γ( d2) Γ( 1−d2 ) and for d odd,\nq/C = (−)(d−1)/2(d − 2)!!/(d − 1)!!.\n"
+        },
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 81,
+          "end_line": 86,
+          "start_offset": 2837,
+          "end_offset": 2920,
+          "text": "AreaAD = C\n∫ 1\na/l\ndy (1 − y2)(d−2)/2\nyd\n= p1 (l/a)d−1 + p3 (l/a)d−3 + · · · (3.3)\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0018",
+          "quote": "The second example is the disk AD deﬁned by AD =\n{xi|r ≤ l} (Fig. 2(b)) in the polar coordinate ∑i dx2i =\ndr2 + r2dΩ2d−1. The minimal surface is a d dimensional\nball Bd deﬁned by (2.10). Its area is\nAreaAD = C\n∫ 1\na/l\ndy (1 − y2)(d−2)/2\nyd\n= p1 (l/a)d−1 + p3 (l/a)d−3 + · · · (3.3)\n· · · +\n{ pd−1 (l/a) + pd + O(a/l), d : even ,\npd−2 (l/a)2 + q log (l/a) + O(1), d : odd,\nwhere C = 2 πd/2Rd/Γ(d/2) and p1/C = ( d − 1)−1 etc.\nFor d even, pd/C = (2√π)−1Γ( d2) Γ( 1−d2 ) and for d odd,\nq/C = (−)(d−1)/2(d − 2)!!/(d − 1)!!.",
+          "evidence": {
+            "page": 3,
+            "start_line": 77,
+            "end_line": 92
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0022",
+      "label": "AdS₅×S⁵ 双圆锥区域熵",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "AdS₅×S⁵",
+      "source_text": "SAS = N 2L22πa2 − 2√π( Γ( 23)Γ( 16))3 N 2L2l2 , (3.4)\n",
+      "source_page": 4,
+      "source_statement": "SAS = N 2L22πa2 − 2√π( Γ( 23)Γ( 16))3 N 2L2l2 , (3.4)",
+      "canonical_statement": "SAS = N 2L22πa2 − 2√π( Γ( 23)Γ( 16))3 N 2L2l2 , (3.4)",
+      "mathematical_statement": "SAS = N 2L22πa2 − 2√π( Γ( 23)Γ( 16))3 N 2L2l2 , (3.4)",
+      "dependencies": [
+        "n0019",
+        "n0020",
+        "n0005",
+        "n0023"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "AdS₅×S⁵ 对偶；强耦合引力结果，与自由 N=4 多重态估计比较。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "proof",
+          "start_line": 110,
+          "end_line": 111,
+          "start_offset": 4098,
+          "end_offset": 4206,
+          "text": "Let us apply the previous results to a speciﬁc string\ntheory setup. Type IIB string on AdS 5 × S5 is dual to"
+        },
+        {
+          "page": 4,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 31,
+          "start_offset": 2,
+          "end_offset": 1186,
+          "text": "4D N = 4 SU (N ) super Yang-Mills theory [2]. The\nradius of AdS 5 and S5 are given by the same value R =\n(4πgsα′2N ) 14 . The 5D Newton constant is related to the\n10D one via G(10)N = π3R5G(5)N . Then we obtain from\nEqs. (3.2) and (3.3)\nSAS = N 2L22πa2 − 2√π( Γ( 23)Γ( 16))3 N 2L2l2 , (3.4)\nSAD = N 2\n[ l2\na2 − log\n( l\na\n)\n+ O(1)\n]\n. (3.5)\nIt is interesting to compare the ﬁnite universal term in\nEq. (3.4) with the ﬁeld theory one. For free real scalars\nand fermions in general dimensions, one way to com-\npute SAS is presented in [21] (see also [22]). Indeed,\nthis leads to the same behavior in a and l as in Eq.\n(3.4). Following this approach, we can estimate ﬁnite\ncontributions from 6 scalars and 4 Majorana fermions in\nthe N = 4 Yang-Mills multiplet. In the end, we obtain\nSf reeCF Tf inite ∼ − (0.068 + g) · N 2L2/l2, where g is the con-\ntribution from the gauge ﬁeld ( g = 0 .010 if we treat the\ngauge ﬁeld as 2 scalars). On the other hand, our AdS 5\nresult (3.4) leads to SAdSf inite ∼ −0.051 · N 2L2/l2. We may\nthink this is a good agreement if we remember that the\ngravity description corresponds to the strongly coupled\ngauge theory instead of the free theory as in [23].\n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 7,
+          "end_line": 7,
+          "start_offset": 239,
+          "end_offset": 293,
+          "text": "SAS = N 2L22πa2 − 2√π( Γ( 23)Γ( 16))3 N 2L2l2 , (3.4)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0023",
+      "label": "AdS₄/AdS₇ 紧化的熵表达式",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "M-brane 紧化例子",
+      "source_text": "SAD = N 2\n[ l2\na2 − log\n( l\na\n)\n+ O(1)\n]\n. (3.5)\n",
+      "source_page": 4,
+      "source_statement": "SAD = N 2\n[ l2\na2 − log\n( l\na\n)\n+ O(1)\n]\n. (3.5)",
+      "canonical_statement": "SAD = N 2\n[ l2\na2 − log\n( l\na\n)\n+ O(1)\n]\n. (3.5)",
+      "mathematical_statement": "SAD = N 2\n[ l2\na2 − log\n( l\na\n)\n+ O(1)\n]\n. (3.5)",
+      "dependencies": [
+        "n0019",
+        "n0020",
+        "n0005"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "近视界 AdS₄×S⁷ 与 AdS₇×S⁴ 的 M2、M5-brane 背景。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "proof",
+          "start_line": 32,
+          "end_line": 56,
+          "start_offset": 1186,
+          "end_offset": 1627,
+          "text": "We can also compute the entanglement entropy for the\nnear horizon limit AdS 4×S7 (AdS7×S4) of N M 2-branes\n(M 5-branes)\nSM2AS =\n√\n2\n3 N 3/2\n[ L\na − 4π3Γ(1/4)4 Ll] , (3.6)\nSM2AD =\n√\n2π\n3 N 3/2\n[ l\na − 1\n]\n, (3.7)\nSM5AS = 23π2 N 3\n[ L4\na4 − 16π5/2 Γ(3/5)5Γ(1/10)5 L4l4], (3.8)\nSM5AD = 329 N 3\n[ 1\n4 · l4a4 − 34 · l2a2 + 38 log la] . (3.9)\nNote that the constant terms in Eqs. (3.6), (3.7) and (3.8)\ndo not depend on the choice of the cutoﬀ a.\n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 8,
+          "end_line": 16,
+          "start_offset": 293,
+          "end_offset": 342,
+          "text": "SAD = N 2\n[ l2\na2 − log\n( l\na\n)\n+ O(1)\n]\n. (3.5)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0024",
+      "label": "AdS 黑洞背景参数设定",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "有限温度 AdS₅/CFT₄",
+      "source_text": "SM5AS = 23π2 N 3\n[ L4\na4 − 16π5/2 Γ(3/5)5Γ(1/10)5 L4l4], (3.8)\n",
+      "source_page": 4,
+      "source_statement": "SM5AS = 23π2 N 3\n[ L4\na4 − 16π5/2 Γ(3/5)5Γ(1/10)5 L4l4], (3.8)",
+      "canonical_statement": "SM5AS = 23π2 N 3\n[ L4\na4 − 16π5/2 Γ(3/5)5Γ(1/10)5 L4l4], (3.8)",
+      "mathematical_statement": "SM5AS = 23π2 N 3\n[ L4\na4 − 16π5/2 Γ(3/5)5Γ(1/10)5 L4l4], (3.8)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "N=4 SYM 在 R³；h=1−u₀⁴/u⁴。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 49,
+          "end_line": 51,
+          "start_offset": 1398,
+          "end_offset": 1461,
+          "text": "SM5AS = 23π2 N 3\n[ L4\na4 − 16π5/2 Γ(3/5)5Γ(1/10)5 L4l4], (3.8)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0026",
+      "label": "有限温度 AdS 黑洞度规",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "有限温度 AdS₅",
+      "source_text": "ds2 = R2\n[ du2\nhu2 + u2(−hdt2 + dx21 + dx22 + dx23) + dΩ25\n]\n,\n(4.1)\n",
+      "source_page": 4,
+      "source_statement": "ds2 = R2\n[ du2\nhu2 + u2(−hdt2 + dx21 + dx22 + dx23) + dΩ25\n]\n,\n(4.1)",
+      "canonical_statement": "ds2 = R2\n[ du2\nhu2 + u2(−hdt2 + dx21 + dx22 + dx23) + dΩ25\n]\n,\n(4.1)",
+      "mathematical_statement": "ds2 = R2\n[ du2\nhu2 + u2(−hdt2 + dx21 + dx22 + dx23) + dΩ25\n]\n,\n(4.1)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "黑洞函数 h=1−u₀⁴/u⁴，u₀=πT。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 61,
+          "end_line": 66,
+          "start_offset": 1826,
+          "end_offset": 1895,
+          "text": "ds2 = R2\n[ du2\nhu2 + u2(−hdt2 + dx21 + dx22 + dx23) + dΩ25\n]\n,\n(4.1)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0027",
+      "label": "有限温度条带面积积分",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "有限温度条带",
+      "source_text": "AreaAS = 2R3L2\n∫ a−1\nu∗\ndu u 6\n√\n(u4 − u40)(u6 − u6∗) , (4.2)\n",
+      "source_page": 4,
+      "source_statement": "AreaAS = 2R3L2\n∫ a−1\nu∗\ndu u 6\n√\n(u4 − u40)(u6 − u6∗) , (4.2)",
+      "canonical_statement": "AreaAS = 2R3L2\n∫ a−1\nu∗\ndu u 6\n√\n(u4 − u40)(u6 − u6∗) , (4.2)",
+      "mathematical_statement": "AreaAS = 2R3L2\n∫ a−1\nu∗\ndu u 6\n√\n(u4 − u40)(u6 − u6∗) , (4.2)",
+      "dependencies": [
+        "n0026",
+        "n0024"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "条带宽 l、横向尺度 L；UV 截断 u∼a⁻¹。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "proof",
+          "start_line": 67,
+          "end_line": 86,
+          "start_offset": 1895,
+          "end_offset": 2331,
+          "text": "where h = 1 − u40/u4, u 0 = πT . For the straight belt AS,\nthe area is given by (putting the cut oﬀ u ∼ z−1 ∼ a)\nAreaAS = 2R3L2\n∫ a−1\nu∗\ndu u 6\n√\n(u4 − u40)(u6 − u6∗) , (4.2)\nA\nγA γB\nB\n(b)(a)\nhorizon\nboundary\nFIG. 3: (a) Minimal surfaces γA for various sizes of A. (b)\nγA and γB wrap the diﬀerent parts of the horizon.\nwhere u∗ satisﬁes l/2 =\n∫ ∞\nu∗ du[(u4 − u40)(u6/u6∗ − 1)]−1/2.\nEq. (4.2) contains the UV divergence ∼ a−2 as before.\n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 69,
+          "end_line": 74,
+          "start_offset": 2008,
+          "end_offset": 2070,
+          "text": "AreaAS = 2R3L2\n∫ a−1\nu∗\ndu u 6\n√\n(u4 − u40)(u6 − u6∗) , (4.2)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0028",
+      "label": "有限温度条带的热熵项",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "有限温度条带",
+      "source_text": "Sf inite ≃ π22 N 2T 3L2l = π2N 2T 32 × (Area of AS) .\n(4.3)\n",
+      "source_page": 4,
+      "source_statement": "Sf inite ≃ π22 N 2T 3L2l = π2N 2T 32 × (Area of AS) .\n(4.3)",
+      "canonical_statement": "Sf inite ≃ π22 N 2T 3L2l = π2N 2T 32 × (Area of AS) .\n(4.3)",
+      "mathematical_statement": "Sf inite ≃ π22 N 2T 3L2l = π2N 2T 32 × (Area of AS) .\n(4.3)",
+      "dependencies": [
+        "n0027",
+        "n0026",
+        "n0005"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "有限温度 AdS₅ 黑洞背景；条带宽度 l 较大，u_* 逼近 u_0；采用全息面积公式。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "proof",
+          "start_line": 87,
+          "end_line": 103,
+          "start_offset": 2331,
+          "end_offset": 3241,
+          "text": "As in the analogous computation of Wilson loops [25], we\nalso expect a term which is proportional to the area of\nA. Indeed, when l is large ( u∗ ∼ u0) we ﬁnd the constant\nterm ∼ π3R3L2lT 3. This leads to the ﬁnite part of SA\nSf inite ≃ π22 N 2T 3L2l = π2N 2T 32 × (Area of AS) .\n(4.3)\nWe can regard this entropy as a part of the Bekenstein-\nHawking entropy of black 5-branes [23], which is propor-\ntional to the area of horizon situated at u = u0. Thus we\ncan interpret the part (4.3) as a thermal entropy contri-\nbution to the total entanglement entropy at ﬁnite tem-\nperature. In our gravitational description, this part aris es\nbecause the minimal surface wraps a part of the black\nhole horizon (Fig. 3 (a)). If we expand the size of A until\nit coincides with the total system (in the global coordi-\nnate), γA wraps the horizon completely and SA becomes\nequal to the Bekenstein-Hawking entropy as expected.\n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 91,
+          "end_line": 92,
+          "start_offset": 2556,
+          "end_offset": 2616,
+          "text": "Sf inite ≃ π22 N 2T 3L2l = π2N 2T 32 × (Area of AS) .\n(4.3)\n"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_n0003",
+      "inputs": [],
+      "outputs": [
+        "n0003"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 1
+    },
+    {
+      "id": "e_n0005",
+      "inputs": [],
+      "outputs": [
+        "n0005"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 1
+    },
+    {
+      "id": "e_n0006",
+      "inputs": [],
+      "outputs": [
+        "n0006"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 2
+    },
+    {
+      "id": "e_n0007",
+      "inputs": [],
+      "outputs": [
+        "n0007"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 2
+    },
+    {
+      "id": "e_n0008",
+      "inputs": [],
+      "outputs": [
+        "n0008"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 2
+    },
+    {
+      "id": "e_n0009",
+      "inputs": [],
+      "outputs": [
+        "n0009"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 2
+    },
+    {
+      "id": "e_n0010",
+      "inputs": [
+        "n0009",
+        "n0006",
+        "n0005",
+        "n0008",
+        "n0003"
+      ],
+      "outputs": [
+        "n0010"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 2
+    },
+    {
+      "id": "e_n0013",
+      "inputs": [],
+      "outputs": [
+        "n0013"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 2
+    },
+    {
+      "id": "e_n0014",
+      "inputs": [
+        "n0013",
+        "n0005",
+        "n0006",
+        "n0003"
+      ],
+      "outputs": [
+        "n0014"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0018",
+      "inputs": [],
+      "outputs": [
+        "n0018"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0019",
+      "inputs": [
+        "n0005"
+      ],
+      "outputs": [
+        "n0019"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0020",
+      "inputs": [
+        "n0005"
+      ],
+      "outputs": [
+        "n0020"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0022",
+      "inputs": [
+        "n0019",
+        "n0020",
+        "n0005",
+        "n0023"
+      ],
+      "outputs": [
+        "n0022"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0023",
+      "inputs": [
+        "n0019",
+        "n0020",
+        "n0005"
+      ],
+      "outputs": [
+        "n0023"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0024",
+      "inputs": [],
+      "outputs": [
+        "n0024"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0026",
+      "inputs": [],
+      "outputs": [
+        "n0026"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0027",
+      "inputs": [
+        "n0026",
+        "n0024"
+      ],
+      "outputs": [
+        "n0027"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0028",
+      "inputs": [
+        "n0027",
+        "n0026",
+        "n0005"
+      ],
+      "outputs": [
+        "n0028"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 4
+    }
+  ]
+}

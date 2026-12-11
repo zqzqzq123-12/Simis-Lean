@@ -1,0 +1,1291 @@
+{
+  "title": "An Alternative to Compactification",
+  "nodes": [
+    {
+      "id": "n0003",
+      "label": "五维膜世界作用量",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "本文五维膜世界设定",
+      "source_text": "is\nS = Sgravity +Sbrane +Sbrane′\nSgravity =\n∫\nd4x\n∫\ndy\n√\n−G{−Λ + 2M 3R}\nSbrane =\n∫\nd4x√−gbrane{Vbrane + Lbrane}, (3)\nwhere R is the ﬁve-dimensional Ricci scalar made out of the ﬁve-dime nsional metric, GM N,\nand Λ and Vbrane are cosmological terms in the bulk and boundary respectivel y. The coupling\nto the branes and their ﬁelds and the related orbifold bounda ry conditions are described in\nRefs. [8](see also [4]). (The new coordinate y is rcφ in the coordinates of Ref. [8].)\n",
+      "source_page": 3,
+      "source_statement": "is\nS = Sgravity +Sbrane +Sbrane′\nSgravity =\n∫\nd4x\n∫\ndy\n√\n−G{−Λ + 2M 3R}\nSbrane =\n∫\nd4x√−gbrane{Vbrane + Lbrane}, (3)\nwhere R is the ﬁve-dimensional Ricci scalar made out of the ﬁve-dime nsional metric, GM N,\nand Λ and Vbrane are cosmological terms in the bulk and boundary respectivel y. The coupling\nto the branes and their ﬁelds and the related orbifold bounda ry conditions are described in\nRefs. [8](see also [4]). (The new coordinate y is rcφ in the coordinates of Ref. [8].)",
+      "canonical_statement": "is\nS = Sgravity +Sbrane +Sbrane′\nSgravity =\n∫\nd4x\n∫\ndy\n√\n−G{−Λ + 2M 3R}\nSbrane =\n∫\nd4x√−gbrane{Vbrane + Lbrane}, (3)\nwhere R is the ﬁve-dimensional Ricci scalar made out of the ﬁve-dime nsional metric, GM N,\nand Λ and Vbrane are cosmological terms in the bulk and boundary respectivel y. The coupling\nto the branes and their ﬁelds and the related orbifold bounda ry conditions are described in\nRefs. [8](see also [4]). (The new coordinate y is rcφ in the coordinates of Ref. [8].)",
+      "mathematical_statement": "is\nS = Sgravity +Sbrane +Sbrane′\nSgravity =\n∫\nd4x\n∫\ndy\n√\n−G{−Λ + 2M 3R}\nSbrane =\n∫\nd4x√−gbrane{Vbrane + Lbrane}, (3)\nwhere R is the ﬁve-dimensional Ricci scalar made out of the ﬁve-dime nsional metric, GM N,\nand Λ and Vbrane are cosmological terms in the bulk and boundary respectivel y. The coupling\nto the branes and their ﬁelds and the related orbifold bounda ry conditions are described in\nRefs. [8](see also [4]). (The new coordinate y is rcφ in the coordinates of Ref. [8].)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "单个正张力 3-膜嵌入五维体时空；另设远端边界膜以有限体积正则化，随后取其远离极限。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 20,
+          "end_line": 35,
+          "start_offset": 1610,
+          "end_offset": 2091,
+          "text": "is\nS = Sgravity +Sbrane +Sbrane′\nSgravity =\n∫\nd4x\n∫\ndy\n√\n−G{−Λ + 2M 3R}\nSbrane =\n∫\nd4x√−gbrane{Vbrane + Lbrane}, (3)\nwhere R is the ﬁve-dimensional Ricci scalar made out of the ﬁve-dime nsional metric, GM N,\nand Λ and Vbrane are cosmological terms in the bulk and boundary respectivel y. The coupling\nto the branes and their ﬁelds and the related orbifold bounda ry conditions are described in\nRefs. [8](see also [4]). (The new coordinate y is rcφ in the coordinates of Ref. [8].)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0004",
+      "label": "有限区间的背景解",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "有限区间的调谐 AdS 背景",
+      "source_text": "ds2 =e−2k|y|ηµνdxµdxν +dy2, (4)\n",
+      "source_page": 3,
+      "source_statement": "ds2 =e−2k|y|ηµνdxµdxν +dy2, (4)",
+      "canonical_statement": "ds2 =e−2k|y|ηµνdxµdxν +dy2, (4)",
+      "mathematical_statement": "ds2 =e−2k|y|ηµνdxµdxν +dy2, (4)",
+      "dependencies": [
+        "n0005",
+        "n0003",
+        "n0018"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "五维膜世界，额外坐标为 y，有限区间 0≤y≤πr_c；调谐条件由 source_2fd7f3599e9a82469a2b 表述。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "proof",
+          "start_line": 36,
+          "end_line": 44,
+          "start_offset": 2091,
+          "end_offset": 2736,
+          "text": "The solution to Einstein’s equations was derived in Ref. [8] and is\nds2 =e−2k|y|ηµνdxµdxν +dy2, (4)\nwhere 0 ≤y ≤πrc is the extra-dimensional coordinate and rc is essentially a compactiﬁcation\n“radius”. It can be identiﬁed as a slice of AdS5. The solution holds only when the boundary\nand bulk cosmological terms are related by\nVbrane = −Vbrane′ = 24M 3k, Λ = −24M 3k2, (5)\nwhich we assume from now on. We remind the reader that this con dition amounts to setting\nthe cosmological constant of the four-dimensional world to zero in this context, and we\nsimply accept this necessary ﬁne tuning without further exp lanation here. Notice that in the\n"
+        },
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 37,
+          "end_line": 37,
+          "start_offset": 2159,
+          "end_offset": 2191,
+          "text": "ds2 =e−2k|y|ηµνdxµdxν +dy2, (4)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0005",
+      "label": "调谐背景的宇宙学常数关系",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "本文调谐的 AdS 膜背景",
+      "source_text": "Vbrane = −Vbrane′ = 24M 3k, Λ = −24M 3k2, (5)\n",
+      "source_page": 3,
+      "source_statement": "Vbrane = −Vbrane′ = 24M 3k, Λ = −24M 3k2, (5)",
+      "canonical_statement": "Vbrane = −Vbrane′ = 24M 3k, Λ = −24M 3k2, (5)",
+      "mathematical_statement": "Vbrane = −Vbrane′ = 24M 3k, Λ = −24M 3k2, (5)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "五维膜世界作用量及有限区间 AdS 背景；参数为膜张力、五维引力尺度 M 和曲率尺度 k。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 41,
+          "end_line": 41,
+          "start_offset": 2418,
+          "end_offset": 2464,
+          "text": "Vbrane = −Vbrane′ = 24M 3k, Λ = −24M 3k2, (5)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0006",
+      "label": "零模的有效四维作用量",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "由背景约化所得的四维作用量",
+      "source_text": "Sef f ⊃\n∫\nd4x\n∫ πrc\n0\ndy 2M 3rce−2k|y|√g R, (6)\n",
+      "source_page": 4,
+      "source_statement": "Sef f ⊃\n∫\nd4x\n∫ πrc\n0\ndy 2M 3rce−2k|y|√g R, (6)",
+      "canonical_statement": "Sef f ⊃\n∫\nd4x\n∫ πrc\n0\ndy 2M 3rce−2k|y|√g R, (6)",
+      "mathematical_statement": "Sef f ⊃\n∫\nd4x\n∫ πrc\n0\ndy 2M 3rce−2k|y|√g R, (6)",
+      "dependencies": [
+        "n0003",
+        "n0004",
+        "n0005"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "采用式 (3) 的五维膜世界作用量及式 (4) 的翘曲背景；额外坐标满足 \\(0\\leq y\\leq \\pi r_c\\)。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "proof",
+          "start_line": 7,
+          "end_line": 20,
+          "start_offset": 477,
+          "end_offset": 1159,
+          "text": "We also review the derivation of the four-dimensional eﬀect ive Planck scale, MP l as given\nin Ref. [8]. The four-dimensional graviton zero mode follow s from the solution, Eq. (4), by\nreplacing the Minkowski metric by a four-dimensional metri c, gµν(x). It is described by an\neﬀective action following from substitution into Eq. (3),\nSef f ⊃\n∫\nd4x\n∫ πrc\n0\ndy 2M 3rce−2k|y|√g R, (6)\nwhere R denotes the four-dimensional Ricci scalar made out of gµν(x), in contrast to the\nﬁve-dimensional Ricci scalar, R, made out of GM N(x,y ). Because the eﬀective ﬁeld is four-\ndimensional, we can explicitly perform the y integral to obtain a purely four-dimensional\naction. From this we derive\n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 11,
+          "end_line": 16,
+          "start_offset": 812,
+          "end_offset": 860,
+          "text": "Sef f ⊃\n∫\nd4x\n∫ πrc\n0\ndy 2M 3rce−2k|y|√g R, (6)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0007",
+      "label": "四维普朗克尺度",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "有限区间及其无限区间极限",
+      "source_text": "M 2P l = 2M 3\n∫ πrc\n0\ndye−2k|y| = M 3\nk [1 −e−2krcπ]. (7)\n",
+      "source_page": 4,
+      "source_statement": "M 2P l = 2M 3\n∫ πrc\n0\ndye−2k|y| = M 3\nk [1 −e−2krcπ]. (7)",
+      "canonical_statement": "M 2P l = 2M 3\n∫ πrc\n0\ndye−2k|y| = M 3\nk [1 −e−2krcπ]. (7)",
+      "mathematical_statement": "M 2P l = 2M 3\n∫ πrc\n0\ndye−2k|y| = M 3\nk [1 −e−2krcπ]. (7)",
+      "dependencies": [
+        "n0006"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "背景度规为式 (4)，积分区间为 \\(0\\le y\\le \\pi r_c\\)，并采用文中调谐的膜世界设定。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "proof",
+          "start_line": 19,
+          "end_line": 29,
+          "start_offset": 1041,
+          "end_offset": 1515,
+          "text": "dimensional, we can explicitly perform the y integral to obtain a purely four-dimensional\naction. From this we derive\nM 2P l = 2M 3\n∫ πrc\n0\ndye−2k|y| = M 3\nk [1 −e−2krcπ]. (7)\nWe see that there is a well-deﬁned value for MP l, even in the rc → ∞ limit. This is a clue\nthat one can get a sensible eﬀective four-dimensional theor y, with the usual Newtonian force\nlaw, even in the inﬁnite radius limit, in sharp contrast to th e product-space expectation that\nM 2P l =M 3rcπ.\n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 21,
+          "end_line": 25,
+          "start_offset": 1159,
+          "end_offset": 1217,
+          "text": "M 2P l = 2M 3\n∫ πrc\n0\ndye−2k|y| = M 3\nk [1 −e−2krcπ]. (7)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0008",
+      "label": "张量涨落方程",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "无限区间极限中的张量涨落",
+      "source_text": "[\n−m2\n2 e2k|y| − 12∂2y − 2kδ(y) + 2k2\n]\nψ(y) = 0, (8)\n",
+      "source_page": 4,
+      "source_statement": "[\n−m2\n2 e2k|y| − 12∂2y − 2kδ(y) + 2k2\n]\nψ(y) = 0, (8)",
+      "canonical_statement": "[\n−m2\n2 e2k|y| − 12∂2y − 2kδ(y) + 2k2\n]\nψ(y) = 0, (8)",
+      "mathematical_statement": "[\n−m2\n2 e2k|y| − 12∂2y − 2kδ(y) + 2k2\n]\nψ(y) = 0, (8)",
+      "dependencies": [
+        "n0003",
+        "n0004",
+        "n0005"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "取调谐翘曲 AdS 背景、rc→∞；hμν=e^{-2k|y|}ημν+hμν(x,y)，分离变量 h=ψ(y)e^{ip·x}，p²=m²，采用给定规范和 orbifold 偶边界条件。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "proof",
+          "start_line": 35,
+          "end_line": 47,
+          "start_offset": 1958,
+          "end_offset": 2670,
+          "text": "We therefore perform a Kaluza-Klein reduction down to four- dimensions. To do this, we\nneed to do a separation of variables; we write h(x,y ) = ψ(y)eip·x, where p2 = m2 and m2\npermits a solution to the linearized equation of motion for t ensor ﬂuctuations following from\nEq. (3) expanded about Eq. (4):\n[\n−m2\n2 e2k|y| − 12∂2y − 2kδ(y) + 2k2\n]\nψ(y) = 0, (8)\nwhere the assumed orbifold boundary conditions tell us to co nsider only even functions of y.\nThe eﬀect of the regulator brane will be considered later; he re it has been taken to inﬁnity.\nThe µν indices are the same in all terms if we work in the gauge where ∂µhµν =hµµ = 0, so\nthey are omitted. Here m is the four-dimensional mass of the KK excitation.\n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 39,
+          "end_line": 43,
+          "start_offset": 2261,
+          "end_offset": 2315,
+          "text": "[\n−m2\n2 e2k|y| − 12∂2y − 2kδ(y) + 2k2\n]\nψ(y) = 0, (8)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0009",
+      "label": "张量涨落的 Schrödinger 型谱方程",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "本文 AdS 背景上的 KK 谱",
+      "source_text": "[\n−12∂2z +V (z)] ˆψ(z) = m2 ˆψ, (9)\n",
+      "source_page": 5,
+      "source_statement": "[\n−12∂2z +V (z)] ˆψ(z) = m2 ˆψ, (9)",
+      "canonical_statement": "[\n−12∂2z +V (z)] ˆψ(z) = m2 ˆψ, (9)",
+      "mathematical_statement": "[\n−12∂2z +V (z)] ˆψ(z) = m2 ˆψ, (9)",
+      "dependencies": [
+        "n0008"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "无限区间极限；采用偶函数轨道边界条件，定义 z=sgn(y)(e^{k|y|}-1)/k，并重定义涨落波函数。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "proof",
+          "start_line": 35,
+          "end_line": 52,
+          "start_offset": 1958,
+          "end_offset": 2850,
+          "text": "We therefore perform a Kaluza-Klein reduction down to four- dimensions. To do this, we\nneed to do a separation of variables; we write h(x,y ) = ψ(y)eip·x, where p2 = m2 and m2\npermits a solution to the linearized equation of motion for t ensor ﬂuctuations following from\nEq. (3) expanded about Eq. (4):\n[\n−m2\n2 e2k|y| − 12∂2y − 2kδ(y) + 2k2\n]\nψ(y) = 0, (8)\nwhere the assumed orbifold boundary conditions tell us to co nsider only even functions of y.\nThe eﬀect of the regulator brane will be considered later; he re it has been taken to inﬁnity.\nThe µν indices are the same in all terms if we work in the gauge where ∂µhµν =hµµ = 0, so\nthey are omitted. Here m is the four-dimensional mass of the KK excitation.\nIt is more convenient to put the above equation into the form o f an analog non-relativistic\nquantum mechanics problem by making a change of variables, z ≡ sgn(y)\n(\nek|y| − 1)/k,\n3"
+        },
+        {
+          "page": 5,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 6,
+          "start_offset": 0,
+          "end_offset": 150,
+          "text": "ˆψ(z) ≡ψ(y)ek|y|/2, ˆh(x,z ) ≡h(x,y )ek|y|/2. Eq. (8) then reads\n[\n−12∂2z +V (z)] ˆψ(z) = m2 ˆψ, (9)\nwhere\nV (z) = 15k2\n8(k|z| + 1)2 − 3k2 δ(z). (10)\n"
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 3,
+          "start_offset": 65,
+          "end_offset": 101,
+          "text": "[\n−12∂2z +V (z)] ˆψ(z) = m2 ˆψ, (9)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0010",
+      "label": "Schrödinger 型 KK 方程",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "本文 AdS 背景上的 KK 谱",
+      "source_text": "where\nV (z) = 15k2\n8(k|z| + 1)2 − 3k2 δ(z). (10)\n",
+      "source_page": 5,
+      "source_statement": "where\nV (z) = 15k2\n8(k|z| + 1)2 − 3k2 δ(z). (10)",
+      "canonical_statement": "where\nV (z) = 15k2\n8(k|z| + 1)2 − 3k2 δ(z). (10)",
+      "mathematical_statement": "where\nV (z) = 15k2\n8(k|z| + 1)2 − 3k2 δ(z). (10)",
+      "dependencies": [
+        "n0008"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "无限第五维极限；使用式 (8) 的张量涨落方程，并令 z=sgn(y)(e^{k|y|}-1)/k、\\hat\\psi(z)=\\psi(y)e^{k|y|/2}。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "proof",
+          "start_line": 48,
+          "end_line": 52,
+          "start_offset": 2670,
+          "end_offset": 2850,
+          "text": "It is more convenient to put the above equation into the form o f an analog non-relativistic\nquantum mechanics problem by making a change of variables, z ≡ sgn(y)\n(\nek|y| − 1)/k,\n3"
+        },
+        {
+          "page": 5,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 6,
+          "start_offset": 0,
+          "end_offset": 150,
+          "text": "ˆψ(z) ≡ψ(y)ek|y|/2, ˆh(x,z ) ≡h(x,y )ek|y|/2. Eq. (8) then reads\n[\n−12∂2z +V (z)] ˆψ(z) = m2 ˆψ, (9)\nwhere\nV (z) = 15k2\n8(k|z| + 1)2 − 3k2 δ(z). (10)\n"
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 4,
+          "end_line": 6,
+          "start_offset": 101,
+          "end_offset": 150,
+          "text": "where\nV (z) = 15k2\n8(k|z| + 1)2 − 3k2 δ(z). (10)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0013",
+      "label": "贝塞尔函数的大参数渐近式",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "连续模大参数渐近分析",
+      "source_text": "√zJ2(mz) ∼\n√\n2\nπm cos(mz − 54π), √zY2(mz) ∼\n√\n2\nπm sin(mz − 54π). (13)\n",
+      "source_page": 5,
+      "source_statement": "√zJ2(mz) ∼\n√\n2\nπm cos(mz − 54π), √zY2(mz) ∼\n√\n2\nπm sin(mz − 54π). (13)",
+      "canonical_statement": "√zJ2(mz) ∼\n√\n2\nπm cos(mz − 54π), √zY2(mz) ∼\n√\n2\nπm sin(mz − 54π). (13)",
+      "mathematical_statement": "√zJ2(mz) ∼\n√\n2\nπm cos(mz − 54π), √zY2(mz) ∼\n√\n2\nπm sin(mz − 54π). (13)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "m z 为大参数；公式中的贝塞尔函数及变量沿用本文连续 KK 模记号。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 28,
+          "end_line": 34,
+          "start_offset": 1703,
+          "end_offset": 1774,
+          "text": "√zJ2(mz) ∼\n√\n2\nπm cos(mz − 54π), √zY2(mz) ∼\n√\n2\nπm sin(mz − 54π). (13)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0014",
+      "label": "调节膜处的边界条件",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "有限体积正则化",
+      "source_text": "∂z ˆψ(zc) = − 3k2(kzc + 1) ˆψ(zc). (14)\n",
+      "source_page": 5,
+      "source_statement": "∂z ˆψ(zc) = − 3k2(kzc + 1) ˆψ(zc). (14)",
+      "canonical_statement": "∂z ˆψ(zc) = − 3k2(kzc + 1) ˆψ(zc). (14)",
+      "mathematical_statement": "∂z ˆψ(zc) = − 3k2(kzc + 1) ˆψ(zc). (14)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "有限区间调节设置，z_c=(e^{kπr_c}-1)/k；边界条件作用于波函数 \\hat\\psi。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 37,
+          "end_line": 37,
+          "start_offset": 1946,
+          "end_offset": 1986,
+          "text": "∂z ˆψ(zc) = − 3k2(kzc + 1) ˆψ(zc). (14)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0015",
+      "label": "连续模交换的静态势",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "无限第五维的膜上静态势",
+      "source_text": "Having found the KK spectrum of the eﬀective four-dimension al theory, we can now\ncompute the non-relativistic gravitational potential bet ween two particles of mass m1 and\nm2 on our brane at z = 0, that is the static potential generated by exchange of the zero-mode\nand continuum Kaluza-Klein mode propagators. It is\nV (r) ∼GN\nm1m2\nr +\n∫ ∞\n0\ndmGN\nk\nm1m2e−mr\nr\nm\nk. (15)\nNote there is a Yukawa exponential suppression in the massive Green’s functions for m> 1/r,\nand the extra power of m/k arises from the suppression of continuum wavefunctions at z = 0\nfollowing from Eq. (11), discussed above. The coupling GN/k in the second term is nothing\nbut the fundamental coupling of gravity, 1/M3, by Eq. (7). Therefore, the potential behaves\n",
+      "source_page": 6,
+      "source_statement": "Having found the KK spectrum of the eﬀective four-dimension al theory, we can now\ncompute the non-relativistic gravitational potential bet ween two particles of mass m1 and\nm2 on our brane at z = 0, that is the static potential generated by exchange of the zero-mode\nand continuum Kaluza-Klein mode propagators. It is\nV (r) ∼GN\nm1m2\nr +\n∫ ∞\n0\ndmGN\nk\nm1m2e−mr\nr\nm\nk. (15)\nNote there is a Yukawa exponential suppression in the massive Green’s functions for m> 1/r,\nand the extra power of m/k arises from the suppression of continuum wavefunctions at z = 0\nfollowing from Eq. (11), discussed above. The coupling GN/k in the second term is nothing\nbut the fundamental coupling of gravity, 1/M3, by Eq. (7). Therefore, the potential behaves",
+      "canonical_statement": "Having found the KK spectrum of the eﬀective four-dimension al theory, we can now\ncompute the non-relativistic gravitational potential bet ween two particles of mass m1 and\nm2 on our brane at z = 0, that is the static potential generated by exchange of the zero-mode\nand continuum Kaluza-Klein mode propagators. It is\nV (r) ∼GN\nm1m2\nr +\n∫ ∞\n0\ndmGN\nk\nm1m2e−mr\nr\nm\nk. (15)\nNote there is a Yukawa exponential suppression in the massive Green’s functions for m> 1/r,\nand the extra power of m/k arises from the suppression of continuum wavefunctions at z = 0\nfollowing from Eq. (11), discussed above. The coupling GN/k in the second term is nothing\nbut the fundamental coupling of gravity, 1/M3, by Eq. (7). Therefore, the potential behaves",
+      "mathematical_statement": "Having found the KK spectrum of the eﬀective four-dimension al theory, we can now\ncompute the non-relativistic gravitational potential bet ween two particles of mass m1 and\nm2 on our brane at z = 0, that is the static potential generated by exchange of the zero-mode\nand continuum Kaluza-Klein mode propagators. It is\nV (r) ∼GN\nm1m2\nr +\n∫ ∞\n0\ndmGN\nk\nm1m2e−mr\nr\nm\nk. (15)\nNote there is a Yukawa exponential suppression in the massive Green’s functions for m> 1/r,\nand the extra power of m/k arises from the suppression of continuum wavefunctions at z = 0\nfollowing from Eq. (11), discussed above. The coupling GN/k in the second term is nothing\nbut the fundamental coupling of gravity, 1/M3, by Eq. (7). Therefore, the potential behaves",
+      "dependencies": [
+        "n0007",
+        "n0019",
+        "n0020",
+        "n0029",
+        "n0028",
+        "n0018",
+        "n0026"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "采用调谐 AdS 膜背景，取有限区间调节后令额外维无限；测度为连续谱的 dm。",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "proof",
+          "start_line": 25,
+          "end_line": 53,
+          "start_offset": 1983,
+          "end_offset": 3131,
+          "text": "Having found the KK spectrum of the eﬀective four-dimension al theory, we can now\ncompute the non-relativistic gravitational potential bet ween two particles of mass m1 and\nm2 on our brane at z = 0, that is the static potential generated by exchange of the zero-mode\nand continuum Kaluza-Klein mode propagators. It is\nV (r) ∼GN\nm1m2\nr +\n∫ ∞\n0\ndmGN\nk\nm1m2e−mr\nr\nm\nk. (15)\nNote there is a Yukawa exponential suppression in the massive Green’s functions for m> 1/r,\nand the extra power of m/k arises from the suppression of continuum wavefunctions at z = 0\nfollowing from Eq. (11), discussed above. The coupling GN/k in the second term is nothing\nbut the fundamental coupling of gravity, 1/M3, by Eq. (7). Therefore, the potential behaves\nas\nV (r) = GN\nm1m2\nr\n(\n1 + 1r2k2 ) (16)\nThis is why our theory produces an eﬀective four-dimensiona l theory of gravity . The leading\nterm due to the bound state mode is the usual Newtonian potent ial; the KK modes generate\nan extremely suppressed correction term, for k taking the expected value of order the funda-\nmental Planck scale and r of the size tested with gravity. Furthermore, since our prop agators\n"
+        },
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 25,
+          "end_line": 43,
+          "start_offset": 1983,
+          "end_offset": 2719,
+          "text": "Having found the KK spectrum of the eﬀective four-dimension al theory, we can now\ncompute the non-relativistic gravitational potential bet ween two particles of mass m1 and\nm2 on our brane at z = 0, that is the static potential generated by exchange of the zero-mode\nand continuum Kaluza-Klein mode propagators. It is\nV (r) ∼GN\nm1m2\nr +\n∫ ∞\n0\ndmGN\nk\nm1m2e−mr\nr\nm\nk. (15)\nNote there is a Yukawa exponential suppression in the massive Green’s functions for m> 1/r,\nand the extra power of m/k arises from the suppression of continuum wavefunctions at z = 0\nfollowing from Eq. (11), discussed above. The coupling GN/k in the second term is nothing\nbut the fundamental coupling of gravity, 1/M3, by Eq. (7). Therefore, the potential behaves\n"
+        }
+      ]
+    },
+    {
+      "id": "n0016",
+      "label": "Newton 势的相对修正",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "膜上静态引力势",
+      "source_text": "as\nV (r) = GN\nm1m2\nr\n(\n1 + 1r2k2 ) (16)\n",
+      "source_page": 6,
+      "source_statement": "as\nV (r) = GN\nm1m2\nr\n(\n1 + 1r2k2 ) (16)",
+      "canonical_statement": "as\nV (r) = GN\nm1m2\nr\n(\n1 + 1r2k2 ) (16)",
+      "mathematical_statement": "as\nV (r) = GN\nm1m2\nr\n(\n1 + 1r2k2 ) (16)",
+      "dependencies": [
+        "n0015",
+        "n0007"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "k 取高维引力基本尺度量级；r 为实验检验距离。",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "proof",
+          "start_line": 40,
+          "end_line": 53,
+          "start_offset": 2354,
+          "end_offset": 3131,
+          "text": "Note there is a Yukawa exponential suppression in the massive Green’s functions for m> 1/r,\nand the extra power of m/k arises from the suppression of continuum wavefunctions at z = 0\nfollowing from Eq. (11), discussed above. The coupling GN/k in the second term is nothing\nbut the fundamental coupling of gravity, 1/M3, by Eq. (7). Therefore, the potential behaves\nas\nV (r) = GN\nm1m2\nr\n(\n1 + 1r2k2 ) (16)\nThis is why our theory produces an eﬀective four-dimensiona l theory of gravity . The leading\nterm due to the bound state mode is the usual Newtonian potent ial; the KK modes generate\nan extremely suppressed correction term, for k taking the expected value of order the funda-\nmental Planck scale and r of the size tested with gravity. Furthermore, since our prop agators\n"
+        },
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 44,
+          "end_line": 49,
+          "start_offset": 2719,
+          "end_offset": 2759,
+          "text": "as\nV (r) = GN\nm1m2\nr\n(\n1 + 1r2k2 ) (16)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0017",
+      "label": "低能过程几乎不进入强耦合区",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "无限第五维的低能膜上过程",
+      "source_text": "S ⊃\n∫\nd4x\n∫\ndz\n√\n−GR ⊃\n∫\nd4x\n∫\ndzz 3/2 ˆhµν(x,z )∂µˆhαβ(x,z )∂ν ˆhαβ(x,z )MP l . (17)\n",
+      "source_page": 7,
+      "source_statement": "S ⊃\n∫\nd4x\n∫\ndz\n√\n−GR ⊃\n∫\nd4x\n∫\ndzz 3/2 ˆhµν(x,z )∂µˆhαβ(x,z )∂ν ˆhαβ(x,z )MP l . (17)",
+      "canonical_statement": "S ⊃\n∫\nd4x\n∫\ndz\n√\n−GR ⊃\n∫\nd4x\n∫\ndzz 3/2 ˆhµν(x,z )∂µˆhαβ(x,z )∂ν ˆhαβ(x,z )MP l . (17)",
+      "mathematical_statement": "S ⊃\n∫\nd4x\n∫\ndz\n√\n−GR ⊃\n∫\nd4x\n∫\ndzz 3/2 ˆhµν(x,z )∂µˆhαβ(x,z )∂ν ˆhαβ(x,z )MP l . (17)",
+      "dependencies": [
+        "n0018",
+        "n0020"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "无限第五维的调谐 AdS 膜设定；低能过程的能量不超过 TeV 量级。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 29,
+          "end_line": 33,
+          "start_offset": 2449,
+          "end_offset": 2896,
+          "text": "We will now show that for any ﬁnite energy, the graviton self- coupling gets large at\nan energy-dependent value of the coordinate z. Subsequently, we will demonstrate that\nﬂuctuations originating on the brane in low-energy process es have only a small probability\nto get to this large z. Graviton emission and the associated missing energy can be bounded\nwithin the framework of the low-energy eﬀective theory, and we will argue that it is small.\n"
+        },
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 40,
+          "end_line": 51,
+          "start_offset": 3358,
+          "end_offset": 3493,
+          "text": "The leading term giving the graviton coupling is\nS ⊃\n∫\nd4x\n∫\ndz\n√\n−GR ⊃\n∫\nd4x\n∫\ndzz 3/2 ˆhµν(x,z )∂µˆhαβ(x,z )∂ν ˆhαβ(x,z )MP l . (17)\n"
+        },
+        {
+          "page": 8,
+          "role": "proof",
+          "start_line": 23,
+          "end_line": 34,
+          "start_offset": 1899,
+          "end_offset": 2988,
+          "text": "timate. By Eq. (17), ﬁve-dimensional gravitational ﬂuctua tions have couplings of order\nEnergy.z3/2/MP l. We presently only perform experiments at energies of order a TeV or\nless. In order for gravitational ﬂuctuations emerging from such processes to be coupled\nmore strongly than the percent level for example, they must e scape out to z > 109. Now,\nas we saw, there is negligible probability for low-energy br ane processes to directly create\ncontinuum KK modes, they will almost exclusively result in m assless gravitons (possibly oﬀ-\nshell). So our problem reduces to ﬁnding the probability for these massless gravitons to be\natz >109. Consulting the massless graviton’s wavefunction, this pr obability is 10 −18! Thus,\nwhile low-energy brane processes can lead to strong gravitational interactions at large z, not\ncaptured by weakly coupled eﬀective ﬁeld theory, they almos t never do. With almost unit\nprobability, low-energy brane processes interact with the massless graviton mode according\nto an eﬀective four-dimensional general relativity, witho ut exciting continuum KK modes.\n"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 41,
+          "end_line": 51,
+          "start_offset": 3407,
+          "end_offset": 3493,
+          "text": "S ⊃\n∫\nd4x\n∫\ndz\n√\n−GR ⊃\n∫\nd4x\n∫\ndzz 3/2 ˆhµν(x,z )∂µˆhαβ(x,z )∂ν ˆhαβ(x,z )MP l . (17)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0018",
+      "label": "正张力膜与调谐背景设定",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "本文调谐的 AdS 膜背景",
+      "source_text": "The set-up for our theory is a single 3-brane with positive te nsion, embedded in a ﬁve-\ndimensional bulk spacetime. In order to carefully quantize the system, and treat the non-\nnormalizable modes which will appear in the Kaluza-Klein re duction, we choose to ﬁrst work\nin a ﬁnite volume by introducing another brane at a distance πrc from the brane of interest,\nand taking the branes to be the boundaries of a ﬁnite ﬁfth dime nsion. We will eventually\ntake this second brane to inﬁnity, thereby removing it from t he physical set-up. Analogous\ndomain walls were discussed in Ref. [11] and references ther ein. The action for our system\n",
+      "source_page": 3,
+      "source_statement": "The set-up for our theory is a single 3-brane with positive te nsion, embedded in a ﬁve-\ndimensional bulk spacetime. In order to carefully quantize the system, and treat the non-\nnormalizable modes which will appear in the Kaluza-Klein re duction, we choose to ﬁrst work\nin a ﬁnite volume by introducing another brane at a distance πrc from the brane of interest,\nand taking the branes to be the boundaries of a ﬁnite ﬁfth dime nsion. We will eventually\ntake this second brane to inﬁnity, thereby removing it from t he physical set-up. Analogous\ndomain walls were discussed in Ref. [11] and references ther ein. The action for our system\nwhere 0 ≤y ≤πrc is the extra-dimensional coordinate and rc is essentially a compactiﬁcation\n“radius”. It can be identiﬁed as a slice of AdS5. The solution holds only when the boundary\nand bulk cosmological terms are related by\nVbrane = −Vbrane′ = 24M 3k, Λ = −24M 3k2, (5)\nwhich we assume from now on. We remind the reader that this con dition amounts to setting\nthe cosmological constant of the four-dimensional world to zero in this context, and we\nsimply accept this necessary ﬁne tuning without further exp lanation here. Notice that in the\n2\nClearly, the rc → ∞ limit gives rise to a theory with a semi-inﬁnite extra dimens ion.\nHowever, we were initially interested in studying a theory w ithout the orbifold boundary\ncondition, that is a theory with inﬁnite extent in both the po sitive and negative z direction.\nIt is trivial to extend the set-up we have studied to a fully in ﬁnite extra dimension by allowing\neven and odd functions of z rather than the restriction to purely even functions demand ed\nby the orbifold conditions. From now on we will consider this to be the case. However,\nwe will make use of the density of states we have found by the st udy of the ﬁnite volume\nsituation.",
+      "canonical_statement": "The set-up for our theory is a single 3-brane with positive te nsion, embedded in a ﬁve-\ndimensional bulk spacetime. In order to carefully quantize the system, and treat the non-\nnormalizable modes which will appear in the Kaluza-Klein re duction, we choose to ﬁrst work\nin a ﬁnite volume by introducing another brane at a distance πrc from the brane of interest,\nand taking the branes to be the boundaries of a ﬁnite ﬁfth dime nsion. We will eventually\ntake this second brane to inﬁnity, thereby removing it from t he physical set-up. Analogous\ndomain walls were discussed in Ref. [11] and references ther ein. The action for our system\nwhere 0 ≤y ≤πrc is the extra-dimensional coordinate and rc is essentially a compactiﬁcation\n“radius”. It can be identiﬁed as a slice of AdS5. The solution holds only when the boundary\nand bulk cosmological terms are related by\nVbrane = −Vbrane′ = 24M 3k, Λ = −24M 3k2, (5)\nwhich we assume from now on. We remind the reader that this con dition amounts to setting\nthe cosmological constant of the four-dimensional world to zero in this context, and we\nsimply accept this necessary ﬁne tuning without further exp lanation here. Notice that in the\n2\nClearly, the rc → ∞ limit gives rise to a theory with a semi-inﬁnite extra dimens ion.\nHowever, we were initially interested in studying a theory w ithout the orbifold boundary\ncondition, that is a theory with inﬁnite extent in both the po sitive and negative z direction.\nIt is trivial to extend the set-up we have studied to a fully in ﬁnite extra dimension by allowing\neven and odd functions of z rather than the restriction to purely even functions demand ed\nby the orbifold conditions. From now on we will consider this to be the case. However,\nwe will make use of the density of states we have found by the st udy of the ﬁnite volume\nsituation.",
+      "mathematical_statement": "The set-up for our theory is a single 3-brane with positive te nsion, embedded in a ﬁve-\ndimensional bulk spacetime. In order to carefully quantize the system, and treat the non-\nnormalizable modes which will appear in the Kaluza-Klein re duction, we choose to ﬁrst work\nin a ﬁnite volume by introducing another brane at a distance πrc from the brane of interest,\nand taking the branes to be the boundaries of a ﬁnite ﬁfth dime nsion. We will eventually\ntake this second brane to inﬁnity, thereby removing it from t he physical set-up. Analogous\ndomain walls were discussed in Ref. [11] and references ther ein. The action for our system\nwhere 0 ≤y ≤πrc is the extra-dimensional coordinate and rc is essentially a compactiﬁcation\n“radius”. It can be identiﬁed as a slice of AdS5. The solution holds only when the boundary\nand bulk cosmological terms are related by\nVbrane = −Vbrane′ = 24M 3k, Λ = −24M 3k2, (5)\nwhich we assume from now on. We remind the reader that this con dition amounts to setting\nthe cosmological constant of the four-dimensional world to zero in this context, and we\nsimply accept this necessary ﬁne tuning without further exp lanation here. Notice that in the\n2\nClearly, the rc → ∞ limit gives rise to a theory with a semi-inﬁnite extra dimens ion.\nHowever, we were initially interested in studying a theory w ithout the orbifold boundary\ncondition, that is a theory with inﬁnite extent in both the po sitive and negative z direction.\nIt is trivial to extend the set-up we have studied to a fully in ﬁnite extra dimension by allowing\neven and odd functions of z rather than the restriction to purely even functions demand ed\nby the orbifold conditions. From now on we will consider this to be the case. However,\nwe will make use of the density of states we have found by the st udy of the ﬁnite volume\nsituation.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "有限区间调谐关系为 Vbrane = −Vbrane′ = 24M^3k、Λ = −24M^3k^2；随后取 rc→∞ 并扩展为双侧无限额外维。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 13,
+          "end_line": 19,
+          "start_offset": 972,
+          "end_offset": 1610,
+          "text": "The set-up for our theory is a single 3-brane with positive te nsion, embedded in a ﬁve-\ndimensional bulk spacetime. In order to carefully quantize the system, and treat the non-\nnormalizable modes which will appear in the Kaluza-Klein re duction, we choose to ﬁrst work\nin a ﬁnite volume by introducing another brane at a distance πrc from the brane of interest,\nand taking the branes to be the boundaries of a ﬁnite ﬁfth dime nsion. We will eventually\ntake this second brane to inﬁnity, thereby removing it from t he physical set-up. Analogous\ndomain walls were discussed in Ref. [11] and references ther ein. The action for our system\n"
+        },
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 38,
+          "end_line": 45,
+          "start_offset": 2191,
+          "end_offset": 2737,
+          "text": "where 0 ≤y ≤πrc is the extra-dimensional coordinate and rc is essentially a compactiﬁcation\n“radius”. It can be identiﬁed as a slice of AdS5. The solution holds only when the boundary\nand bulk cosmological terms are related by\nVbrane = −Vbrane′ = 24M 3k, Λ = −24M 3k2, (5)\nwhich we assume from now on. We remind the reader that this con dition amounts to setting\nthe cosmological constant of the four-dimensional world to zero in this context, and we\nsimply accept this necessary ﬁne tuning without further exp lanation here. Notice that in the\n2"
+        },
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 17,
+          "end_line": 24,
+          "start_offset": 1332,
+          "end_offset": 1983,
+          "text": "Clearly, the rc → ∞ limit gives rise to a theory with a semi-inﬁnite extra dimens ion.\nHowever, we were initially interested in studying a theory w ithout the orbifold boundary\ncondition, that is a theory with inﬁnite extent in both the po sitive and negative z direction.\nIt is trivial to extend the set-up we have studied to a fully in ﬁnite extra dimension by allowing\neven and odd functions of z rather than the restriction to purely even functions demand ed\nby the orbifold conditions. From now on we will consider this to be the case. However,\nwe will make use of the density of states we have found by the st udy of the ﬁnite volume\nsituation.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0019",
+      "label": "局域化零模与连续 KK 谱",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "本文 AdS 背景上的 KK 张量谱",
+      "source_text": "Much can be understood from the general shape of this analog n on-relativistic potential.\nFirst, the δ-function supports a single normalizable bound state mode; the remaining\neigenstates are continuum modes. We have already discussed the role of the bound state\nmode as the massless graviton of the eﬀective four-dimensio nal theory. With the explicit\nform of the KK “potential”, we can also understand the proper ties of the continuum modes.\nFirst, since the potential falls oﬀ to zero as |z| → ∞ , there is no gap, and the continuum\nmodes asymptote to plane waves. Furthermore, the amplitude s of the continuum modes is\nsuppressed near the origin, due to the potential barrier nea r z = 0. Finally, the continuum\nKK states have all possible m2> 0.\nThe precise continuum modes are given in terms of Bessel func tions, and are a linear\ncombination of (|z|+1/k)1/2Y2(m(|z|+1/k)) and (|z|+1/k)1/2J2(m(|z|+1/k)). The zero mode\nwavefunction follows (after changing variables) from Eq. ( 4), ˆψ0(z) = k−1(k|z| + 1)−3/2.1 We\n",
+      "source_page": 5,
+      "source_statement": "given by the eigenvalues of Eq. (2). It is useful to note that E q. (2) takes the form of\nan analog non-relativistic quantum mechanics problem. If t here is a zero-mode (which is\nguaranteed if the background preserves four-dimensional P oincare-invariance) which is also\na normalizable state in the spectrum of Eq. (2), it is the wave function associated with the\nfour-dimensional graviton. This state is indeed a bound sta te and falls oﬀ rapidly away from\nthe brane.\nMuch can be understood from the general shape of this analog n on-relativistic potential.\nFirst, the δ-function supports a single normalizable bound state mode; the remaining\neigenstates are continuum modes. We have already discussed the role of the bound state\nmode as the massless graviton of the eﬀective four-dimensio nal theory. With the explicit\nform of the KK “potential”, we can also understand the proper ties of the continuum modes.\nFirst, since the potential falls oﬀ to zero as |z| → ∞ , there is no gap, and the continuum\nmodes asymptote to plane waves. Furthermore, the amplitude s of the continuum modes is\nsuppressed near the origin, due to the potential barrier nea r z = 0. Finally, the continuum\nKK states have all possible m2> 0.\nThe precise continuum modes are given in terms of Bessel func tions, and are a linear\ncombination of (|z|+1/k)1/2Y2(m(|z|+1/k)) and (|z|+1/k)1/2J2(m(|z|+1/k)). The zero mode\nwavefunction follows (after changing variables) from Eq. ( 4), ˆψ0(z) = k−1(k|z| + 1)−3/2.1 We",
+      "canonical_statement": "given by the eigenvalues of Eq. (2). It is useful to note that E q. (2) takes the form of\nan analog non-relativistic quantum mechanics problem. If t here is a zero-mode (which is\nguaranteed if the background preserves four-dimensional P oincare-invariance) which is also\na normalizable state in the spectrum of Eq. (2), it is the wave function associated with the\nfour-dimensional graviton. This state is indeed a bound sta te and falls oﬀ rapidly away from\nthe brane.\nMuch can be understood from the general shape of this analog n on-relativistic potential.\nFirst, the δ-function supports a single normalizable bound state mode; the remaining\neigenstates are continuum modes. We have already discussed the role of the bound state\nmode as the massless graviton of the eﬀective four-dimensio nal theory. With the explicit\nform of the KK “potential”, we can also understand the proper ties of the continuum modes.\nFirst, since the potential falls oﬀ to zero as |z| → ∞ , there is no gap, and the continuum\nmodes asymptote to plane waves. Furthermore, the amplitude s of the continuum modes is\nsuppressed near the origin, due to the potential barrier nea r z = 0. Finally, the continuum\nKK states have all possible m2> 0.\nThe precise continuum modes are given in terms of Bessel func tions, and are a linear\ncombination of (|z|+1/k)1/2Y2(m(|z|+1/k)) and (|z|+1/k)1/2J2(m(|z|+1/k)). The zero mode\nwavefunction follows (after changing variables) from Eq. ( 4), ˆψ0(z) = k−1(k|z| + 1)−3/2.1 We",
+      "mathematical_statement": "given by the eigenvalues of Eq. (2). It is useful to note that E q. (2) takes the form of\nan analog non-relativistic quantum mechanics problem. If t here is a zero-mode (which is\nguaranteed if the background preserves four-dimensional P oincare-invariance) which is also\na normalizable state in the spectrum of Eq. (2), it is the wave function associated with the\nfour-dimensional graviton. This state is indeed a bound sta te and falls oﬀ rapidly away from\nthe brane.\nMuch can be understood from the general shape of this analog n on-relativistic potential.\nFirst, the δ-function supports a single normalizable bound state mode; the remaining\neigenstates are continuum modes. We have already discussed the role of the bound state\nmode as the massless graviton of the eﬀective four-dimensio nal theory. With the explicit\nform of the KK “potential”, we can also understand the proper ties of the continuum modes.\nFirst, since the potential falls oﬀ to zero as |z| → ∞ , there is no gap, and the continuum\nmodes asymptote to plane waves. Furthermore, the amplitude s of the continuum modes is\nsuppressed near the origin, due to the potential barrier nea r z = 0. Finally, the continuum\nKK states have all possible m2> 0.\nThe precise continuum modes are given in terms of Bessel func tions, and are a linear\ncombination of (|z|+1/k)1/2Y2(m(|z|+1/k)) and (|z|+1/k)1/2J2(m(|z|+1/k)). The zero mode\nwavefunction follows (after changing variables) from Eq. ( 4), ˆψ0(z) = k−1(k|z| + 1)−3/2.1 We",
+      "dependencies": [
+        "n0009",
+        "n0010",
+        "n0008",
+        "n0004",
+        "n0005"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "本文调谐 AdS 背景及无限第五维极限；张量模取 orbifold 偶函数，谱方程使用 z 坐标。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 7,
+          "end_line": 18,
+          "start_offset": 150,
+          "end_offset": 1169,
+          "text": "Much can be understood from the general shape of this analog n on-relativistic potential.\nFirst, the δ-function supports a single normalizable bound state mode; the remaining\neigenstates are continuum modes. We have already discussed the role of the bound state\nmode as the massless graviton of the eﬀective four-dimensio nal theory. With the explicit\nform of the KK “potential”, we can also understand the proper ties of the continuum modes.\nFirst, since the potential falls oﬀ to zero as |z| → ∞ , there is no gap, and the continuum\nmodes asymptote to plane waves. Furthermore, the amplitude s of the continuum modes is\nsuppressed near the origin, due to the potential barrier nea r z = 0. Finally, the continuum\nKK states have all possible m2> 0.\nThe precise continuum modes are given in terms of Bessel func tions, and are a linear\ncombination of (|z|+1/k)1/2Y2(m(|z|+1/k)) and (|z|+1/k)1/2J2(m(|z|+1/k)). The zero mode\nwavefunction follows (after changing variables) from Eq. ( 4), ˆψ0(z) = k−1(k|z| + 1)−3/2.1 We\n"
+        },
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 6,
+          "start_offset": 0,
+          "end_offset": 469,
+          "text": "given by the eigenvalues of Eq. (2). It is useful to note that E q. (2) takes the form of\nan analog non-relativistic quantum mechanics problem. If t here is a zero-mode (which is\nguaranteed if the background preserves four-dimensional P oincare-invariance) which is also\na normalizable state in the spectrum of Eq. (2), it is the wave function associated with the\nfour-dimensional graviton. This state is indeed a bound sta te and falls oﬀ rapidly away from\nthe brane.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0020",
+      "label": "连续 KK 模在膜上的耦合受抑",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "无限第五维的膜上连续 KK 模",
+      "source_text": "From the small m limit of the continuum wave functions, we also learn that the produc-\ntion of the the continuum gravitational modes from the brane at z = 0 is suppressed by\n(dm/k)(m/k) due to the continuum wavefunction suppression there. This is very important,\nbecause it means the amplitude to produce the continuum mode s in low-energy processes on\nthe brane is extremely small, far smaller than gravitationa l strength. Were this not the case,\nwe would be in danger of continuously losing energy to the add itional dimension. Because\nof this suppression factor, the probability of producing KK modes is suppressed by ( p/k)2\nrelative to the zero mode, where p is the momentum of a process. For k of order the Planck\nscale, this is extraordinarily small for any process we pres ently observe, or are ever likely to\n",
+      "source_page": 7,
+      "source_statement": "form of the KK “potential”, we can also understand the proper ties of the continuum modes.\nFirst, since the potential falls oﬀ to zero as |z| → ∞ , there is no gap, and the continuum\nmodes asymptote to plane waves. Furthermore, the amplitude s of the continuum modes is\nsuppressed near the origin, due to the potential barrier nea r z = 0. Finally, the continuum\nKK states have all possible m2> 0.\nNote there is a Yukawa exponential suppression in the massive Green’s functions for m> 1/r,\nand the extra power of m/k arises from the suppression of continuum wavefunctions at z = 0\nfollowing from Eq. (11), discussed above. The coupling GN/k in the second term is nothing\nbut the fundamental coupling of gravity, 1/M3, by Eq. (7). Therefore, the potential behaves\nFrom the small m limit of the continuum wave functions, we also learn that the produc-\ntion of the the continuum gravitational modes from the brane at z = 0 is suppressed by\n(dm/k)(m/k) due to the continuum wavefunction suppression there. This is very important,\nbecause it means the amplitude to produce the continuum mode s in low-energy processes on\nthe brane is extremely small, far smaller than gravitationa l strength. Were this not the case,\nwe would be in danger of continuously losing energy to the add itional dimension. Because\nof this suppression factor, the probability of producing KK modes is suppressed by ( p/k)2\nrelative to the zero mode, where p is the momentum of a process. For k of order the Planck\nscale, this is extraordinarily small for any process we pres ently observe, or are ever likely to",
+      "canonical_statement": "form of the KK “potential”, we can also understand the proper ties of the continuum modes.\nFirst, since the potential falls oﬀ to zero as |z| → ∞ , there is no gap, and the continuum\nmodes asymptote to plane waves. Furthermore, the amplitude s of the continuum modes is\nsuppressed near the origin, due to the potential barrier nea r z = 0. Finally, the continuum\nKK states have all possible m2> 0.\nNote there is a Yukawa exponential suppression in the massive Green’s functions for m> 1/r,\nand the extra power of m/k arises from the suppression of continuum wavefunctions at z = 0\nfollowing from Eq. (11), discussed above. The coupling GN/k in the second term is nothing\nbut the fundamental coupling of gravity, 1/M3, by Eq. (7). Therefore, the potential behaves\nFrom the small m limit of the continuum wave functions, we also learn that the produc-\ntion of the the continuum gravitational modes from the brane at z = 0 is suppressed by\n(dm/k)(m/k) due to the continuum wavefunction suppression there. This is very important,\nbecause it means the amplitude to produce the continuum mode s in low-energy processes on\nthe brane is extremely small, far smaller than gravitationa l strength. Were this not the case,\nwe would be in danger of continuously losing energy to the add itional dimension. Because\nof this suppression factor, the probability of producing KK modes is suppressed by ( p/k)2\nrelative to the zero mode, where p is the momentum of a process. For k of order the Planck\nscale, this is extraordinarily small for any process we pres ently observe, or are ever likely to",
+      "mathematical_statement": "form of the KK “potential”, we can also understand the proper ties of the continuum modes.\nFirst, since the potential falls oﬀ to zero as |z| → ∞ , there is no gap, and the continuum\nmodes asymptote to plane waves. Furthermore, the amplitude s of the continuum modes is\nsuppressed near the origin, due to the potential barrier nea r z = 0. Finally, the continuum\nKK states have all possible m2> 0.\nNote there is a Yukawa exponential suppression in the massive Green’s functions for m> 1/r,\nand the extra power of m/k arises from the suppression of continuum wavefunctions at z = 0\nfollowing from Eq. (11), discussed above. The coupling GN/k in the second term is nothing\nbut the fundamental coupling of gravity, 1/M3, by Eq. (7). Therefore, the potential behaves\nFrom the small m limit of the continuum wave functions, we also learn that the produc-\ntion of the the continuum gravitational modes from the brane at z = 0 is suppressed by\n(dm/k)(m/k) due to the continuum wavefunction suppression there. This is very important,\nbecause it means the amplitude to produce the continuum mode s in low-energy processes on\nthe brane is extremely small, far smaller than gravitationa l strength. Were this not the case,\nwe would be in danger of continuously losing energy to the add itional dimension. Because\nof this suppression factor, the probability of producing KK modes is suppressed by ( p/k)2\nrelative to the zero mode, where p is the momentum of a process. For k of order the Planck\nscale, this is extraordinarily small for any process we pres ently observe, or are ever likely to",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "无限第五维的 AdS 膜背景；连续模质量为 \\(m>0\\)，膜位于 \\(z=0\\)，\\(p\\) 为过程动量，\\(k\\) 为背景尺度。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "proof",
+          "start_line": 19,
+          "end_line": 26,
+          "start_offset": 1169,
+          "end_offset": 1652,
+          "text": "can better understand the KK modes by studying the small and l arge argument limits of\nthe Bessel functions. For small mk (|z| + 1) we have\nJ2(m(|z| + 1/k)) ∼ m2(|z| + 1/k)28 , Y 2(m(|z| + 1/k)) ∼ − 4πm2(|z| + 1/k)2 − 1π (11)\nTherefore to satisfy the boundary condition implied by the δ-function potential on the brane\nat z = 0, for small m (relevant at long distances) we must choose the linear combi nation,\nˆψm ∼Nm(|z| + 1/k)1/2\n[\nY2(m(|z| + 1/k)) + 4k2πm2J2(m(|z| + 1/k))]. (12)\n"
+        },
+        {
+          "page": 6,
+          "role": "proof",
+          "start_line": 40,
+          "end_line": 53,
+          "start_offset": 2354,
+          "end_offset": 3131,
+          "text": "Note there is a Yukawa exponential suppression in the massive Green’s functions for m> 1/r,\nand the extra power of m/k arises from the suppression of continuum wavefunctions at z = 0\nfollowing from Eq. (11), discussed above. The coupling GN/k in the second term is nothing\nbut the fundamental coupling of gravity, 1/M3, by Eq. (7). Therefore, the potential behaves\nas\nV (r) = GN\nm1m2\nr\n(\n1 + 1r2k2 ) (16)\nThis is why our theory produces an eﬀective four-dimensiona l theory of gravity . The leading\nterm due to the bound state mode is the usual Newtonian potent ial; the KK modes generate\nan extremely suppressed correction term, for k taking the expected value of order the funda-\nmental Planck scale and r of the size tested with gravity. Furthermore, since our prop agators\n"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 3,
+          "end_line": 11,
+          "start_offset": 187,
+          "end_offset": 1006,
+          "text": "From the small m limit of the continuum wave functions, we also learn that the produc-\ntion of the the continuum gravitational modes from the brane at z = 0 is suppressed by\n(dm/k)(m/k) due to the continuum wavefunction suppression there. This is very important,\nbecause it means the amplitude to produce the continuum mode s in low-energy processes on\nthe brane is extremely small, far smaller than gravitationa l strength. Were this not the case,\nwe would be in danger of continuously losing energy to the add itional dimension. Because\nof this suppression factor, the probability of producing KK modes is suppressed by ( p/k)2\nrelative to the zero mode, where p is the momentum of a process. For k of order the Planck\nscale, this is extraordinarily small for any process we pres ently observe, or are ever likely to\n"
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 11,
+          "end_line": 15,
+          "start_offset": 502,
+          "end_offset": 900,
+          "text": "form of the KK “potential”, we can also understand the proper ties of the continuum modes.\nFirst, since the potential falls oﬀ to zero as |z| → ∞ , there is no gap, and the continuum\nmodes asymptote to plane waves. Furthermore, the amplitude s of the continuum modes is\nsuppressed near the origin, due to the potential barrier nea r z = 0. Finally, the continuum\nKK states have all possible m2> 0.\n"
+        },
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 40,
+          "end_line": 43,
+          "start_offset": 2354,
+          "end_offset": 2719,
+          "text": "Note there is a Yukawa exponential suppression in the massive Green’s functions for m> 1/r,\nand the extra power of m/k arises from the suppression of continuum wavefunctions at z = 0\nfollowing from Eq. (11), discussed above. The coupling GN/k in the second term is nothing\nbut the fundamental coupling of gravity, 1/M3, by Eq. (7). Therefore, the potential behaves\n"
+        }
+      ]
+    },
+    {
+      "id": "n0021",
+      "label": "膜上引力动力学近似四维广义相对论",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "无限第五维的膜上引力",
+      "source_text": "We have shown that a scenario with an inﬁnite ﬁfth dimension i n the presence of a brane\ncan generate a theory of gravity which mimics purely four-di mensional gravity, both with\nrespect to the classical gravitational potential and with r espect to gravitational radiation. It\nis also important to verify that the gravitational self-cou plings are not signiﬁcantly modiﬁed.\nFor gravitions which couple to matter ﬁelds with gravitational strength, these have been\ntested at the 10 −3 level of precision (see Ref. [13] for a review). Because the K K modes have\np/k-suppressed coupling to matter on the brane relative to the zero mode, tes ts in which\nthe KK modes ultimately couple to matter on the brane (ie dete ctors) are insensitive to the\nexistence of the many new gravitational modes. It is only the zero mode which contributes\nat any measurable level. The zero mode exchanges and self-co uplings are just those of a\nfour-dimensional general relativistic dynamics describe d by Eq. (6).\n",
+      "source_page": 7,
+      "source_statement": "We have shown that a scenario with an inﬁnite ﬁfth dimension i n the presence of a brane\ncan generate a theory of gravity which mimics purely four-di mensional gravity, both with\nrespect to the classical gravitational potential and with r espect to gravitational radiation. It\nis also important to verify that the gravitational self-cou plings are not signiﬁcantly modiﬁed.\nFor gravitions which couple to matter ﬁelds with gravitational strength, these have been\ntested at the 10 −3 level of precision (see Ref. [13] for a review). Because the K K modes have\np/k-suppressed coupling to matter on the brane relative to the zero mode, tes ts in which\nthe KK modes ultimately couple to matter on the brane (ie dete ctors) are insensitive to the\nexistence of the many new gravitational modes. It is only the zero mode which contributes\nat any measurable level. The zero mode exchanges and self-co uplings are just those of a\nfour-dimensional general relativistic dynamics describe d by Eq. (6).",
+      "canonical_statement": "We have shown that a scenario with an inﬁnite ﬁfth dimension i n the presence of a brane\ncan generate a theory of gravity which mimics purely four-di mensional gravity, both with\nrespect to the classical gravitational potential and with r espect to gravitational radiation. It\nis also important to verify that the gravitational self-cou plings are not signiﬁcantly modiﬁed.\nFor gravitions which couple to matter ﬁelds with gravitational strength, these have been\ntested at the 10 −3 level of precision (see Ref. [13] for a review). Because the K K modes have\np/k-suppressed coupling to matter on the brane relative to the zero mode, tes ts in which\nthe KK modes ultimately couple to matter on the brane (ie dete ctors) are insensitive to the\nexistence of the many new gravitational modes. It is only the zero mode which contributes\nat any measurable level. The zero mode exchanges and self-co uplings are just those of a\nfour-dimensional general relativistic dynamics describe d by Eq. (6).",
+      "mathematical_statement": "We have shown that a scenario with an inﬁnite ﬁfth dimension i n the presence of a brane\ncan generate a theory of gravity which mimics purely four-di mensional gravity, both with\nrespect to the classical gravitational potential and with r espect to gravitational radiation. It\nis also important to verify that the gravitational self-cou plings are not signiﬁcantly modiﬁed.\nFor gravitions which couple to matter ﬁelds with gravitational strength, these have been\ntested at the 10 −3 level of precision (see Ref. [13] for a review). Because the K K modes have\np/k-suppressed coupling to matter on the brane relative to the zero mode, tes ts in which\nthe KK modes ultimately couple to matter on the brane (ie dete ctors) are insensitive to the\nexistence of the many new gravitational modes. It is only the zero mode which contributes\nat any measurable level. The zero mode exchanges and self-co uplings are just those of a\nfour-dimensional general relativistic dynamics describe d by Eq. (6).",
+      "dependencies": [
+        "n0020",
+        "n0006",
+        "n0018"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "无限第五维、膜位于 z=0；式 (6) 给出零模的四维有效引力作用量。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 13,
+          "end_line": 23,
+          "start_offset": 1015,
+          "end_offset": 2006,
+          "text": "We have shown that a scenario with an inﬁnite ﬁfth dimension i n the presence of a brane\ncan generate a theory of gravity which mimics purely four-di mensional gravity, both with\nrespect to the classical gravitational potential and with r espect to gravitational radiation. It\nis also important to verify that the gravitational self-cou plings are not signiﬁcantly modiﬁed.\nFor gravitions which couple to matter ﬁelds with gravitational strength, these have been\ntested at the 10 −3 level of precision (see Ref. [13] for a review). Because the K K modes have\np/k-suppressed coupling to matter on the brane relative to the zero mode, tes ts in which\nthe KK modes ultimately couple to matter on the brane (ie dete ctors) are insensitive to the\nexistence of the many new gravitational modes. It is only the zero mode which contributes\nat any measurable level. The zero mode exchanges and self-co uplings are just those of a\nfour-dimensional general relativistic dynamics describe d by Eq. (6).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0022",
+      "label": "低能过程几乎不进入强耦合区",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "无限第五维的低能膜上过程",
+      "source_text": "The question remains whether this strong-coupling regime i s problematic. We presume\nthat if our set-up is embedded in fundamental string theory, then the strong coupling in-\nteractions at large z has an alternative description not encompassed by our pertu rbative\napproach. Essentially all the physics relevant to the four- dimensional world occurs on or\nnear the brane. If strong interactions were a very frequent c onseqeunce of low-energy pro-\ncesses on the 3-brane however, we would lose all predictivit y within the eﬀective ﬁeld theory\nframework of this letter. Fortunately this is not the case, a s we show by a simple es-\ntimate. By Eq. (17), ﬁve-dimensional gravitational ﬂuctua tions have couplings of order\nEnergy.z3/2/MP l. We presently only perform experiments at energies of order a TeV or\nless. In order for gravitational ﬂuctuations emerging from such processes to be coupled\nmore strongly than the percent level for example, they must e scape out to z > 109. Now,\nas we saw, there is negligible probability for low-energy br ane processes to directly create\ncontinuum KK modes, they will almost exclusively result in m assless gravitons (possibly oﬀ-\nshell). So our problem reduces to ﬁnding the probability for these massless gravitons to be\natz >109. Consulting the massless graviton’s wavefunction, this pr obability is 10 −18! Thus,\nwhile low-energy brane processes can lead to strong gravitational interactions at large z, not\ncaptured by weakly coupled eﬀective ﬁeld theory, they almos t never do. With almost unit\nprobability, low-energy brane processes interact with the massless graviton mode according\nto an eﬀective four-dimensional general relativity, witho ut exciting continuum KK modes.\n",
+      "source_page": 8,
+      "source_statement": "The question remains whether this strong-coupling regime i s problematic. We presume\nthat if our set-up is embedded in fundamental string theory, then the strong coupling in-\nteractions at large z has an alternative description not encompassed by our pertu rbative\napproach. Essentially all the physics relevant to the four- dimensional world occurs on or\nnear the brane. If strong interactions were a very frequent c onseqeunce of low-energy pro-\ncesses on the 3-brane however, we would lose all predictivit y within the eﬀective ﬁeld theory\nframework of this letter. Fortunately this is not the case, a s we show by a simple es-\ntimate. By Eq. (17), ﬁve-dimensional gravitational ﬂuctua tions have couplings of order\nEnergy.z3/2/MP l. We presently only perform experiments at energies of order a TeV or\nless. In order for gravitational ﬂuctuations emerging from such processes to be coupled\nmore strongly than the percent level for example, they must e scape out to z > 109. Now,\nas we saw, there is negligible probability for low-energy br ane processes to directly create\ncontinuum KK modes, they will almost exclusively result in m assless gravitons (possibly oﬀ-\nshell). So our problem reduces to ﬁnding the probability for these massless gravitons to be\natz >109. Consulting the massless graviton’s wavefunction, this pr obability is 10 −18! Thus,\nwhile low-energy brane processes can lead to strong gravitational interactions at large z, not\ncaptured by weakly coupled eﬀective ﬁeld theory, they almos t never do. With almost unit\nprobability, low-energy brane processes interact with the massless graviton mode according\nto an eﬀective four-dimensional general relativity, witho ut exciting continuum KK modes.",
+      "canonical_statement": "The question remains whether this strong-coupling regime i s problematic. We presume\nthat if our set-up is embedded in fundamental string theory, then the strong coupling in-\nteractions at large z has an alternative description not encompassed by our pertu rbative\napproach. Essentially all the physics relevant to the four- dimensional world occurs on or\nnear the brane. If strong interactions were a very frequent c onseqeunce of low-energy pro-\ncesses on the 3-brane however, we would lose all predictivit y within the eﬀective ﬁeld theory\nframework of this letter. Fortunately this is not the case, a s we show by a simple es-\ntimate. By Eq. (17), ﬁve-dimensional gravitational ﬂuctua tions have couplings of order\nEnergy.z3/2/MP l. We presently only perform experiments at energies of order a TeV or\nless. In order for gravitational ﬂuctuations emerging from such processes to be coupled\nmore strongly than the percent level for example, they must e scape out to z > 109. Now,\nas we saw, there is negligible probability for low-energy br ane processes to directly create\ncontinuum KK modes, they will almost exclusively result in m assless gravitons (possibly oﬀ-\nshell). So our problem reduces to ﬁnding the probability for these massless gravitons to be\natz >109. Consulting the massless graviton’s wavefunction, this pr obability is 10 −18! Thus,\nwhile low-energy brane processes can lead to strong gravitational interactions at large z, not\ncaptured by weakly coupled eﬀective ﬁeld theory, they almos t never do. With almost unit\nprobability, low-energy brane processes interact with the massless graviton mode according\nto an eﬀective four-dimensional general relativity, witho ut exciting continuum KK modes.",
+      "mathematical_statement": "The question remains whether this strong-coupling regime i s problematic. We presume\nthat if our set-up is embedded in fundamental string theory, then the strong coupling in-\nteractions at large z has an alternative description not encompassed by our pertu rbative\napproach. Essentially all the physics relevant to the four- dimensional world occurs on or\nnear the brane. If strong interactions were a very frequent c onseqeunce of low-energy pro-\ncesses on the 3-brane however, we would lose all predictivit y within the eﬀective ﬁeld theory\nframework of this letter. Fortunately this is not the case, a s we show by a simple es-\ntimate. By Eq. (17), ﬁve-dimensional gravitational ﬂuctua tions have couplings of order\nEnergy.z3/2/MP l. We presently only perform experiments at energies of order a TeV or\nless. In order for gravitational ﬂuctuations emerging from such processes to be coupled\nmore strongly than the percent level for example, they must e scape out to z > 109. Now,\nas we saw, there is negligible probability for low-energy br ane processes to directly create\ncontinuum KK modes, they will almost exclusively result in m assless gravitons (possibly oﬀ-\nshell). So our problem reduces to ﬁnding the probability for these massless gravitons to be\natz >109. Consulting the massless graviton’s wavefunction, this pr obability is 10 −18! Thus,\nwhile low-energy brane processes can lead to strong gravitational interactions at large z, not\ncaptured by weakly coupled eﬀective ﬁeld theory, they almos t never do. With almost unit\nprobability, low-energy brane processes interact with the massless graviton mode according\nto an eﬀective four-dimensional general relativity, witho ut exciting continuum KK modes.",
+      "dependencies": [
+        "n0024",
+        "n0023",
+        "n0018",
+        "n0019",
+        "n0020"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "无限第五维的单膜 AdS 背景；实验能量至多约 TeV，且正文采用线性 KK 模描述。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 24,
+          "end_line": 51,
+          "start_offset": 2006,
+          "end_offset": 3493,
+          "text": "However, it is important to also verify that the energy loss i nduced by gravitational self-\ninteractions is also insigniﬁcant, that is the coupling of t he zero mode to KK modes which do\nnot ulimately couple back to matter on the brane. We will now demo nstrate that this is also\nsmall. However, to do so requires an understanding of the lim itations of the perturbative\napproach to the graviton ﬂuctuations that we have implicitl y assumed.\nWe will now show that for any ﬁnite energy, the graviton self- coupling gets large at\nan energy-dependent value of the coordinate z. Subsequently, we will demonstrate that\nﬂuctuations originating on the brane in low-energy process es have only a small probability\nto get to this large z. Graviton emission and the associated missing energy can be bounded\nwithin the framework of the low-energy eﬀective theory, and we will argue that it is small.\nWe ﬁrst explore the limitation of the linearized KK spectrum calculation we have per-\nformed. The problem can best be understood by considering th e graviton couplings in\nposition space in the extra dimension. We have solved for the KK modes in a linear expan-\nsion about the classical gravitional background. The linea r approximation is well justiﬁed in\nthe vicinity of the brane, but higher order terms in the pertu rbation are signiﬁcant far from\nthe brane.\nThe leading term giving the graviton coupling is\nS ⊃\n∫\nd4x\n∫\ndz\n√\n−GR ⊃\n∫\nd4x\n∫\ndzz 3/2 ˆhµν(x,z )∂µˆhαβ(x,z )∂ν ˆhαβ(x,z )MP l . (17)\n"
+        },
+        {
+          "page": 8,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 34,
+          "start_offset": 0,
+          "end_offset": 2988,
+          "text": "In this language, it is clear that there is a strong coupling a t large z. The source of the\nproblem is that the coupling of the gravitons diverges as one approaches the AdS horizon.\nThis is related to the standard blue-shift near the horizon o f AdS space. This can be seen by\nexamining the large-z behavior of our continuum KK modes from Eq. (13), ˆψ(z) ∼ eimz/k.\nNo matter how soft such a mode is when produced near the 3-bran e (small m), it is blue-\nshifted into a hard mode as measured in the background ﬁve-di mensional metric at large\nz, GM N ∼ ηM N/z2, M,N = µ,z . Therefore at large z it can have strong gravitational\ncouplings to other modes.\nIn fact, this strong coupling in our eﬀective ﬁeld theory des cription is probably essential\nif one is to obtain a consistent four-dimensional theory. Th is is because our theory respects\nfour-dimensional general covariance and therefore each graviton mode in the four-dimensional\neﬀective theory must be coupled consistently. However, we k now the wave function overlap\nbetween the zero mode and the continuum modes is very small. I n position space in the ﬁve-\ndimensional theory, this must be compensated by a large coup ling of the linearized modes\nat large z to reproduce the correct four-dimensional result.\nThe question remains whether this strong-coupling regime i s problematic. We presume\nthat if our set-up is embedded in fundamental string theory, then the strong coupling in-\nteractions at large z has an alternative description not encompassed by our pertu rbative\napproach. Essentially all the physics relevant to the four- dimensional world occurs on or\nnear the brane. If strong interactions were a very frequent c onseqeunce of low-energy pro-\ncesses on the 3-brane however, we would lose all predictivit y within the eﬀective ﬁeld theory\nframework of this letter. Fortunately this is not the case, a s we show by a simple es-\ntimate. By Eq. (17), ﬁve-dimensional gravitational ﬂuctua tions have couplings of order\nEnergy.z3/2/MP l. We presently only perform experiments at energies of order a TeV or\nless. In order for gravitational ﬂuctuations emerging from such processes to be coupled\nmore strongly than the percent level for example, they must e scape out to z > 109. Now,\nas we saw, there is negligible probability for low-energy br ane processes to directly create\ncontinuum KK modes, they will almost exclusively result in m assless gravitons (possibly oﬀ-\nshell). So our problem reduces to ﬁnding the probability for these massless gravitons to be\natz >109. Consulting the massless graviton’s wavefunction, this pr obability is 10 −18! Thus,\nwhile low-energy brane processes can lead to strong gravitational interactions at large z, not\ncaptured by weakly coupled eﬀective ﬁeld theory, they almos t never do. With almost unit\nprobability, low-energy brane processes interact with the massless graviton mode according\nto an eﬀective four-dimensional general relativity, witho ut exciting continuum KK modes.\n"
+        },
+        {
+          "page": 8,
+          "role": "statement",
+          "start_line": 16,
+          "end_line": 34,
+          "start_offset": 1268,
+          "end_offset": 2988,
+          "text": "The question remains whether this strong-coupling regime i s problematic. We presume\nthat if our set-up is embedded in fundamental string theory, then the strong coupling in-\nteractions at large z has an alternative description not encompassed by our pertu rbative\napproach. Essentially all the physics relevant to the four- dimensional world occurs on or\nnear the brane. If strong interactions were a very frequent c onseqeunce of low-energy pro-\ncesses on the 3-brane however, we would lose all predictivit y within the eﬀective ﬁeld theory\nframework of this letter. Fortunately this is not the case, a s we show by a simple es-\ntimate. By Eq. (17), ﬁve-dimensional gravitational ﬂuctua tions have couplings of order\nEnergy.z3/2/MP l. We presently only perform experiments at energies of order a TeV or\nless. In order for gravitational ﬂuctuations emerging from such processes to be coupled\nmore strongly than the percent level for example, they must e scape out to z > 109. Now,\nas we saw, there is negligible probability for low-energy br ane processes to directly create\ncontinuum KK modes, they will almost exclusively result in m assless gravitons (possibly oﬀ-\nshell). So our problem reduces to ﬁnding the probability for these massless gravitons to be\natz >109. Consulting the massless graviton’s wavefunction, this pr obability is 10 −18! Thus,\nwhile low-energy brane processes can lead to strong gravitational interactions at large z, not\ncaptured by weakly coupled eﬀective ﬁeld theory, they almos t never do. With almost unit\nprobability, low-energy brane processes interact with the massless graviton mode according\nto an eﬀective four-dimensional general relativity, witho ut exciting continuum KK modes.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0023",
+      "label": "强耦合所需的额外维距离",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "无限第五维的低能膜上过程",
+      "source_text": "timate. By Eq. (17), ﬁve-dimensional gravitational ﬂuctua tions have couplings of order\nEnergy.z3/2/MP l. We presently only perform experiments at energies of order a TeV or\nless. In order for gravitational ﬂuctuations emerging from such processes to be coupled\nmore strongly than the percent level for example, they must e scape out to z > 109. Now,\n",
+      "source_page": 8,
+      "source_statement": "timate. By Eq. (17), ﬁve-dimensional gravitational ﬂuctua tions have couplings of order\nEnergy.z3/2/MP l. We presently only perform experiments at energies of order a TeV or\nless. In order for gravitational ﬂuctuations emerging from such processes to be coupled\nmore strongly than the percent level for example, they must e scape out to z > 109. Now,",
+      "canonical_statement": "timate. By Eq. (17), ﬁve-dimensional gravitational ﬂuctua tions have couplings of order\nEnergy.z3/2/MP l. We presently only perform experiments at energies of order a TeV or\nless. In order for gravitational ﬂuctuations emerging from such processes to be coupled\nmore strongly than the percent level for example, they must e scape out to z > 109. Now,",
+      "mathematical_statement": "timate. By Eq. (17), ﬁve-dimensional gravitational ﬂuctua tions have couplings of order\nEnergy.z3/2/MP l. We presently only perform experiments at energies of order a TeV or\nless. In order for gravitational ﬂuctuations emerging from such processes to be coupled\nmore strongly than the percent level for example, they must e scape out to z > 109. Now,",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "采用正文的无限第五维膜世界及式（17）的线性化位置空间自耦估计；实验过程能量约为 TeV 或更低。",
+      "source_spans": [
+        {
+          "page": 8,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 26,
+          "start_offset": 1899,
+          "end_offset": 2250,
+          "text": "timate. By Eq. (17), ﬁve-dimensional gravitational ﬂuctua tions have couplings of order\nEnergy.z3/2/MP l. We presently only perform experiments at energies of order a TeV or\nless. In order for gravitational ﬂuctuations emerging from such processes to be coupled\nmore strongly than the percent level for example, they must e scape out to z > 109. Now,\n"
+        }
+      ]
+    },
+    {
+      "id": "n0024",
+      "label": "强耦合区的低能可达概率极小",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "无限第五维的低能膜上过程",
+      "source_text": "as we saw, there is negligible probability for low-energy br ane processes to directly create\ncontinuum KK modes, they will almost exclusively result in m assless gravitons (possibly oﬀ-\nshell). So our problem reduces to ﬁnding the probability for these massless gravitons to be\natz >109. Consulting the massless graviton’s wavefunction, this pr obability is 10 −18! Thus,\nwhile low-energy brane processes can lead to strong gravitational interactions at large z, not\ncaptured by weakly coupled eﬀective ﬁeld theory, they almos t never do. With almost unit\nprobability, low-energy brane processes interact with the massless graviton mode according\nto an eﬀective four-dimensional general relativity, witho ut exciting continuum KK modes.\n",
+      "source_page": 8,
+      "source_statement": "as we saw, there is negligible probability for low-energy br ane processes to directly create\ncontinuum KK modes, they will almost exclusively result in m assless gravitons (possibly oﬀ-\nshell). So our problem reduces to ﬁnding the probability for these massless gravitons to be\natz >109. Consulting the massless graviton’s wavefunction, this pr obability is 10 −18! Thus,\nwhile low-energy brane processes can lead to strong gravitational interactions at large z, not\ncaptured by weakly coupled eﬀective ﬁeld theory, they almos t never do. With almost unit\nprobability, low-energy brane processes interact with the massless graviton mode according\nto an eﬀective four-dimensional general relativity, witho ut exciting continuum KK modes.",
+      "canonical_statement": "as we saw, there is negligible probability for low-energy br ane processes to directly create\ncontinuum KK modes, they will almost exclusively result in m assless gravitons (possibly oﬀ-\nshell). So our problem reduces to ﬁnding the probability for these massless gravitons to be\natz >109. Consulting the massless graviton’s wavefunction, this pr obability is 10 −18! Thus,\nwhile low-energy brane processes can lead to strong gravitational interactions at large z, not\ncaptured by weakly coupled eﬀective ﬁeld theory, they almos t never do. With almost unit\nprobability, low-energy brane processes interact with the massless graviton mode according\nto an eﬀective four-dimensional general relativity, witho ut exciting continuum KK modes.",
+      "mathematical_statement": "as we saw, there is negligible probability for low-energy br ane processes to directly create\ncontinuum KK modes, they will almost exclusively result in m assless gravitons (possibly oﬀ-\nshell). So our problem reduces to ﬁnding the probability for these massless gravitons to be\natz >109. Consulting the massless graviton’s wavefunction, this pr obability is 10 −18! Thus,\nwhile low-energy brane processes can lead to strong gravitational interactions at large z, not\ncaptured by weakly coupled eﬀective ﬁeld theory, they almos t never do. With almost unit\nprobability, low-energy brane processes interact with the massless graviton mode according\nto an eﬀective four-dimensional general relativity, witho ut exciting continuum KK modes.",
+      "dependencies": [
+        "n0017",
+        "n0023",
+        "n0020",
+        "n0025",
+        "n0018",
+        "n0019"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "无限第五维的膜世界；实验能标不超过 TeV；以百分比级耦合作为强耦合区的示例阈值。",
+      "source_spans": [
+        {
+          "page": 8,
+          "role": "proof",
+          "start_line": 23,
+          "end_line": 34,
+          "start_offset": 1899,
+          "end_offset": 2988,
+          "text": "timate. By Eq. (17), ﬁve-dimensional gravitational ﬂuctua tions have couplings of order\nEnergy.z3/2/MP l. We presently only perform experiments at energies of order a TeV or\nless. In order for gravitational ﬂuctuations emerging from such processes to be coupled\nmore strongly than the percent level for example, they must e scape out to z > 109. Now,\nas we saw, there is negligible probability for low-energy br ane processes to directly create\ncontinuum KK modes, they will almost exclusively result in m assless gravitons (possibly oﬀ-\nshell). So our problem reduces to ﬁnding the probability for these massless gravitons to be\natz >109. Consulting the massless graviton’s wavefunction, this pr obability is 10 −18! Thus,\nwhile low-energy brane processes can lead to strong gravitational interactions at large z, not\ncaptured by weakly coupled eﬀective ﬁeld theory, they almos t never do. With almost unit\nprobability, low-energy brane processes interact with the massless graviton mode according\nto an eﬀective four-dimensional general relativity, witho ut exciting continuum KK modes.\n"
+        },
+        {
+          "page": 8,
+          "role": "statement",
+          "start_line": 27,
+          "end_line": 34,
+          "start_offset": 2250,
+          "end_offset": 2988,
+          "text": "as we saw, there is negligible probability for low-energy br ane processes to directly create\ncontinuum KK modes, they will almost exclusively result in m assless gravitons (possibly oﬀ-\nshell). So our problem reduces to ﬁnding the probability for these massless gravitons to be\natz >109. Consulting the massless graviton’s wavefunction, this pr obability is 10 −18! Thus,\nwhile low-energy brane processes can lead to strong gravitational interactions at large z, not\ncaptured by weakly coupled eﬀective ﬁeld theory, they almos t never do. With almost unit\nprobability, low-energy brane processes interact with the massless graviton mode according\nto an eﬀective four-dimensional general relativity, witho ut exciting continuum KK modes.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0025",
+      "label": "强耦合区的零模尾部概率",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "无限第五维的低能膜上过程",
+      "source_text": "as we saw, there is negligible probability for low-energy br ane processes to directly create\ncontinuum KK modes, they will almost exclusively result in m assless gravitons (possibly oﬀ-\nshell). So our problem reduces to ﬁnding the probability for these massless gravitons to be\natz >109. Consulting the massless graviton’s wavefunction, this pr obability is 10 −18! Thus,\n",
+      "source_page": 8,
+      "source_statement": "as we saw, there is negligible probability for low-energy br ane processes to directly create\ncontinuum KK modes, they will almost exclusively result in m assless gravitons (possibly oﬀ-\nshell). So our problem reduces to ﬁnding the probability for these massless gravitons to be\natz >109. Consulting the massless graviton’s wavefunction, this pr obability is 10 −18! Thus,",
+      "canonical_statement": "as we saw, there is negligible probability for low-energy br ane processes to directly create\ncontinuum KK modes, they will almost exclusively result in m assless gravitons (possibly oﬀ-\nshell). So our problem reduces to ﬁnding the probability for these massless gravitons to be\natz >109. Consulting the massless graviton’s wavefunction, this pr obability is 10 −18! Thus,",
+      "mathematical_statement": "as we saw, there is negligible probability for low-energy br ane processes to directly create\ncontinuum KK modes, they will almost exclusively result in m assless gravitons (possibly oﬀ-\nshell). So our problem reduces to ﬁnding the probability for these massless gravitons to be\natz >109. Consulting the massless graviton’s wavefunction, this pr obability is 10 −18! Thus,",
+      "dependencies": [
+        "n0020",
+        "n0019",
+        "n0023",
+        "n0018"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "无限第五维膜世界设定；强耦合区阈值为 \\(z>10^9\\)，低能膜上过程的能量至多约为 TeV。",
+      "source_spans": [
+        {
+          "page": 8,
+          "role": "statement",
+          "start_line": 27,
+          "end_line": 30,
+          "start_offset": 2250,
+          "end_offset": 2623,
+          "text": "as we saw, there is negligible probability for low-energy br ane processes to directly create\ncontinuum KK modes, they will almost exclusively result in m assless gravitons (possibly oﬀ-\nshell). So our problem reduces to ﬁnding the probability for these massless gravitons to be\natz >109. Consulting the massless graviton’s wavefunction, this pr obability is 10 −18! Thus,\n"
+        }
+      ]
+    },
+    {
+      "id": "n0026",
+      "label": "贝塞尔函数的大参数渐近式",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "连续模大参数渐近分析",
+      "source_text": "Here Nm is a normalization constant. For large mz,\n√zJ2(mz) ∼\n√\n2\nπm cos(mz − 54π), √zY2(mz) ∼\n√\n2\nπm sin(mz − 54π). (13)\n",
+      "source_page": 5,
+      "source_statement": "Here Nm is a normalization constant. For large mz,\n√zJ2(mz) ∼\n√\n2\nπm cos(mz − 54π), √zY2(mz) ∼\n√\n2\nπm sin(mz − 54π). (13)",
+      "canonical_statement": "Here Nm is a normalization constant. For large mz,\n√zJ2(mz) ∼\n√\n2\nπm cos(mz − 54π), √zY2(mz) ∼\n√\n2\nπm sin(mz − 54π). (13)",
+      "mathematical_statement": "Here Nm is a normalization constant. For large mz,\n√zJ2(mz) ∼\n√\n2\nπm cos(mz − 54π), √zY2(mz) ∼\n√\n2\nπm sin(mz − 54π). (13)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "式中连续模质量为 m，坐标为 z；所需渐近区为 mz 较大。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 27,
+          "end_line": 34,
+          "start_offset": 1652,
+          "end_offset": 1774,
+          "text": "Here Nm is a normalization constant. For large mz,\n√zJ2(mz) ∼\n√\n2\nπm cos(mz − 54π), √zY2(mz) ∼\n√\n2\nπm sin(mz − 54π). (13)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0028",
+      "label": "连续谱密度的无限区间极限",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "连续谱密度的无限区间极限",
+      "source_text": "Having obtained the large but ﬁnite rc asymptotics we can determine the proper measure\nfor sums over the continuum states in the rc → ∞ limit. Because these asymptotics were\ndominated by plane wave behavior, this measure is simply dm after dropping the 1 /√zc\nfactor in Nm to go a continuum normalization. We have also demonstrated t he claim made\n",
+      "source_page": 6,
+      "source_statement": "Having obtained the large but ﬁnite rc asymptotics we can determine the proper measure\nfor sums over the continuum states in the rc → ∞ limit. Because these asymptotics were\ndominated by plane wave behavior, this measure is simply dm after dropping the 1 /√zc\nfactor in Nm to go a continuum normalization. We have also demonstrated t he claim made",
+      "canonical_statement": "Having obtained the large but ﬁnite rc asymptotics we can determine the proper measure\nfor sums over the continuum states in the rc → ∞ limit. Because these asymptotics were\ndominated by plane wave behavior, this measure is simply dm after dropping the 1 /√zc\nfactor in Nm to go a continuum normalization. We have also demonstrated t he claim made",
+      "mathematical_statement": "Having obtained the large but ﬁnite rc asymptotics we can determine the proper measure\nfor sums over the continuum states in the rc → ∞ limit. Because these asymptotics were\ndominated by plane wave behavior, this measure is simply dm after dropping the 1 /√zc\nfactor in Nm to go a continuum normalization. We have also demonstrated t he claim made",
+      "dependencies": [
+        "n0013",
+        "n0014"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "先在有限调节膜位置 \\(z_c\\) 的区间中确定连续态归一化，再取 \\(r_c\\to\\infty\\) 极限。",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 10,
+          "start_offset": 0,
+          "end_offset": 832,
+          "text": "It is easy to check that our zero-mode satisﬁes this new bound ary condition. However, this\ncondition does restrict the allowed continuum modes and qua ntizes the allowed values of\nm. For large zc they are all in the plane-wave asymptotic regime of Eq. (13) w hen they\nsatisfy the new condition. Therefore their masses are appro ximately quantized in units of\n1/zc. Furthermore their normalization constants are predomina ntly those of plane waves, in\nparticular, Nm ∼πm5/2/(4k2√zc).\nHaving obtained the large but ﬁnite rc asymptotics we can determine the proper measure\nfor sums over the continuum states in the rc → ∞ limit. Because these asymptotics were\ndominated by plane wave behavior, this measure is simply dm after dropping the 1 /√zc\nfactor in Nm to go a continuum normalization. We have also demonstrated t he claim made\n"
+        },
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 7,
+          "end_line": 10,
+          "start_offset": 484,
+          "end_offset": 832,
+          "text": "Having obtained the large but ﬁnite rc asymptotics we can determine the proper measure\nfor sums over the continuum states in the rc → ∞ limit. Because these asymptotics were\ndominated by plane wave behavior, this measure is simply dm after dropping the 1 /√zc\nfactor in Nm to go a continuum normalization. We have also demonstrated t he claim made\n"
+        }
+      ]
+    },
+    {
+      "id": "n0029",
+      "label": "无限区间连续谱测度",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "有限区间谱的无限区间连续极限",
+      "source_text": "It is easy to check that our zero-mode satisﬁes this new bound ary condition. However, this\ncondition does restrict the allowed continuum modes and qua ntizes the allowed values of\nm. For large zc they are all in the plane-wave asymptotic regime of Eq. (13) w hen they\nsatisfy the new condition. Therefore their masses are appro ximately quantized in units of\n1/zc. Furthermore their normalization constants are predomina ntly those of plane waves, in\nparticular, Nm ∼πm5/2/(4k2√zc).\nHaving obtained the large but ﬁnite rc asymptotics we can determine the proper measure\nfor sums over the continuum states in the rc → ∞ limit. Because these asymptotics were\ndominated by plane wave behavior, this measure is simply dm after dropping the 1 /√zc\nfactor in Nm to go a continuum normalization. We have also demonstrated t he claim made\n",
+      "source_page": 6,
+      "source_statement": "It is easy to check that our zero-mode satisﬁes this new bound ary condition. However, this\ncondition does restrict the allowed continuum modes and qua ntizes the allowed values of\nm. For large zc they are all in the plane-wave asymptotic regime of Eq. (13) w hen they\nsatisfy the new condition. Therefore their masses are appro ximately quantized in units of\n1/zc. Furthermore their normalization constants are predomina ntly those of plane waves, in\nparticular, Nm ∼πm5/2/(4k2√zc).\nHaving obtained the large but ﬁnite rc asymptotics we can determine the proper measure\nfor sums over the continuum states in the rc → ∞ limit. Because these asymptotics were\ndominated by plane wave behavior, this measure is simply dm after dropping the 1 /√zc\nfactor in Nm to go a continuum normalization. We have also demonstrated t he claim made",
+      "canonical_statement": "It is easy to check that our zero-mode satisﬁes this new bound ary condition. However, this\ncondition does restrict the allowed continuum modes and qua ntizes the allowed values of\nm. For large zc they are all in the plane-wave asymptotic regime of Eq. (13) w hen they\nsatisfy the new condition. Therefore their masses are appro ximately quantized in units of\n1/zc. Furthermore their normalization constants are predomina ntly those of plane waves, in\nparticular, Nm ∼πm5/2/(4k2√zc).\nHaving obtained the large but ﬁnite rc asymptotics we can determine the proper measure\nfor sums over the continuum states in the rc → ∞ limit. Because these asymptotics were\ndominated by plane wave behavior, this measure is simply dm after dropping the 1 /√zc\nfactor in Nm to go a continuum normalization. We have also demonstrated t he claim made",
+      "mathematical_statement": "It is easy to check that our zero-mode satisﬁes this new bound ary condition. However, this\ncondition does restrict the allowed continuum modes and qua ntizes the allowed values of\nm. For large zc they are all in the plane-wave asymptotic regime of Eq. (13) w hen they\nsatisfy the new condition. Therefore their masses are appro ximately quantized in units of\n1/zc. Furthermore their normalization constants are predomina ntly those of plane waves, in\nparticular, Nm ∼πm5/2/(4k2√zc).\nHaving obtained the large but ﬁnite rc asymptotics we can determine the proper measure\nfor sums over the continuum states in the rc → ∞ limit. Because these asymptotics were\ndominated by plane wave behavior, this measure is simply dm after dropping the 1 /√zc\nfactor in Nm to go a continuum normalization. We have also demonstrated t he claim made",
+      "dependencies": [
+        "n0026",
+        "n0014"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "调节膜位于 zc，随后取 rc→∞；使用式（13）的大 mz 平面波渐近。",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 10,
+          "start_offset": 0,
+          "end_offset": 832,
+          "text": "It is easy to check that our zero-mode satisﬁes this new bound ary condition. However, this\ncondition does restrict the allowed continuum modes and qua ntizes the allowed values of\nm. For large zc they are all in the plane-wave asymptotic regime of Eq. (13) w hen they\nsatisfy the new condition. Therefore their masses are appro ximately quantized in units of\n1/zc. Furthermore their normalization constants are predomina ntly those of plane waves, in\nparticular, Nm ∼πm5/2/(4k2√zc).\nHaving obtained the large but ﬁnite rc asymptotics we can determine the proper measure\nfor sums over the continuum states in the rc → ∞ limit. Because these asymptotics were\ndominated by plane wave behavior, this measure is simply dm after dropping the 1 /√zc\nfactor in Nm to go a continuum normalization. We have also demonstrated t he claim made\n"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_n0003",
+      "inputs": [],
+      "outputs": [
+        "n0003"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0004",
+      "inputs": [
+        "n0005",
+        "n0003",
+        "n0018"
+      ],
+      "outputs": [
+        "n0004"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0005",
+      "inputs": [],
+      "outputs": [
+        "n0005"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0006",
+      "inputs": [
+        "n0003",
+        "n0004",
+        "n0005"
+      ],
+      "outputs": [
+        "n0006"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0007",
+      "inputs": [
+        "n0006"
+      ],
+      "outputs": [
+        "n0007"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0008",
+      "inputs": [
+        "n0003",
+        "n0004",
+        "n0005"
+      ],
+      "outputs": [
+        "n0008"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0009",
+      "inputs": [
+        "n0008"
+      ],
+      "outputs": [
+        "n0009"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0010",
+      "inputs": [
+        "n0008"
+      ],
+      "outputs": [
+        "n0010"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0013",
+      "inputs": [],
+      "outputs": [
+        "n0013"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0014",
+      "inputs": [],
+      "outputs": [
+        "n0014"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0015",
+      "inputs": [
+        "n0007",
+        "n0019",
+        "n0020",
+        "n0029",
+        "n0028",
+        "n0018",
+        "n0026"
+      ],
+      "outputs": [
+        "n0015"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0016",
+      "inputs": [
+        "n0015",
+        "n0007"
+      ],
+      "outputs": [
+        "n0016"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0017",
+      "inputs": [
+        "n0018",
+        "n0020"
+      ],
+      "outputs": [
+        "n0017"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0018",
+      "inputs": [],
+      "outputs": [
+        "n0018"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0019",
+      "inputs": [
+        "n0009",
+        "n0010",
+        "n0008",
+        "n0004",
+        "n0005"
+      ],
+      "outputs": [
+        "n0019"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0020",
+      "inputs": [],
+      "outputs": [
+        "n0020"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0021",
+      "inputs": [
+        "n0020",
+        "n0006",
+        "n0018"
+      ],
+      "outputs": [
+        "n0021"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0022",
+      "inputs": [
+        "n0024",
+        "n0023",
+        "n0018",
+        "n0019",
+        "n0020"
+      ],
+      "outputs": [
+        "n0022"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 8
+    },
+    {
+      "id": "e_n0023",
+      "inputs": [],
+      "outputs": [
+        "n0023"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 8
+    },
+    {
+      "id": "e_n0024",
+      "inputs": [
+        "n0017",
+        "n0023",
+        "n0020",
+        "n0025",
+        "n0018",
+        "n0019"
+      ],
+      "outputs": [
+        "n0024"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 8
+    },
+    {
+      "id": "e_n0025",
+      "inputs": [
+        "n0020",
+        "n0019",
+        "n0023",
+        "n0018"
+      ],
+      "outputs": [
+        "n0025"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 8
+    },
+    {
+      "id": "e_n0026",
+      "inputs": [],
+      "outputs": [
+        "n0026"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0028",
+      "inputs": [
+        "n0013",
+        "n0014"
+      ],
+      "outputs": [
+        "n0028"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0029",
+      "inputs": [
+        "n0026",
+        "n0014"
+      ],
+      "outputs": [
+        "n0029"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 6
+    }
+  ]
+}

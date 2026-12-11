@@ -1,0 +1,1005 @@
+{
+  "title": "On the Proof of the Positive Mass Conjecture in General Relativity",
+  "nodes": [
+    {
+      "id": "n0010",
+      "label": "渐近平坦条件(1.1)",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "各端",
+      "source_text": "Let N be an oriented three-dimensional manifold (with or without boundary) \nwhich has the property that there exists a compact subset K of N so that N\\K \nconsists of a finite number of components N~,N 2 ..... N r with each N k being \ndiffeomorphic to IR 3 minus a ball. We call the N k ends of N. We suppose that N is a \nmanifold of smoothness class C 6. Let ds 2 be a C 5 positive definite metric on N. \nWe say that ds 2 is asymptotically fiat if each boundary component of N has \npositive mean curvature with respect to the outward unit normal, and on each N k \nthere is a coordinate system x 1, x 2, x 3 in which ds 2 has the expansion \n3 \nds 2 = ~ g~flxidx ~ with the gi~ satisfying the following inequalities for some k 1, k 2, \ni,j = 1 \nk 3 positive constants. \ngij = l+~r 5ij+hij, lhi;[ < l+r 2 , \n(1.1) \nk2 100hij ] < k3 ]ahi~[ < 1 +r 3 ' 1 +r ~ \n)1/2 \nwhere r = (xi) 2 and 0 is the Euclidean gradient. The number M--M k is the \n\\i= 1 \ntotal mass of Nk. We note that (1.1) implies that the Christoffel symbols",
+      "source_page": 3,
+      "source_statement": "Let N be an oriented three-dimensional manifold (with or without boundary) \nwhich has the property that there exists a compact subset K of N so that N\\K \nconsists of a finite number of components N~,N 2 ..... N r with each N k being \ndiffeomorphic to IR 3 minus a ball. We call the N k ends of N. We suppose that N is a \nmanifold of smoothness class C 6. Let ds 2 be a C 5 positive definite metric on N. \nWe say that ds 2 is asymptotically fiat if each boundary component of N has \npositive mean curvature with respect to the outward unit normal, and on each N k \nthere is a coordinate system x 1, x 2, x 3 in which ds 2 has the expansion \n3 \nds 2 = ~ g~flxidx ~ with the gi~ satisfying the following inequalities for some k 1, k 2, \ni,j = 1 \nk 3 positive constants. \ngij = l+~r 5ij+hij, lhi;[ < l+r 2 , \n(1.1) \nk2 100hij ] < k3 ]ahi~[ < 1 +r 3 ' 1 +r ~ \n)1/2 \nwhere r = (xi) 2 and 0 is the Euclidean gradient. The number M--M k is the \n\\i= 1 \ntotal mass of Nk. We note that (1.1) implies that the Christoffel symbols",
+      "canonical_statement": "Let N be an oriented three-dimensional manifold (with or without boundary) \nwhich has the property that there exists a compact subset K of N so that N\\K \nconsists of a finite number of components N~,N 2 ..... N r with each N k being \ndiffeomorphic to IR 3 minus a ball. We call the N k ends of N. We suppose that N is a \nmanifold of smoothness class C 6. Let ds 2 be a C 5 positive definite metric on N. \nWe say that ds 2 is asymptotically fiat if each boundary component of N has \npositive mean curvature with respect to the outward unit normal, and on each N k \nthere is a coordinate system x 1, x 2, x 3 in which ds 2 has the expansion \n3 \nds 2 = ~ g~flxidx ~ with the gi~ satisfying the following inequalities for some k 1, k 2, \ni,j = 1 \nk 3 positive constants. \ngij = l+~r 5ij+hij, lhi;[ < l+r 2 , \n(1.1) \nk2 100hij ] < k3 ]ahi~[ < 1 +r 3 ' 1 +r ~ \n)1/2 \nwhere r = (xi) 2 and 0 is the Euclidean gradient. The number M--M k is the \n\\i= 1 \ntotal mass of Nk. We note that (1.1) implies that the Christoffel symbols",
+      "mathematical_statement": "Let N be an oriented three-dimensional manifold (with or without boundary) \nwhich has the property that there exists a compact subset K of N so that N\\K \nconsists of a finite number of components N~,N 2 ..... N r with each N k being \ndiffeomorphic to IR 3 minus a ball. We call the N k ends of N. We suppose that N is a \nmanifold of smoothness class C 6. Let ds 2 be a C 5 positive definite metric on N. \nWe say that ds 2 is asymptotically fiat if each boundary component of N has \npositive mean curvature with respect to the outward unit normal, and on each N k \nthere is a coordinate system x 1, x 2, x 3 in which ds 2 has the expansion \n3 \nds 2 = ~ g~flxidx ~ with the gi~ satisfying the following inequalities for some k 1, k 2, \ni,j = 1 \nk 3 positive constants. \ngij = l+~r 5ij+hij, lhi;[ < l+r 2 , \n(1.1) \nk2 100hij ] < k3 ]ahi~[ < 1 +r 3 ' 1 +r ~ \n)1/2 \nwhere r = (xi) 2 and 0 is the Euclidean gradient. The number M--M k is the \n\\i= 1 \ntotal mass of Nk. We note that (1.1) implies that the Christoffel symbols",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "原文第3页(1.1)，包括坐标度量展开与导数衰减。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 26,
+          "end_line": 44,
+          "start_offset": 1800,
+          "end_offset": 2817,
+          "text": "Let N be an oriented three-dimensional manifold (with or without boundary) \nwhich has the property that there exists a compact subset K of N so that N\\K \nconsists of a finite number of components N~,N 2 ..... N r with each N k being \ndiffeomorphic to IR 3 minus a ball. We call the N k ends of N. We suppose that N is a \nmanifold of smoothness class C 6. Let ds 2 be a C 5 positive definite metric on N. \nWe say that ds 2 is asymptotically fiat if each boundary component of N has \npositive mean curvature with respect to the outward unit normal, and on each N k \nthere is a coordinate system x 1, x 2, x 3 in which ds 2 has the expansion \n3 \nds 2 = ~ g~flxidx ~ with the gi~ satisfying the following inequalities for some k 1, k 2, \ni,j = 1 \nk 3 positive constants. \ngij = l+~r 5ij+hij, lhi;[ < l+r 2 , \n(1.1) \nk2 100hij ] < k3 ]ahi~[ < 1 +r 3 ' 1 +r ~ \n)1/2 \nwhere r = (xi) 2 and 0 is the Euclidean gradient. The number M--M k is the \n\\i= 1 \ntotal mass of Nk. We note that (1.1) implies that the Christoffel symbols"
+        }
+      ]
+    },
+    {
+      "id": "n0012",
+      "label": "正质量定理",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局各端",
+      "source_text": "Theorem 1. Let ds 2 be an asymptotically flat metric on an oriented 3-manifold N. If \nR > 0 on N, then the total mass of each end is nonnegative. \nOur next result concerns the case when total mass on one end is zero. In this \ncase we wish to show that N is flat. In order to prove this we need to add the \nfollowing assumption to (1.1) \nk, (1.2) ]&gcgh~l + IO~hi~ I + [~&3&?h~jt < 1 + r 5 \nfor a positive constant k 4. \n",
+      "source_page": 4,
+      "source_statement": "Theorem 1. Let ds 2 be an asymptotically flat metric on an oriented 3-manifold N. If \nR > 0 on N, then the total mass of each end is nonnegative. \nOur next result concerns the case when total mass on one end is zero. In this \ncase we wish to show that N is flat. In order to prove this we need to add the \nfollowing assumption to (1.1) \nk, (1.2) ]&gcgh~l + IO~hi~ I + [~&3&?h~jt < 1 + r 5 \nfor a positive constant k 4.",
+      "canonical_statement": "Theorem 1. Let ds 2 be an asymptotically flat metric on an oriented 3-manifold N. If \nR > 0 on N, then the total mass of each end is nonnegative. \nOur next result concerns the case when total mass on one end is zero. In this \ncase we wish to show that N is flat. In order to prove this we need to add the \nfollowing assumption to (1.1) \nk, (1.2) ]&gcgh~l + IO~hi~ I + [~&3&?h~jt < 1 + r 5 \nfor a positive constant k 4.",
+      "mathematical_statement": "Theorem 1. Let ds 2 be an asymptotically flat metric on an oriented 3-manifold N. If \nR > 0 on N, then the total mass of each end is nonnegative. \nOur next result concerns the case when total mass on one end is zero. In this \ncase we wish to show that N is flat. In order to prove this we need to add the \nfollowing assumption to (1.1) \nk, (1.2) ]&gcgh~l + IO~hi~ I + [~&3&?h~jt < 1 + r 5 \nfor a positive constant k 4.",
+      "dependencies": [
+        "n0010"
+      ],
+      "parent_id": null,
+      "children": [
+        "n0116",
+        "n0117",
+        "n0118",
+        "n0119"
+      ],
+      "depth": 0,
+      "context": "度量满足(1.1)，边界分量有正外向平均曲率。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 27,
+          "start_offset": 850,
+          "end_offset": 1856,
+          "text": "2. Proof of Theorem 1 \nThroughout this section we work on a fixed end Nk, and suppose that x 1, x 2, x 3 are \nasymptotically flat coordinates on N k. Suppose these coordinates describe N k on \n]RB\\B,o(0), where B,o(0)={[x[<O-o} and r=[x[ denotes the Euclidean length of \nx=(x 1, x 2, x3). We denote the total mass of N k by M, omitting reference to k. We \nwill suppose that M <0 and R__>0 in contradiction to Theorem 1. The proof then \ninvolves three steps, the first allowing us to assume R > 0 outside a compact subset \nof IR3\\B,o(0), the second is to use the assumption M <0 to prove the existence of a \ncomplete area minimizing surface, and third to use second variation arguments to \nshow that this is impossible if R __> 0. \nStep 1. If ds 2 is asymptotically fiat on N with R =>0, and with the total mass of N k \nnegative, then there is an asymptotically fiat metric d~ 2 conformally equivalent to \nds z having/~ >0 on N,/~ >0 outside a compact subset of Nk, and having negative \ntotal mass for Nk. \n"
+        },
+        {
+          "page": 5,
+          "role": "proof",
+          "start_line": 24,
+          "end_line": 29,
+          "start_offset": 831,
+          "end_offset": 1235,
+          "text": "proof of Step 1. \nWe replace our original metric ds 2 by d~ 2 but maintain the notation ds 2, so that \nwe are assuming R>0 on N, R>0 outside a compact subset of N k, and M<0. \nStep 2. There exists a complete area minimizing (relative to ds 2) surface S properly \nimbedded in N so that Sc~(N\\Nk) is compact, and ScaN k lies between two parallel \nEuclidean 2-planes in the 3-space defined by x 1, x 2, x 3."
+        },
+        {
+          "page": 6,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 24,
+          "start_offset": 28,
+          "end_offset": 1409,
+          "text": "Proof. Let cr > 2~0, and let C o be the circle of Euclidean radius cr centered at 0 in \nthe xlx2-plane. Let S o be the smooth imbedded oriented surface of least ds2-area \namong all competing surfaces regardless of topological type having boundary \ncurve C o. A discussion of this known existence result is given in the Appendix to \nthis paper. We wish to extract a sequence ~r~--+co so that Sos converges to the \nrequired surface S. \nWe first show that there is a compact subset K o c N so that we have \nSf~(N\\Nk)CK o for every a>2a 0 . (2.4) \nThat is, we show that the S~ cannot run to infinity in an end other than N k. To see \nthis, let N k, be another end, with asymptotically flat coordinate system yl, yZ, y3 \nassociating N k, with IR3\\B~o(0) where B~o(O)={y:lyl<Zo}. In this coordinate \n3 \nsystem, the metric ds e has the form ds 2 = ~ g'ijyidy j with 9'ij satisfying (1.1). We \ni,j= 1 \ncalculate the covariant hessian of the function lyf z, that is Dijfyl 2 - 02tYl2 Oyic~y ~ \n2 - D~ b-}7 (lyl). By (1.1) we see \nOy i \nD~lyl2--2cS~j+O(1/lyl) as lyl~oc \nwhere ~ is the Kronecker delta. In particular, we see that there exists z t >% so \nthat the function lyl 2 is a convex function for lY] >za. Since #S o = C o which lies in \nN k, we may apply the maximum principle to conclude that \nS~N~, c= B~(O) . \nSince N k, was any end of N other than Nk, we have established (2.4). \n"
+        },
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 25,
+          "end_line": 40,
+          "start_offset": 1099,
+          "end_offset": 1957,
+          "text": "2 \n2 qq~ij x3>O at x o \ni,j= 1 \nSince M <0, we see that /7 sufficiently large implies that \ncontradicting the fact that x 3 attains a maximum there. A similar argument gives a \nlower bound on X31S~Nk, and we have established (2.5) \nNow, let ~ > 2% and define the set \nAQ = (N\\Nk)w {x : Ix[ > cr o, (X1) 2 At\" (X2) 2 ~ 0 2 } - \nFor any a>0, (2.4) and (2.5) imply \nS ~nA ° c__ (K o WEh) C~A ~ (2.8) \nwhich is a compact subset of N. We now quote a local interior regularity estimate \nfor area minimizing surfaces which is discussed in the Appendix. \n(2.1) Regularity Estimate. Let Ur(X) denote the geodesic ball of radius r about \nxeN. There exists a number ro>0 so that for any point xoES ~ with \nUro(Xo)C~C~=O, it is true that Sj~Uro(X o) can be written as the graph of a C a \nfunction f~ over the tangent plane to S~ in a normal coordinate system on U,o(Xo)."
+        },
+        {
+          "page": 8,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 30,
+          "start_offset": 870,
+          "end_offset": 1870,
+          "text": "The final step in the proof of Theorem 1 is to use the condition on the scalar \ncurvature to derive a contradiction. \nStep 3. The surface S constructed in Step 2 cannot exist. \nProof For any a > ao, let S(~) be the set \nS(~) = [Sm(U\\Uk) ] w [SnBo(0)] . \nThe S(~) form an exhaustion of S, and we can see \nArea (S(~)) < Czcr 2 (2.9) \nfor a constant C 2 independent of a>=%. To prove (2.9), we note that if S has \ntransverse intersection with 0B~(0) then this intersection is a union of oriented C 2 \nJordan curves on 0Bo(0) which bound S(o). It follows that these curves bound a \ndomain O__c 3B~(0). Thus we have ~?S(~)= 0~2, so we can apply the area minimizing \nproperty of S to conclude that \nArea (S(o)) < Area (O) < Area (SB~(0)). \nSince (1.1) implies that ds 2 is uniformly equivalent to the Euclidean metric on \nIR3\\B~o(0), (2.9) follows for those a > % for which Sc~OB~(O) is transverse. Since this \nis true except for G in a set of measure zero, (2.9) follows for any a>a o by \napproximation. \n"
+        },
+        {
+          "page": 9,
+          "role": "proof",
+          "start_line": 8,
+          "end_line": 39,
+          "start_offset": 188,
+          "end_offset": 1632,
+          "text": "We now introduce the second variation inequality for S. This inequality \nexpresses the fact that up to second order S has smallest area in a one-parameter \ncompactly supported deformation of S. Let ea, e 2, e 3 be orthonormal (with respect \nto ds 2) vector fields defined locally on N. We use the notation \nK~j = sectional curvature of the section {e~, ei}. \nThe Ricci tensor can then be written \n3 \nRic(ei)= ~ Kij \nj=l \nwhere we let Ki~--=O. The scalar curvature R is then given by \nR = K12 + Kt3 + K23 . \nLet v be the unit normal vector field of S, and choose a frame el, ez, e 3 = v adapted \nto S. Let A denote the second fundamental form of S, i.e. the matrix in terms of \nel, e 2 is \nhij=(De~v,e j) . \nIt is well-known that A is a symmetric quadratic tensor on S. We let [[A [] 2 denote \nthe length of A with respect to ds 2, i.e. \n2 \n]IAtl 2 ~ h 2 = it\" \ni,j = a \nThe condition that S is a minimal surface is \nTrace (A) = h a 1 + h22 = 0 . (2.12) \nThe second variation inequality (see [10]) for S is \nf[Af + (Ric (v) + II A II 2)f] < 0 \ns \nfor any C 2 function f with compact support on S. After integration by parts we see \n(Ric (v) + il A {i 2)f2 < ~ II Vf II 2 (2.13) \nS S \nfor any C 2 function f with compact support on S. By approximation we see easily \nthat (2.13) holds for any Lipschitz function f with compact support on S. The \nGauss curvature equation expresses the Gauss curvature K of S as \nK = K 12 q- hi lh22 - h22 • (2.14)"
+        },
+        {
+          "page": 10,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 37,
+          "start_offset": 28,
+          "end_offset": 1378,
+          "text": "Applying (2.12) and the symmetry of A gives \n½11AIIZ=K12-K . \nPutting this into (2.13) gives \nS(Ric(v)+K~a-K+ lllAll2)fz < j~ [I Vfll 2 \nS S \nThat is, we have \n~(R-K+ ll[Allz)fe =< ~ ]l viii 2. (2.1.5) \nS S \nWe now choose a suitable cutoff function for f in our inequalities. For cr > a o \ndefine a function (p by \n1 on S(~) \n0-2 \nlog~- \nI ~ On S( O_ 2) \\S(o. ) \nl 0 outside S(~2) \nLet g be a Lipschitz function on S satisfying ]91 < 1 and g-- 1 outside a compact \nsubset of S. Setting f = q)g in (2.13) and applying the Schwarz inequality gives \nj'(Ric (v)+ ItAI[ 2)~oege < 2 562 II V~o[12 + 2 ff cp2 [117g[l= \nS S S \n2 I[Vrl[ 2 \n--< (log o_)2 5 r ~ +2~°2]lVgll 2 . \nS(~)\\S(o.) S \nBecause of {1.1), there is a constant C 3 with fIVrl[2<=C3. Thus our inequality \nimplies by rearranging and using the definition of ~0 and g \nt[AIIZ92 < 2C 3 1 j\" ~- +2( II Vgll 2 + ~ IRic (v)lg 2. (log 0-)-----~ S(¢,) S(.2)\\S(a) S S \nApplying (2.11) we have \nNAII2g 2 52C2C 3 (log 0-)-1 +2~ II veil 2 + ~ IRic (v)lg 2. \nS(~) S S \nLetting 0-~ oe we conclude \nt11Ii292 =<2 S II Vgll 2+ ~ tRic(v)Ig z (2.16) \nS S S \nfor any Lipschitz g with Igl < 1, g-1 outside a compact subset of S. By (1.1), we \nhave Ric(v)=O(1/r3), so choosing g= 1 on S and applying (2.10) and a=3 we \nconclude from (2.16) that ~ IlAtlZ < oe. (The formula (2.16) with g~g 1 will be used \ns \nlater.)"
+        },
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 29,
+          "start_offset": 0,
+          "end_offset": 1262,
+          "text": "Positive Mass Conjecture 55 \nFormula (2.14)implies that IKI _-<IK121 + NAIIL By (1.1) we have K12=O(1/r 3) so \n(2.10) implies ~ IKlz I < oo. Thus we have \nS \nJ'IKI < c~. (2.17) \nS \nWe now use the function f=~o in inequality (2.t5) and let c~--+oo as above to \nconclude \n~ (R--K + ½1IAI[2)~O . \nS \nSince R>0, and R>0 outside a compact subset of S, we conclude \njK>0. (2.18) \nS \nRemark 2.1. The Cohn-Vossen inequality says that ~ K ~ 2nz(S), where z(S) is the \nS \nEuler characteristic of S. Combining this with (2.18) we see immediately that S is \nhomeomorphic to IR 2. \nIn light of (2.18), the proof of Step 3 will be finished if we can show yK<0. \ns \nSince this is a very important part of our proof of Theorem 1, we give two proofs of \nthis inequality. The first proof is conceptually very clear, and has the advantage of \nbeing more general than the second. The first proof, however, uses a deep theorem \nof R. Finn [11] and A. Huber [12] concerning the Gauss-Bonnet theorem on open \nRiemann surfaces, while the second uses no outside results and is special to our \nsituation. \nClaim S K <=O. \nS \nFirst Proof We first note that inequality (2.17) and Remark 2.1 imply, by a result \nof A. Huber [13], that S is conformally equivalent to the complex plane. Thus \n"
+        },
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 35,
+          "start_offset": 0,
+          "end_offset": 1920,
+          "text": "56 R. Schoen and S.-T. Yau \nbe the Euclidean length of F(Ci). Inequality (t.1) implies \n/~{__<(l+o(1))L~ as i~oo. (2.21) \nFor the immersed disk rl of least Euclidean area with boundary curve F(C~), we \nhave the well-known inequality whose proof can be found in [14] \n/i(z,) < L~ =~ \nwhere 4(- ) is Euclidean area. Let 21 be an oriented surface of least Euclidean area \namong all surfaces., of boundary F(C~) regardless of topological type (see \nAppendix). Since A(ZI)< A(Xi), we have \n~ ~ L 2 \nA(Z,) < -' (2.22) \nBecause F(C~) lies outside any compact set for i sufficiently large, we can find a \nsequence ai~oo with Zf~B~,(0)__c ~fl~'(Ci)_ Since from Step 2 we know that F(Ci) \nCEh={x~IR3:lxal<h}, it follows that ZiCE h by the convex hull property of \nminimal surfaces. Since ~i does not retract onto its boundary circle, there is a point \nX o~Zic~{(0,0,x3):x 3elR}. A well-known inequality (see [15]) implies \nA(2i,mB~(xo) ) > nr 2. Thus we clearly have \n/t(X,c~B~,(0)) > (1 + o(1))na 2 . (2.23) \nWe wish to compare the ds2-area of 2 i with the Euclidean area, but we cannot do \nit directly since Z/~B,o(0) may be nonempty, and ds 2 is not defined on this part of \nZ~. We get aroundthis problem by modifying 2~ i near 0. Let ~e [%, a o + 1] be such \nthat aBa(0) and ~ have transverse (or empty) intersection. We can then find a \ndomain f2~ on 0B~(0) so that \n(?fa~ = 2 f~c~ B~(O) . \nWe then define a new surface 2~ by \n2,=(£,\\B~(0))~&. \nNow (2.23) implies A(2~i)--* 0% so we let Ai=A(Zi), and conclude \n~__< (1 + o(1))~i(~) \nwhich combines with (2.22) to give \nA i < (1 + o(1)) ~-~. (2.24) \nBy the area minimizing property of 2i, we also have A(2i)<yii, so A~-~oo. By \nchoosing a~ smaller if necessary, we take \nA(~_,ic~B.~(O)) <= ~ (2.24a) \nand A(~_,ic~B~,,(O))~ oo. This can be done because of (2.23) and (1.1). If the cr i remain \nbounded, say ~i < Q for all i, then by comparison as in the proof of (2.9) we would"
+        },
+        {
+          "page": 13,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 35,
+          "start_offset": 0,
+          "end_offset": 1890,
+          "text": "Positive Mass Conjecture 57 \nhave \nwhich would imply that A(~,inBo,(O)) is a bounded sequence. Thus we must have \nai~ oo. It then tbllows by asymptotic flatness \nA(2i\\B~i(O)) =< (1 + o(1))/t~. \nCombining this with (2.24a) we have \nA(2i)<(1+o(1))7t i as i--+oo. (2.25) \nUsing the area minimizing property of S and inequalities (2.21), (2.24), and (2.25) \nwe have \nA~ < A(2~) < (1 + o(1 ))Ai < (1 + o(1)) ~!- \n=<(1 + o(~)) L2 ~- as i--+oo. \nWe thus conclude ~in 1 L'2\" > 1 establishing (2.20). This completes the first proof \nof our claim. \nSecond Proof We now give a proof of the claim in which we directly apply the \nGauss-Bonnet theorem with boundary, and estimate the boundary terms. For any \nxelR 3, let x' =(x 1, x2,0), and let r'= [x'[ =((xl) 2 q- (X2)2) 1/2. Consider the cylinder \nP~= {x~IR 3 :r'<a} . \nFor any a > % for which ~Poc~S is transverse, we have by Remark 2.1, at least one \ncircle in this intersection which is not homologous to zero in IR3\\P~o . Choose one \nof these circles, and let D~ be the connected component of this circle in \nS~[(N\\Nk)voP~J. We claim that for a sufficiently large, D~ is a disk. To see this, \nrecall from the first proof that S is conformally equivalent to ~7, so we have a \nconformal diffeomorphism F :II2~S. Now F- 1(Do) is a bounded, connected region \nin C. By transversality, the function r' changes sign across each boundary \ncomponent ofF- I(D¢). If F- ~(D¢) is not simply connected, then there is a bounded \ndomain (9 contained in II;\\F- I(D~). Thus on 3F(~O) we have r' = o-, and inside F((9) \nat some points we have r' > o-. Thus r' takes a maximum at some point of F((9). We \nclaim that (/)2 is a subharmonic function on S for r' sufficiently large, which will \ngive a contradiction. We calculate \n2 \nAx i= ~ e~ejx i- V~,e~x i . \nj=l \nNow ejxi = (ed, ~-~) +O(1/r), so \nAxi=j~=l[(gefJ'~--xr)+hjj(V'~--xf)-(gejej'~@)]q-O(1/r2) \n= O(1/r 2)"
+        },
+        {
+          "page": 14,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 37,
+          "start_offset": 501,
+          "end_offset": 1533,
+          "text": "We may choose the D~ to be increasing, so that D~ D D~ when ~ > o-. Since S is \nconnected, the D~ form an exhaustion of S, and we apply the Gauss-Bonnet \ntheorem on D~, so that \nDe 8D,~ \nwhere k is the geodesic curvature of 8D~ relative to the inner normal. Thus, our \nproof will be complete if we can find a sequence ai-~oo so that \nk>2~-o(1) as i~oo. (2.26) \nIn a neighborhood of 8Do, we choose a frame e~, e 2, e 3 where e~ the positively \noriented unit tangent vector of 8D~, e 2 is the inner normal to D,, and e 3 = v is the \nunit normal of S in ]R 3 relative to ds e. The geodesic curvature k is given by \nk=(D~el, e2) . \nSince r'= a on 8D~, we have (e~, Dr')= 0 on (?D~. Differentiating this with respect \nto e~ gives \n( D etel, Dr') + @1, De,Dr') =0. \nX ~ \nNow (1.1) implies that Dr'= -- + O(1/a) and \n0\" \nel, + 0(1/6 2) \nO\" 0\" ~X 3 ~\" \nso we have \n(D~el,~) i/a- 1/a (el,~x32) 2 + = O(1/a) llD~e a I1 + O(1/~z) • \nSince D~ e~ = ke 2 - h 1 iv, this gives \n_ _ el, =O(l/a)liDe,el[[ +0(t/o -2) k e~,--~- +l/a-hll v, a ~ \n(2.27)"
+        },
+        {
+          "page": 15,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 31,
+          "start_offset": 29,
+          "end_offset": 1179,
+          "text": "Suppose a~[8,2ff]. We now apply the divergence theorem for the vector field \n0 on the volume enclosed by D2~\\D ~, OPz~, ~?P~, and the plane annulus 0x 3 \nOe={x:x3 = -h,~<_r'<28} where h is a bound on Ix3l for x~Sc~N k (see Step 2). \nBy (1.1), div~x 3 =0(1/~2), so we have \nwherewehaveusedthefactthat(~,n)=O(1/a)wherenistheunitnormalof \n~P2~ and OP~. Applying the area minimizing property of S on D2~\\D ~ as compared \nwith the union of Q~ and the part of OPz~u~P ~ between S and O~, we have \nA(D2~\\De) __< A(F2~) + O(~). (2.28) \nCombined with the above inequality this gives \nDzN\\D~ \nThe coarea formula (see [16, p. 258]) gives \nwhere ds is arclength on D2ac~c~P ,. Since \nDza ~(p2e\\p~) C Daa\\Da , \nwe can combine these inequalities \n!e o~oe~(1-(v,~)dsdt<=O(8 ) . (2.29) \nAgain using the coarea formula we have \n2~ \nL(D2~c~Pt)dt= ~ IIVr'/I . \no D2~n(P27~\\P~) \nCombined with (2.28) this gives \n2~ \nL(D2j~aPt)dt = O(~21. (2.30) \nWe must now bound the second fundamental form of S on 0D~. To do this, we \napply inequality (2.16) with the following choice of g \ng(x)=. \n0 lbr xeS~[(N\\Nk)uPw~] \nlog - \n1/~{¢ for xeSn(P~\\Pv~) \nlog ~ \n1 for x~Sc~[(N\\Nk)wP~]."
+        },
+        {
+          "page": 16,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 32,
+          "start_offset": 0,
+          "end_offset": 1070,
+          "text": "60 R. Schoen and S.-T. Yau \nThis implies \nIIAIt2 < 2 ~ IIVr'll 2 \ns\\f(N\\N,,)uF~j -- (log 1/@-) 2 s~(P~\\e~) (r') ~ + s\\tN\\.,v,,)'I ~ve~jlRic(v)l . \nThis implies by (1.1) \n2C 1 ItAII 2< J\" + ~, O(1/r 3) D~(V~.\\P.) = (log ]/~)2 (r,)2 Sra(Po\\Vv~) S\\[(N\\Nk)uPI/~ ] \nSimilar reasoning as that used in deriving (2.10) and (2.11) using r' in place of r and \nthe fact that x 3 is bounded on ScaN k implies \n1 = O(log V~) s~(v~\\vv~) (r') 2 \n~ o(1/~ ~) = o(1/~/~). \nS\\[(N\\Nk) uPv'~ ] \nIt therefore follows that \nIlAlt2=o(1) . \nD2~(P2~\\P~) \nThe coarea formula gives \n2~ \n~ IfAlfZdt = ~ tfAN2IiVr'll. \nD2~n~Pt Dx~c.,(p2~\\pg. ) \nThis then implies \n2~ \n~_ ~ IlAItZdt=o(1) . (2.31) \na D2~n~Pt \nNow (2.29), (2.30), and (2.31) imply that there exists o-~[8, 2~] satisfying \n(1- (v, ~5x03))~ O(1), L(D2~c~c)P~)=O(ff), \nDz~C';aPa \nIlAll2=o(1/a) as o-~oo. \nDzwnOP~ \nApplying the Schwarz inequality and the condition on boundary length we have \n(D2~!~P~ ff A F[ ) 2 <= L(D z~C~S p ~). o(1/o) = o(1). \nSince 8D~ is one component of Dzj~OP~, we have shown \nL(OD ~)=O(cr) (2.32) \nI]All =o(1)). \n"
+        },
+        {
+          "page": 17,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 27,
+          "start_offset": 0,
+          "end_offset": 913,
+          "text": "Positive Mass Conjecture 61 \nWe use (2.32) to estimate the terms in (2.27). Note that (2.27) and (2.32) imply \n~ k e2, =O(1)+O(1/a) S ItDeie, II+ ...... el,~Sx3 - (2.33) \ng OD~ O\" 0 ,r \nTo bound the last term, we note that by (1.1) we have \n(e>~)z-b(e2,~-~X)2=l--(v,~g)2\"t-O(1/ff) \nwhich implies by (2.32) that \n2 ~ 2 \no~,(e~,~-Xx3) +~e2,~x3 ) =O(1). (2.34) \nWe now give a pointwise lower bound on e2,~x3 . In fact we show that \nseup (1 + (~, e2)) :o,1) . (2.35) \nWe first note that by (1.1) \n1-- X',e 2 = ,v +O(1/o-)= ,v-- +O(1/ff) \n0 2 \nv- ~x3 + O(1/a) \n= 2(1-(v,~))+O(1/~). \nThen applying (2.32) gives \n( / 1- x' =0(1) (2.36) 7 ~ e 2 cTD= \nX v \nNow since e 2 is the inner normal to Do, and Dr'= -- + O(1/a) is the outer normal, \nO\" \nwe have Ix' ) <_O(1/a), so ~ -, e 2 _ \n1- (~, e2)2 = (1- (~, e2)) (1 + (-~-, e;)) \n>(1-O(1/a)) 1+ 7, e2 +O(1/(r). \nCombining with (2.36) then gives \n1+ ~-,e 2 =0(1). (2.37) \n8Da"
+        },
+        {
+          "page": 18,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 29,
+          "start_offset": 0,
+          "end_offset": 1016,
+          "text": "62 R. Schoen and S.-T. Yau \nSince 0Do is not homologous to zero in IR2\\Poo, its projection onto the xlxZ-plane \nmust be the circle of radius a centered at zero. We therefore have \nL(SDo) _>_ 2rc0-- 0(1). (2.38) \nNow (2.37) and (2.38) together imply that there is a point Xoe 8D~ with \n1+ ~-,e 2 (Xo)=O(1/0-) . (2.39) \n¢) Differentiating 1 + ~, e 2 along 8D~ gives \ne 1 1+ \\;, 2/)1 = ~- 7\\~Tx3,e , \\~x3,e2 \n-hi2 {~, v)÷ O(1/o') 2 \n< -- , el + , e 2 + HAl[ +0(1/0-2) . \n= 2a \nApplying {2.32) and (2.34) we see \n, e Ii+ ¢ )]  240, -, e 2 \nWe now write for any xe ~?D~, \nX* X' x \nl+(~-,ee)(x)=l+{~-,e2)(Xo)+Sxoelil+{~-,e2)j . \nThus combining this with (2.39) and (2.40) we have established (2.35). \nNow (2.33), (2.34) and (2.35) together imply \n5 Ikl=O(1)+O(1/(y) J\" [IDe,el[I • (2.41) \n~Da 8D~ \nSince De le i : ke 2 - h 11 v we have \nfiDe,el II < Ikl + 111 II, \nso integrating and applying (2.32) we have \nJ\" [IDelelll <= f Ikl+o(1). 8D,, ODe, \nCombining this with (2.41) gives \nIIDe,e, ll =O(1) \nODor \nlkl=O0). \n(2.42)"
+        },
+        {
+          "page": 19,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 11,
+          "start_offset": 0,
+          "end_offset": 443,
+          "text": "Positive Mass Conjecture 63 \nWe may now rewrite (2.27) using (2.32), (2.34), and (2.42) \nk__> .[ k 1+ ~-,e +I/GL(OD~)--o(1). \nODe, OD~ \nApplying (2.35), (2.38), and (2.42) then gives \ny k>=2n-o(a). \nc~D,~ \nSince this holds for a arbitrarily large (in any interval [if, 2~], 8 sufficiently large), \nwe can choose a sequence ai--+ oo for which (2.26) holds. This completes the second \nproof of our claim. \nThis finishes the proof of Theorem 1. \n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 4,
+          "end_line": 10,
+          "start_offset": 171,
+          "end_offset": 591,
+          "text": "Theorem 1. Let ds 2 be an asymptotically flat metric on an oriented 3-manifold N. If \nR > 0 on N, then the total mass of each end is nonnegative. \nOur next result concerns the case when total mass on one end is zero. In this \ncase we wish to show that N is flat. In order to prove this we need to add the \nfollowing assumption to (1.1) \nk, (1.2) ]&gcgh~l + IO~hi~ I + [~&3&?h~jt < 1 + r 5 \nfor a positive constant k 4. \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0113",
+          "quote": "asymptotically flat metric",
+          "evidence": {
+            "page": 4,
+            "start_line": 4,
+            "end_line": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0003",
+      "label": "零质量刚性定理",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "选定端条件下的全局刚性",
+      "source_text": "Theorem 2. Let N be an oriented 3-manfold having an asymptotically flat metric \nds 2. Suppose for some end N k, (1.2) is satisfied and the total mass of N k is zero. If \nR >O on N, then ds 2 is flat. In fact, N is isometric to IR 3 with the standard metric. \n",
+      "source_page": 4,
+      "source_statement": "Theorem 2. Let N be an oriented 3-manfold having an asymptotically flat metric \nds 2. Suppose for some end N k, (1.2) is satisfied and the total mass of N k is zero. If \nR >O on N, then ds 2 is flat. In fact, N is isometric to IR 3 with the standard metric.",
+      "canonical_statement": "Theorem 2. Let N be an oriented 3-manfold having an asymptotically flat metric \nds 2. Suppose for some end N k, (1.2) is satisfied and the total mass of N k is zero. If \nR >O on N, then ds 2 is flat. In fact, N is isometric to IR 3 with the standard metric.",
+      "mathematical_statement": "Theorem 2. Let N be an oriented 3-manfold having an asymptotically flat metric \nds 2. Suppose for some end N k, (1.2) is satisfied and the total mass of N k is zero. If \nR >O on N, then ds 2 is flat. In fact, N is isometric to IR 3 with the standard metric.",
+      "dependencies": [
+        "n0066",
+        "n0112",
+        "n0041"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "渐近平坦条件为(1.1)；加强衰减条件(1.2)仅要求在所选端成立；质量为该端总质量。\n原文沿用的对象：n0010",
+      "source_spans": [
+        {
+          "page": 19,
+          "role": "proof",
+          "start_line": 17,
+          "end_line": 21,
+          "start_offset": 755,
+          "end_offset": 1056,
+          "text": "We will need the following Sobolev inequality for functions with compact \nsupport on N. \nLemma 3.1. There is a constant cl >0 depending on N and the constants k~, k2, k 3 \nof (1.t) so that for any function ( with compact support on N, we have the inequality \nNote that we do not require ~ = 0 on aN, \n"
+        },
+        {
+          "page": 27,
+          "role": "proof",
+          "start_line": 17,
+          "end_line": 35,
+          "start_offset": 582,
+          "end_offset": 1432,
+          "text": "The next lemma deals with conformal change of metric on N. \nLemma 3.3. Suppose ds 2 is an asymptotically flat metric on N satisfyin 9 (1.2). Let \nR be the scalar curvature function of ds 2, and suppose R satisfies \nR3/2 2/3 \nwhere e o is defined in Lemma 3.2. Then there is a unique positive function (p with \n0~ =0 on ON so that the metric ~2= qo4ds 2 is asymptotically flat, scalar flat, and On \nhas total mass \n~= 1 \n- 32--~ !, R~0. \nProof. In order for the metric @ds 2 to be scalar fiat, the function q~ must satisfy \nAq~- ~Rcp=0. \nThe function v = qg-1 then satisfies \ndv-}Rv= R \nIn order for @ds 2 to be asymptotically \n(3.22) \n(3.23) \nflat, v must satisfy the asymptotic \nconditions of Lemma 3.2. Now Lemma 3.2 applies directly to give a v satisfying \n0v (3.23) with ~nn = 0 on 0N. Thus (p = v + 1 satisfies (3.22) with ~- = 0 on ON. In order"
+        },
+        {
+          "page": 28,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 35,
+          "start_offset": 0,
+          "end_offset": 1858,
+          "text": "72 R. Schoen and S.-T. Yau \nto prove that q~ is everywhere positive on N, we let E = {x~N:~o(x)<0}. Since ~o is \nasymptotic to one, we see that E is compact, and if E is nonempty, we multiply \n(3.22) by q0 and integrate by parts on E using ~-n = 0 on ON to obtain \nIID~oll z= --~ ~e(o 2 \nE E \n2 \nE \n~1(!R3_/2)2/3(!~6)1/3. \nApplying Lemma 3.1 to this inequality we have \n(! ~6)1/3 ~C1~0 (! q)6)1/3 \n1 which is a contradiction since eo < 3-q~\" We conclude that q)>0 on N. That ~0>0 \non N now follows from the Hopf maximum principle. The usual proof works \ndirectly on the interior of N, and the boundary condition ~ = 0 allows an easy \nmodification to show q~>0 on 0N (see [t7, p. 61]). \nTo show that 0N has positive mean curvature relative to dsZ= q)4ds2 we note \nthat if H is the mean curvature function relative to ds 2 and/~ the mean curvature \nrelative to ~2, a direct calculation gives \n1 ( 4&p) 1H, \nso/1 > 0. This finishes the proof that ~'s 2 is an asymptotically flat metric on N. The \nformula for M follows from Lemma 3.2. \nA special case of Lemma 3.3 is the following corollary which was proved by \nO'Murchadka and York [19] in case N is diffeomorphic to IR 3. \nCorollary 3,1. If M=0, R__>0, and R is not identically zero, then there is a metric \nconformally equivalent to ds 2 which is asymptotically fiat, scalar fiat, and so that N k \nhas negative total mass. \nTheorem 1 and Corollary 3.1 imply that an asymptotically flat metric \nsatisfying the hypotheses M = 0, R _>_ 0 must have R = 0 on N. We assume now that \nds 2 is such a metric and that (1.2) is also satisfied. We define a one-parameter \nfamily of metrics dset on N by \n3 \nds~ = ~ (gij + tSi~) dxidxj \ni,j = 1 \nwhere S~j is the Ricci tensor of ds z. These metrics are defined in a neighborhood of \nt =0 by (1.1) and (1.2), and ds~ = ds 2. For t sufficiently small, ds~ is asymptotically"
+        },
+        {
+          "page": 29,
+          "role": "context",
+          "start_line": 1,
+          "end_line": 35,
+          "start_offset": 0,
+          "end_offset": 1550,
+          "text": "Positive Mass Conjecture 73 \nflat by (1.2) and because ON has positive mean curvature relative to ds 2, so by \ncontinuity 0N also has positive mean curvature relative to ds 2 for t small. Let R t be \nthe scalar curvature function of ds~, so that we have R 0 = R-0. A known formula \n(see [20]) gives \nd \nR'° = dt R, lt=o = - AR + 66 Ric- II Ricll 2 (3.24) \nwhere Ric =(S~) is the Ricci tensor, and \n00 Ric = Sljf;I, 1[ Ric[[ 2 =gikgJtSijSkt \" \nSince R-0, we have ARGO, and a direct application of the second Bianchi \nidentity shows \nb5 Ric = 2AR - 0. \nThus (3.24) becomes \nR~ = - [I Ric]] 2. (3.25) \nSince R 0 -=0, it follows from (1.2) that for t sufficiently small we have \nR3/2 2/3 ~go _) _ , \nwhere s 0 can be taken independent of t for small t. Applying Lemma 3.3, we find a \nfunction opt so that the metric @ds2~ is asymptotically flat and scalar flat. The mass \nM(t) of this metric is \nM(t)= -- 327cl ! Rtqo t ~//~g~dx (3.26) \nwhere ~ is the volume factor for ds~. \ndM We will prove that ~ exists at t =0, and can be computed by differentiating \n(3.26) under the integral sign. For small h, let @h) be defined by \n@h) = ~Oh -- ~00 \nh \nLet A t be the Laplacian for the metric ds~, and let A (h) be the differential operator \ndefined by \n= 1 (AhV _ AoV) . A(h)v \nt't \n1 \nLet R (h)= h(Rh-eo). The function @h) satisfies the equation \n~o~O (h)- ~eo(P (h)= --A(h)q) h -t- 1e(h)@h. (3.27) \nBy (1.1) and (1.2), we see that this equation satisfies the hypotheses of Lemma 3.2. \nSince ~0 (h) is O(1/r), that lemma implies \n]qCh)[<71(l+r)-i on N k (3.28)"
+        },
+        {
+          "page": 30,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 26,
+          "start_offset": 0,
+          "end_offset": 1518,
+          "text": "74 R. Schoen and S.-T. Yau \nwhere 71 is independent of h. Standard linear theory applied to (3.27) shows that \n~o (h) has a local C 2,~ bound depending on C 1 bounds on R o and -A(h)q) h + 81--R(h)(ph. \nSince these bounds are independent of h, we can find a sequence {hi} tending to \nzero so that ~Oh~ converges in C 2'' norm for any /?<c~ uniformly on compact \nsubsets of N to a C 2'~ function ~0~ which satisfies \nAorPo - gRo~o o = _ Ao~o o + gRocP o \nwhere \n, d , d \nA0=~/-~At[t= o, and Ro=~Rtlt= o. \nBy (3.28) we have (p~ = O(1/r) so the uniqueness part of Lemma 3.2 implies that the \nlimit (p~ is independent of the sequence {hi} we have chosen. Thus it follows that \nd ~0 t exists at t = 0 and is equal to cp~. From (1.1) and (1.2) we have constants 72, 7a \nindependent of h so that \n[ethl] < 72(1 q_ r3 + ~)- lg(h) _-- 23( 1 + r I +~)- 1 on N k (3.29) \n1 where g¢h)= ~(gh--go)\" We now apply (3.28), (3.29), and the dominated con- \nvergence theorem to conclude that M'(0)= ~ M(t)[ t: o exists and \n..... 'd 1 \n32zc \nSince R o -=0 and cpo = 1, we may apply (3.25) to conclude \n1 ~ [jRic[[2 \" (3.30) M'(O) = ~ N \nIf Rio is not identically zero, (3.30) implies that Mr(0)> 0 and hence by choosing a \n~4 ds 2 suitable to<0 we. would have M(to)<0. The metric 9% to would then be \nasymptotically flat, scalar flat, and N k would have negative total mass in \ncontradiction to Theorem 1. Hence we conclude that Ric-0, and because we are \nworking in dimension three, ds 2 is flat. This completes the proof of Theorem 2. \n"
+        },
+        {
+          "page": 28,
+          "role": "context",
+          "start_line": 27,
+          "end_line": 35,
+          "start_offset": 1374,
+          "end_offset": 1858,
+          "text": "Theorem 1 and Corollary 3.1 imply that an asymptotically flat metric \nsatisfying the hypotheses M = 0, R _>_ 0 must have R = 0 on N. We assume now that \nds 2 is such a metric and that (1.2) is also satisfied. We define a one-parameter \nfamily of metrics dset on N by \n3 \nds~ = ~ (gij + tSi~) dxidxj \ni,j = 1 \nwhere S~j is the Ricci tensor of ds z. These metrics are defined in a neighborhood of \nt =0 by (1.1) and (1.2), and ds~ = ds 2. For t sufficiently small, ds~ is asymptotically"
+        },
+        {
+          "page": 30,
+          "role": "context",
+          "start_line": 20,
+          "end_line": 26,
+          "start_offset": 1022,
+          "end_offset": 1518,
+          "text": "Since R o -=0 and cpo = 1, we may apply (3.25) to conclude \n1 ~ [jRic[[2 \" (3.30) M'(O) = ~ N \nIf Rio is not identically zero, (3.30) implies that Mr(0)> 0 and hence by choosing a \n~4 ds 2 suitable to<0 we. would have M(to)<0. The metric 9% to would then be \nasymptotically flat, scalar flat, and N k would have negative total mass in \ncontradiction to Theorem 1. Hence we conclude that Ric-0, and because we are \nworking in dimension three, ds 2 is flat. This completes the proof of Theorem 2. \n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 11,
+          "end_line": 13,
+          "start_offset": 591,
+          "end_offset": 850,
+          "text": "Theorem 2. Let N be an oriented 3-manfold having an asymptotically flat metric \nds 2. Suppose for some end N k, (1.2) is satisfied and the total mass of N k is zero. If \nR >O on N, then ds 2 is flat. In fact, N is isometric to IR 3 with the standard metric. \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0010",
+          "quote": "Theorem 1 and Corollary 3.1 imply that an asymptotically flat metric \nsatisfying the hypotheses M = 0, R _>_ 0 must have R = 0 on N. We assume now that \nds 2 is such a metric and that (1.2) is also satisfied. We define a one-parameter \nfamily of metrics dset on N by \n3 \nds~ = ~ (gij + tSi~) dxidxj \ni,j = 1 \nwhere S~j is the Ricci tensor of ds z. These metrics are defined in a neighborhood of \nt =0 by (1.1) and (1.2), and ds~ = ds 2. For t sufficiently small, ds~ is asymptotically",
+          "evidence": {
+            "page": 28,
+            "start_line": 27,
+            "end_line": 35
+          }
+        },
+        {
+          "id": "n0113",
+          "quote": "asymptotically flat metric",
+          "evidence": {
+            "page": 28,
+            "start_line": 27,
+            "end_line": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0041",
+      "label": "加强衰减条件(1.2)",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "定理2选定端",
+      "source_text": "Our next result concerns the case when total mass on one end is zero. In this \ncase we wish to show that N is flat. In order to prove this we need to add the \nfollowing assumption to (1.1) \nk, (1.2) ]&gcgh~l + IO~hi~ I + [~&3&?h~jt < 1 + r 5 \nfor a positive constant k 4. \n",
+      "source_page": 4,
+      "source_statement": "Our next result concerns the case when total mass on one end is zero. In this \ncase we wish to show that N is flat. In order to prove this we need to add the \nfollowing assumption to (1.1) \nk, (1.2) ]&gcgh~l + IO~hi~ I + [~&3&?h~jt < 1 + r 5 \nfor a positive constant k 4.",
+      "canonical_statement": "Our next result concerns the case when total mass on one end is zero. In this \ncase we wish to show that N is flat. In order to prove this we need to add the \nfollowing assumption to (1.1) \nk, (1.2) ]&gcgh~l + IO~hi~ I + [~&3&?h~jt < 1 + r 5 \nfor a positive constant k 4.",
+      "mathematical_statement": "Our next result concerns the case when total mass on one end is zero. In this \ncase we wish to show that N is flat. In order to prove this we need to add the \nfollowing assumption to (1.1) \nk, (1.2) ]&gcgh~l + IO~hi~ I + [~&3&?h~jt < 1 + r 5 \nfor a positive constant k 4.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第4页定理2前的(1.2)。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 6,
+          "end_line": 10,
+          "start_offset": 318,
+          "end_offset": 591,
+          "text": "Our next result concerns the case when total mass on one end is zero. In this \ncase we wish to show that N is flat. In order to prove this we need to add the \nfollowing assumption to (1.1) \nk, (1.2) ]&gcgh~l + IO~hi~ I + [~&3&?h~jt < 1 + r 5 \nfor a positive constant k 4. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0045",
+      "label": "紧支撑函数的 Sobolev 不等式",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "N",
+      "source_text": "Lemma 3.1. There is a constant cl >0 depending on N and the constants k~, k2, k 3 \nof (1.t) so that for any function ( with compact support on N, we have the inequality \nNote that we do not require ~ = 0 on aN, \n",
+      "source_page": 19,
+      "source_statement": "Lemma 3.1. There is a constant cl >0 depending on N and the constants k~, k2, k 3 \nof (1.t) so that for any function ( with compact support on N, we have the inequality \nNote that we do not require ~ = 0 on aN,",
+      "canonical_statement": "Lemma 3.1. There is a constant cl >0 depending on N and the constants k~, k2, k 3 \nof (1.t) so that for any function ( with compact support on N, we have the inequality \nNote that we do not require ~ = 0 on aN,",
+      "mathematical_statement": "Lemma 3.1. There is a constant cl >0 depending on N and the constants k~, k2, k 3 \nof (1.t) so that for any function ( with compact support on N, we have the inequality \nNote that we do not require ~ = 0 on aN,",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "N 满足渐近平坦条件 (1.1)，且所考虑端 N_k 为渐近平坦端；函数在 N 上紧支撑，不要求其在边界上为零。\n原文沿用的对象：n0010",
+      "source_spans": [
+        {
+          "page": 19,
+          "role": "proof",
+          "start_line": 22,
+          "end_line": 35,
+          "start_offset": 1056,
+          "end_offset": 1736,
+          "text": "Proof We prove the inequality by contradiction. If it were not true, we could find \na sequence of functions f~ with compact support and with \nS J; 6=1 , ~ 1]Of~tl2<t/i. (3.1) \nN N \nSince N k is identified with IR3\\B,o(0) and ds 2 is uniformly equivalent to the \nEuclidean metric, we have the inequality which follows from the Euclidean \ninequality (see proof in [-17, p. 80-81]). \nThus by (3.1) we have S fl 6~0, so we have fi---,0 in L6-norm on N k. If we choose a \nNk \nprecompact coordinate neighborhood (9__ON, for any C 1 function g defined on (9 \nwe have the following inequality which comes directly from the Euclidean \ninequality of the same form \niof (! (co. t  s 2 \nt~slR"
+        },
+        {
+          "page": 20,
+          "role": "context",
+          "start_line": 2,
+          "end_line": 8,
+          "start_offset": 28,
+          "end_offset": 439,
+          "text": "Applying this inequality and (3.1) to the functions f,.le, we find a sequence fii so that \nSince ~ fi6=1, the sequence fi~ is a bounded sequence, and by extracting a \nN \nsubsequence we may assume fli~fl. Thus we have fill? in L6-norm on (9. Since \nf~0 in L6-norm on N k, we must have fi=0 on each coordinate neighborhood C, \nso we have f<--,0 in L6-norm on N in contradiction to (3.1). This proves Lemma \n3.1. \n"
+        },
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 19,
+          "end_line": 21,
+          "start_offset": 844,
+          "end_offset": 1056,
+          "text": "Lemma 3.1. There is a constant cl >0 depending on N and the constants k~, k2, k 3 \nof (1.t) so that for any function ( with compact support on N, we have the inequality \nNote that we do not require ~ = 0 on aN, \n"
+        },
+        {
+          "page": 19,
+          "role": "context",
+          "start_line": 26,
+          "end_line": 33,
+          "start_offset": 1237,
+          "end_offset": 1711,
+          "text": "Since N k is identified with IR3\\B,o(0) and ds 2 is uniformly equivalent to the \nEuclidean metric, we have the inequality which follows from the Euclidean \ninequality (see proof in [-17, p. 80-81]). \nThus by (3.1) we have S fl 6~0, so we have fi---,0 in L6-norm on N k. If we choose a \nNk \nprecompact coordinate neighborhood (9__ON, for any C 1 function g defined on (9 \nwe have the following inequality which comes directly from the Euclidean \ninequality of the same form \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0010",
+          "quote": "Lemma 3.1. There is a constant cl >0 depending on N and the constants k~, k2, k 3 \nof (1.t) so that for any function ( with compact support on N, we have the inequality \nNote that we do not require ~ = 0 on aN, ",
+          "evidence": {
+            "page": 19,
+            "start_line": 19,
+            "end_line": 21
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0049",
+      "label": "小势项线性方程解引理",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "单端PDE问题",
+      "source_text": "Lemma 3.2. Suppose (i.1) holds and N k has zero total mass. There is a number ~o >0 \ndepending only on N and kl, k2, k 3 of (1.1) so that if \n( YN(f- )3/2)2/3 ~'~O , \nthen (3.2) has a unique solution v defined on N satisfying v=O(1/r) as r~oo and \nOv 0n =0 on ON, where n is the outward unit normal vector to ON. Moreover, the \nsolution v has the properties \nA \nV= --- +69, 109[ =<k9(1 +r2) - 1 , \nr \n[&ol_-<klo(1 +r3)-1, ]~&ol__<kll(1 +r4)-1 \n1 ~fv+h, and the constants k9, kao, kll dependonly on ks, k2, on Nk, where A- 4~ u \nk 3 • \n",
+      "source_page": 20,
+      "source_statement": "Lemma 3.2. Suppose (i.1) holds and N k has zero total mass. There is a number ~o >0 \ndepending only on N and kl, k2, k 3 of (1.1) so that if \n( YN(f- )3/2)2/3 ~'~O , \nthen (3.2) has a unique solution v defined on N satisfying v=O(1/r) as r~oo and \nOv 0n =0 on ON, where n is the outward unit normal vector to ON. Moreover, the \nsolution v has the properties \nA \nV= --- +69, 109[ =<k9(1 +r2) - 1 , \nr \n[&ol_-<klo(1 +r3)-1, ]~&ol__<kll(1 +r4)-1 \n1 ~fv+h, and the constants k9, kao, kll dependonly on ks, k2, on Nk, where A- 4~ u \nk 3 •",
+      "canonical_statement": "Lemma 3.2. Suppose (i.1) holds and N k has zero total mass. There is a number ~o >0 \ndepending only on N and kl, k2, k 3 of (1.1) so that if \n( YN(f- )3/2)2/3 ~'~O , \nthen (3.2) has a unique solution v defined on N satisfying v=O(1/r) as r~oo and \nOv 0n =0 on ON, where n is the outward unit normal vector to ON. Moreover, the \nsolution v has the properties \nA \nV= --- +69, 109[ =<k9(1 +r2) - 1 , \nr \n[&ol_-<klo(1 +r3)-1, ]~&ol__<kll(1 +r4)-1 \n1 ~fv+h, and the constants k9, kao, kll dependonly on ks, k2, on Nk, where A- 4~ u \nk 3 •",
+      "mathematical_statement": "Lemma 3.2. Suppose (i.1) holds and N k has zero total mass. There is a number ~o >0 \ndepending only on N and kl, k2, k 3 of (1.1) so that if \n( YN(f- )3/2)2/3 ~'~O , \nthen (3.2) has a unique solution v defined on N satisfying v=O(1/r) as r~oo and \nOv 0n =0 on ON, where n is the outward unit normal vector to ON. Moreover, the \nsolution v has the properties \nA \nV= --- +69, 109[ =<k9(1 +r2) - 1 , \nr \n[&ol_-<klo(1 +r3)-1, ]~&ol__<kll(1 +r4)-1 \n1 ~fv+h, and the constants k9, kao, kll dependonly on ks, k2, on Nk, where A- 4~ u \nk 3 •",
+      "dependencies": [
+        "n0045",
+        "n0010"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "(1.1)、选定端质量为零、(3.3)及负部小量条件。",
+      "source_spans": [
+        {
+          "page": 20,
+          "role": "proof",
+          "start_line": 28,
+          "end_line": 35,
+          "start_offset": 1269,
+          "end_offset": 1507,
+          "text": "Proof Throughout the proof we use c a, c2, c3... to denote constants depending \nonly on kl, kz, k 3. \nTo prove the existence of v we solve the problem for o-> % \n[ \nAv~-fv~=h on g~=(X\\gk)U(B~(O)~gk) \nvo=0 on #B~(0) \n0v =0 On on ON. \n(3.4)"
+        },
+        {
+          "page": 21,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 31,
+          "start_offset": 0,
+          "end_offset": 1375,
+          "text": "Positive Mass Conjecture 65 \nIf v¢ satisfies (3.4), we can multiply by v~ and integrate by parts to obtain an \nintegral bound on vo as follows \n[IDv~ll2=- ~ fv 2- y hv~ \nN °- N~ N ~- \n< ~ v ~ \n< (~ f3/2)2/3 (~ v6),/3 + (j~ [h[6/5)s/6 (~ v6~1/6.~] \nWe note that if h=0, we can apply Lemma (3.1) to obtain \nS IIDvll2~oq S ]/DvaTI z- \nN ~ N~ \nThus if we choose e 0 < 1/q, we see that Av-fv has trivial kernel for problem (3.4), \nand hence standard linear elliptic theory (see [18, p. 262]) implies the existence of a \nunique smooth solution v~ of (3.4). By (3.3)we have (~ lh[6/5)5/6<=c2, a constant \nindependent of a. Applying this, Lemma 3.1, and the hypotheses we have \n1 Choosing e o = --, and using the inequality lab[ < ½a 2 + ¼b 2 we have 3Cl \n(~a n6~l/3<2\"-L /)6)1/3-}-{ f V6\"~l/3-L 3~C C \"12 \nwhich gives \nI v6 <c~ \nNa \nwhere c 3 = (9(clcz)2)3. Standard linear elliptic estimates (see [17, p. 161] for the \ninterior estimate and [17, p. 242] for the estimate on ON) now imply that \n{v, :a >%} is equicontinuous in C 2 topology on compact subsets of N. Thus we \nmay choose a sequence o-i--* oo so that v,--*v uniformly in C-norm on compact \nsubsets of N. Thus v is a solution of (3.2) defined on N satisfying \n0v \n--=0 on ON, and On \n(3.5) \nj\" V 6 ~C3, sup I/)l ~C 4 . \nN N \n(The supremum estimate follows from the L 6 estimate and standard linear theory \n[17, p. 161].)"
+        },
+        {
+          "page": 22,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 38,
+          "start_offset": 28,
+          "end_offset": 1233,
+          "text": "To analyze the asymptotic behavior of v, we derive a potential theoretic \nexpression for v. For x, yaNk let \n= [ \n]ti2 \n(y~- x')/ . \nki,j = 1 J \nBy direct calculation we have \nAr[Qx(y)] - x = - 47zb~(y) +,b,~(y) \nwhere a~(y) is a point mass at x, and by (1.1) tG(y) satisfies \nIWx(y)l < c51x- yl- 21x[ - 3 .for Y~ Bl(X ) . (3.6) \nAgain by (1.1) we see that for y~Bl(x) we have \nt \nIG(Y)l~c6 (1 +lYl)elx-yl 3 + Ixl2lx-yl 3 + (1 + [yi)31x-ylZ - (3.7) \nAlso we have \nc~ l lx-yl_-<e~(y)=c71x-yl, \nlim Ixl [G(Y)J - 1 = 1 . \nc~ ~ ~ =< IOyG(y)l =<c8, (3.8) \nMultiplying (3.2) by \n= {Ye Nk :G(Y) < 8} where 8~ (a/2, a) and G/2 >> Txi, and applying (3.6) \n4roy(x) = ~ tG(y)v0, ) ]/-~y-)dy- ~ (fv+h)(yl[GO,)] -~ ~y)dy \nDMx) Dr.(x) \n1 8v 8 \n+ = (q (.f;) ~} ~n dAO;)- ~ v(y) 8n [G(Y)] - idA(y) \n(7 ~ =- {q~,(y) = 5} \n- y ~n(y)[G0')]-~dA00+ y vO') [G(y)]-JdA(y) \nOB~o(O) 8B~ o (0) \n[G(Y)]-1, integrating by parts twice on the set D~(x) \n(3.9) \nwhere ~/gdy is the volume element of ds 2 and dA is surface area with respect to \nds 2. Applying Stokes' theorem we see from (3.2) \n~(y)dA(y) \n{ex(y) =~} \n8v 8v \n= ~ -~n + ~ Av= ~ (~n + ~ (fv+h). \n~B~ o (0) D~(x) OBo.o(O) D~(x) \nFrom (3.3) and (3.5) we have \no;~x)f v+h <c9\""
+        },
+        {
+          "page": 23,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 31,
+          "start_offset": 0,
+          "end_offset": 724,
+          "text": "Positive Mass Conjecture 67 \nTherefore, \ns \n{ox(y)=~} oB (0) 0n 1. \nFrom (3.8), Area {O~(y)=8} ~-----C1282, SO we may apply (3.8) \n(3.1o) \n{e~(>') =~} \n\\{dx(y) =5} \nS  6)1 o \n\\(o~(y) =~} \nBy (3.5) and the coarea formula we may choose 5e(a/2, a) so that \nf /)6 ~C150._ 1 \n{ex(y) =~} \nThus we have \nS v ~- [Qx(y)]- -_<q6 ,<1j2 . \n{e~o,):~} en I \nWe now let a~ and apply (3.10) and (3.11) in (3.9) to get \n(3.11) \n4roy(x) = ~ ~px(y)v(y) V~(y)dy \nNk \n-- ~ (fv+h)(y)[Q~(y)] -a ]~,q(y)dy \nNk \nOv - .[ -~n[O~(Y)]-ldA(y) \n~Bao (0) \n+ ~ v ~n[~(Y)]-ldA(y)' aB,,o(O) \nFrom (3.5), (3.6), and (3.7) we have \n~C181X1_31_C19( ~ ( 1 1 \\~3wl(:, ) (1 + [yl) z Ix _y[3 + (1 + lyl) 3 Ix - y[2 \n1 ~6/5 \\5/6 \n\"t IXl2Ix_yI3 ) dy) . \n(3.12) \n(3.13)"
+        },
+        {
+          "page": 24,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 34,
+          "start_offset": 0,
+          "end_offset": 1005,
+          "text": "68 R. Schoen and S.-T. Yau \nThe following inequalities are easily checked \ndy t 5/6 \n(a~\\!~(~) (1-I-[y[)lz/5[x--y118/5] \ndy )5/6 \n--< f (1 + b,i)~/~lx_yl~S/5 ] B~x[ (x)\\BI(X) \n+ ~ (l+tyl)a2/51x-yl a8/s Blxl(O) -7 \ndy ~5/6 \n< C20(ix I- 2 + iX I - 5/2 + iX I - 5/2) < clxl- 2 . \nSimilarly \n( dy ~ 5/6 \n-[ (l+lyl)la/Slx_yl~2/5 / <c211x1-2 ~I~.3\\B1 (X) \nS dy a~\\B~(~) Ix-y[ 18/5 <c22' \nThus it follows from (3.13) that \n~ktpx(y)v(y) ~dy < c231x I - z (3.14) \nIt follows from (3.3), (3.5), and (3.8) that \nB,~(x) (fv + h)(y) [0x(Y)] -1 ~/9~dy < c241x[--3 \n5- \nIxl'[ox(y)t -~<c25 for yCBtxl(X). \n2 \nWe may thus apply (3.8), (3.3) and the dominated convergence theorem to the \nfunctions (fv + h)(y)lxl [e~(Y)]- 1 ~ZNk\\~tx,(~ where ZA denotes \n2 \nthe characteristic function of A to conclude that \nt!m Ixl I (fv + h)(y) IOn(Y)]-1 9]/~dy \nNk \n= j' (fv+h)O~)19/-~dY. (3.15) \nNk \nThen by (3.12), (3.14), (3.8), and (3.15) we have \nA = lim 4Nxlv(x ) = - ~ (fv + h)(y) ~/gdy \nIx[ ~ oo Nk \nOv \n- ~\" 0-n (3.16) \n,~B~o(O)"
+        },
+        {
+          "page": 25,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 38,
+          "start_offset": 0,
+          "end_offset": 1180,
+          "text": "Positive Mass Conjecture 69 \nso we may write \nA \nV ......... q-~ \nF \nwhere \n4~(~(x) = J ~x(y)v(y) 9]/~)dy- ~ (f v + h)(y) [~o~(y)-' -Ixl- '] ~dy \nN~ Nk \nOv ) 1 c~ \n- j ~nn[G(Y -Ixl-~]dA(y)+ j v~n[G(Y)]-]dA(y) . \ngB~ o (0) OB~o(O) \nWe see directly that \nlyJ LG(Y)- ~ -txl- ~t ~<---C26 IX l ]x__y I \n(3.17) \nwhich combined with (3.17), (3.3), and (3.8) shows that \n[(D(X)[<C27(l-l-F2) -1 for xffN k . (3.18) \nTo estimate the derivatives of m we record the following Schauder estimate \nwhose proof can be found in [17, p. 161]. Let L be an elliptic operator on the unit \nball of IR 3 of the form \n3 \nLu= j~=laij(~) ~2u t?u + ~ bfl~) ~ + c(~)u(~) \n','= j=l \nwhere ~=(~1, 42, 43) is the Cartesian coordinate in the ball. For any function (p(~) \ndefined on an open set ~2 and real number 2 with 0 < 2 < 1, define the following \nnorms \nleto,~= sup le(C)l \nCe.O \nko(~)- q,(~)l lq~lo,,,z= sup ¢,~ I~- ¢I ~' \nlq~t 1,,,r~ = sup I~q~(~)l + lOq~to, x,e \nkolz,,,~ = sup I&o(~)t + sup laOel(d)t + t&~elo,,,~. \nLet B,= {4 :l~t <r}. Suppose there is a positive number A so that \n3 \nlaiflo,;.,B, + ~ lbilo,x,~,-l-tCto,;.B, ~A, \ni,j=l i=1 \n3 \nA-~ltl 2< ~ au(~)fltJVt~IRS\\{O}, V~B 1 . \ni,j= 1 \n(3.19)"
+        },
+        {
+          "page": 26,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 32,
+          "start_offset": 0,
+          "end_offset": 1483,
+          "text": "70 R. Schoen and S.-T. Yau \nIt then follows that for any C 2'~ function u on B~ we have \nluI2,a,B,/~ < C(ILuIo,a,B, + [Ulo,m) (3.20) \nwhere C depends only on 2, A. \nWe now fix a point xeNk, and assume that ~=½1xol >% We then let \n~= 1 (y_:¢) \n(7 \nwhere y is our asymptotic coordinate on N k. If we let u(~)= co(y), ai~(~)= gi;(y), bk(~ ) \n= ~gij(y)Fl[j(y), and c(0 = -~2f(y) we have \n~?2u ~bk(g ) Ou Lu(~) = ~ %(~) + ?~ + ~(~)u \n=a2(Aco(y)- f co(y)) . \nNow Ao9-fco=Af[y[ -I +h-AA[y1-1 by (3.2) and the definition of co. From (1.1) \nwe see that \nIAlyl-~l~c2sly1-5 , la(dlyt-1)l~c291Y1-6 . \nThese together with (3.3) imply \nILuto,;,,B~ < C3oO-- 3 + ~ . \nIt is clear from (1.1) that (3.19) is satisfied for our operator Lu with a constant A \nindependent of a. Thus (3.20) gives \nlu12,~,B.2 --< c31(~- 3 + ~ + tUlo,B) • \nBy (3.18) this gives for any 2, 0<2<1 \nlU12,~,B.2 <C32a -2 • \nIn terms of co, this implies \n10co(Xo)l N c321Xol- 3, 100co(Xo)l ~ c321Xo 1-4 \nThis establishes the required growth properties of co. The expression for A follows \nby integrating (3.2) over (N\\Nk)w(Nk~B~(O)) using the boundary condition \n0v ~-n- =0 on ON, and letting a~oo. \nTo prove uniqueness, suppose g is another solution of (3.2) satisfying g= O(1/0 \nand ~-n = 0 on ~N. Then u = v-g satisfies \n0u \nAu-fu=O, u=O(1/r), ~nn=0 on 0N. (3.21) \nWe show u = 0. Let 6 > 0 be any number, and let E~ = {xE N:u(x)~ 6}. Because u \ntends to zero at infinity, we see that E~ is compact. We multiply (3.21) by u and"
+        },
+        {
+          "page": 27,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 16,
+          "start_offset": 0,
+          "end_offset": 582,
+          "text": "Positive Mass Conjecture 71 \nintegrate over Eo \nS uAu= ~ fu 2 . \nEd E,5 \nIntegrating by parts and applying (3.21) we have \ntDut e=- S IDul- y fu z \nE~ OEd E~ \n< U2 <~ 3/2 2/3 =S(f-) =(Sf: t ( .61\"3 E~ \\Ed / \\E6 / \nApplying Lemma 3.1 with ~=u-6 on E~,~-0 on N\\E~ we have \nS (U--~)6t1/3 ~-~Cl ~ toul2 \" \nE~ / E~ \nCombining these inequalities and recalling the choice of e o \nSince u=O(1/r), we see that yu6<oe, so we may let ~5~0 and deduce a \nN \ncontradiction unless u <0. Since -u also satisfies (3.21) we must have u > 0, so that \nu-0 on N. This concludes the proof of Lemma 3.2. \n"
+        },
+        {
+          "page": 20,
+          "role": "statement",
+          "start_line": 16,
+          "end_line": 27,
+          "start_offset": 734,
+          "end_offset": 1269,
+          "text": "Lemma 3.2. Suppose (i.1) holds and N k has zero total mass. There is a number ~o >0 \ndepending only on N and kl, k2, k 3 of (1.1) so that if \n( YN(f- )3/2)2/3 ~'~O , \nthen (3.2) has a unique solution v defined on N satisfying v=O(1/r) as r~oo and \nOv 0n =0 on ON, where n is the outward unit normal vector to ON. Moreover, the \nsolution v has the properties \nA \nV= --- +69, 109[ =<k9(1 +r2) - 1 , \nr \n[&ol_-<klo(1 +r3)-1, ]~&ol__<kll(1 +r4)-1 \n1 ~fv+h, and the constants k9, kao, kll dependonly on ks, k2, on Nk, where A- 4~ u \nk 3 • \n"
+        }
+      ]
+    },
+    {
+      "id": "n0065",
+      "label": "共形标量平坦化引理",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "单端共形变换",
+      "source_text": "Lemma 3.3. Suppose ds 2 is an asymptotically flat metric on N satisfyin 9 (1.2). Let \nR be the scalar curvature function of ds 2, and suppose R satisfies \nR3/2 2/3 \nwhere e o is defined in Lemma 3.2. Then there is a unique positive function (p with \n0~ =0 on ON so that the metric ~2= qo4ds 2 is asymptotically flat, scalar flat, and On \nhas total mass \n~= 1 \n- 32--~ !, R~0. \n",
+      "source_page": 27,
+      "source_statement": "Lemma 3.3. Suppose ds 2 is an asymptotically flat metric on N satisfyin 9 (1.2). Let \nR be the scalar curvature function of ds 2, and suppose R satisfies \nR3/2 2/3 \nwhere e o is defined in Lemma 3.2. Then there is a unique positive function (p with \n0~ =0 on ON so that the metric ~2= qo4ds 2 is asymptotically flat, scalar flat, and On \nhas total mass \n~= 1 \n- 32--~ !, R~0.",
+      "canonical_statement": "Lemma 3.3. Suppose ds 2 is an asymptotically flat metric on N satisfyin 9 (1.2). Let \nR be the scalar curvature function of ds 2, and suppose R satisfies \nR3/2 2/3 \nwhere e o is defined in Lemma 3.2. Then there is a unique positive function (p with \n0~ =0 on ON so that the metric ~2= qo4ds 2 is asymptotically flat, scalar flat, and On \nhas total mass \n~= 1 \n- 32--~ !, R~0.",
+      "mathematical_statement": "Lemma 3.3. Suppose ds 2 is an asymptotically flat metric on N satisfyin 9 (1.2). Let \nR be the scalar curvature function of ds 2, and suppose R satisfies \nR3/2 2/3 \nwhere e o is defined in Lemma 3.2. Then there is a unique positive function (p with \n0~ =0 on ON so that the metric ~2= qo4ds 2 is asymptotically flat, scalar flat, and On \nhas total mass \n~= 1 \n- 32--~ !, R~0.",
+      "dependencies": [
+        "n0049",
+        "n0045",
+        "n0010",
+        "n0041"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "度量满足(1.1)、(1.2)，R的负部满足小量条件，边界Neumann条件。",
+      "source_spans": [
+        {
+          "page": 27,
+          "role": "proof",
+          "start_line": 26,
+          "end_line": 35,
+          "start_offset": 1019,
+          "end_offset": 1432,
+          "text": "Proof. In order for the metric @ds 2 to be scalar fiat, the function q~ must satisfy \nAq~- ~Rcp=0. \nThe function v = qg-1 then satisfies \ndv-}Rv= R \nIn order for @ds 2 to be asymptotically \n(3.22) \n(3.23) \nflat, v must satisfy the asymptotic \nconditions of Lemma 3.2. Now Lemma 3.2 applies directly to give a v satisfying \n0v (3.23) with ~nn = 0 on 0N. Thus (p = v + 1 satisfies (3.22) with ~- = 0 on ON. In order"
+        },
+        {
+          "page": 28,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 21,
+          "start_offset": 0,
+          "end_offset": 1033,
+          "text": "72 R. Schoen and S.-T. Yau \nto prove that q~ is everywhere positive on N, we let E = {x~N:~o(x)<0}. Since ~o is \nasymptotic to one, we see that E is compact, and if E is nonempty, we multiply \n(3.22) by q0 and integrate by parts on E using ~-n = 0 on ON to obtain \nIID~oll z= --~ ~e(o 2 \nE E \n2 \nE \n~1(!R3_/2)2/3(!~6)1/3. \nApplying Lemma 3.1 to this inequality we have \n(! ~6)1/3 ~C1~0 (! q)6)1/3 \n1 which is a contradiction since eo < 3-q~\" We conclude that q)>0 on N. That ~0>0 \non N now follows from the Hopf maximum principle. The usual proof works \ndirectly on the interior of N, and the boundary condition ~ = 0 allows an easy \nmodification to show q~>0 on 0N (see [t7, p. 61]). \nTo show that 0N has positive mean curvature relative to dsZ= q)4ds2 we note \nthat if H is the mean curvature function relative to ds 2 and/~ the mean curvature \nrelative to ~2, a direct calculation gives \n1 ( 4&p) 1H, \nso/1 > 0. This finishes the proof that ~'s 2 is an asymptotically flat metric on N. The \nformula for M follows from Lemma 3.2. \n"
+        },
+        {
+          "page": 27,
+          "role": "statement",
+          "start_line": 18,
+          "end_line": 25,
+          "start_offset": 642,
+          "end_offset": 1019,
+          "text": "Lemma 3.3. Suppose ds 2 is an asymptotically flat metric on N satisfyin 9 (1.2). Let \nR be the scalar curvature function of ds 2, and suppose R satisfies \nR3/2 2/3 \nwhere e o is defined in Lemma 3.2. Then there is a unique positive function (p with \n0~ =0 on ON so that the metric ~2= qo4ds 2 is asymptotically flat, scalar flat, and On \nhas total mass \n~= 1 \n- 32--~ !, R~0. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0066",
+      "label": "零质量时标量曲率消失",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "选定端及全流形",
+      "source_text": "Corollary 3,1. If M=0, R__>0, and R is not identically zero, then there is a metric \nconformally equivalent to ds 2 which is asymptotically fiat, scalar fiat, and so that N k \nhas negative total mass. \n",
+      "source_page": 28,
+      "source_statement": "Corollary 3,1. If M=0, R__>0, and R is not identically zero, then there is a metric \nconformally equivalent to ds 2 which is asymptotically fiat, scalar fiat, and so that N k \nhas negative total mass.",
+      "canonical_statement": "Corollary 3,1. If M=0, R__>0, and R is not identically zero, then there is a metric \nconformally equivalent to ds 2 which is asymptotically fiat, scalar fiat, and so that N k \nhas negative total mass.",
+      "mathematical_statement": "Corollary 3,1. If M=0, R__>0, and R is not identically zero, then there is a metric \nconformally equivalent to ds 2 which is asymptotically fiat, scalar fiat, and so that N k \nhas negative total mass.",
+      "dependencies": [
+        "n0012",
+        "n0065"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "渐近平坦度量满足推论3.1的条件，M指选定端质量。",
+      "source_spans": [
+        {
+          "page": 28,
+          "role": "proof",
+          "start_line": 22,
+          "end_line": 29,
+          "start_offset": 1033,
+          "end_offset": 1610,
+          "text": "A special case of Lemma 3.3 is the following corollary which was proved by \nO'Murchadka and York [19] in case N is diffeomorphic to IR 3. \nCorollary 3,1. If M=0, R__>0, and R is not identically zero, then there is a metric \nconformally equivalent to ds 2 which is asymptotically fiat, scalar fiat, and so that N k \nhas negative total mass. \nTheorem 1 and Corollary 3.1 imply that an asymptotically flat metric \nsatisfying the hypotheses M = 0, R _>_ 0 must have R = 0 on N. We assume now that \nds 2 is such a metric and that (1.2) is also satisfied. We define a one-parameter \n"
+        },
+        {
+          "page": 28,
+          "role": "statement",
+          "start_line": 24,
+          "end_line": 26,
+          "start_offset": 1172,
+          "end_offset": 1374,
+          "text": "Corollary 3,1. If M=0, R__>0, and R is not identically zero, then there is a metric \nconformally equivalent to ds 2 which is asymptotically fiat, scalar fiat, and so that N k \nhas negative total mass. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0112",
+      "label": "零质量刚性证明中的质量变分论证",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "定理2的选定端",
+      "source_text": "Theorem 1 and Corollary 3.1 imply that an asymptotically flat metric \nsatisfying the hypotheses M = 0, R _>_ 0 must have R = 0 on N. We assume now that \nds 2 is such a metric and that (1.2) is also satisfied. We define a one-parameter \nfamily of metrics dset on N by \n3 \nds~ = ~ (gij + tSi~) dxidxj \ni,j = 1 \nwhere S~j is the Ricci tensor of ds z. These metrics are defined in a neighborhood of \nt =0 by (1.1) and (1.2), and ds~ = ds 2. For t sufficiently small, ds~ is asymptotically",
+      "source_page": 28,
+      "source_statement": "Theorem 1 and Corollary 3.1 imply that an asymptotically flat metric \nsatisfying the hypotheses M = 0, R _>_ 0 must have R = 0 on N. We assume now that \nds 2 is such a metric and that (1.2) is also satisfied. We define a one-parameter \nfamily of metrics dset on N by \n3 \nds~ = ~ (gij + tSi~) dxidxj \ni,j = 1 \nwhere S~j is the Ricci tensor of ds z. These metrics are defined in a neighborhood of \nt =0 by (1.1) and (1.2), and ds~ = ds 2. For t sufficiently small, ds~ is asymptotically\nPositive Mass Conjecture 73 \nflat by (1.2) and because ON has positive mean curvature relative to ds 2, so by \ncontinuity 0N also has positive mean curvature relative to ds 2 for t small. Let R t be \nthe scalar curvature function of ds~, so that we have R 0 = R-0. A known formula \n(see [20]) gives \nd \nR'° = dt R, lt=o = - AR + 66 Ric- II Ricll 2 (3.24) \nwhere Ric =(S~) is the Ricci tensor, and \n00 Ric = Sljf;I, 1[ Ric[[ 2 =gikgJtSijSkt \" \nSince R-0, we have ARGO, and a direct application of the second Bianchi \nidentity shows \nb5 Ric = 2AR - 0. \nThus (3.24) becomes \nR~ = - [I Ric]] 2. (3.25) \nSince R 0 -=0, it follows from (1.2) that for t sufficiently small we have \nR3/2 2/3 ~go _) _ , \nwhere s 0 can be taken independent of t for small t. Applying Lemma 3.3, we find a \nfunction opt so that the metric @ds2~ is asymptotically flat and scalar flat. The mass \nM(t) of this metric is \nM(t)= -- 327cl ! Rtqo t ~//~g~dx (3.26) \nwhere ~ is the volume factor for ds~. \ndM We will prove that ~ exists at t =0, and can be computed by differentiating \n(3.26) under the integral sign. For small h, let @h) be defined by \n@h) = ~Oh -- ~00 \nh \nLet A t be the Laplacian for the metric ds~, and let A (h) be the differential operator \ndefined by \n= 1 (AhV _ AoV) . A(h)v \nt't \n1 \nLet R (h)= h(Rh-eo). The function @h) satisfies the equation \n~o~O (h)- ~eo(P (h)= --A(h)q) h -t- 1e(h)@h. (3.27) \nBy (1.1) and (1.2), we see that this equation satisfies the hypotheses of Lemma 3.2. \nSince ~0 (h) is O(1/r), that lemma implies \n]qCh)[<71(l+r)-i on N k (3.28)\n74 R. Schoen and S.-T. Yau \nwhere 71 is independent of h. Standard linear theory applied to (3.27) shows that \n~o (h) has a local C 2,~ bound depending on C 1 bounds on R o and -A(h)q) h + 81--R(h)(ph. \nSince these bounds are independent of h, we can find a sequence {hi} tending to \nzero so that ~Oh~ converges in C 2'' norm for any /?<c~ uniformly on compact \nsubsets of N to a C 2'~ function ~0~ which satisfies \nAorPo - gRo~o o = _ Ao~o o + gRocP o \nwhere \n, d , d \nA0=~/-~At[t= o, and Ro=~Rtlt= o. \nBy (3.28) we have (p~ = O(1/r) so the uniqueness part of Lemma 3.2 implies that the \nlimit (p~ is independent of the sequence {hi} we have chosen. Thus it follows that \nd ~0 t exists at t = 0 and is equal to cp~. From (1.1) and (1.2) we have constants 72, 7a \nindependent of h so that \n[ethl] < 72(1 q_ r3 + ~)- lg(h) _-- 23( 1 + r I +~)- 1 on N k (3.29) \n1 where g¢h)= ~(gh--go)\" We now apply (3.28), (3.29), and the dominated con- \nvergence theorem to conclude that M'(0)= ~ M(t)[ t: o exists and \n..... 'd 1 \n32zc \nSince R o -=0 and cpo = 1, we may apply (3.25) to conclude \n1 ~ [jRic[[2 \" (3.30) M'(O) = ~ N \nIf Rio is not identically zero, (3.30) implies that Mr(0)> 0 and hence by choosing a \n~4 ds 2 suitable to<0 we. would have M(to)<0. The metric 9% to would then be \nasymptotically flat, scalar flat, and N k would have negative total mass in \ncontradiction to Theorem 1. Hence we conclude that Ric-0, and because we are \nworking in dimension three, ds 2 is flat. This completes the proof of Theorem 2.",
+      "canonical_statement": "Theorem 1 and Corollary 3.1 imply that an asymptotically flat metric \nsatisfying the hypotheses M = 0, R _>_ 0 must have R = 0 on N. We assume now that \nds 2 is such a metric and that (1.2) is also satisfied. We define a one-parameter \nfamily of metrics dset on N by \n3 \nds~ = ~ (gij + tSi~) dxidxj \ni,j = 1 \nwhere S~j is the Ricci tensor of ds z. These metrics are defined in a neighborhood of \nt =0 by (1.1) and (1.2), and ds~ = ds 2. For t sufficiently small, ds~ is asymptotically\nPositive Mass Conjecture 73 \nflat by (1.2) and because ON has positive mean curvature relative to ds 2, so by \ncontinuity 0N also has positive mean curvature relative to ds 2 for t small. Let R t be \nthe scalar curvature function of ds~, so that we have R 0 = R-0. A known formula \n(see [20]) gives \nd \nR'° = dt R, lt=o = - AR + 66 Ric- II Ricll 2 (3.24) \nwhere Ric =(S~) is the Ricci tensor, and \n00 Ric = Sljf;I, 1[ Ric[[ 2 =gikgJtSijSkt \" \nSince R-0, we have ARGO, and a direct application of the second Bianchi \nidentity shows \nb5 Ric = 2AR - 0. \nThus (3.24) becomes \nR~ = - [I Ric]] 2. (3.25) \nSince R 0 -=0, it follows from (1.2) that for t sufficiently small we have \nR3/2 2/3 ~go _) _ , \nwhere s 0 can be taken independent of t for small t. Applying Lemma 3.3, we find a \nfunction opt so that the metric @ds2~ is asymptotically flat and scalar flat. The mass \nM(t) of this metric is \nM(t)= -- 327cl ! Rtqo t ~//~g~dx (3.26) \nwhere ~ is the volume factor for ds~. \ndM We will prove that ~ exists at t =0, and can be computed by differentiating \n(3.26) under the integral sign. For small h, let @h) be defined by \n@h) = ~Oh -- ~00 \nh \nLet A t be the Laplacian for the metric ds~, and let A (h) be the differential operator \ndefined by \n= 1 (AhV _ AoV) . A(h)v \nt't \n1 \nLet R (h)= h(Rh-eo). The function @h) satisfies the equation \n~o~O (h)- ~eo(P (h)= --A(h)q) h -t- 1e(h)@h. (3.27) \nBy (1.1) and (1.2), we see that this equation satisfies the hypotheses of Lemma 3.2. \nSince ~0 (h) is O(1/r), that lemma implies \n]qCh)[<71(l+r)-i on N k (3.28)\n74 R. Schoen and S.-T. Yau \nwhere 71 is independent of h. Standard linear theory applied to (3.27) shows that \n~o (h) has a local C 2,~ bound depending on C 1 bounds on R o and -A(h)q) h + 81--R(h)(ph. \nSince these bounds are independent of h, we can find a sequence {hi} tending to \nzero so that ~Oh~ converges in C 2'' norm for any /?<c~ uniformly on compact \nsubsets of N to a C 2'~ function ~0~ which satisfies \nAorPo - gRo~o o = _ Ao~o o + gRocP o \nwhere \n, d , d \nA0=~/-~At[t= o, and Ro=~Rtlt= o. \nBy (3.28) we have (p~ = O(1/r) so the uniqueness part of Lemma 3.2 implies that the \nlimit (p~ is independent of the sequence {hi} we have chosen. Thus it follows that \nd ~0 t exists at t = 0 and is equal to cp~. From (1.1) and (1.2) we have constants 72, 7a \nindependent of h so that \n[ethl] < 72(1 q_ r3 + ~)- lg(h) _-- 23( 1 + r I +~)- 1 on N k (3.29) \n1 where g¢h)= ~(gh--go)\" We now apply (3.28), (3.29), and the dominated con- \nvergence theorem to conclude that M'(0)= ~ M(t)[ t: o exists and \n..... 'd 1 \n32zc \nSince R o -=0 and cpo = 1, we may apply (3.25) to conclude \n1 ~ [jRic[[2 \" (3.30) M'(O) = ~ N \nIf Rio is not identically zero, (3.30) implies that Mr(0)> 0 and hence by choosing a \n~4 ds 2 suitable to<0 we. would have M(to)<0. The metric 9% to would then be \nasymptotically flat, scalar flat, and N k would have negative total mass in \ncontradiction to Theorem 1. Hence we conclude that Ric-0, and because we are \nworking in dimension three, ds 2 is flat. This completes the proof of Theorem 2.",
+      "mathematical_statement": "Theorem 1 and Corollary 3.1 imply that an asymptotically flat metric \nsatisfying the hypotheses M = 0, R _>_ 0 must have R = 0 on N. We assume now that \nds 2 is such a metric and that (1.2) is also satisfied. We define a one-parameter \nfamily of metrics dset on N by \n3 \nds~ = ~ (gij + tSi~) dxidxj \ni,j = 1 \nwhere S~j is the Ricci tensor of ds z. These metrics are defined in a neighborhood of \nt =0 by (1.1) and (1.2), and ds~ = ds 2. For t sufficiently small, ds~ is asymptotically\nPositive Mass Conjecture 73 \nflat by (1.2) and because ON has positive mean curvature relative to ds 2, so by \ncontinuity 0N also has positive mean curvature relative to ds 2 for t small. Let R t be \nthe scalar curvature function of ds~, so that we have R 0 = R-0. A known formula \n(see [20]) gives \nd \nR'° = dt R, lt=o = - AR + 66 Ric- II Ricll 2 (3.24) \nwhere Ric =(S~) is the Ricci tensor, and \n00 Ric = Sljf;I, 1[ Ric[[ 2 =gikgJtSijSkt \" \nSince R-0, we have ARGO, and a direct application of the second Bianchi \nidentity shows \nb5 Ric = 2AR - 0. \nThus (3.24) becomes \nR~ = - [I Ric]] 2. (3.25) \nSince R 0 -=0, it follows from (1.2) that for t sufficiently small we have \nR3/2 2/3 ~go _) _ , \nwhere s 0 can be taken independent of t for small t. Applying Lemma 3.3, we find a \nfunction opt so that the metric @ds2~ is asymptotically flat and scalar flat. The mass \nM(t) of this metric is \nM(t)= -- 327cl ! Rtqo t ~//~g~dx (3.26) \nwhere ~ is the volume factor for ds~. \ndM We will prove that ~ exists at t =0, and can be computed by differentiating \n(3.26) under the integral sign. For small h, let @h) be defined by \n@h) = ~Oh -- ~00 \nh \nLet A t be the Laplacian for the metric ds~, and let A (h) be the differential operator \ndefined by \n= 1 (AhV _ AoV) . A(h)v \nt't \n1 \nLet R (h)= h(Rh-eo). The function @h) satisfies the equation \n~o~O (h)- ~eo(P (h)= --A(h)q) h -t- 1e(h)@h. (3.27) \nBy (1.1) and (1.2), we see that this equation satisfies the hypotheses of Lemma 3.2. \nSince ~0 (h) is O(1/r), that lemma implies \n]qCh)[<71(l+r)-i on N k (3.28)\n74 R. Schoen and S.-T. Yau \nwhere 71 is independent of h. Standard linear theory applied to (3.27) shows that \n~o (h) has a local C 2,~ bound depending on C 1 bounds on R o and -A(h)q) h + 81--R(h)(ph. \nSince these bounds are independent of h, we can find a sequence {hi} tending to \nzero so that ~Oh~ converges in C 2'' norm for any /?<c~ uniformly on compact \nsubsets of N to a C 2'~ function ~0~ which satisfies \nAorPo - gRo~o o = _ Ao~o o + gRocP o \nwhere \n, d , d \nA0=~/-~At[t= o, and Ro=~Rtlt= o. \nBy (3.28) we have (p~ = O(1/r) so the uniqueness part of Lemma 3.2 implies that the \nlimit (p~ is independent of the sequence {hi} we have chosen. Thus it follows that \nd ~0 t exists at t = 0 and is equal to cp~. From (1.1) and (1.2) we have constants 72, 7a \nindependent of h so that \n[ethl] < 72(1 q_ r3 + ~)- lg(h) _-- 23( 1 + r I +~)- 1 on N k (3.29) \n1 where g¢h)= ~(gh--go)\" We now apply (3.28), (3.29), and the dominated con- \nvergence theorem to conclude that M'(0)= ~ M(t)[ t: o exists and \n..... 'd 1 \n32zc \nSince R o -=0 and cpo = 1, we may apply (3.25) to conclude \n1 ~ [jRic[[2 \" (3.30) M'(O) = ~ N \nIf Rio is not identically zero, (3.30) implies that Mr(0)> 0 and hence by choosing a \n~4 ds 2 suitable to<0 we. would have M(to)<0. The metric 9% to would then be \nasymptotically flat, scalar flat, and N k would have negative total mass in \ncontradiction to Theorem 1. Hence we conclude that Ric-0, and because we are \nworking in dimension three, ds 2 is flat. This completes the proof of Theorem 2.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "三维渐近平坦流形 N；选定端质量 M=0，R≥0，并满足(1.2)加强衰减条件。",
+      "source_spans": [
+        {
+          "page": 28,
+          "role": "statement",
+          "start_line": 27,
+          "end_line": 35,
+          "start_offset": 1374,
+          "end_offset": 1858,
+          "text": "Theorem 1 and Corollary 3.1 imply that an asymptotically flat metric \nsatisfying the hypotheses M = 0, R _>_ 0 must have R = 0 on N. We assume now that \nds 2 is such a metric and that (1.2) is also satisfied. We define a one-parameter \nfamily of metrics dset on N by \n3 \nds~ = ~ (gij + tSi~) dxidxj \ni,j = 1 \nwhere S~j is the Ricci tensor of ds z. These metrics are defined in a neighborhood of \nt =0 by (1.1) and (1.2), and ds~ = ds 2. For t sufficiently small, ds~ is asymptotically"
+        },
+        {
+          "page": 29,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 35,
+          "start_offset": 0,
+          "end_offset": 1550,
+          "text": "Positive Mass Conjecture 73 \nflat by (1.2) and because ON has positive mean curvature relative to ds 2, so by \ncontinuity 0N also has positive mean curvature relative to ds 2 for t small. Let R t be \nthe scalar curvature function of ds~, so that we have R 0 = R-0. A known formula \n(see [20]) gives \nd \nR'° = dt R, lt=o = - AR + 66 Ric- II Ricll 2 (3.24) \nwhere Ric =(S~) is the Ricci tensor, and \n00 Ric = Sljf;I, 1[ Ric[[ 2 =gikgJtSijSkt \" \nSince R-0, we have ARGO, and a direct application of the second Bianchi \nidentity shows \nb5 Ric = 2AR - 0. \nThus (3.24) becomes \nR~ = - [I Ric]] 2. (3.25) \nSince R 0 -=0, it follows from (1.2) that for t sufficiently small we have \nR3/2 2/3 ~go _) _ , \nwhere s 0 can be taken independent of t for small t. Applying Lemma 3.3, we find a \nfunction opt so that the metric @ds2~ is asymptotically flat and scalar flat. The mass \nM(t) of this metric is \nM(t)= -- 327cl ! Rtqo t ~//~g~dx (3.26) \nwhere ~ is the volume factor for ds~. \ndM We will prove that ~ exists at t =0, and can be computed by differentiating \n(3.26) under the integral sign. For small h, let @h) be defined by \n@h) = ~Oh -- ~00 \nh \nLet A t be the Laplacian for the metric ds~, and let A (h) be the differential operator \ndefined by \n= 1 (AhV _ AoV) . A(h)v \nt't \n1 \nLet R (h)= h(Rh-eo). The function @h) satisfies the equation \n~o~O (h)- ~eo(P (h)= --A(h)q) h -t- 1e(h)@h. (3.27) \nBy (1.1) and (1.2), we see that this equation satisfies the hypotheses of Lemma 3.2. \nSince ~0 (h) is O(1/r), that lemma implies \n]qCh)[<71(l+r)-i on N k (3.28)"
+        },
+        {
+          "page": 30,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 26,
+          "start_offset": 0,
+          "end_offset": 1518,
+          "text": "74 R. Schoen and S.-T. Yau \nwhere 71 is independent of h. Standard linear theory applied to (3.27) shows that \n~o (h) has a local C 2,~ bound depending on C 1 bounds on R o and -A(h)q) h + 81--R(h)(ph. \nSince these bounds are independent of h, we can find a sequence {hi} tending to \nzero so that ~Oh~ converges in C 2'' norm for any /?<c~ uniformly on compact \nsubsets of N to a C 2'~ function ~0~ which satisfies \nAorPo - gRo~o o = _ Ao~o o + gRocP o \nwhere \n, d , d \nA0=~/-~At[t= o, and Ro=~Rtlt= o. \nBy (3.28) we have (p~ = O(1/r) so the uniqueness part of Lemma 3.2 implies that the \nlimit (p~ is independent of the sequence {hi} we have chosen. Thus it follows that \nd ~0 t exists at t = 0 and is equal to cp~. From (1.1) and (1.2) we have constants 72, 7a \nindependent of h so that \n[ethl] < 72(1 q_ r3 + ~)- lg(h) _-- 23( 1 + r I +~)- 1 on N k (3.29) \n1 where g¢h)= ~(gh--go)\" We now apply (3.28), (3.29), and the dominated con- \nvergence theorem to conclude that M'(0)= ~ M(t)[ t: o exists and \n..... 'd 1 \n32zc \nSince R o -=0 and cpo = 1, we may apply (3.25) to conclude \n1 ~ [jRic[[2 \" (3.30) M'(O) = ~ N \nIf Rio is not identically zero, (3.30) implies that Mr(0)> 0 and hence by choosing a \n~4 ds 2 suitable to<0 we. would have M(to)<0. The metric 9% to would then be \nasymptotically flat, scalar flat, and N k would have negative total mass in \ncontradiction to Theorem 1. Hence we conclude that Ric-0, and because we are \nworking in dimension three, ds 2 is flat. This completes the proof of Theorem 2. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0113",
+      "label": "渐近平坦几何数据",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局各端",
+      "source_text": "Theorem 1. Let ds 2 be an asymptotically flat metric on an oriented 3-manifold N. If",
+      "source_page": 4,
+      "source_statement": "Theorem 1. Let ds 2 be an asymptotically flat metric on an oriented 3-manifold N. If",
+      "canonical_statement": "Theorem 1. Let ds 2 be an asymptotically flat metric on an oriented 3-manifold N. If",
+      "mathematical_statement": "把渐近平坦度量及其诱导的曲率、端与总质量视为关联几何数据；定义本身不包含正质量定理。",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "把渐近平坦度量及其诱导的曲率、端与总质量视为关联几何数据；定义本身不包含正质量定理。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 4,
+          "end_line": 4,
+          "start_offset": 171,
+          "end_offset": 257,
+          "text": "Theorem 1. Let ds 2 be an asymptotically flat metric on an oriented 3-manifold N. If \n"
+        }
+      ]
+    },
+    {
+      "id": "n0116",
+      "label": "构造共形替代度量",
+      "kind": "proof_step",
+      "role": "construction",
+      "scope_label": "固定任意端 \\(N_k\\) 的反证范围；暂设该端质量为负",
+      "source_text": "Step 1. If ds 2 is asymptotically fiat on N with R =>0, and with the total mass of N k \nnegative, then there is an asymptotically fiat metric d~ 2 conformally equivalent to \nds z having/~ >0 on N,/~ >0 outside a compact subset of Nk, and having negative \ntotal mass for Nk.",
+      "source_page": 4,
+      "source_statement": "Step 1. If ds 2 is asymptotically fiat on N with R =>0, and with the total mass of N k \nnegative, then there is an asymptotically fiat metric d~ 2 conformally equivalent to \nds z having/~ >0 on N,/~ >0 outside a compact subset of Nk, and having negative \ntotal mass for Nk.",
+      "mathematical_statement": "Step 1. If ds 2 is asymptotically fiat on N with R =>0, and with the total mass of N k \nnegative, then there is an asymptotically fiat metric d~ 2 conformally equivalent to \nds z having/~ >0 on N,/~ >0 outside a compact subset of Nk, and having negative \ntotal mass for Nk.",
+      "dependencies": [
+        "n0010"
+      ],
+      "parent_id": "n0012",
+      "children": [],
+      "depth": 1,
+      "context": "继承父目标的渐近平坦定向三维流形和标量曲率条件。局部任取一个端 \\(N_k\\)，并在本证明范围内暂设该端总质量为负；原度量标量曲率非负。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "proof",
+          "start_line": 24,
+          "end_line": 27,
+          "start_offset": 1581,
+          "end_offset": 1856,
+          "text": "Step 1. If ds 2 is asymptotically fiat on N with R =>0, and with the total mass of N k \nnegative, then there is an asymptotically fiat metric d~ 2 conformally equivalent to \nds z having/~ >0 on N,/~ >0 outside a compact subset of Nk, and having negative \ntotal mass for Nk. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0117",
+      "label": "构造同一面积极小曲面",
+      "kind": "proof_step",
+      "role": "construction",
+      "scope_label": "固定任意端 \\(N_k\\) 的反证范围；曲面 \\(S\\) 使用 Step 1 的替代度量",
+      "source_text": "Step 2. There exists a complete area minimizing (relative to ds 2) surface S properly \nimbedded in N so that Sc~(N\\Nk) is compact, and ScaN k lies between two parallel \nEuclidean 2-planes in the 3-space defined by x 1, x 2, x 3.",
+      "source_page": 5,
+      "source_statement": "Step 2. There exists a complete area minimizing (relative to ds 2) surface S properly \nimbedded in N so that Sc~(N\\Nk) is compact, and ScaN k lies between two parallel \nEuclidean 2-planes in the 3-space defined by x 1, x 2, x 3.",
+      "mathematical_statement": "Step 2. There exists a complete area minimizing (relative to ds 2) surface S properly \nimbedded in N so that Sc~(N\\Nk) is compact, and ScaN k lies between two parallel \nEuclidean 2-planes in the 3-space defined by x 1, x 2, x 3.",
+      "dependencies": [
+        "n0116",
+        "n0010"
+      ],
+      "parent_id": "n0012",
+      "children": [],
+      "depth": 1,
+      "context": "沿用 conformal_step 中同一个固定端 \\(N_k\\)、负质量临时假设及共形替代度量；面积极小性相对于该替代度量。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "proof",
+          "start_line": 27,
+          "end_line": 29,
+          "start_offset": 1007,
+          "end_offset": 1235,
+          "text": "Step 2. There exists a complete area minimizing (relative to ds 2) surface S properly \nimbedded in N so that Sc~(N\\Nk) is compact, and ScaN k lies between two parallel \nEuclidean 2-planes in the 3-space defined by x 1, x 2, x 3."
+        }
+      ]
+    },
+    {
+      "id": "n0118",
+      "label": "排除所构造的曲面",
+      "kind": "proof_step",
+      "role": "claim",
+      "scope_label": "固定任意端 \\(N_k\\) 的反证范围；排除 Step 2 的同一曲面",
+      "source_text": "The final step in the proof of Theorem 1 is to use the condition on the scalar \ncurvature to derive a contradiction. \nStep 3. The surface S constructed in Step 2 cannot exist.",
+      "source_page": 8,
+      "source_statement": "The final step in the proof of Theorem 1 is to use the condition on the scalar \ncurvature to derive a contradiction. \nStep 3. The surface S constructed in Step 2 cannot exist.",
+      "mathematical_statement": "The final step in the proof of Theorem 1 is to use the condition on the scalar \ncurvature to derive a contradiction. \nStep 3. The surface S constructed in Step 2 cannot exist.",
+      "dependencies": [
+        "n0116",
+        "n0117",
+        "n0010"
+      ],
+      "parent_id": "n0012",
+      "children": [],
+      "depth": 1,
+      "context": "固定同一任意端 \\(N_k\\) 及其负质量临时假设；使用 conformal_step 的替代度量和 minimizer_surface 的同一曲面 \\(S\\)，并继承父目标曲率条件。",
+      "source_spans": [
+        {
+          "page": 8,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 16,
+          "start_offset": 870,
+          "end_offset": 1047,
+          "text": "The final step in the proof of Theorem 1 is to use the condition on the scalar \ncurvature to derive a contradiction. \nStep 3. The surface S constructed in Step 2 cannot exist. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0119",
+      "label": "逐端解除反证假设并恢复父目标",
+      "kind": "proof_step",
+      "role": "conclusion",
+      "scope_label": "全局各端；每个端分别进行并解除固定端的负质量临时假设",
+      "source_text": "Theorem 1. Let ds 2 be an asymptotically flat metric on an oriented 3-manifold N. If \nR > 0 on N, then the total mass of each end is nonnegative. \nOur next result concerns the case when total mass on one end is zero. In this \ncase we wish to show that N is flat. In order to prove this we need to add the \nfollowing assumption to (1.1) \nk, (1.2) ]&gcgh~l + IO~hi~ I + [~&3&?h~jt < 1 + r 5 \nfor a positive constant k 4.",
+      "source_page": 4,
+      "source_statement": "Theorem 1. Let ds 2 be an asymptotically flat metric on an oriented 3-manifold N. If \nR > 0 on N, then the total mass of each end is nonnegative. \nOur next result concerns the case when total mass on one end is zero. In this \ncase we wish to show that N is flat. In order to prove this we need to add the \nfollowing assumption to (1.1) \nk, (1.2) ]&gcgh~l + IO~hi~ I + [~&3&?h~jt < 1 + r 5 \nfor a positive constant k 4.",
+      "mathematical_statement": "Theorem 1. Let ds 2 be an asymptotically flat metric on an oriented 3-manifold N. If \nR > 0 on N, then the total mass of each end is nonnegative. \nOur next result concerns the case when total mass on one end is zero. In this \ncase we wish to show that N is flat. In order to prove this we need to add the \nfollowing assumption to (1.1) \nk, (1.2) ]&gcgh~l + IO~hi~ I + [~&3&?h~jt < 1 + r 5 \nfor a positive constant k 4.",
+      "dependencies": [
+        "n0118",
+        "n0010"
+      ],
+      "parent_id": "n0012",
+      "children": [],
+      "depth": 1,
+      "context": "保持父目标中的全部全局假设。对每个端分别采用固定端反证：暂设该端质量为负，随后由 exclude_surface 与 minimizer_surface 矛盾而解除临时假设。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "proof",
+          "start_line": 4,
+          "end_line": 10,
+          "start_offset": 171,
+          "end_offset": 591,
+          "text": "Theorem 1. Let ds 2 be an asymptotically flat metric on an oriented 3-manifold N. If \nR > 0 on N, then the total mass of each end is nonnegative. \nOur next result concerns the case when total mass on one end is zero. In this \ncase we wish to show that N is flat. In order to prove this we need to add the \nfollowing assumption to (1.1) \nk, (1.2) ]&gcgh~l + IO~hi~ I + [~&3&?h~jt < 1 + r 5 \nfor a positive constant k 4. \n"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_n0010",
+      "inputs": [],
+      "outputs": [
+        "n0010"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0012",
+      "inputs": [
+        "n0010"
+      ],
+      "outputs": [
+        "n0012"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0003",
+      "inputs": [
+        "n0066",
+        "n0112",
+        "n0041"
+      ],
+      "outputs": [
+        "n0003"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0041",
+      "inputs": [],
+      "outputs": [
+        "n0041"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0045",
+      "inputs": [],
+      "outputs": [
+        "n0045"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 19
+    },
+    {
+      "id": "e_n0049",
+      "inputs": [
+        "n0045",
+        "n0010"
+      ],
+      "outputs": [
+        "n0049"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 20
+    },
+    {
+      "id": "e_n0065",
+      "inputs": [
+        "n0049",
+        "n0045",
+        "n0010",
+        "n0041"
+      ],
+      "outputs": [
+        "n0065"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 27
+    },
+    {
+      "id": "e_n0066",
+      "inputs": [
+        "n0012",
+        "n0065"
+      ],
+      "outputs": [
+        "n0066"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 28
+    },
+    {
+      "id": "e_n0112",
+      "inputs": [],
+      "outputs": [
+        "n0112"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 28
+    },
+    {
+      "id": "e_n0113",
+      "inputs": [],
+      "outputs": [
+        "n0113"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0116",
+      "inputs": [
+        "n0010"
+      ],
+      "outputs": [
+        "n0116"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4,
+      "parent_id": "n0012"
+    },
+    {
+      "id": "e_n0117",
+      "inputs": [
+        "n0116",
+        "n0010"
+      ],
+      "outputs": [
+        "n0117"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 5,
+      "parent_id": "n0012"
+    },
+    {
+      "id": "e_n0118",
+      "inputs": [
+        "n0116",
+        "n0117",
+        "n0010"
+      ],
+      "outputs": [
+        "n0118"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 8,
+      "parent_id": "n0012"
+    },
+    {
+      "id": "e_n0119",
+      "inputs": [
+        "n0118",
+        "n0010"
+      ],
+      "outputs": [
+        "n0119"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 4,
+      "parent_id": "n0012"
+    }
+  ]
+}

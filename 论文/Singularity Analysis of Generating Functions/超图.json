@@ -1,0 +1,1485 @@
+{
+  "title": "Singularity Analysis of Generating Functions",
+  "nodes": [
+    {
+      "id": "n0001",
+      "label": "二项式系数的渐近展开",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "PROPOSITION 1. Thebinomial coefficients expressing [zn]( z) havean asymp-\ntotic expansion as n\n-- ,\n(2.3) [Znl(1--Z)a’\" 1+ a{0,1,2, \"’’},Ia(--a kl\nwhere\n2k\n(2.4) e)= (-1)lXk,t(a+ 1)(a+2)-\" .(c+l)\nl=k\nwith\nk,l_ 0\n",
+      "source_page": 5,
+      "source_statement": "PROPOSITION 1. Thebinomial coefficients expressing [zn]( z) havean asymp-\ntotic expansion as n\n-- ,\n(2.3) [Znl(1--Z)a’\" 1+ a{0,1,2, \"’’},Ia(--a kl\nwhere\n2k\n(2.4) e)= (-1)lXk,t(a+ 1)(a+2)-\" .(c+l)\nl=k\nwith\nk,l_ 0",
+      "canonical_statement": "PROPOSITION 1. Thebinomial coefficients expressing [zn]( z) havean asymp-\ntotic expansion as n\n-- ,\n(2.3) [Znl(1--Z)a’\" 1+ a{0,1,2, \"’’},Ia(--a kl\nwhere\n2k\n(2.4) e)= (-1)lXk,t(a+ 1)(a+2)-\" .(c+l)\nl=k\nwith\nk,l_ 0",
+      "mathematical_statement": "PROPOSITION 1. Thebinomial coefficients expressing [zn]( z) havean asymp-\ntotic expansion as n\n-- ,\n(2.3) [Znl(1--Z)a’\" 1+ a{0,1,2, \"’’},Ia(--a kl\nwhere\n2k\n(2.4) e)= (-1)lXk,t(a+ 1)(a+2)-\" .(c+l)\nl=k\nwith\nk,l_ 0",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "参数 \\(a\\) 可为复数；渐近变量为 \\(n\\to\\infty\\)。命题引用式 (2.1) 所用的二项式系数记号，并以式 (2.4) 指定展开系数。",
+      "source_spans": [
+        {
+          "page": 15,
+          "role": "proof",
+          "start_line": 12,
+          "end_line": 18,
+          "start_offset": 494,
+          "end_offset": 734,
+          "text": "ProofofProposition 1. Using again a variant of(3.13), (3.14), we find that\nn-- fH ( t)-n-(3.20) [zn](l-z)’ i---)’’ ,(-t) +-n dt\nand it is the expansion\n=e\n-\n1+ 2n + +\"\"n 48n\nin descending powers of /n that provides an explicit form ofthe e\n"
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 4,
+          "end_line": 13,
+          "start_offset": 201,
+          "end_offset": 413,
+          "text": "PROPOSITION 1. Thebinomial coefficients expressing [zn]( z) havean asymp-\ntotic expansion as n\n-- ,\n(2.3) [Znl(1--Z)a’\" 1+ a{0,1,2, \"’’},Ia(--a kl\nwhere\n2k\n(2.4) e)= (-1)lXk,t(a+ 1)(a+2)-\" .(c+l)\nl=k\nwith\nk,l_ 0\n"
+        }
+      ]
+    },
+    {
+      "id": "n0003",
+      "label": "定理 1：O 型转移定理",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 1. Assume that, with the sole exception ofthe singularity z 1, f(z) is\nanalytic in the domain A A(49, r), where > 0 and 0 < 49 < (r/2). Assumefurther\nthat as z tends to in A,\n(2.6a) f(z)--O(ll--zl),\n",
+      "source_page": 5,
+      "source_statement": "THEOREM 1. Assume that, with the sole exception ofthe singularity z 1, f(z) is\nanalytic in the domain A A(49, r), where > 0 and 0 < 49 < (r/2). Assumefurther\nthat as z tends to in A,\n(2.6a) f(z)--O(ll--zl),\nSINGULARITY ANALYSIS OF GENERATING FUNCTIONS 221\nfor some real number a. Then the nth Taylor coefficient off(z) satisfies\n(2.6b) f=[zn]f(z) O(n ).",
+      "canonical_statement": "THEOREM 1. Assume that, with the sole exception ofthe singularity z 1, f(z) is\nanalytic in the domain A A(49, r), where > 0 and 0 < 49 < (r/2). Assumefurther\nthat as z tends to in A,\n(2.6a) f(z)--O(ll--zl),\nSINGULARITY ANALYSIS OF GENERATING FUNCTIONS 221\nfor some real number a. Then the nth Taylor coefficient off(z) satisfies\n(2.6b) f=[zn]f(z) O(n ).",
+      "mathematical_statement": "THEOREM 1. Assume that, with the sole exception ofthe singularity z 1, f(z) is\nanalytic in the domain A A(49, r), where > 0 and 0 < 49 < (r/2). Assumefurther\nthat as z tends to in A,\n(2.6a) f(z)--O(ll--zl),\nSINGULARITY ANALYSIS OF GENERATING FUNCTIONS 221\nfor some real number a. Then the nth Taylor coefficient off(z) satisfies\n(2.6b) f=[zn]f(z) O(n ).",
+      "dependencies": [
+        "n0004"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "A(φ,r) 为以 z=1 为边界奇点的带缺口圆域；f(z)=∑f_nz^n，定理参数为实数 α。",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "proof",
+          "start_line": 4,
+          "end_line": 36,
+          "start_offset": 147,
+          "end_offset": 1584,
+          "text": "Proof. Since the modulus of z)\" is bounded below by a constant > 0 in any\ncompact set in A that does not contain 1, andf(z) is analytic in such a set, the local\ncondition (2.6a) of the theorem is equivalent to assuming that for some constant\nK> 0, we have in the whole ofAwith the possible exception ofz 1,\n(2.7) If(z)[ <KI 1-zl.\nIn the derivation, we assume that n >- 21c1 / 4. This technical constraint is sufficient\nto ensure the validity ofestimate (2.9) as well as the existence ofthe integrals appearing\nin (2.12), (2.13). Westart from Cauchy’s formula\nlfo\ndz(2.8) f 2- /f(Z)zn+l’\nwhere O\n/\nis any positively oriented contour in Athat encloses the origin, and wechoose\nthe (positively oriented) contour ’l U \"2 U 3U 4depicted in Fig. (b), with\n{ =-1 ,Arg(z-1)l>=b)\"r,= z/ ]z- n’\n{ l<=lz II Izl<l+n, Arg(z 1) 42 Z/n\n3’3={z/lz-ll=l+r/, [Arg(z-1)[>=)\nI 1, ,z,4 Zn\nWe proceed to evaluate the contributions to fn due to each of the 3’j separately. So,\nwe define\nfj.)= f, dz2r If(z)l izl+,\nand we have ILl --< f)+ f2) + fn3) + f4).\n1. Smaller circle. From (2.7), using trivial bounds on Cauchy’s integral, we find\nas soon as n >= 4,\n(,_(2.9)\n<_ 5.(Kn--- ).\n2. Rectilinear part. Wenext turn to the evaluation off(n2). By obvious symmetry\nconsiderations, the sameboundwill hold for f(n4). Weset w eiandperform the change\nofvariable: z + (wt/n). The definition off(n2 gives\nf(n2) <=2rlflEnK( t)\"n 1+tl-\"-ldtn n(2.10)\n<_ Kn-.-1)\n\"--\n+--n dt."
+        },
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 31,
+          "start_offset": 41,
+          "end_offset": 1350,
+          "text": "Here Eis defined so that \"Y2 and \"Y3 join: Eis the positive root of 11 + Eei4’[ + r.\nWe need to prove that the last integral in (2.10) is bounded above independently ofn.\nFirst observe that\n(2.11) +>_- +N +-cos 4.\nThus, from (2.10) and (2.11 ), we find\n(2.12) f<--(Kn--) where J= + n- dr.\nIt is now easy to see that as n ,\nJn te-tco, dt\nand hence all the J, are bounded above by some constant which depends only on a and\n.In fact, for positive , function + X/n)- is a monotone decreasing function ofn.\nIn summaff, we have proved that\nJ(’...)(Kn--1) where J(,4)= dt(2.13) f< 2\nand u=2lcl +4.\nThe fact that 4 is strictly less than r/2, whence cos > 0, is obviously crucial to this\npart ofthe analysis.\n3. Larger circle. The majorization off(n3) gives an exponentially decreasing term:\nf(n3) <--. Kr/ .( +r/)-n- .(27r(1 +r/))(2.14)\n<K(1+)n\"\n4. Collecting the results of (2.9), (2.13), and (2.14), we have proved, for all\nn >= 21al + 4:\n(2.15) fn<(Kn-’-l)[5+J(a’qb---)+ rl’ +]r (1 +r/)\"n\nThere is an effectively computable constant n (only depending on a and r/), such that,\nfor all n >= n,\nn+ <1.(2.16) .k_ r/)n\nThus, from (2.15), (2.16), we obtain our main bound,\n(2.17) f,<(Kn--1\n.[6+\nJ(c,b______)]Tr for all n>= no,\nwhere no max (n, 211 + 4). Equation (2.17) is a stronger form ofthe statement of\nthe theorem."
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 28,
+          "end_line": 31,
+          "start_offset": 1318,
+          "end_offset": 1525,
+          "text": "THEOREM 1. Assume that, with the sole exception ofthe singularity z 1, f(z) is\nanalytic in the domain A A(49, r), where > 0 and 0 < 49 < (r/2). Assumefurther\nthat as z tends to in A,\n(2.6a) f(z)--O(ll--zl),\n"
+        },
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 3,
+          "start_offset": 0,
+          "end_offset": 147,
+          "text": "SINGULARITY ANALYSIS OF GENERATING FUNCTIONS 221\nfor some real number a. Then the nth Taylor coefficient off(z) satisfies\n(2.6b) f=[zn]f(z) O(n ).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0004",
+      "label": "大圆轮廓段贡献界",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理 1 的证明局部",
+      "source_text": "f(n3) <--. Kr/ .( +r/)-n- .(27r(1 +r/))(2.14)\n",
+      "source_page": 7,
+      "source_statement": "f(n3) <--. Kr/ .( +r/)-n- .(27r(1 +r/))(2.14)",
+      "canonical_statement": "f(n3) <--. Kr/ .( +r/)-n- .(27r(1 +r/))(2.14)",
+      "mathematical_statement": "f(n3) <--. Kr/ .( +r/)-n- .(27r(1 +r/))(2.14)",
+      "dependencies": [
+        "n0038"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿定理 1 证明所选轮廓的第三段；函数满足该定理的假设，并使用其证明中由局部条件得到的全域模长界 (2.7)。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 17,
+          "end_line": 19,
+          "start_offset": 741,
+          "end_offset": 879,
+          "text": "3. Larger circle. The majorization off(n3) gives an exponentially decreasing term:\nf(n3) <--. Kr/ .( +r/)-n- .(27r(1 +r/))(2.14)\n<K(1+)n\"\n"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 18,
+          "end_line": 18,
+          "start_offset": 824,
+          "end_offset": 870,
+          "text": "f(n3) <--. Kr/ .( +r/)-n- .(27r(1 +r/))(2.14)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0005",
+      "label": "小 o 转移",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "COROLLARY 1. Assume thatf(z) is analytic in A\\ { }, and that as z\n--\nin A,\nf(z)=o((-z)).\nThen, as n\n-- , f o(n-\"- 1).\n",
+      "source_page": 8,
+      "source_statement": "COROLLARY 1. Assume thatf(z) is analytic in A\\ { }, and that as z\n--\nin A,\nf(z)=o((-z)).\nThen, as n\n-- , f o(n-\"- 1).",
+      "canonical_statement": "COROLLARY 1. Assume thatf(z) is analytic in A\\ { }, and that as z\n--\nin A,\nf(z)=o((-z)).\nThen, as n\n-- , f o(n-\"- 1).",
+      "mathematical_statement": "COROLLARY 1. Assume thatf(z) is analytic in A\\ { }, and that as z\n--\nin A,\nf(z)=o((-z)).\nThen, as n\n-- , f o(n-\"- 1).",
+      "dependencies": [
+        "n0003"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "A\\{1} 中解析，z→1、z∈A；对应的 a 与区域条件如文中。",
+      "source_spans": [
+        {
+          "page": 8,
+          "role": "proof",
+          "start_line": 16,
+          "end_line": 45,
+          "start_offset": 736,
+          "end_offset": 2007,
+          "text": "Proof. The proof is an \"e-6 exercise.\" We use the same contour cg as in The-\norem 1. Observe again that there exists a K> 0 such that in the whole of A, If(z)l <\nKI zl \". By the o hypothesis onf(z), for each e > 0, there exists a 6 6(e) > 0 such\nthat for z in A,\nIz-ll< If(z)l<ll-zl.\nWe need to prove, with some fixed constant K’ > 0, that for any e > 0, there exists an\nno n0(e) such that\nILl <eK’n whenever n>- n0(e).\nIn the following derivations, the constants also depend on a, 4, and rt, but we shall only\nindicate the dependence on e. We choose a fixed (but arbitrary) e, with its associated\n().\n1. Smaller circle. For the part 3/1 of the contour, we first choose nl nl(e) such\nthat 1/n _-< 6(e). This choice ensures that part 3’1 of the contour is inside a domain\nwhere If(z)l < ell zl \", and thus for n > nl, as in (2.9),\n(2.18) fnl)<5(en--l).\n2. Rectilinear part. Following the lines of (2.10), (2.11 ), with z + wt/n,\nwe have\n(2.19) f2)<\n_\nf 1+-- + cos ch )-ndtn n\nWenow decompose the integral in (2.19), and set fn2) fn2) + f(n22), where\nf(n21) 1f\n1Og2n\n27ral and f(n22)__ 12- g2n\nWecan choose rt21 r/2(e) such that for all n >= r/2, we have log2 n/n < di(e), and then\n+ wt/n is in the \"epsilon region\" off. Thus\n(2.20)\nf21)<-,1 n n\ncos 4 -n\n<(en-,-1) ._ + dt."
+        },
+        {
+          "page": 9,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 24,
+          "start_offset": 0,
+          "end_offset": 971,
+          "text": "224 PHILIPPE FLAJOLET AND ANDREW ODLYZKO\nFrom the argument used for (2.13), we find\n(2.21) fn2)<(en__)J(a,).2r\nBy similar devices, we get for f(n22) the bound\n1+ dt.--22)<(Kn-\"-’)2r g2n n\nThe integrand in (2.22) is already exponentially small at log n. Without loss of\ngenerality, we may assume (by taking small enough) that E < 1/(4 cos ). This\nguarantees u cos /n < , so that, in the given range ofvalues of t, log + u) >\nu/2 and\n<exp log nn 2\nThus the integral in (2.22) is, say, <n\n-\nfor n n,and so\n(2.23) f<(Kn ).\n3. Larger circle. Finally, for f,we just use the previously established bound\n(2.14), which we repeat here,\n(2.24) f(n3) <K(1 q- 7/)n\"\n4. Collecting the results of(2.18), (2.21 ), (2.23), and (2.24), we find that, for all\nn >_- n4(e), where n4 max (n, n21, n22),\n(2.25) n+f<e 5+J(,a’,4) + + ),n\"+(l+n\nWecan obviously choose an n5 ns(e) such that for all n\ng +(+n)n <.\nThen for n n0 where n0 n0(e) max (n4, n), we obtain\nand (2.26) yields our corollaw.\n"
+        },
+        {
+          "page": 8,
+          "role": "statement",
+          "start_line": 10,
+          "end_line": 15,
+          "start_offset": 618,
+          "end_offset": 736,
+          "text": "COROLLARY 1. Assume thatf(z) is analytic in A\\ { }, and that as z\n--\nin A,\nf(z)=o((-z)).\nThen, as n\n-- , f o(n-\"- 1).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0006",
+      "label": "等价型及整数幂转移",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "COrOLLarY 2. Assume thatf(z) is analytic in { }, andthat as z\nf(z ( z.\nThen, as n m: (i) If { O, l, 2, },\nK\nr(-l\n(ii) Ifa is a nonnegative integer, then\nfn o(n--).",
+      "source_page": 9,
+      "source_statement": "COrOLLarY 2. Assume thatf(z) is analytic in { }, andthat as z\nf(z ( z.\nThen, as n m: (i) If { O, l, 2, },\nK\nr(-l\n(ii) Ifa is a nonnegative integer, then\nfn o(n--).\nSINGULARITY ANALYSIS OF GENERATING FUNCTIONS 225",
+      "canonical_statement": "COrOLLarY 2. Assume thatf(z) is analytic in { }, andthat as z\nf(z ( z.\nThen, as n m: (i) If { O, l, 2, },\nK\nr(-l\n(ii) Ifa is a nonnegative integer, then\nfn o(n--).\nSINGULARITY ANALYSIS OF GENERATING FUNCTIONS 225",
+      "mathematical_statement": "COrOLLarY 2. Assume thatf(z) is analytic in { }, andthat as z\nf(z ( z.\nThen, as n m: (i) If { O, l, 2, },\nK\nr(-l\n(ii) Ifa is a nonnegative integer, then\nfn o(n--).\nSINGULARITY ANALYSIS OF GENERATING FUNCTIONS 225",
+      "dependencies": [
+        "n0005"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "Corollary 2 所列的解析条件及其幂次范围。",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 3,
+          "start_offset": 0,
+          "end_offset": 127,
+          "text": "SINGULARITY ANALYSIS OF GENERATING FUNCTIONS 225\nProof. It suffices to apply Corollary to the expansion\nf(z)=K(1-z)\"+o((1-z)).\n"
+        },
+        {
+          "page": 9,
+          "role": "statement",
+          "start_line": 26,
+          "end_line": 32,
+          "start_offset": 1044,
+          "end_offset": 1207,
+          "text": "COrOLLarY 2. Assume thatf(z) is analytic in { }, andthat as z\nf(z ( z.\nThen, as n m: (i) If { O, l, 2, },\nK\nr(-l\n(ii) Ifa is a nonnegative integer, then\nfn o(n--)."
+        },
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 1,
+          "start_offset": 0,
+          "end_offset": 49,
+          "text": "SINGULARITY ANALYSIS OF GENERATING FUNCTIONS 225\n"
+        }
+      ]
+    },
+    {
+      "id": "n0007",
+      "label": "奇点展开的系数渐近转移",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "COROLLARY 3. Assume thatf(z) is analytic in A\\ { }, andthat as z ---, in A,\nm\n(2.27a) f(z)= , cj(1-z)J+O((1-z)A)\nj=0\nwhere t o <= t C <= <= Cm <A Then as n ---,\nm(n--aJ\n-1\n)\n-A-1(2.27b) fn , cs +O(n ).\nj--0 n\n",
+      "source_page": 10,
+      "source_statement": "COROLLARY 3. Assume thatf(z) is analytic in A\\ { }, andthat as z ---, in A,\nm\n(2.27a) f(z)= , cj(1-z)J+O((1-z)A)\nj=0\nwhere t o <= t C <= <= Cm <A Then as n ---,\nm(n--aJ\n-1\n)\n-A-1(2.27b) fn , cs +O(n ).\nj--0 n",
+      "canonical_statement": "COROLLARY 3. Assume thatf(z) is analytic in A\\ { }, andthat as z ---, in A,\nm\n(2.27a) f(z)= , cj(1-z)J+O((1-z)A)\nj=0\nwhere t o <= t C <= <= Cm <A Then as n ---,\nm(n--aJ\n-1\n)\n-A-1(2.27b) fn , cs +O(n ).\nj--0 n",
+      "mathematical_statement": "COROLLARY 3. Assume thatf(z) is analytic in A\\ { }, andthat as z ---, in A,\nm\n(2.27a) f(z)= , cj(1-z)J+O((1-z)A)\nj=0\nwhere t o <= t C <= <= Cm <A Then as n ---,\nm(n--aJ\n-1\n)\n-A-1(2.27b) fn , cs +O(n ).\nj--0 n",
+      "dependencies": [
+        "n0003",
+        "n0001"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "在 A\\{1} 内解析；局部展开 (2.27a) 的指数满足 t_0≤t_1≤…≤t_m<A。",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 28,
+          "start_offset": 336,
+          "end_offset": 907,
+          "text": "Proof. The proofis a direct consequence ofTheorem 1.\nBy Proposition 1, expansion (2.27b) can in turn be converted into another asymp-\ntotic expansion\n(2.27c) fn ] cfin\n-\n+O(n-A\nj=0\nwhere the c) belong to {c0,\"’, Cm} + {0, 1, 2, 3,’\"} and satisfy t(c3)-<-..\n(Otm,) <A. Obviously, the method applies to a large class ofasymptotic expansions by\n\"subtracting singularities.\" For instance, from\n(2.28a) f(z) log +Co+CI(1--Z)I/4+Cz(1--Z)I/2+O((1--Z)I/2),1--Z\nwe observe thatf(z) log z)-1 Co + c( z) 1/4 + and derive\nlll+\nC1 -1/4 C2 -1/2\n-112)](2.28b) f n I’( n +I’( 1/2 n +o(n\n"
+        },
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 4,
+          "end_line": 13,
+          "start_offset": 127,
+          "end_offset": 336,
+          "text": "COROLLARY 3. Assume thatf(z) is analytic in A\\ { }, andthat as z ---, in A,\nm\n(2.27a) f(z)= , cj(1-z)J+O((1-z)A)\nj=0\nwhere t o <= t C <= <= Cm <A Then as n ---,\nm(n--aJ\n-1\n)\n-A-1(2.27b) fn , cs +O(n ).\nj--0 n\n"
+        }
+      ]
+    },
+    {
+      "id": "n0008",
+      "label": "含慢变因子的系数 O 转移定理",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 2. Assume that, with the sole exception ofthe singularity z 1, f(z) is\nanalytic in the domain A A(cb, n), where n > 0 and 0 < 4 < (Tr/2). Assumefurther\nthat as z tends to in A,\n( ( )) whereL(u)=(lgu)’(lglgu)’’(3.2a) f(z)=O (1-z)L 1-z",
+      "source_page": 10,
+      "source_statement": "THEOREM 2. Assume that, with the sole exception ofthe singularity z 1, f(z) is\nanalytic in the domain A A(cb, n), where n > 0 and 0 < 4 < (Tr/2). Assumefurther\nthat as z tends to in A,\n( ( )) whereL(u)=(lgu)’(lglgu)’’(3.2a) f(z)=O (1-z)L 1-z",
+      "canonical_statement": "THEOREM 2. Assume that, with the sole exception ofthe singularity z 1, f(z) is\nanalytic in the domain A A(cb, n), where n > 0 and 0 < 4 < (Tr/2). Assumefurther\nthat as z tends to in A,\n( ( )) whereL(u)=(lgu)’(lglgu)’’(3.2a) f(z)=O (1-z)L 1-z",
+      "mathematical_statement": "THEOREM 2. Assume that, with the sole exception ofthe singularity z 1, f(z) is\nanalytic in the domain A A(cb, n), where n > 0 and 0 < 4 < (Tr/2). Assumefurther\nthat as z tends to in A,\n( ( )) whereL(u)=(lgu)’(lglgu)’’(3.2a) f(z)=O (1-z)L 1-z",
+      "dependencies": [
+        "n0036",
+        "n0031"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "假设函数在除奇点 1 外的域 A(δ,η) 解析，δ>0、0<η<π/2；L(u) 为正文所述对数及迭代对数构成的慢变因子，并满足其沿相关大圆弧一致慢变条件。定理假设及结论中的指数参数沿用原文，扫描文本的公式字符有损。\n原文沿用的对象：n0022",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 4,
+          "end_line": 35,
+          "start_offset": 153,
+          "end_offset": 1617,
+          "text": "Proof. Logarithms are taken with their principal determination. Without loss of\ngenerality, wemayassumethat r/is small enough. Evaluation ofthe various contributions\nto Cauchy’s integral proceeds very much like the evaluation in the proofofCorollary 1.\n1. Smaller circle. Using trivial bounds, we find with z ei/n, and 0 varying\nin [-(Tr- qS), 7r 4],\nf)=O(n--M(n)) where M(n)=sup [L(ne-i)[.\nIt is easy to see that L(u) does not vary much along any arc ofa large circle centered at\nthe origin, so that M(n) L(n) as n -+ ,and\n(3.3) f)=O(n-\"-L(n)).\n2. Rectilinear contour. We set z + wt/n, and use the same splitting as in\nCorollary 2: f2)= f(n21) qt_ f(nZ2). First, we have\n(3.4)\nfn2)=O n-\"-M2(n) 1+ dt\ndl n\nwhere M2(n) sup\n1, log n]\nAgain, the \"slow variation\" of L(u) towards infinity entails that M2(n) L(n). The\nintegral in (3.4) is O( ), hence\n(3.5) (2)=O(n-O-L(n))\n\"\n(22) for which we haveWenow turn to jn\nKn-.(3.6) Jlo,,22) 271\" g2n + cos )-dt.n\nWhenz is on 3\"2, quantity u(t) -n/wtgoes from an area (for En) where it is O(\nto a neighbourhood ofinfinity as e-i(-*) (for log2 n). Over u(3\"2), function L(u)\nis upperbounded by a linear function of u]. (Actually, it cannot grow faster than u ).\nWethus have L(u)[ < KIu + K2, and\nf(n22) < 27I\" g2 tc K1\nIfwe use the crude bound K n/ + K2 O(n), we find,\n3.7 f(n22 n---27r .O(n). + dr.g2 n\nBy an argument already encountered in (2.22), (2.23), the integral in (3.7) is O( /n2),\nso that finally\n(3.8) f22)=O(n-\"-2)."
+        },
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 6,
+          "start_offset": 49,
+          "end_offset": 276,
+          "text": "3. Larger circle. Again, we only need to use\n(3.9) fn3) O(( +r/)-n).\n4. Collecting the bounds from (3.3), (3.5), (3.8), and (3.9), we find\n(3.10) f=O(L(n)n-\"-l)+O(n-\"-2)+O((1 +r)-n)=O(L(n)n-\"-),\nsince /n is always o(L(n)) as n\n"
+        },
+        {
+          "page": 12,
+          "role": "context",
+          "start_line": 4,
+          "end_line": 6,
+          "start_offset": 118,
+          "end_offset": 276,
+          "text": "4. Collecting the bounds from (3.3), (3.5), (3.8), and (3.9), we find\n(3.10) f=O(L(n)n-\"-l)+O(n-\"-2)+O((1 +r)-n)=O(L(n)n-\"-),\nsince /n is always o(L(n)) as n\n"
+        },
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 41,
+          "end_line": 44,
+          "start_offset": 1670,
+          "end_offset": 1911,
+          "text": "THEOREM 2. Assume that, with the sole exception ofthe singularity z 1, f(z) is\nanalytic in the domain A A(cb, n), where n > 0 and 0 < 4 < (Tr/2). Assumefurther\nthat as z tends to in A,\n( ( )) whereL(u)=(lgu)’(lglgu)’’(3.2a) f(z)=O (1-z)L 1-z"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0022",
+          "quote": "4. Collecting the bounds from (3.3), (3.5), (3.8), and (3.9), we find\n(3.10) f=O(L(n)n-\"-l)+O(n-\"-2)+O((1 +r)-n)=O(L(n)n-\"-),\nsince /n is always o(L(n)) as n",
+          "evidence": {
+            "page": 12,
+            "start_line": 4,
+            "end_line": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0010",
+      "label": "对数尺度的 O 转移推论",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "COROLLARY 4. Assume that f(z) is analytic in A(4, l)\\ {1} and that as z\n--in A\n(3.11a) whereL(u) (log u)(log log u),\nThen the nth Taylor coefficient off(z) satisfies\n(3.11b) f=[znlf(z)= o(n L(n)).\nIn order to proceed further, we need to find detailed asymptotic expansions for\ncoefficients of a set of functions of the form (3.1), thereby generalizing the classical\nexpansion of z)\" that was stated in Proposition 1. There is only a minor technical\ndifficulty, namely that the functions in (3.1) are not in general analytic at the origin, so\nthatweoperate with slightly modified functions. It will be recognized that this modification\nis ofno consequence for asymptotic expansions ofcoefficients. (See the remarks following\n",
+      "source_page": 12,
+      "source_statement": "COROLLARY 4. Assume that f(z) is analytic in A(4, l)\\ {1} and that as z\n--in A\n(3.11a) whereL(u) (log u)(log log u),\nThen the nth Taylor coefficient off(z) satisfies\n(3.11b) f=[znlf(z)= o(n L(n)).\nIn order to proceed further, we need to find detailed asymptotic expansions for\ncoefficients of a set of functions of the form (3.1), thereby generalizing the classical\nexpansion of z)\" that was stated in Proposition 1. There is only a minor technical\ndifficulty, namely that the functions in (3.1) are not in general analytic at the origin, so\nthatweoperate with slightly modified functions. It will be recognized that this modification\nis ofno consequence for asymptotic expansions ofcoefficients. (See the remarks following",
+      "canonical_statement": "COROLLARY 4. Assume that f(z) is analytic in A(4, l)\\ {1} and that as z\n--in A\n(3.11a) whereL(u) (log u)(log log u),\nThen the nth Taylor coefficient off(z) satisfies\n(3.11b) f=[znlf(z)= o(n L(n)).\nIn order to proceed further, we need to find detailed asymptotic expansions for\ncoefficients of a set of functions of the form (3.1), thereby generalizing the classical\nexpansion of z)\" that was stated in Proposition 1. There is only a minor technical\ndifficulty, namely that the functions in (3.1) are not in general analytic at the origin, so\nthatweoperate with slightly modified functions. It will be recognized that this modification\nis ofno consequence for asymptotic expansions ofcoefficients. (See the remarks following",
+      "mathematical_statement": "COROLLARY 4. Assume that f(z) is analytic in A(4, l)\\ {1} and that as z\n--in A\n(3.11a) whereL(u) (log u)(log log u),\nThen the nth Taylor coefficient off(z) satisfies\n(3.11b) f=[znlf(z)= o(n L(n)).\nIn order to proceed further, we need to find detailed asymptotic expansions for\ncoefficients of a set of functions of the form (3.1), thereby generalizing the classical\nexpansion of z)\" that was stated in Proposition 1. There is only a minor technical\ndifficulty, namely that the functions in (3.1) are not in general analytic at the origin, so\nthatweoperate with slightly modified functions. It will be recognized that this modification\nis ofno consequence for asymptotic expansions ofcoefficients. (See the remarks following",
+      "dependencies": [
+        "n0008"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "Corollary 4 所述 A(φ,1) 解析条件及 L(u)=log u·log log u。",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 7,
+          "end_line": 13,
+          "start_offset": 276,
+          "end_offset": 580,
+          "text": "-- .A slight modification of the proof of Theorem 2 (see also Corollary 2) yields the\nfollowing corollary.\nCOROLLARY 4. Assume that f(z) is analytic in A(4, l)\\ {1} and that as z\n--in A\n(3.11a) whereL(u) (log u)(log log u),\nThen the nth Taylor coefficient off(z) satisfies\n(3.11b) f=[znlf(z)= o(n L(n)).\n"
+        },
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 9,
+          "end_line": 19,
+          "start_offset": 383,
+          "end_offset": 1107,
+          "text": "COROLLARY 4. Assume that f(z) is analytic in A(4, l)\\ {1} and that as z\n--in A\n(3.11a) whereL(u) (log u)(log log u),\nThen the nth Taylor coefficient off(z) satisfies\n(3.11b) f=[znlf(z)= o(n L(n)).\nIn order to proceed further, we need to find detailed asymptotic expansions for\ncoefficients of a set of functions of the form (3.1), thereby generalizing the classical\nexpansion of z)\" that was stated in Proposition 1. There is only a minor technical\ndifficulty, namely that the functions in (3.1) are not in general analytic at the origin, so\nthatweoperate with slightly modified functions. It will be recognized that this modification\nis ofno consequence for asymptotic expansions ofcoefficients. (See the remarks following\n"
+        }
+      ]
+    },
+    {
+      "id": "n0011",
+      "label": "系数渐近展开换算说明",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "Corollary 5 ).\nOurprooftechnique is based on the use ofcontours ofHankel type for the Gamma\nfunction.\n",
+      "source_page": 12,
+      "source_statement": "Corollary 5 ).\nOurprooftechnique is based on the use ofcontours ofHankel type for the Gamma\nfunction.",
+      "canonical_statement": "Corollary 5 ).\nOurprooftechnique is based on the use ofcontours ofHankel type for the Gamma\nfunction.",
+      "mathematical_statement": "Corollary 5 ).\nOurprooftechnique is based on the use ofcontours ofHankel type for the Gamma\nfunction.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第 4 页对第 3 节内容的预告。",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 20,
+          "end_line": 22,
+          "start_offset": 1107,
+          "end_offset": 1209,
+          "text": "Corollary 5 ).\nOurprooftechnique is based on the use ofcontours ofHankel type for the Gamma\nfunction.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0012",
+      "label": "对数幂奇点的系数渐近展开",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 3A. Let a and 3/be real or complex numbers, a, 3/ {0, 1, 2, }.\nDefine thefunctionf(z) by\n(llog )f(z)=( 1-z)\"\nThen, the Taylor coefficients off(z) satisfy\nwith\nf:[znlf(z) r(-a) e(,.))(log n) +k>__ logk n\ne(’):(-1)k 3, F(-a)k s r(-s)\n",
+      "source_page": 12,
+      "source_statement": "THEOREM 3A. Let a and 3/be real or complex numbers, a, 3/ {0, 1, 2, }.\nDefine thefunctionf(z) by\n(llog )f(z)=( 1-z)\"\nThen, the Taylor coefficients off(z) satisfy\nwith\nf:[znlf(z) r(-a) e(,.))(log n) +k>__ logk n\ne(’):(-1)k 3, F(-a)k s r(-s)",
+      "canonical_statement": "THEOREM 3A. Let a and 3/be real or complex numbers, a, 3/ {0, 1, 2, }.\nDefine thefunctionf(z) by\n(llog )f(z)=( 1-z)\"\nThen, the Taylor coefficients off(z) satisfy\nwith\nf:[znlf(z) r(-a) e(,.))(log n) +k>__ logk n\ne(’):(-1)k 3, F(-a)k s r(-s)",
+      "mathematical_statement": "THEOREM 3A. Let a and 3/be real or complex numbers, a, 3/ {0, 1, 2, }.\nDefine thefunctionf(z) by\n(llog )f(z)=( 1-z)\"\nThen, the Taylor coefficients off(z) satisfy\nwith\nf:[znlf(z) r(-a) e(,.))(log n) +k>__ logk n\ne(’):(-1)k 3, F(-a)k s r(-s)",
+      "dependencies": [
+        "n0027",
+        "n0028",
+        "n0029",
+        "n0030"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "参数 \\(\\alpha,\\beta\\) 为实或复数且不属于 \\(\\{0,1,2,\\ldots\\}\\)；函数在以 1 为割线的平面上取相应解析分支。",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 30,
+          "end_line": 32,
+          "start_offset": 1449,
+          "end_offset": 1706,
+          "text": "Proof. Observe thatf(z) is analytic in the plane slit along [1, +]. We evaluate\nthe Cauchy integral giving coefficientsfn along a contour (see Fig. 2(a)) 3’ tO 3\"2 to\n3\"3 tO 3’4, where 73 is an arc ofthe circle with radius 2, the rest ofthe contour being an"
+        },
+        {
+          "page": 13,
+          "role": "proof",
+          "start_line": 9,
+          "end_line": 23,
+          "start_offset": 259,
+          "end_offset": 1175,
+          "text": "Weimmediately dispose ofthe contribution to Cauchy’s integral due to 3’3. It satisfies\n(3.12) f(n3)=O(2-n),\nand is thus exponentially small. Let f(n1:24) denote the contribution from the rest ofthe\ncontour, hi 3’1 U’’2 [--J ’)’4. Weperform the change ofvariable z + t/n, and let H1\nbe the contour on which varies: His an open loop at distance from the segment\n[0, n] ofthe positive real axis. Wehave\n(3 13) n+If(hi24)--1 (-t) log\n-\n+- dr.2i7r n\nMost ofthe contribution is expected to come from the area where , n because ofthe\nfast decreasing + t/n)-n factor. Let H’l be the part ofthe contour H1 such that tl <\nlog2 n. Along H\\H’l, the integrand contains an exponentially small factor ofthe form\ne-cgzn, and is thus negligible. Along H’l, by devices that should now be familiar, we\nmay use in (3.13 the approximation + (t/n))-n e-t. In this way, we get\n(3.14) n + f(n124)= 2i---ft (-t)\"(log ( --in))\"e-dt+O(lgnV n )"
+        },
+        {
+          "page": 14,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 23,
+          "start_offset": 49,
+          "end_offset": 988,
+          "text": "Still along H’, we have log ,log n, hence we can expand the logarithmic part of\nthe integrand:\n(3.15)\n_n log n( log (-t))\"log n\nk=O k (--1)k\\ 0; +O [log(--t))\nm\nWesubstitute expansion (3.15) inside the integral of(3.14), and get\n(3.16)\nlog\" n k=0 k (-1) logk n logm n\nfn (_t)(log (_t))ke_ dt.Ik=l\nwhere\nWe can now extend the rectilinear parts of contour H’ towards + (see Fig. 2(b)).\nThis gives us a new contour H, and the process introduces only exponentially small\nterms in the integral. In this way, we find from (3.16), which is valid for any m>= 1,\n(3.17)\nZ Glgn k=0 k (--1)klogk n ( ke_where Gk=2- (--t) log (--t)) dt.\nFrom the bound (3.12) for f(n3), we see that the same expansion (3.17) holds forfn. All\nthat remains is to compute the Gk. But, by a familiar integral (Whittaker and Watson\n[1927, p. 245]), we have\nG=l (-t)e-t dt= r(-a)\nand obviously Gk is the kth derivative of Go with respect to a. Our proof is now\ncomplete. []\n"
+        },
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 29,
+          "start_offset": 1209,
+          "end_offset": 1449,
+          "text": "THEOREM 3A. Let a and 3/be real or complex numbers, a, 3/ {0, 1, 2, }.\nDefine thefunctionf(z) by\n(llog )f(z)=( 1-z)\"\nThen, the Taylor coefficients off(z) satisfy\nwith\nf:[znlf(z) r(-a) e(,.))(log n) +k>__ logk n\ne(’):(-1)k 3, F(-a)k s r(-s)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0013",
+      "label": "幂与双对数的系数展开",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 3B. Let a, 3/, and 6 be complex numbers not in { O, 1, 2, }. Define\nthefunctionf(z)\nf(z) z) log z\nThen, the Taylor coefficients off(z) satisfy\n(log n)(loglog n)( +k_l (log n log log n)k]’\n(,,,,)where ek(X) k (X) is apolynomial ofdegree k,\nek(X) r(-a)dsk r(-s) s=, \"Ek(X) with\n(, Ek(X)Uk xu) log xu)k=0 X",
+      "source_page": 14,
+      "source_statement": "THEOREM 3B. Let a, 3/, and 6 be complex numbers not in { O, 1, 2, }. Define\nthefunctionf(z)\nf(z) z) log z\nThen, the Taylor coefficients off(z) satisfy\n(log n)(loglog n)( +k_l (log n log log n)k]’\n(,,,,)where ek(X) k (X) is apolynomial ofdegree k,\nek(X) r(-a)dsk r(-s) s=, \"Ek(X) with\n(, Ek(X)Uk xu) log xu)k=0 X",
+      "canonical_statement": "THEOREM 3B. Let a, 3/, and 6 be complex numbers not in { O, 1, 2, }. Define\nthefunctionf(z)\nf(z) z) log z\nThen, the Taylor coefficients off(z) satisfy\n(log n)(loglog n)( +k_l (log n log log n)k]’\n(,,,,)where ek(X) k (X) is apolynomial ofdegree k,\nek(X) r(-a)dsk r(-s) s=, \"Ek(X) with\n(, Ek(X)Uk xu) log xu)k=0 X",
+      "mathematical_statement": "THEOREM 3B. Let a, 3/, and 6 be complex numbers not in { O, 1, 2, }. Define\nthefunctionf(z)\nf(z) z) log z\nThen, the Taylor coefficients off(z) satisfy\n(log n)(loglog n)( +k_l (log n log log n)k]’\n(,,,,)where ek(X) k (X) is apolynomial ofdegree k,\nek(X) r(-a)dsk r(-s) s=, \"Ek(X) with\n(, Ek(X)Uk xu) log xu)k=0 X",
+      "dependencies": [
+        "n0012"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "a、β、δ 为复数且不属于非负整数；函数由定理定义。",
+      "source_spans": [
+        {
+          "page": 15,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 9,
+          "start_offset": 41,
+          "end_offset": 353,
+          "text": "Sketch ofproof. The proofstarts with the analogue of(3.14),\n(3.18)\nz, lf. ( ( (n))-7 (\n(lg n)y(lg lgn+ fn -. (-t) log log log e-tdt+O\nand uses 3.15 together with\n(3.19 log log (log log n) +log log------- log n\nThe fight-hand side of(3.19) can then be expanded in descending powers oflog n and\nlog log n, etc. []\n"
+        },
+        {
+          "page": 14,
+          "role": "statement",
+          "start_line": 24,
+          "end_line": 31,
+          "start_offset": 988,
+          "end_offset": 1299,
+          "text": "THEOREM 3B. Let a, 3/, and 6 be complex numbers not in { O, 1, 2, }. Define\nthefunctionf(z)\nf(z) z) log z\nThen, the Taylor coefficients off(z) satisfy\n(log n)(loglog n)( +k_l (log n log log n)k]’\n(,,,,)where ek(X) k (X) is apolynomial ofdegree k,\nek(X) r(-a)dsk r(-s) s=, \"Ek(X) with\n(, Ek(X)Uk xu) log xu)k=0 X"
+        }
+      ]
+    },
+    {
+      "id": "n0014",
+      "label": "单对数幂展开的转移推论",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "COROLLARY 5. Assume thatf(z) is analytic in A\\ { }, and that as z in A,\n+O log(3.22a) f(z) (1 z) log c log l_z\nfor some ,\"r q! O, 1, 2, }. Then as n\n(3.22b) f r(-a) log n c} log\n-\nn+O(log-m n)\nj=0\n",
+      "source_page": 15,
+      "source_statement": "COROLLARY 5. Assume thatf(z) is analytic in A\\ { }, and that as z in A,\n+O log(3.22a) f(z) (1 z) log c log l_z\nfor some ,\"r q! O, 1, 2, }. Then as n\n(3.22b) f r(-a) log n c} log\n-\nn+O(log-m n)\nj=0",
+      "canonical_statement": "COROLLARY 5. Assume thatf(z) is analytic in A\\ { }, and that as z in A,\n+O log(3.22a) f(z) (1 z) log c log l_z\nfor some ,\"r q! O, 1, 2, }. Then as n\n(3.22b) f r(-a) log n c} log\n-\nn+O(log-m n)\nj=0",
+      "mathematical_statement": "COROLLARY 5. Assume thatf(z) is analytic in A\\ { }, and that as z in A,\n+O log(3.22a) f(z) (1 z) log c log l_z\nfor some ,\"r q! O, 1, 2, }. Then as n\n(3.22b) f r(-a) log n c} log\n-\nn+O(log-m n)\nj=0",
+      "dependencies": [
+        "n0012",
+        "n0008"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "f 在 A\\{1} 解析，局部展开如 (3.22a)，指数不为非负整数。",
+      "source_spans": [
+        {
+          "page": 15,
+          "role": "proof",
+          "start_line": 28,
+          "end_line": 32,
+          "start_offset": 1055,
+          "end_offset": 1340,
+          "text": "Proof. Weonly need to check that in expansion (3.22a), replacing\nlog z\nintroduces error terms that are oforder z)-(log z)), using the expansion\nof 1/z at z 1. We then conclude by an application ofTheorem 3A and Theorem 2.\nThe care computable from the cj by the expansion ofTheorem 3A.\n"
+        },
+        {
+          "page": 15,
+          "role": "statement",
+          "start_line": 21,
+          "end_line": 27,
+          "start_offset": 858,
+          "end_offset": 1055,
+          "text": "COROLLARY 5. Assume thatf(z) is analytic in A\\ { }, and that as z in A,\n+O log(3.22a) f(z) (1 z) log c log l_z\nfor some ,\"r q! O, 1, 2, }. Then as n\n(3.22b) f r(-a) log n c} log\n-\nn+O(log-m n)\nj=0\n"
+        }
+      ]
+    },
+    {
+      "id": "n0015",
+      "label": "双对数展开的转移推论",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "COROLLARY 6. Assume thatf(z) is analytic in A\\ { }, and that as z\n-\nin A,\n(3.23a)\nlog logf(z) (1 z) lOgl_z 1-z cj loglog LzJ",
+      "source_page": 15,
+      "source_statement": "COROLLARY 6. Assume thatf(z) is analytic in A\\ { }, and that as z\n-\nin A,\n(3.23a)\nlog logf(z) (1 z) lOgl_z 1-z cj loglog LzJ\nSINGULARITY ANALYSIS OF GENERATING FUNCTIONS 231\nfor some a, 3’ { 0, 1, 2, }. Then as n\n--\noo,\n(3.23b) fn r(-)(logn)(loglogn) , cj(loglogn)-J+O((loglogn)-m)j=0\n(The coefficients cj are the same in both expansions.)\nAfew historical remarks on the ancestry ofTheorem 3 and particular cases not yet\nexplicitly covered are due here. Weassumedin the statement ofTheorem 3Athat neither\nc nor 3\" are integers. This leaves three cases to be discussed that can also be treated by\nour methods.",
+      "canonical_statement": "COROLLARY 6. Assume thatf(z) is analytic in A\\ { }, and that as z\n-\nin A,\n(3.23a)\nlog logf(z) (1 z) lOgl_z 1-z cj loglog LzJ\nSINGULARITY ANALYSIS OF GENERATING FUNCTIONS 231\nfor some a, 3’ { 0, 1, 2, }. Then as n\n--\noo,\n(3.23b) fn r(-)(logn)(loglogn) , cj(loglogn)-J+O((loglogn)-m)j=0\n(The coefficients cj are the same in both expansions.)\nAfew historical remarks on the ancestry ofTheorem 3 and particular cases not yet\nexplicitly covered are due here. Weassumedin the statement ofTheorem 3Athat neither\nc nor 3\" are integers. This leaves three cases to be discussed that can also be treated by\nour methods.",
+      "mathematical_statement": "COROLLARY 6. Assume thatf(z) is analytic in A\\ { }, and that as z\n-\nin A,\n(3.23a)\nlog logf(z) (1 z) lOgl_z 1-z cj loglog LzJ\nSINGULARITY ANALYSIS OF GENERATING FUNCTIONS 231\nfor some a, 3’ { 0, 1, 2, }. Then as n\n--\noo,\n(3.23b) fn r(-)(logn)(loglogn) , cj(loglogn)-J+O((loglogn)-m)j=0\n(The coefficients cj are the same in both expansions.)\nAfew historical remarks on the ancestry ofTheorem 3 and particular cases not yet\nexplicitly covered are due here. Weassumedin the statement ofTheorem 3Athat neither\nc nor 3\" are integers. This leaves three cases to be discussed that can also be treated by\nour methods.",
+      "dependencies": [
+        "n0013"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "f 在 A\\{1} 解析，局部展开和参数限制见 (3.23a)。",
+      "source_spans": [
+        {
+          "page": 15,
+          "role": "statement",
+          "start_line": 33,
+          "end_line": 37,
+          "start_offset": 1340,
+          "end_offset": 1464,
+          "text": "COROLLARY 6. Assume thatf(z) is analytic in A\\ { }, and that as z\n-\nin A,\n(3.23a)\nlog logf(z) (1 z) lOgl_z 1-z cj loglog LzJ"
+        },
+        {
+          "page": 16,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 6,
+          "start_offset": 0,
+          "end_offset": 215,
+          "text": "SINGULARITY ANALYSIS OF GENERATING FUNCTIONS 231\nfor some a, 3’ { 0, 1, 2, }. Then as n\n--\noo,\n(3.23b) fn r(-)(logn)(loglogn) , cj(loglogn)-J+O((loglogn)-m)j=0\n(The coefficients cj are the same in both expansions.)\n"
+        },
+        {
+          "page": 16,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 10,
+          "start_offset": 0,
+          "end_offset": 484,
+          "text": "SINGULARITY ANALYSIS OF GENERATING FUNCTIONS 231\nfor some a, 3’ { 0, 1, 2, }. Then as n\n--\noo,\n(3.23b) fn r(-)(logn)(loglogn) , cj(loglogn)-J+O((loglogn)-m)j=0\n(The coefficients cj are the same in both expansions.)\nAfew historical remarks on the ancestry ofTheorem 3 and particular cases not yet\nexplicitly covered are due here. Weassumedin the statement ofTheorem 3Athat neither\nc nor 3\" are integers. This leaves three cases to be discussed that can also be treated by\nour methods.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0017",
+      "label": "定理 4：边界附近的 O 转移估计",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 4. Assume that f(z) is analytic in zl < 1, Assume further that as\nz in this domain,\n(4.1a) f(z)--O(ll-zl\"),\nfor some real number c < -1. Then the nth Taylor coefficient off(z) satisfies\n(4. lb) fn [z\"]f(z)= O(n 1).\n",
+      "source_page": 17,
+      "source_statement": "THEOREM 4. Assume that f(z) is analytic in zl < 1, Assume further that as\nz in this domain,\n(4.1a) f(z)--O(ll-zl\"),\nfor some real number c < -1. Then the nth Taylor coefficient off(z) satisfies\n(4. lb) fn [z\"]f(z)= O(n 1).",
+      "canonical_statement": "THEOREM 4. Assume that f(z) is analytic in zl < 1, Assume further that as\nz in this domain,\n(4.1a) f(z)--O(ll-zl\"),\nfor some real number c < -1. Then the nth Taylor coefficient off(z) satisfies\n(4. lb) fn [z\"]f(z)= O(n 1).",
+      "mathematical_statement": "THEOREM 4. Assume that f(z) is analytic in zl < 1, Assume further that as\nz in this domain,\n(4.1a) f(z)--O(ll-zl\"),\nfor some real number c < -1. Then the nth Taylor coefficient off(z) satisfies\n(4. lb) fn [z\"]f(z)= O(n 1).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用文中的解析区域、边界渐近条件及 Taylor 系数记号；定理的条件和结论以原文第 17 页第 26–30 行为准。\n原文沿用的对象：n0022",
+      "source_spans": [
+        {
+          "page": 17,
+          "role": "proof",
+          "start_line": 31,
+          "end_line": 38,
+          "start_offset": 1452,
+          "end_offset": 1755,
+          "text": "Proof. As our contour ,we now choose\n:{z/lz[ =1 -1 }n\nFor z e cf, set z /n))ei, where -r < 0 _-< r. Note that zl _-< 2e for n >_- 2,\nand so\nL--O I-zl=dO\nNow, for 7r/2 =< 0 =< 7r, I1 z] > c for some constant c > 0, so that this region\ncontributes a bounded quantity tof. Wealso have\n(1-z)=l-(1-)cos 0>= n"
+        },
+        {
+          "page": 18,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 9,
+          "start_offset": 0,
+          "end_offset": 309,
+          "text": "SINGULARITY ANALYSIS OF GENERATING FUNCTIONS 233\nand, since sin 0 >= 20/7r for 0 =< 0 -< r/2,\nI,(1-z)l=(1-1)sin0>0n 10\"\nTherefore, we get z] >= 1/2 (( /n) + (0/ 10)), and\n-zl\" dO- O -/ dO\ndO dO n\nO(n--1),\nwhich gives our estimate.\nAppropriate transfer results of all types will follow under the conditions of\n"
+        },
+        {
+          "page": 17,
+          "role": "statement",
+          "start_line": 26,
+          "end_line": 30,
+          "start_offset": 1229,
+          "end_offset": 1452,
+          "text": "THEOREM 4. Assume that f(z) is analytic in zl < 1, Assume further that as\nz in this domain,\n(4.1a) f(z)--O(ll-zl\"),\nfor some real number c < -1. Then the nth Taylor coefficient off(z) satisfies\n(4. lb) fn [z\"]f(z)= O(n 1).\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0022",
+          "quote": "THEOREM 4. Assume that f(z) is analytic in zl < 1, Assume further that as\nz in this domain,\n(4.1a) f(z)--O(ll-zl\"),\nfor some real number c < -1. Then the nth Taylor coefficient off(z) satisfies\n(4. lb) fn [z\"]f(z)= O(n 1).",
+          "evidence": {
+            "page": 17,
+            "start_line": 26,
+            "end_line": 30
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0018",
+      "label": "慢变因子的系数转移定理",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 5. Assume that L(u) is ofslow variation at ,then the conditions\nf(z)=O((\nf(z)=o (1-z)L 1-z (1)f(z)’(1-z)\"L 1-z\nas z\n-\nin A\\ { }, transfer into the corresponding estimatesfor coefficients:\nnfn=O(n--lL(n)), f=o(n-\"-L(n)), f.-L(n).r(-)\n",
+      "source_page": 18,
+      "source_statement": "THEOREM 5. Assume that L(u) is ofslow variation at ,then the conditions\nf(z)=O((\nf(z)=o (1-z)L 1-z (1)f(z)’(1-z)\"L 1-z\nas z\n-\nin A\\ { }, transfer into the corresponding estimatesfor coefficients:\nnfn=O(n--lL(n)), f=o(n-\"-L(n)), f.-L(n).r(-)",
+      "canonical_statement": "THEOREM 5. Assume that L(u) is ofslow variation at ,then the conditions\nf(z)=O((\nf(z)=o (1-z)L 1-z (1)f(z)’(1-z)\"L 1-z\nas z\n-\nin A\\ { }, transfer into the corresponding estimatesfor coefficients:\nnfn=O(n--lL(n)), f=o(n-\"-L(n)), f.-L(n).r(-)",
+      "mathematical_statement": "THEOREM 5. Assume that L(u) is ofslow variation at ,then the conditions\nf(z)=O((\nf(z)=o (1-z)L 1-z (1)f(z)’(1-z)\"L 1-z\nas z\n-\nin A\\ { }, transfer into the corresponding estimatesfor coefficients:\nnfn=O(n--lL(n)), f=o(n-\"-L(n)), f.-L(n).r(-)",
+      "dependencies": [
+        "n0005"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用定理中的 A 域、主奇点 z=1、实参数及慢变函数 L 的记号；L 满足 V1、V2。",
+      "source_spans": [
+        {
+          "page": 18,
+          "role": "proof",
+          "start_line": 33,
+          "end_line": 37,
+          "start_offset": 1613,
+          "end_offset": 1911,
+          "text": "Proof. (A simple adaptation ofthe proofofCorollary 1.) Inequalities (4.]) permit\nus to estimate the contributions to Cauchy’s integral \"near\" the singularity z 1, as\nthough the L(( z)-1 terms were not present. D\nThis gives us a still wider range offunctions such as\nexp /log u), log log log u, ...."
+        },
+        {
+          "page": 18,
+          "role": "statement",
+          "start_line": 26,
+          "end_line": 32,
+          "start_offset": 1372,
+          "end_offset": 1613,
+          "text": "THEOREM 5. Assume that L(u) is ofslow variation at ,then the conditions\nf(z)=O((\nf(z)=o (1-z)L 1-z (1)f(z)’(1-z)\"L 1-z\nas z\n-\nin A\\ { }, transfer into the corresponding estimatesfor coefficients:\nnfn=O(n--lL(n)), f=o(n-\"-L(n)), f.-L(n).r(-)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0022",
+      "label": "慢变因子类的定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "2. A basic transfer theorem. We let 00 be the class of functions g(z)=\nK( z) for a a real numberand Ka constant. The Taylor coefficients ofany member\nof ,9o are known both exactly\n(2.1) n-a-1) r(n-a)[znl(1-z)= n r(-)r(n+\nand asymptotically from Stirling’s formula (a q { O, 1, 2, } ):\n(2.2)\nrt --I [ a(a-t- 1) a(a+ 1)(a+2)(3a+ 1)[z\"l(1--z)_--[l++F( 2n 24n2\nae(a+ 1)e(a+2)(a+3)\n48n\na(a+ 1)(a +2)(a +3)(a+4)(15a3+30a2+5a-- 2)\n5760n4 + \"1\"\nWelet, as usual, [z\"]f(z) denote the coefficient ofz in the Taylor expansion off(z): Iff(z) En LZn,\nthen z\"]f(z) f.",
+      "source_page": 4,
+      "source_statement": "2. A basic transfer theorem. We let 00 be the class of functions g(z)=\nK( z) for a a real numberand Ka constant. The Taylor coefficients ofany member\nof ,9o are known both exactly\n(2.1) n-a-1) r(n-a)[znl(1-z)= n r(-)r(n+\nand asymptotically from Stirling’s formula (a q { O, 1, 2, } ):\n(2.2)\nrt --I [ a(a-t- 1) a(a+ 1)(a+2)(3a+ 1)[z\"l(1--z)_--[l++F( 2n 24n2\nae(a+ 1)e(a+2)(a+3)\n48n\na(a+ 1)(a +2)(a +3)(a+4)(15a3+30a2+5a-- 2)\n5760n4 + \"1\"\nWelet, as usual, [z\"]f(z) denote the coefficient ofz in the Taylor expansion off(z): Iff(z) En LZn,\nthen z\"]f(z) f.\n( ) whereL(u)=(logu)’(loglogu)(3.1) g(z)=K(1-z)\"’L 1-z\nEssentially, our previous results hold true provided we add an extra factor of L(n) in\nasymptotic formulae for coefficients. It should be clear from the derivations that our\nresults depend on the fact that functions L(u) \"vary slowly\" towards infinity, so that\nthey behave almost like constants in our proofs: The key property is that L(u)\nshould satisfy\nL(,eiu)----1, u--- +c),L(u)\nin a suitably uniform way for any fixed ) > 0 and 101 --< (see 4 for a more\ncomplete discussion).",
+      "canonical_statement": "2. A basic transfer theorem. We let 00 be the class of functions g(z)=\nK( z) for a a real numberand Ka constant. The Taylor coefficients ofany member\nof ,9o are known both exactly\n(2.1) n-a-1) r(n-a)[znl(1-z)= n r(-)r(n+\nand asymptotically from Stirling’s formula (a q { O, 1, 2, } ):\n(2.2)\nrt --I [ a(a-t- 1) a(a+ 1)(a+2)(3a+ 1)[z\"l(1--z)_--[l++F( 2n 24n2\nae(a+ 1)e(a+2)(a+3)\n48n\na(a+ 1)(a +2)(a +3)(a+4)(15a3+30a2+5a-- 2)\n5760n4 + \"1\"\nWelet, as usual, [z\"]f(z) denote the coefficient ofz in the Taylor expansion off(z): Iff(z) En LZn,\nthen z\"]f(z) f.\n( ) whereL(u)=(logu)’(loglogu)(3.1) g(z)=K(1-z)\"’L 1-z\nEssentially, our previous results hold true provided we add an extra factor of L(n) in\nasymptotic formulae for coefficients. It should be clear from the derivations that our\nresults depend on the fact that functions L(u) \"vary slowly\" towards infinity, so that\nthey behave almost like constants in our proofs: The key property is that L(u)\nshould satisfy\nL(,eiu)----1, u--- +c),L(u)\nin a suitably uniform way for any fixed ) > 0 and 101 --< (see 4 for a more\ncomplete discussion).",
+      "mathematical_statement": "2. A basic transfer theorem. We let 00 be the class of functions g(z)=\nK( z) for a a real numberand Ka constant. The Taylor coefficients ofany member\nof ,9o are known both exactly\n(2.1) n-a-1) r(n-a)[znl(1-z)= n r(-)r(n+\nand asymptotically from Stirling’s formula (a q { O, 1, 2, } ):\n(2.2)\nrt --I [ a(a-t- 1) a(a+ 1)(a+2)(3a+ 1)[z\"l(1--z)_--[l++F( 2n 24n2\nae(a+ 1)e(a+2)(a+3)\n48n\na(a+ 1)(a +2)(a +3)(a+4)(15a3+30a2+5a-- 2)\n5760n4 + \"1\"\nWelet, as usual, [z\"]f(z) denote the coefficient ofz in the Taylor expansion off(z): Iff(z) En LZn,\nthen z\"]f(z) f.\n( ) whereL(u)=(logu)’(loglogu)(3.1) g(z)=K(1-z)\"’L 1-z\nEssentially, our previous results hold true provided we add an extra factor of L(n) in\nasymptotic formulae for coefficients. It should be clear from the derivations that our\nresults depend on the fact that functions L(u) \"vary slowly\" towards infinity, so that\nthey behave almost like constants in our proofs: The key property is that L(u)\nshould satisfy\nL(,eiu)----1, u--- +c),L(u)\nin a suitably uniform way for any fixed ) > 0 and 101 --< (see 4 for a more\ncomplete discussion).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "取实参数 α、常数 K；L 满足第10页所列慢变条件。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 32,
+          "end_line": 44,
+          "start_offset": 2362,
+          "end_offset": 2914,
+          "text": "2. A basic transfer theorem. We let 00 be the class of functions g(z)=\nK( z) for a a real numberand Ka constant. The Taylor coefficients ofany member\nof ,9o are known both exactly\n(2.1) n-a-1) r(n-a)[znl(1-z)= n r(-)r(n+\nand asymptotically from Stirling’s formula (a q { O, 1, 2, } ):\n(2.2)\nrt --I [ a(a-t- 1) a(a+ 1)(a+2)(3a+ 1)[z\"l(1--z)_--[l++F( 2n 24n2\nae(a+ 1)e(a+2)(a+3)\n48n\na(a+ 1)(a +2)(a +3)(a+4)(15a3+30a2+5a-- 2)\n5760n4 + \"1\"\nWelet, as usual, [z\"]f(z) denote the coefficient ofz in the Taylor expansion off(z): Iff(z) En LZn,\nthen z\"]f(z) f."
+        },
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 32,
+          "end_line": 40,
+          "start_offset": 1134,
+          "end_offset": 1670,
+          "text": "( ) whereL(u)=(logu)’(loglogu)(3.1) g(z)=K(1-z)\"’L 1-z\nEssentially, our previous results hold true provided we add an extra factor of L(n) in\nasymptotic formulae for coefficients. It should be clear from the derivations that our\nresults depend on the fact that functions L(u) \"vary slowly\" towards infinity, so that\nthey behave almost like constants in our proofs: The key property is that L(u)\nshould satisfy\nL(,eiu)----1, u--- +c),L(u)\nin a suitably uniform way for any fixed ) > 0 and 101 --< (see 4 for a more\ncomplete discussion).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0027",
+      "label": "外侧轮廓贡献指数小",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理 3A 的证明局部",
+      "source_text": "Weimmediately dispose ofthe contribution to Cauchy’s integral due to 3’3. It satisfies\n(3.12) f(n3)=O(2-n),\nand is thus exponentially small. Let f(n1:24) denote the contribution from the rest ofthe\n",
+      "source_page": 13,
+      "source_statement": "Weimmediately dispose ofthe contribution to Cauchy’s integral due to 3’3. It satisfies\n(3.12) f(n3)=O(2-n),\nand is thus exponentially small. Let f(n1:24) denote the contribution from the rest ofthe",
+      "canonical_statement": "Weimmediately dispose ofthe contribution to Cauchy’s integral due to 3’3. It satisfies\n(3.12) f(n3)=O(2-n),\nand is thus exponentially small. Let f(n1:24) denote the contribution from the rest ofthe",
+      "mathematical_statement": "Weimmediately dispose ofthe contribution to Cauchy’s integral due to 3’3. It satisfies\n(3.12) f(n3)=O(2-n),\nand is thus exponentially small. Let f(n1:24) denote the contribution from the rest ofthe",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "定理 3A 的函数 f(z)=(1-z)^{-a}(\\log(1/(1-z)))^\\beta 及其割线平面上的 Cauchy 积分轮廓。",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 30,
+          "end_line": 32,
+          "start_offset": 1449,
+          "end_offset": 1706,
+          "text": "Proof. Observe thatf(z) is analytic in the plane slit along [1, +]. We evaluate\nthe Cauchy integral giving coefficientsfn along a contour (see Fig. 2(a)) 3’ tO 3\"2 to\n3\"3 tO 3’4, where 73 is an arc ofthe circle with radius 2, the rest ofthe contour being an"
+        },
+        {
+          "page": 13,
+          "role": "proof",
+          "start_line": 9,
+          "end_line": 12,
+          "start_offset": 259,
+          "end_offset": 541,
+          "text": "Weimmediately dispose ofthe contribution to Cauchy’s integral due to 3’3. It satisfies\n(3.12) f(n3)=O(2-n),\nand is thus exponentially small. Let f(n1:24) denote the contribution from the rest ofthe\ncontour, hi 3’1 U’’2 [--J ’)’4. Weperform the change ofvariable z + t/n, and let H1\n"
+        },
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 9,
+          "end_line": 11,
+          "start_offset": 259,
+          "end_offset": 457,
+          "text": "Weimmediately dispose ofthe contribution to Cauchy’s integral due to 3’3. It satisfies\n(3.12) f(n3)=O(2-n),\nand is thus exponentially small. Let f(n1:24) denote the contribution from the rest ofthe\n"
+        }
+      ]
+    },
+    {
+      "id": "n0028",
+      "label": "缩放后的局部轮廓积分",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理 3A 的证明局部",
+      "source_text": "contour, hi 3’1 U’’2 [--J ’)’4. Weperform the change ofvariable z + t/n, and let H1\nbe the contour on which varies: His an open loop at distance from the segment\n[0, n] ofthe positive real axis. Wehave\n(3 13) n+If(hi24)--1 (-t) log\n-\n+- dr.2i7r n\nMost ofthe contribution is expected to come from the area where , n because ofthe\nfast decreasing + t/n)-n factor. Let H’l be the part ofthe contour H1 such that tl <\nlog2 n. Along H\\H’l, the integrand contains an exponentially small factor ofthe form\ne-cgzn, and is thus negligible. Along H’l, by devices that should now be familiar, we\nmay use in (3.13 the approximation + (t/n))-n e-t. In this way, we get\n(3.14) n + f(n124)= 2i---ft (-t)\"(log ( --in))\"e-dt+O(lgnV n )",
+      "source_page": 13,
+      "source_statement": "contour, hi 3’1 U’’2 [--J ’)’4. Weperform the change ofvariable z + t/n, and let H1\nbe the contour on which varies: His an open loop at distance from the segment\n[0, n] ofthe positive real axis. Wehave\n(3 13) n+If(hi24)--1 (-t) log\n-\n+- dr.2i7r n\nMost ofthe contribution is expected to come from the area where , n because ofthe\nfast decreasing + t/n)-n factor. Let H’l be the part ofthe contour H1 such that tl <\nlog2 n. Along H\\H’l, the integrand contains an exponentially small factor ofthe form\ne-cgzn, and is thus negligible. Along H’l, by devices that should now be familiar, we\nmay use in (3.13 the approximation + (t/n))-n e-t. In this way, we get\n(3.14) n + f(n124)= 2i---ft (-t)\"(log ( --in))\"e-dt+O(lgnV n )",
+      "canonical_statement": "contour, hi 3’1 U’’2 [--J ’)’4. Weperform the change ofvariable z + t/n, and let H1\nbe the contour on which varies: His an open loop at distance from the segment\n[0, n] ofthe positive real axis. Wehave\n(3 13) n+If(hi24)--1 (-t) log\n-\n+- dr.2i7r n\nMost ofthe contribution is expected to come from the area where , n because ofthe\nfast decreasing + t/n)-n factor. Let H’l be the part ofthe contour H1 such that tl <\nlog2 n. Along H\\H’l, the integrand contains an exponentially small factor ofthe form\ne-cgzn, and is thus negligible. Along H’l, by devices that should now be familiar, we\nmay use in (3.13 the approximation + (t/n))-n e-t. In this way, we get\n(3.14) n + f(n124)= 2i---ft (-t)\"(log ( --in))\"e-dt+O(lgnV n )",
+      "mathematical_statement": "contour, hi 3’1 U’’2 [--J ’)’4. Weperform the change ofvariable z + t/n, and let H1\nbe the contour on which varies: His an open loop at distance from the segment\n[0, n] ofthe positive real axis. Wehave\n(3 13) n+If(hi24)--1 (-t) log\n-\n+- dr.2i7r n\nMost ofthe contribution is expected to come from the area where , n because ofthe\nfast decreasing + t/n)-n factor. Let H’l be the part ofthe contour H1 such that tl <\nlog2 n. Along H\\H’l, the integrand contains an exponentially small factor ofthe form\ne-cgzn, and is thus negligible. Along H’l, by devices that should now be familiar, we\nmay use in (3.13 the approximation + (t/n))-n e-t. In this way, we get\n(3.14) n + f(n124)= 2i---ft (-t)\"(log ( --in))\"e-dt+O(lgnV n )",
+      "dependencies": [
+        "n0027"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "定理 3A 中 f(z)=(1-z)^{-a}(\\log(1/(1-z)))^\\beta；考察 Cauchy 系数积分的局部轮廓部分，令 z=1+t/n。",
+      "source_spans": [
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 12,
+          "end_line": 23,
+          "start_offset": 457,
+          "end_offset": 1175,
+          "text": "contour, hi 3’1 U’’2 [--J ’)’4. Weperform the change ofvariable z + t/n, and let H1\nbe the contour on which varies: His an open loop at distance from the segment\n[0, n] ofthe positive real axis. Wehave\n(3 13) n+If(hi24)--1 (-t) log\n-\n+- dr.2i7r n\nMost ofthe contribution is expected to come from the area where , n because ofthe\nfast decreasing + t/n)-n factor. Let H’l be the part ofthe contour H1 such that tl <\nlog2 n. Along H\\H’l, the integrand contains an exponentially small factor ofthe form\ne-cgzn, and is thus negligible. Along H’l, by devices that should now be familiar, we\nmay use in (3.13 the approximation + (t/n))-n e-t. In this way, we get\n(3.14) n + f(n124)= 2i---ft (-t)\"(log ( --in))\"e-dt+O(lgnV n )"
+        }
+      ]
+    },
+    {
+      "id": "n0029",
+      "label": "对数展开与 Hankel 积分系数计算",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理 3A 证明局部",
+      "source_text": "Still along H’, we have log ,log n, hence we can expand the logarithmic part of\nthe integrand:\n(3.15)\n_n log n( log (-t))\"log n\nk=O k (--1)k\\ 0; +O [log(--t))\nm\nWesubstitute expansion (3.15) inside the integral of(3.14), and get\n(3.16)\nlog\" n k=0 k (-1) logk n logm n\nfn (_t)(log (_t))ke_ dt.Ik=l\nwhere\nWe can now extend the rectilinear parts of contour H’ towards + (see Fig. 2(b)).\nThis gives us a new contour H, and the process introduces only exponentially small\nterms in the integral. In this way, we find from (3.16), which is valid for any m>= 1,\n(3.17)\nZ Glgn k=0 k (--1)klogk n ( ke_where Gk=2- (--t) log (--t)) dt.\nFrom the bound (3.12) for f(n3), we see that the same expansion (3.17) holds forfn. All\n",
+      "source_page": 14,
+      "source_statement": "Still along H’, we have log ,log n, hence we can expand the logarithmic part of\nthe integrand:\n(3.15)\n_n log n( log (-t))\"log n\nk=O k (--1)k\\ 0; +O [log(--t))\nm\nWesubstitute expansion (3.15) inside the integral of(3.14), and get\n(3.16)\nlog\" n k=0 k (-1) logk n logm n\nfn (_t)(log (_t))ke_ dt.Ik=l\nwhere\nWe can now extend the rectilinear parts of contour H’ towards + (see Fig. 2(b)).\nThis gives us a new contour H, and the process introduces only exponentially small\nterms in the integral. In this way, we find from (3.16), which is valid for any m>= 1,\n(3.17)\nZ Glgn k=0 k (--1)klogk n ( ke_where Gk=2- (--t) log (--t)) dt.\nFrom the bound (3.12) for f(n3), we see that the same expansion (3.17) holds forfn. All",
+      "canonical_statement": "Still along H’, we have log ,log n, hence we can expand the logarithmic part of\nthe integrand:\n(3.15)\n_n log n( log (-t))\"log n\nk=O k (--1)k\\ 0; +O [log(--t))\nm\nWesubstitute expansion (3.15) inside the integral of(3.14), and get\n(3.16)\nlog\" n k=0 k (-1) logk n logm n\nfn (_t)(log (_t))ke_ dt.Ik=l\nwhere\nWe can now extend the rectilinear parts of contour H’ towards + (see Fig. 2(b)).\nThis gives us a new contour H, and the process introduces only exponentially small\nterms in the integral. In this way, we find from (3.16), which is valid for any m>= 1,\n(3.17)\nZ Glgn k=0 k (--1)klogk n ( ke_where Gk=2- (--t) log (--t)) dt.\nFrom the bound (3.12) for f(n3), we see that the same expansion (3.17) holds forfn. All",
+      "mathematical_statement": "Still along H’, we have log ,log n, hence we can expand the logarithmic part of\nthe integrand:\n(3.15)\n_n log n( log (-t))\"log n\nk=O k (--1)k\\ 0; +O [log(--t))\nm\nWesubstitute expansion (3.15) inside the integral of(3.14), and get\n(3.16)\nlog\" n k=0 k (-1) logk n logm n\nfn (_t)(log (_t))ke_ dt.Ik=l\nwhere\nWe can now extend the rectilinear parts of contour H’ towards + (see Fig. 2(b)).\nThis gives us a new contour H, and the process introduces only exponentially small\nterms in the integral. In this way, we find from (3.16), which is valid for any m>= 1,\n(3.17)\nZ Glgn k=0 k (--1)klogk n ( ke_where Gk=2- (--t) log (--t)) dt.\nFrom the bound (3.12) for f(n3), we see that the same expansion (3.17) holds forfn. All",
+      "dependencies": [
+        "n0028"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿定理 3A 证明中的 Hankel 型轮廓，使用 (3.13)–(3.14) 的缩放积分近似；m 为任意不小于 1 的整数，G_k 由延拓后的 Hankel 积分给出。",
+      "source_spans": [
+        {
+          "page": 14,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 18,
+          "start_offset": 49,
+          "end_offset": 762,
+          "text": "Still along H’, we have log ,log n, hence we can expand the logarithmic part of\nthe integrand:\n(3.15)\n_n log n( log (-t))\"log n\nk=O k (--1)k\\ 0; +O [log(--t))\nm\nWesubstitute expansion (3.15) inside the integral of(3.14), and get\n(3.16)\nlog\" n k=0 k (-1) logk n logm n\nfn (_t)(log (_t))ke_ dt.Ik=l\nwhere\nWe can now extend the rectilinear parts of contour H’ towards + (see Fig. 2(b)).\nThis gives us a new contour H, and the process introduces only exponentially small\nterms in the integral. In this way, we find from (3.16), which is valid for any m>= 1,\n(3.17)\nZ Glgn k=0 k (--1)klogk n ( ke_where Gk=2- (--t) log (--t)) dt.\nFrom the bound (3.12) for f(n3), we see that the same expansion (3.17) holds forfn. All\n"
+        }
+      ]
+    },
+    {
+      "id": "n0030",
+      "label": "Hankel 型积分的 Gamma 公式",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "全局",
+      "source_text": "that remains is to compute the Gk. But, by a familiar integral (Whittaker and Watson\n[1927, p. 245]), we have\nG=l (-t)e-t dt= r(-a)\nand obviously Gk is the kth derivative of Go with respect to a. Our proof is now\n",
+      "source_page": 14,
+      "source_statement": "that remains is to compute the Gk. But, by a familiar integral (Whittaker and Watson\n[1927, p. 245]), we have\nG=l (-t)e-t dt= r(-a)\nand obviously Gk is the kth derivative of Go with respect to a. Our proof is now",
+      "canonical_statement": "that remains is to compute the Gk. But, by a familiar integral (Whittaker and Watson\n[1927, p. 245]), we have\nG=l (-t)e-t dt= r(-a)\nand obviously Gk is the kth derivative of Go with respect to a. Our proof is now",
+      "mathematical_statement": "that remains is to compute the Gk. But, by a familiar integral (Whittaker and Watson\n[1927, p. 245]), we have\nG=l (-t)e-t dt= r(-a)\nand obviously Gk is the kth derivative of Go with respect to a. Our proof is now",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "定理 3A 的参数满足 a 不属于非负整数；积分沿延拓后的 Hankel 轮廓。",
+      "source_spans": [
+        {
+          "page": 14,
+          "role": "statement",
+          "start_line": 19,
+          "end_line": 22,
+          "start_offset": 762,
+          "end_offset": 975,
+          "text": "that remains is to compute the Gk. But, by a familiar integral (Whittaker and Watson\n[1927, p. 245]), we have\nG=l (-t)e-t dt= r(-a)\nand obviously Gk is the kth derivative of Go with respect to a. Our proof is now\n"
+        }
+      ]
+    },
+    {
+      "id": "n0031",
+      "label": "慢变因子的适用假设",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "全局",
+      "source_text": "( ) whereL(u)=(logu)’(loglogu)(3.1) g(z)=K(1-z)\"’L 1-z\nEssentially, our previous results hold true provided we add an extra factor of L(n) in\nasymptotic formulae for coefficients. It should be clear from the derivations that our\nresults depend on the fact that functions L(u) \"vary slowly\" towards infinity, so that\nthey behave almost like constants in our proofs: The key property is that L(u)\nshould satisfy\nL(,eiu)----1, u--- +c),L(u)\nin a suitably uniform way for any fixed ) > 0 and 101 --< (see 4 for a more\ncomplete discussion).\n",
+      "source_page": 10,
+      "source_statement": "( ) whereL(u)=(logu)’(loglogu)(3.1) g(z)=K(1-z)\"’L 1-z\nEssentially, our previous results hold true provided we add an extra factor of L(n) in\nasymptotic formulae for coefficients. It should be clear from the derivations that our\nresults depend on the fact that functions L(u) \"vary slowly\" towards infinity, so that\nthey behave almost like constants in our proofs: The key property is that L(u)\nshould satisfy\nL(,eiu)----1, u--- +c),L(u)\nin a suitably uniform way for any fixed ) > 0 and 101 --< (see 4 for a more\ncomplete discussion).",
+      "canonical_statement": "( ) whereL(u)=(logu)’(loglogu)(3.1) g(z)=K(1-z)\"’L 1-z\nEssentially, our previous results hold true provided we add an extra factor of L(n) in\nasymptotic formulae for coefficients. It should be clear from the derivations that our\nresults depend on the fact that functions L(u) \"vary slowly\" towards infinity, so that\nthey behave almost like constants in our proofs: The key property is that L(u)\nshould satisfy\nL(,eiu)----1, u--- +c),L(u)\nin a suitably uniform way for any fixed ) > 0 and 101 --< (see 4 for a more\ncomplete discussion).",
+      "mathematical_statement": "( ) whereL(u)=(logu)’(loglogu)(3.1) g(z)=K(1-z)\"’L 1-z\nEssentially, our previous results hold true provided we add an extra factor of L(n) in\nasymptotic formulae for coefficients. It should be clear from the derivations that our\nresults depend on the fact that functions L(u) \"vary slowly\" towards infinity, so that\nthey behave almost like constants in our proofs: The key property is that L(u)\nshould satisfy\nL(,eiu)----1, u--- +c),L(u)\nin a suitably uniform way for any fixed ) > 0 and 101 --< (see 4 for a more\ncomplete discussion).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第 3 节中，L(u) 为式 (3.1) 所示对数因子；慢变条件要求固定扇域内 L(ue^{iθ})/L(u) 趋于 1。",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 32,
+          "end_line": 40,
+          "start_offset": 1134,
+          "end_offset": 1670,
+          "text": "( ) whereL(u)=(logu)’(loglogu)(3.1) g(z)=K(1-z)\"’L 1-z\nEssentially, our previous results hold true provided we add an extra factor of L(n) in\nasymptotic formulae for coefficients. It should be clear from the derivations that our\nresults depend on the fact that functions L(u) \"vary slowly\" towards infinity, so that\nthey behave almost like constants in our proofs: The key property is that L(u)\nshould satisfy\nL(,eiu)----1, u--- +c),L(u)\nin a suitably uniform way for any fixed ) > 0 and 101 --< (see 4 for a more\ncomplete discussion).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0032",
+      "label": "小圆轮廓段贡献界",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理 2 的证明局部",
+      "source_text": "1. Smaller circle. Using trivial bounds, we find with z ei/n, and 0 varying\nin [-(Tr- qS), 7r 4],\nf)=O(n--M(n)) where M(n)=sup [L(ne-i)[.\nIt is easy to see that L(u) does not vary much along any arc ofa large circle centered at\nthe origin, so that M(n) L(n) as n -+ ,and\n(3.3) f)=O(n-\"-L(n)).\n",
+      "source_page": 11,
+      "source_statement": "1. Smaller circle. Using trivial bounds, we find with z ei/n, and 0 varying\nin [-(Tr- qS), 7r 4],\nf)=O(n--M(n)) where M(n)=sup [L(ne-i)[.\nIt is easy to see that L(u) does not vary much along any arc ofa large circle centered at\nthe origin, so that M(n) L(n) as n -+ ,and\n(3.3) f)=O(n-\"-L(n)).",
+      "canonical_statement": "1. Smaller circle. Using trivial bounds, we find with z ei/n, and 0 varying\nin [-(Tr- qS), 7r 4],\nf)=O(n--M(n)) where M(n)=sup [L(ne-i)[.\nIt is easy to see that L(u) does not vary much along any arc ofa large circle centered at\nthe origin, so that M(n) L(n) as n -+ ,and\n(3.3) f)=O(n-\"-L(n)).",
+      "mathematical_statement": "1. Smaller circle. Using trivial bounds, we find with z ei/n, and 0 varying\nin [-(Tr- qS), 7r 4],\nf)=O(n--M(n)) where M(n)=sup [L(ne-i)[.\nIt is easy to see that L(u) does not vary much along any arc ofa large circle centered at\nthe origin, so that M(n) L(n) as n -+ ,and\n(3.3) f)=O(n-\"-L(n)).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "定理 2 的假设下，\\(f(z)=O((1-z)^aL(1/(1-z)))\\)，且 \\(L\\) 满足文中所述慢变性质；\\(z=e^{i\\theta/n}\\)，\\(\\theta\\) 在相应小圆弧范围内。",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 7,
+          "end_line": 12,
+          "start_offset": 406,
+          "end_offset": 699,
+          "text": "1. Smaller circle. Using trivial bounds, we find with z ei/n, and 0 varying\nin [-(Tr- qS), 7r 4],\nf)=O(n--M(n)) where M(n)=sup [L(ne-i)[.\nIt is easy to see that L(u) does not vary much along any arc ofa large circle centered at\nthe origin, so that M(n) L(n) as n -+ ,and\n(3.3) f)=O(n-\"-L(n)).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0033",
+      "label": "直线段积分贡献界",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理 2 的证明局部",
+      "source_text": "2. Rectilinear contour. We set z + wt/n, and use the same splitting as in\nCorollary 2: f2)= f(n21) qt_ f(nZ2). First, we have\n(3.4)\nfn2)=O n-\"-M2(n) 1+ dt\ndl n\nwhere M2(n) sup\n1, log n]\nAgain, the \"slow variation\" of L(u) towards infinity entails that M2(n) L(n). The\nintegral in (3.4) is O( ), hence\n(3.5) (2)=O(n-O-L(n))\n",
+      "source_page": 11,
+      "source_statement": "2. Rectilinear contour. We set z + wt/n, and use the same splitting as in\nCorollary 2: f2)= f(n21) qt_ f(nZ2). First, we have\n(3.4)\nfn2)=O n-\"-M2(n) 1+ dt\ndl n\nwhere M2(n) sup\n1, log n]\nAgain, the \"slow variation\" of L(u) towards infinity entails that M2(n) L(n). The\nintegral in (3.4) is O( ), hence\n(3.5) (2)=O(n-O-L(n))",
+      "canonical_statement": "2. Rectilinear contour. We set z + wt/n, and use the same splitting as in\nCorollary 2: f2)= f(n21) qt_ f(nZ2). First, we have\n(3.4)\nfn2)=O n-\"-M2(n) 1+ dt\ndl n\nwhere M2(n) sup\n1, log n]\nAgain, the \"slow variation\" of L(u) towards infinity entails that M2(n) L(n). The\nintegral in (3.4) is O( ), hence\n(3.5) (2)=O(n-O-L(n))",
+      "mathematical_statement": "2. Rectilinear contour. We set z + wt/n, and use the same splitting as in\nCorollary 2: f2)= f(n21) qt_ f(nZ2). First, we have\n(3.4)\nfn2)=O n-\"-M2(n) 1+ dt\ndl n\nwhere M2(n) sup\n1, log n]\nAgain, the \"slow variation\" of L(u) towards infinity entails that M2(n) L(n). The\nintegral in (3.4) is O( ), hence\n(3.5) (2)=O(n-O-L(n))",
+      "dependencies": [
+        "n0037",
+        "n0031"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "定理 2 的证明局部；沿用慢变因子 \\(L\\)、指数参数 \\(\\alpha\\) 及直线段轮廓记号。",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 20,
+          "end_line": 22,
+          "start_offset": 885,
+          "end_offset": 1022,
+          "text": "Again, the \"slow variation\" of L(u) towards infinity entails that M2(n) L(n). The\nintegral in (3.4) is O( ), hence\n(3.5) (2)=O(n-O-L(n))\n"
+        },
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 13,
+          "end_line": 22,
+          "start_offset": 699,
+          "end_offset": 1022,
+          "text": "2. Rectilinear contour. We set z + wt/n, and use the same splitting as in\nCorollary 2: f2)= f(n21) qt_ f(nZ2). First, we have\n(3.4)\nfn2)=O n-\"-M2(n) 1+ dt\ndl n\nwhere M2(n) sup\n1, log n]\nAgain, the \"slow variation\" of L(u) towards infinity entails that M2(n) L(n). The\nintegral in (3.4) is O( ), hence\n(3.5) (2)=O(n-O-L(n))\n"
+        }
+      ]
+    },
+    {
+      "id": "n0034",
+      "label": "曲线段积分贡献界",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理 2 的证明局部",
+      "source_text": "(22) for which we haveWenow turn to jn\nKn-.(3.6) Jlo,,22) 271\" g2n + cos )-dt.n\nWhenz is on 3\"2, quantity u(t) -n/wtgoes from an area (for En) where it is O(\nto a neighbourhood ofinfinity as e-i(-*) (for log2 n). Over u(3\"2), function L(u)\nis upperbounded by a linear function of u]. (Actually, it cannot grow faster than u ).\nWethus have L(u)[ < KIu + K2, and\nf(n22) < 27I\" g2 tc K1\nIfwe use the crude bound K n/ + K2 O(n), we find,\n3.7 f(n22 n---27r .O(n). + dr.g2 n\nBy an argument already encountered in (2.22), (2.23), the integral in (3.7) is O( /n2),\nso that finally\n(3.8) f22)=O(n-\"-2).",
+      "source_page": 11,
+      "source_statement": "(22) for which we haveWenow turn to jn\nKn-.(3.6) Jlo,,22) 271\" g2n + cos )-dt.n\nWhenz is on 3\"2, quantity u(t) -n/wtgoes from an area (for En) where it is O(\nto a neighbourhood ofinfinity as e-i(-*) (for log2 n). Over u(3\"2), function L(u)\nis upperbounded by a linear function of u]. (Actually, it cannot grow faster than u ).\nWethus have L(u)[ < KIu + K2, and\nf(n22) < 27I\" g2 tc K1\nIfwe use the crude bound K n/ + K2 O(n), we find,\n3.7 f(n22 n---27r .O(n). + dr.g2 n\nBy an argument already encountered in (2.22), (2.23), the integral in (3.7) is O( /n2),\nso that finally\n(3.8) f22)=O(n-\"-2).",
+      "canonical_statement": "(22) for which we haveWenow turn to jn\nKn-.(3.6) Jlo,,22) 271\" g2n + cos )-dt.n\nWhenz is on 3\"2, quantity u(t) -n/wtgoes from an area (for En) where it is O(\nto a neighbourhood ofinfinity as e-i(-*) (for log2 n). Over u(3\"2), function L(u)\nis upperbounded by a linear function of u]. (Actually, it cannot grow faster than u ).\nWethus have L(u)[ < KIu + K2, and\nf(n22) < 27I\" g2 tc K1\nIfwe use the crude bound K n/ + K2 O(n), we find,\n3.7 f(n22 n---27r .O(n). + dr.g2 n\nBy an argument already encountered in (2.22), (2.23), the integral in (3.7) is O( /n2),\nso that finally\n(3.8) f22)=O(n-\"-2).",
+      "mathematical_statement": "(22) for which we haveWenow turn to jn\nKn-.(3.6) Jlo,,22) 271\" g2n + cos )-dt.n\nWhenz is on 3\"2, quantity u(t) -n/wtgoes from an area (for En) where it is O(\nto a neighbourhood ofinfinity as e-i(-*) (for log2 n). Over u(3\"2), function L(u)\nis upperbounded by a linear function of u]. (Actually, it cannot grow faster than u ).\nWethus have L(u)[ < KIu + K2, and\nf(n22) < 27I\" g2 tc K1\nIfwe use the crude bound K n/ + K2 O(n), we find,\n3.7 f(n22 n---27r .O(n). + dr.g2 n\nBy an argument already encountered in (2.22), (2.23), the integral in (3.7) is O( /n2),\nso that finally\n(3.8) f22)=O(n-\"-2).",
+      "dependencies": [
+        "n0031"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用定理 2 的解析性与奇点邻域假设；\\(\\alpha\\) 表示奇点主项中的幂指数。",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 24,
+          "end_line": 35,
+          "start_offset": 1024,
+          "end_offset": 1617,
+          "text": "(22) for which we haveWenow turn to jn\nKn-.(3.6) Jlo,,22) 271\" g2n + cos )-dt.n\nWhenz is on 3\"2, quantity u(t) -n/wtgoes from an area (for En) where it is O(\nto a neighbourhood ofinfinity as e-i(-*) (for log2 n). Over u(3\"2), function L(u)\nis upperbounded by a linear function of u]. (Actually, it cannot grow faster than u ).\nWethus have L(u)[ < KIu + K2, and\nf(n22) < 27I\" g2 tc K1\nIfwe use the crude bound K n/ + K2 O(n), we find,\n3.7 f(n22 n---27r .O(n). + dr.g2 n\nBy an argument already encountered in (2.22), (2.23), the integral in (3.7) is O( /n2),\nso that finally\n(3.8) f22)=O(n-\"-2)."
+        }
+      ]
+    },
+    {
+      "id": "n0035",
+      "label": "大圆轮廓贡献界",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理 2 的证明局部",
+      "source_text": "3. Larger circle. Again, we only need to use\n(3.9) fn3) O(( +r/)-n).\n",
+      "source_page": 12,
+      "source_statement": "3. Larger circle. Again, we only need to use\n(3.9) fn3) O(( +r/)-n).",
+      "canonical_statement": "3. Larger circle. Again, we only need to use\n(3.9) fn3) O(( +r/)-n).",
+      "mathematical_statement": "3. Larger circle. Again, we only need to use\n(3.9) fn3) O(( +r/)-n).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "定理 2 的解析性假设及其证明所选的大圆轮廓；慢变因子记号见 (3.1)。",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 3,
+          "start_offset": 49,
+          "end_offset": 118,
+          "text": "3. Larger circle. Again, we only need to use\n(3.9) fn3) O(( +r/)-n).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0036",
+      "label": "合并轮廓各段贡献",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理 2 的证明局部",
+      "source_text": "4. Collecting the bounds from (3.3), (3.5), (3.8), and (3.9), we find\n(3.10) f=O(L(n)n-\"-l)+O(n-\"-2)+O((1 +r)-n)=O(L(n)n-\"-),\nsince /n is always o(L(n)) as n\n",
+      "source_page": 12,
+      "source_statement": "4. Collecting the bounds from (3.3), (3.5), (3.8), and (3.9), we find\n(3.10) f=O(L(n)n-\"-l)+O(n-\"-2)+O((1 +r)-n)=O(L(n)n-\"-),\nsince /n is always o(L(n)) as n",
+      "canonical_statement": "4. Collecting the bounds from (3.3), (3.5), (3.8), and (3.9), we find\n(3.10) f=O(L(n)n-\"-l)+O(n-\"-2)+O((1 +r)-n)=O(L(n)n-\"-),\nsince /n is always o(L(n)) as n",
+      "mathematical_statement": "4. Collecting the bounds from (3.3), (3.5), (3.8), and (3.9), we find\n(3.10) f=O(L(n)n-\"-l)+O(n-\"-2)+O((1 +r)-n)=O(L(n)n-\"-),\nsince /n is always o(L(n)) as n",
+      "dependencies": [
+        "n0032",
+        "n0033",
+        "n0034",
+        "n0035"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用定理 2 的解析域及奇点邻域条件，并采用式 (3.1) 的慢变因子 \\(L\\)。\n原文沿用的对象：n0022",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 4,
+          "end_line": 6,
+          "start_offset": 118,
+          "end_offset": 276,
+          "text": "4. Collecting the bounds from (3.3), (3.5), (3.8), and (3.9), we find\n(3.10) f=O(L(n)n-\"-l)+O(n-\"-2)+O((1 +r)-n)=O(L(n)n-\"-),\nsince /n is always o(L(n)) as n\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0022",
+          "quote": "4. Collecting the bounds from (3.3), (3.5), (3.8), and (3.9), we find\n(3.10) f=O(L(n)n-\"-l)+O(n-\"-2)+O((1 +r)-n)=O(L(n)n-\"-),\nsince /n is always o(L(n)) as n",
+          "evidence": {
+            "page": 12,
+            "start_line": 4,
+            "end_line": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0037",
+      "label": "直线轮廓首段积分估计",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理 2 的证明局部",
+      "source_text": "2. Rectilinear contour. We set z + wt/n, and use the same splitting as in\nCorollary 2: f2)= f(n21) qt_ f(nZ2). First, we have\n(3.4)\nfn2)=O n-\"-M2(n) 1+ dt\ndl n\nwhere M2(n) sup\n1, log n]\nAgain, the \"slow variation\" of L(u) towards infinity entails that M2(n) L(n). The\n",
+      "source_page": 11,
+      "source_statement": "2. Rectilinear contour. We set z + wt/n, and use the same splitting as in\nCorollary 2: f2)= f(n21) qt_ f(nZ2). First, we have\n(3.4)\nfn2)=O n-\"-M2(n) 1+ dt\ndl n\nwhere M2(n) sup\n1, log n]\nAgain, the \"slow variation\" of L(u) towards infinity entails that M2(n) L(n). The",
+      "canonical_statement": "2. Rectilinear contour. We set z + wt/n, and use the same splitting as in\nCorollary 2: f2)= f(n21) qt_ f(nZ2). First, we have\n(3.4)\nfn2)=O n-\"-M2(n) 1+ dt\ndl n\nwhere M2(n) sup\n1, log n]\nAgain, the \"slow variation\" of L(u) towards infinity entails that M2(n) L(n). The",
+      "mathematical_statement": "2. Rectilinear contour. We set z + wt/n, and use the same splitting as in\nCorollary 2: f2)= f(n21) qt_ f(nZ2). First, we have\n(3.4)\nfn2)=O n-\"-M2(n) 1+ dt\ndl n\nwhere M2(n) sup\n1, log n]\nAgain, the \"slow variation\" of L(u) towards infinity entails that M2(n) L(n). The",
+      "dependencies": [
+        "n0031"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用定理 2 的解析域及奇点邻域假设；直线轮廓按原文分段，慢变因子记为 L。",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 13,
+          "end_line": 22,
+          "start_offset": 699,
+          "end_offset": 1022,
+          "text": "2. Rectilinear contour. We set z + wt/n, and use the same splitting as in\nCorollary 2: f2)= f(n21) qt_ f(nZ2). First, we have\n(3.4)\nfn2)=O n-\"-M2(n) 1+ dt\ndl n\nwhere M2(n) sup\n1, log n]\nAgain, the \"slow variation\" of L(u) towards infinity entails that M2(n) L(n). The\nintegral in (3.4) is O( ), hence\n(3.5) (2)=O(n-O-L(n))\n"
+        },
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 13,
+          "end_line": 20,
+          "start_offset": 699,
+          "end_offset": 967,
+          "text": "2. Rectilinear contour. We set z + wt/n, and use the same splitting as in\nCorollary 2: f2)= f(n21) qt_ f(nZ2). First, we have\n(3.4)\nfn2)=O n-\"-M2(n) 1+ dt\ndl n\nwhere M2(n) sup\n1, log n]\nAgain, the \"slow variation\" of L(u) towards infinity entails that M2(n) L(n). The\n"
+        }
+      ]
+    },
+    {
+      "id": "n0038",
+      "label": "局部假设推出全域模长界",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理 1 的证明局部",
+      "source_text": "Proof. Since the modulus of z)\" is bounded below by a constant > 0 in any\ncompact set in A that does not contain 1, andf(z) is analytic in such a set, the local\ncondition (2.6a) of the theorem is equivalent to assuming that for some constant\nK> 0, we have in the whole ofAwith the possible exception ofz 1,\n(2.7) If(z)[ <KI 1-zl.\n",
+      "source_page": 6,
+      "source_statement": "Proof. Since the modulus of z)\" is bounded below by a constant > 0 in any\ncompact set in A that does not contain 1, andf(z) is analytic in such a set, the local\ncondition (2.6a) of the theorem is equivalent to assuming that for some constant\nK> 0, we have in the whole ofAwith the possible exception ofz 1,\n(2.7) If(z)[ <KI 1-zl.",
+      "canonical_statement": "Proof. Since the modulus of z)\" is bounded below by a constant > 0 in any\ncompact set in A that does not contain 1, andf(z) is analytic in such a set, the local\ncondition (2.6a) of the theorem is equivalent to assuming that for some constant\nK> 0, we have in the whole ofAwith the possible exception ofz 1,\n(2.7) If(z)[ <KI 1-zl.",
+      "mathematical_statement": "Proof. Since the modulus of z)\" is bounded below by a constant > 0 in any\ncompact set in A that does not contain 1, andf(z) is analytic in such a set, the local\ncondition (2.6a) of the theorem is equivalent to assuming that for some constant\nK> 0, we have in the whole ofAwith the possible exception ofz 1,\n(2.7) If(z)[ <KI 1-zl.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用定理 1 的区域 A、奇点 z=1 及实参数 a。",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 4,
+          "end_line": 8,
+          "start_offset": 147,
+          "end_offset": 477,
+          "text": "Proof. Since the modulus of z)\" is bounded below by a constant > 0 in any\ncompact set in A that does not contain 1, andf(z) is analytic in such a set, the local\ncondition (2.6a) of the theorem is equivalent to assuming that for some constant\nK> 0, we have in the whole ofAwith the possible exception ofz 1,\n(2.7) If(z)[ <KI 1-zl.\n"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_n0001",
+      "inputs": [],
+      "outputs": [
+        "n0001"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0003",
+      "inputs": [
+        "n0004"
+      ],
+      "outputs": [
+        "n0003"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0004",
+      "inputs": [
+        "n0038"
+      ],
+      "outputs": [
+        "n0004"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0005",
+      "inputs": [
+        "n0003"
+      ],
+      "outputs": [
+        "n0005"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 8
+    },
+    {
+      "id": "e_n0006",
+      "inputs": [
+        "n0005"
+      ],
+      "outputs": [
+        "n0006"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 9
+    },
+    {
+      "id": "e_n0007",
+      "inputs": [
+        "n0003",
+        "n0001"
+      ],
+      "outputs": [
+        "n0007"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0008",
+      "inputs": [
+        "n0036",
+        "n0031"
+      ],
+      "outputs": [
+        "n0008"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0010",
+      "inputs": [
+        "n0008"
+      ],
+      "outputs": [
+        "n0010"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 12
+    },
+    {
+      "id": "e_n0011",
+      "inputs": [],
+      "outputs": [
+        "n0011"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 12
+    },
+    {
+      "id": "e_n0012",
+      "inputs": [
+        "n0027",
+        "n0028",
+        "n0029",
+        "n0030"
+      ],
+      "outputs": [
+        "n0012"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 12
+    },
+    {
+      "id": "e_n0013",
+      "inputs": [
+        "n0012"
+      ],
+      "outputs": [
+        "n0013"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 14
+    },
+    {
+      "id": "e_n0014",
+      "inputs": [
+        "n0012",
+        "n0008"
+      ],
+      "outputs": [
+        "n0014"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 15
+    },
+    {
+      "id": "e_n0015",
+      "inputs": [
+        "n0013"
+      ],
+      "outputs": [
+        "n0015"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 15
+    },
+    {
+      "id": "e_n0017",
+      "inputs": [],
+      "outputs": [
+        "n0017"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 17
+    },
+    {
+      "id": "e_n0018",
+      "inputs": [
+        "n0005"
+      ],
+      "outputs": [
+        "n0018"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 18
+    },
+    {
+      "id": "e_n0022",
+      "inputs": [],
+      "outputs": [
+        "n0022"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0027",
+      "inputs": [],
+      "outputs": [
+        "n0027"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 13
+    },
+    {
+      "id": "e_n0028",
+      "inputs": [
+        "n0027"
+      ],
+      "outputs": [
+        "n0028"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 13
+    },
+    {
+      "id": "e_n0029",
+      "inputs": [
+        "n0028"
+      ],
+      "outputs": [
+        "n0029"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 14
+    },
+    {
+      "id": "e_n0030",
+      "inputs": [],
+      "outputs": [
+        "n0030"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 14
+    },
+    {
+      "id": "e_n0031",
+      "inputs": [],
+      "outputs": [
+        "n0031"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0032",
+      "inputs": [],
+      "outputs": [
+        "n0032"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 11
+    },
+    {
+      "id": "e_n0033",
+      "inputs": [
+        "n0037",
+        "n0031"
+      ],
+      "outputs": [
+        "n0033"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 11
+    },
+    {
+      "id": "e_n0034",
+      "inputs": [
+        "n0031"
+      ],
+      "outputs": [
+        "n0034"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 11
+    },
+    {
+      "id": "e_n0035",
+      "inputs": [],
+      "outputs": [
+        "n0035"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 12
+    },
+    {
+      "id": "e_n0036",
+      "inputs": [
+        "n0032",
+        "n0033",
+        "n0034",
+        "n0035"
+      ],
+      "outputs": [
+        "n0036"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 12
+    },
+    {
+      "id": "e_n0037",
+      "inputs": [
+        "n0031"
+      ],
+      "outputs": [
+        "n0037"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 11
+    },
+    {
+      "id": "e_n0038",
+      "inputs": [],
+      "outputs": [
+        "n0038"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 6
+    }
+  ]
+}

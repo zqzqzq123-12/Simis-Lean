@@ -1,0 +1,2248 @@
+{
+  "title": "Stability Conditions on Triangulated Categories",
+  "nodes": [
+    {
+      "id": "n0001",
+      "label": "稳定条件空间的局部结构",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Theorem 1.2. Let D be a triangulated category. For each connected component\nΣ ⊂ Stab(D) there is a linear subspace V (Σ) ⊂ HomZ(K(D), C) with a well-deﬁned\nlinear topology and a local homeomorphism Z : Σ → V (Σ) which maps a stability\ncondition (Z, P) to its central charge Z.\nIt follows immediately from this theorem that each componen t Σ ⊂ Stab(D) is a\nmanifold, locally modelled on the topological vector space V (Σ).\n",
+      "source_page": 3,
+      "source_statement": "Theorem 1.2. Let D be a triangulated category. For each connected component\nΣ ⊂ Stab(D) there is a linear subspace V (Σ) ⊂ HomZ(K(D), C) with a well-deﬁned\nlinear topology and a local homeomorphism Z : Σ → V (Σ) which maps a stability\ncondition (Z, P) to its central charge Z.\nIt follows immediately from this theorem that each componen t Σ ⊂ Stab(D) is a\nmanifold, locally modelled on the topological vector space V (Σ).",
+      "canonical_statement": "Theorem 1.2. Let D be a triangulated category. For each connected component\nΣ ⊂ Stab(D) there is a linear subspace V (Σ) ⊂ HomZ(K(D), C) with a well-deﬁned\nlinear topology and a local homeomorphism Z : Σ → V (Σ) which maps a stability\ncondition (Z, P) to its central charge Z.\nIt follows immediately from this theorem that each componen t Σ ⊂ Stab(D) is a\nmanifold, locally modelled on the topological vector space V (Σ).",
+      "mathematical_statement": "Theorem 1.2. Let D be a triangulated category. For each connected component\nΣ ⊂ Stab(D) there is a linear subspace V (Σ) ⊂ HomZ(K(D), C) with a well-deﬁned\nlinear topology and a local homeomorphism Z : Σ → V (Σ) which maps a stability\ncondition (Z, P) to its central charge Z.\nIt follows immediately from this theorem that each componen t Σ ⊂ Stab(D) is a\nmanifold, locally modelled on the topological vector space V (Σ).",
+      "dependencies": [
+        "n0013",
+        "n0015"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "D为三角范畴，Stab(D)取局部有限稳定条件；Σ为其连通分支。",
+      "source_spans": [
+        {
+          "page": 19,
+          "role": "proof",
+          "start_line": 16,
+          "end_line": 22,
+          "start_offset": 996,
+          "end_offset": 1434,
+          "text": "Proposition 6.3. For each connected component Σ ⊂ Stab(D) there is a linear\nsubspaceV (Σ) ⊂ HomZ(K(D), C) with a well-deﬁned linear topology and a continu-\nous map Z : Σ →V (Σ) which sends a stability condition (Z, P) to its central charge\nZ. □\nThe proof of Theorem 1.2 will be completed in Section 7 by show ing that the\nmap Z of Proposition 6.3 is a local homeomorphism. The following l emma shows\nthat Z is at least locally injective.\n"
+        },
+        {
+          "page": 20,
+          "role": "proof",
+          "start_line": 5,
+          "end_line": 20,
+          "start_offset": 234,
+          "end_offset": 1309,
+          "text": "In this section I complete the proof of Theorem 1.2 by proving a result that\nallows one to lift deformations of the central charge Z to deformations of stability\nconditions. It was Douglas’ work that ﬁrst suggested that su ch a result might be\ntrue.\nTheorem 7.1. Letσ = (Z, P) be a locally-ﬁnite stability condition on a triangulated\ncategory D. Then there is an ǫ0 > 0 such that if 0<ǫ< ǫ 0 and W : K(D) → C is\na group homomorphism satisfying\n|W (E) −Z(E)|< sin(πǫ)|Z(E)|\nfor all E ∈ D semistable in σ, then there is a locally-ﬁnite stability condition τ =\n(W, Q) on D with d(P, Q)<ǫ .\nAfter what was proved in Section 6 this will be enough to give T heorem 1.2.\nNote that Lemma 6.4 shows that, providing ǫ0 < 1/2, the stability condition τ of\nTheorem 7.1 is unique. The reader should think of the number ǫ0 as being very\nsmall. In fact, it will be enough to assume that ǫ0< 1/8 and that each of the quasi-\nabelian categories P((t − 4ǫ0,t + 4ǫ0)) has ﬁnite length. Since Q((t −ǫ,t +ǫ)) ⊂\nP((t − 2ǫ,t + 2ǫ)) for all t, the condition that τ be locally-ﬁnite is automatic. The\n"
+        },
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 5,
+          "end_line": 10,
+          "start_offset": 288,
+          "end_offset": 710,
+          "text": "Theorem 1.2. Let D be a triangulated category. For each connected component\nΣ ⊂ Stab(D) there is a linear subspace V (Σ) ⊂ HomZ(K(D), C) with a well-deﬁned\nlinear topology and a local homeomorphism Z : Σ → V (Σ) which maps a stability\ncondition (Z, P) to its central charge Z.\nIt follows immediately from this theorem that each componen t Σ ⊂ Stab(D) is a\nmanifold, locally modelled on the topological vector space V (Σ).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0004",
+      "label": "数值稳定条件的有限维推论",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Corollary 1.3. Suppose D is numerically ﬁnite. For each connected component\nΣ ⊂ StabN (D) there is a subspace V (Σ) ⊂ HomZ(N (D), C) and a local homeomor-\nphism Z : Σ → V (Σ) which maps a stability condition to its central charge Z. In\nparticular Σ is a ﬁnite-dimensional complex manifold.\nThere are two large classes of examples of numerically ﬁnite triangulated cate-\ngories. Firstly, if A is a ﬁnite-dimensional algebra over a ﬁeld, then the bounded\nderived category D( A) of ﬁnite-dimensional left A-modules is numerically ﬁnite.\nThe corresponding space of numerical stability conditions will be denoted Stab( A).\nSecondly, if X is a smooth projective variety over C then the Riemann-Roch the-\norem shows that the bounded derived category D( X) of coherent sheaves on X is\nnumerically ﬁnite. In this case the space of numerical stabi lity conditions will be\ndenoted Stab(X).",
+      "source_page": 3,
+      "source_statement": "Corollary 1.3. Suppose D is numerically ﬁnite. For each connected component\nΣ ⊂ StabN (D) there is a subspace V (Σ) ⊂ HomZ(N (D), C) and a local homeomor-\nphism Z : Σ → V (Σ) which maps a stability condition to its central charge Z. In\nparticular Σ is a ﬁnite-dimensional complex manifold.\nThere are two large classes of examples of numerically ﬁnite triangulated cate-\ngories. Firstly, if A is a ﬁnite-dimensional algebra over a ﬁeld, then the bounded\nderived category D( A) of ﬁnite-dimensional left A-modules is numerically ﬁnite.\nThe corresponding space of numerical stability conditions will be denoted Stab( A).\nSecondly, if X is a smooth projective variety over C then the Riemann-Roch the-\norem shows that the bounded derived category D( X) of coherent sheaves on X is\nnumerically ﬁnite. In this case the space of numerical stabi lity conditions will be\ndenoted Stab(X).\nSTABILITY CONDITIONS ON TRIANGULATED CATEGORIES 4\nObviously one would like to be able to compute these spaces of stability conditions\nin some interesting examples. The only case considered in th is paper is when X is\nan elliptic curve. Here the answer is rather straightforwar d: Stab(X) is connected,\nand there is a local homeomorphism\nZ : Stab(X) → C2.\nThe image of this map is GL +(2, R), the group of rank two matrices with positive\ndeterminant, considered as an open subset of C2 in the obvious way, and Stab( X)\nis the universal cover of this space. Perhaps of more interes t is the quotient of\nStab(X) by the group of autoequivalences of D( X). One has\nStab(X) /Aut D(X) ∼= GL+(2, R) /SL(2, Z),\nwhich is a C∗-bundle over the modular curve.",
+      "canonical_statement": "Corollary 1.3. Suppose D is numerically ﬁnite. For each connected component\nΣ ⊂ StabN (D) there is a subspace V (Σ) ⊂ HomZ(N (D), C) and a local homeomor-\nphism Z : Σ → V (Σ) which maps a stability condition to its central charge Z. In\nparticular Σ is a ﬁnite-dimensional complex manifold.\nThere are two large classes of examples of numerically ﬁnite triangulated cate-\ngories. Firstly, if A is a ﬁnite-dimensional algebra over a ﬁeld, then the bounded\nderived category D( A) of ﬁnite-dimensional left A-modules is numerically ﬁnite.\nThe corresponding space of numerical stability conditions will be denoted Stab( A).\nSecondly, if X is a smooth projective variety over C then the Riemann-Roch the-\norem shows that the bounded derived category D( X) of coherent sheaves on X is\nnumerically ﬁnite. In this case the space of numerical stabi lity conditions will be\ndenoted Stab(X).\nSTABILITY CONDITIONS ON TRIANGULATED CATEGORIES 4\nObviously one would like to be able to compute these spaces of stability conditions\nin some interesting examples. The only case considered in th is paper is when X is\nan elliptic curve. Here the answer is rather straightforwar d: Stab(X) is connected,\nand there is a local homeomorphism\nZ : Stab(X) → C2.\nThe image of this map is GL +(2, R), the group of rank two matrices with positive\ndeterminant, considered as an open subset of C2 in the obvious way, and Stab( X)\nis the universal cover of this space. Perhaps of more interes t is the quotient of\nStab(X) by the group of autoequivalences of D( X). One has\nStab(X) /Aut D(X) ∼= GL+(2, R) /SL(2, Z),\nwhich is a C∗-bundle over the modular curve.",
+      "mathematical_statement": "Corollary 1.3. Suppose D is numerically ﬁnite. For each connected component\nΣ ⊂ StabN (D) there is a subspace V (Σ) ⊂ HomZ(N (D), C) and a local homeomor-\nphism Z : Σ → V (Σ) which maps a stability condition to its central charge Z. In\nparticular Σ is a ﬁnite-dimensional complex manifold.\nThere are two large classes of examples of numerically ﬁnite triangulated cate-\ngories. Firstly, if A is a ﬁnite-dimensional algebra over a ﬁeld, then the bounded\nderived category D( A) of ﬁnite-dimensional left A-modules is numerically ﬁnite.\nThe corresponding space of numerical stability conditions will be denoted Stab( A).\nSecondly, if X is a smooth projective variety over C then the Riemann-Roch the-\norem shows that the bounded derived category D( X) of coherent sheaves on X is\nnumerically ﬁnite. In this case the space of numerical stabi lity conditions will be\ndenoted Stab(X).\nSTABILITY CONDITIONS ON TRIANGULATED CATEGORIES 4\nObviously one would like to be able to compute these spaces of stability conditions\nin some interesting examples. The only case considered in th is paper is when X is\nan elliptic curve. Here the answer is rather straightforwar d: Stab(X) is connected,\nand there is a local homeomorphism\nZ : Stab(X) → C2.\nThe image of this map is GL +(2, R), the group of rank two matrices with positive\ndeterminant, considered as an open subset of C2 in the obvious way, and Stab( X)\nis the universal cover of this space. Perhaps of more interes t is the quotient of\nStab(X) by the group of autoequivalences of D( X). One has\nStab(X) /Aut D(X) ∼= GL+(2, R) /SL(2, Z),\nwhich is a C∗-bundle over the modular curve.",
+      "dependencies": [
+        "n0001"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "D数值有限，中心荷经数值Grothendieck群因子化。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "proof",
+          "start_line": 27,
+          "end_line": 31,
+          "start_offset": 1604,
+          "end_offset": 1959,
+          "text": "The following result is an immediate consequence of Theorem 1.2.\nCorollary 1.3. Suppose D is numerically ﬁnite. For each connected component\nΣ ⊂ StabN (D) there is a subspace V (Σ) ⊂ HomZ(N (D), C) and a local homeomor-\nphism Z : Σ → V (Σ) which maps a stability condition to its central charge Z. In\nparticular Σ is a ﬁnite-dimensional complex manifold.\n"
+        },
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 28,
+          "end_line": 39,
+          "start_offset": 1669,
+          "end_offset": 2547,
+          "text": "Corollary 1.3. Suppose D is numerically ﬁnite. For each connected component\nΣ ⊂ StabN (D) there is a subspace V (Σ) ⊂ HomZ(N (D), C) and a local homeomor-\nphism Z : Σ → V (Σ) which maps a stability condition to its central charge Z. In\nparticular Σ is a ﬁnite-dimensional complex manifold.\nThere are two large classes of examples of numerically ﬁnite triangulated cate-\ngories. Firstly, if A is a ﬁnite-dimensional algebra over a ﬁeld, then the bounded\nderived category D( A) of ﬁnite-dimensional left A-modules is numerically ﬁnite.\nThe corresponding space of numerical stability conditions will be denoted Stab( A).\nSecondly, if X is a smooth projective variety over C then the Riemann-Roch the-\norem shows that the bounded derived category D( X) of coherent sheaves on X is\nnumerically ﬁnite. In this case the space of numerical stabi lity conditions will be\ndenoted Stab(X)."
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 12,
+          "start_offset": 0,
+          "end_offset": 747,
+          "text": "STABILITY CONDITIONS ON TRIANGULATED CATEGORIES 4\nObviously one would like to be able to compute these spaces of stability conditions\nin some interesting examples. The only case considered in th is paper is when X is\nan elliptic curve. Here the answer is rather straightforwar d: Stab(X) is connected,\nand there is a local homeomorphism\nZ : Stab(X) → C2.\nThe image of this map is GL +(2, R), the group of rank two matrices with positive\ndeterminant, considered as an open subset of C2 in the obvious way, and Stab( X)\nis the universal cover of this space. Perhaps of more interes t is the quotient of\nStab(X) by the group of autoequivalences of D( X). One has\nStab(X) /Aut D(X) ∼= GL+(2, R) /SL(2, Z),\nwhich is a C∗-bundle over the modular curve.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0003",
+      "label": "链条件蕴含HN性质",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "abelian-category",
+      "source_text": "Proposition 2.4. Suppose A is an abelian category with a stability function Z : K(A) →\nC satisfying the chain conditions\n(a) there are no inﬁnite sequences of subobjects in A\n· · · ⊂Ej+1 ⊂Ej ⊂ · · · ⊂ E2 ⊂E1\nwith φ(Ej+1)>φ (Ej) for all j,\n(b) there are no inﬁnite sequences of quotients in A\nE1 ։E2 ։ · · · ։Ej ։Ej+1 ։ · · ·\nwith φ(Ej)>φ (Ej+1) for all j.\nThen A has the Harder-Narasimhan property.\n",
+      "source_page": 7,
+      "source_statement": "Proposition 2.4. Suppose A is an abelian category with a stability function Z : K(A) →\nC satisfying the chain conditions\n(a) there are no inﬁnite sequences of subobjects in A\n· · · ⊂Ej+1 ⊂Ej ⊂ · · · ⊂ E2 ⊂E1\nwith φ(Ej+1)>φ (Ej) for all j,\n(b) there are no inﬁnite sequences of quotients in A\nE1 ։E2 ։ · · · ։Ej ։Ej+1 ։ · · ·\nwith φ(Ej)>φ (Ej+1) for all j.\nThen A has the Harder-Narasimhan property.",
+      "canonical_statement": "Proposition 2.4. Suppose A is an abelian category with a stability function Z : K(A) →\nC satisfying the chain conditions\n(a) there are no inﬁnite sequences of subobjects in A\n· · · ⊂Ej+1 ⊂Ej ⊂ · · · ⊂ E2 ⊂E1\nwith φ(Ej+1)>φ (Ej) for all j,\n(b) there are no inﬁnite sequences of quotients in A\nE1 ։E2 ։ · · · ։Ej ։Ej+1 ։ · · ·\nwith φ(Ej)>φ (Ej+1) for all j.\nThen A has the Harder-Narasimhan property.",
+      "mathematical_statement": "Proposition 2.4. Suppose A is an abelian category with a stability function Z : K(A) →\nC satisfying the chain conditions\n(a) there are no inﬁnite sequences of subobjects in A\n· · · ⊂Ej+1 ⊂Ej ⊂ · · · ⊂ E2 ⊂E1\nwith φ(Ej+1)>φ (Ej) for all j,\n(b) there are no inﬁnite sequences of quotients in A\nE1 ։E2 ։ · · · ։Ej ։Ej+1 ։ · · ·\nwith φ(Ej)>φ (Ej+1) for all j.\nThen A has the Harder-Narasimhan property.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "阿贝尔范畴上的稳定函数及其相位；半稳定对象与HN过滤按正文定义。\n原文沿用的对象：n0044、n0045、n0046",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 32,
+          "end_line": 35,
+          "start_offset": 1811,
+          "end_offset": 2149,
+          "text": "Proof. First note that if E ∈ A is nonzero then either E is semistable or there is\na subobject 0 ⁄= E′ ⊂ E with φ(E′) > φ(E). Repeating the argument and using\nthe ﬁrst chain condition it follows that every nonzero objec t of A has a semistable\nsubobject A ⊂ E with φ(A) /greaterorequalslant φ(E). A similar argument using the second chain"
+        },
+        {
+          "page": 8,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 33,
+          "start_offset": 0,
+          "end_offset": 1934,
+          "text": "STABILITY CONDITIONS ON TRIANGULATED CATEGORIES 8\ncondition gives the dual statement: every nonzero object of A has a semistable\nquotientE ։B with φ(E) /greaterorequalslantφ(B).\nA maximally destabilising quotient (mdq) of an object 0 ⁄=E ∈ A is deﬁned to\nbe a nonzero quotient E ։ B such that any nonzero quotient E ։ B′ satisﬁes\nφ(B′) /greaterorequalslantφ(B), with equality holding only if E ։B′ factors via E ։B. By what\nwas said above it is enough to check this condition under the a dditional assumption\nthatB′ is semistable. Note also that if E ։B is a mdq then B must be semistable\nwith φ(E) /greaterorequalslant φ(B). The ﬁrst step in the proof of the Proposition is to show that\nmdqs always exist.\nTake a nonzero object E ∈ A . Clearly if E is semistable then the identity map\nE →E is a mdq. Otherwise, as above, there is a short exact sequence\n0 − →A − →E − →E′ − →0\nwith A semistable and φ(A) > φ(E) > φ(E′). I claim that if E′ ։ B is a mdq\nfor E′ then the induced quotient E ։ B is a mdq for E. Indeed, if E ։ B′ is a\nquotient with B′ semistable and φ(B′) ⩽ φ(B) then φ(B′) < φ(A) so there is no\nmapA →B′ and the quotient E ։B′ factors via E′, which proves the claim. Thus\nI can replace E byE′ and repeat the argument. By the second chain condition, this\nprocess must eventually terminate. It follows that every no nzero object of A has a\nmdq.\nTake a nonzero object E ∈ A . If E is semistable then 0 ⊂ E is a Harder-\nNarasimhan ﬁltration of E. Otherwise there is a short exact sequence\n0 − →E′ − →E − →B − →0\nwith E ։B a mdq and φ(E′) > φ(E). Suppose E′ ։B′ is a mdq. Consider the\nfollowing diagram of short exact sequences\n(†)\n0 0↓ ↓\n0 − − − − →K − − − − →E′ − − − − →B′ − − − − →0‖‖‖ ↓ ↓\n0 − − − − →K − − − − →E − − − − →Q − − − − →0↓ ↓\nB B↓ ↓\n0 0\nIt follows from the deﬁnition of B that φ(Q) > φ(B) and hence φ(B′) > φ(B).\nReplacingE byE′ and repeating the process, one obtains a sequence of subobje cts"
+        },
+        {
+          "page": 9,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 6,
+          "start_offset": 0,
+          "end_offset": 296,
+          "text": "STABILITY CONDITIONS ON TRIANGULATED CATEGORIES 9\nof E\n· · · ⊂Ei ⊂Ei−1 ⊂ · · · ⊂ E1 ⊂E0 =E\nsuch that φ(Ei)>φ (Ei−1) and with semistable factors F i =Ei/Ei−1 of ascending\nphase. This sequence must terminate by the ﬁrst chain condit ion, and renumbering\ngives a Harder-Narasimhan ﬁltration of E. □\n"
+        },
+        {
+          "page": 7,
+          "role": "context",
+          "start_line": 23,
+          "end_line": 35,
+          "start_offset": 1412,
+          "end_offset": 2149,
+          "text": "Proposition 2.4. Suppose A is an abelian category with a stability function Z : K(A) →\nC satisfying the chain conditions\n(a) there are no inﬁnite sequences of subobjects in A\n· · · ⊂Ej+1 ⊂Ej ⊂ · · · ⊂ E2 ⊂E1\nwith φ(Ej+1)>φ (Ej) for all j,\n(b) there are no inﬁnite sequences of quotients in A\nE1 ։E2 ։ · · · ։Ej ։Ej+1 ։ · · ·\nwith φ(Ej)>φ (Ej+1) for all j.\nThen A has the Harder-Narasimhan property.\nProof. First note that if E ∈ A is nonzero then either E is semistable or there is\na subobject 0 ⁄= E′ ⊂ E with φ(E′) > φ(E). Repeating the argument and using\nthe ﬁrst chain condition it follows that every nonzero objec t of A has a semistable\nsubobject A ⊂ E with φ(A) /greaterorequalslant φ(E). A similar argument using the second chain"
+        },
+        {
+          "page": 8,
+          "role": "context",
+          "start_line": 1,
+          "end_line": 32,
+          "start_offset": 0,
+          "end_offset": 1854,
+          "text": "STABILITY CONDITIONS ON TRIANGULATED CATEGORIES 8\ncondition gives the dual statement: every nonzero object of A has a semistable\nquotientE ։B with φ(E) /greaterorequalslantφ(B).\nA maximally destabilising quotient (mdq) of an object 0 ⁄=E ∈ A is deﬁned to\nbe a nonzero quotient E ։ B such that any nonzero quotient E ։ B′ satisﬁes\nφ(B′) /greaterorequalslantφ(B), with equality holding only if E ։B′ factors via E ։B. By what\nwas said above it is enough to check this condition under the a dditional assumption\nthatB′ is semistable. Note also that if E ։B is a mdq then B must be semistable\nwith φ(E) /greaterorequalslant φ(B). The ﬁrst step in the proof of the Proposition is to show that\nmdqs always exist.\nTake a nonzero object E ∈ A . Clearly if E is semistable then the identity map\nE →E is a mdq. Otherwise, as above, there is a short exact sequence\n0 − →A − →E − →E′ − →0\nwith A semistable and φ(A) > φ(E) > φ(E′). I claim that if E′ ։ B is a mdq\nfor E′ then the induced quotient E ։ B is a mdq for E. Indeed, if E ։ B′ is a\nquotient with B′ semistable and φ(B′) ⩽ φ(B) then φ(B′) < φ(A) so there is no\nmapA →B′ and the quotient E ։B′ factors via E′, which proves the claim. Thus\nI can replace E byE′ and repeat the argument. By the second chain condition, this\nprocess must eventually terminate. It follows that every no nzero object of A has a\nmdq.\nTake a nonzero object E ∈ A . If E is semistable then 0 ⊂ E is a Harder-\nNarasimhan ﬁltration of E. Otherwise there is a short exact sequence\n0 − →E′ − →E − →B − →0\nwith E ։B a mdq and φ(E′) > φ(E). Suppose E′ ։B′ is a mdq. Consider the\nfollowing diagram of short exact sequences\n(†)\n0 0↓ ↓\n0 − − − − →K − − − − →E′ − − − − →B′ − − − − →0‖‖‖ ↓ ↓\n0 − − − − →K − − − − →E − − − − →Q − − − − →0↓ ↓\nB B↓ ↓\n0 0\nIt follows from the deﬁnition of B that φ(Q) > φ(B) and hence φ(B′) > φ(B).\n"
+        },
+        {
+          "page": 9,
+          "role": "context",
+          "start_line": 2,
+          "end_line": 6,
+          "start_offset": 50,
+          "end_offset": 296,
+          "text": "of E\n· · · ⊂Ei ⊂Ei−1 ⊂ · · · ⊂ E1 ⊂E0 =E\nsuch that φ(Ei)>φ (Ei−1) and with semistable factors F i =Ei/Ei−1 of ascending\nphase. This sequence must terminate by the ﬁrst chain condit ion, and renumbering\ngives a Harder-Narasimhan ﬁltration of E. □\n"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 31,
+          "start_offset": 1412,
+          "end_offset": 1811,
+          "text": "Proposition 2.4. Suppose A is an abelian category with a stability function Z : K(A) →\nC satisfying the chain conditions\n(a) there are no inﬁnite sequences of subobjects in A\n· · · ⊂Ej+1 ⊂Ej ⊂ · · · ⊂ E2 ⊂E1\nwith φ(Ej+1)>φ (Ej) for all j,\n(b) there are no inﬁnite sequences of quotients in A\nE1 ։E2 ։ · · · ։Ej ։Ej+1 ։ · · ·\nwith φ(Ej)>φ (Ej+1) for all j.\nThen A has the Harder-Narasimhan property.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0044",
+          "quote": "Proposition 2.4. Suppose A is an abelian category with a stability function Z : K(A) →\nC satisfying the chain conditions\n(a) there are no inﬁnite sequences of subobjects in A\n· · · ⊂Ej+1 ⊂Ej ⊂ · · · ⊂ E2 ⊂E1\nwith φ(Ej+1)>φ (Ej) for all j,\n(b) there are no inﬁnite sequences of quotients in A\nE1 ։E2 ։ · · · ։Ej ։Ej+1 ։ · · ·\nwith φ(Ej)>φ (Ej+1) for all j.\nThen A has the Harder-Narasimhan property.\nProof. First note that if E ∈ A is nonzero then either E is semistable or there is\na subobject 0 ⁄= E′ ⊂ E with φ(E′) > φ(E). Repeating the argument and using\nthe ﬁrst chain condition it follows that every nonzero objec t of A has a semistable\nsubobject A ⊂ E with φ(A) /greaterorequalslant φ(E). A similar argument using the second chain",
+          "evidence": {
+            "page": 7,
+            "start_line": 23,
+            "end_line": 35
+          }
+        },
+        {
+          "id": "n0045",
+          "quote": "Proposition 2.4. Suppose A is an abelian category with a stability function Z : K(A) →\nC satisfying the chain conditions\n(a) there are no inﬁnite sequences of subobjects in A\n· · · ⊂Ej+1 ⊂Ej ⊂ · · · ⊂ E2 ⊂E1\nwith φ(Ej+1)>φ (Ej) for all j,\n(b) there are no inﬁnite sequences of quotients in A\nE1 ։E2 ։ · · · ։Ej ։Ej+1 ։ · · ·\nwith φ(Ej)>φ (Ej+1) for all j.\nThen A has the Harder-Narasimhan property.\nProof. First note that if E ∈ A is nonzero then either E is semistable or there is\na subobject 0 ⁄= E′ ⊂ E with φ(E′) > φ(E). Repeating the argument and using\nthe ﬁrst chain condition it follows that every nonzero objec t of A has a semistable\nsubobject A ⊂ E with φ(A) /greaterorequalslant φ(E). A similar argument using the second chain",
+          "evidence": {
+            "page": 7,
+            "start_line": 23,
+            "end_line": 35
+          }
+        },
+        {
+          "id": "n0046",
+          "quote": "Proposition 2.4. Suppose A is an abelian category with a stability function Z : K(A) →\nC satisfying the chain conditions\n(a) there are no inﬁnite sequences of subobjects in A\n· · · ⊂Ej+1 ⊂Ej ⊂ · · · ⊂ E2 ⊂E1\nwith φ(Ej+1)>φ (Ej) for all j,\n(b) there are no inﬁnite sequences of quotients in A\nE1 ։E2 ։ · · · ։Ej ։Ej+1 ։ · · ·\nwith φ(Ej)>φ (Ej+1) for all j.\nThen A has the Harder-Narasimhan property.\nProof. First note that if E ∈ A is nonzero then either E is semistable or there is\na subobject 0 ⁄= E′ ⊂ E with φ(E′) > φ(E). Repeating the argument and using\nthe ﬁrst chain condition it follows that every nonzero objec t of A has a semistable\nsubobject A ⊂ E with φ(A) /greaterorequalslant φ(E). A similar argument using the second chain",
+          "evidence": {
+            "page": 7,
+            "start_line": 23,
+            "end_line": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0008",
+      "label": "有界心的判别",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "local",
+      "source_text": "Lemma 3.2. Let A ⊂ D be a full additive subcategory of a triangulated category\nD. Then A is the heart of a bounded t-structure F ⊂ D if and only if the following\ntwo conditions hold:\n(a) ifk1 >k 2 are integers andA andB are objects of A then HomD(A[k1],B [k2]) =\n0,\n(b) for every nonzero object E ∈ D there is a ﬁnite sequence of integers\nk1 >k 2 > · · ·>k n\nand a collection of triangles\n",
+      "source_page": 10,
+      "source_statement": "Lemma 3.2. Let A ⊂ D be a full additive subcategory of a triangulated category\nD. Then A is the heart of a bounded t-structure F ⊂ D if and only if the following\ntwo conditions hold:\n(a) ifk1 >k 2 are integers andA andB are objects of A then HomD(A[k1],B [k2]) =\n0,\n(b) for every nonzero object E ∈ D there is a ﬁnite sequence of integers\nk1 >k 2 > · · ·>k n\nand a collection of triangles",
+      "canonical_statement": "Lemma 3.2. Let A ⊂ D be a full additive subcategory of a triangulated category\nD. Then A is the heart of a bounded t-structure F ⊂ D if and only if the following\ntwo conditions hold:\n(a) ifk1 >k 2 are integers andA andB are objects of A then HomD(A[k1],B [k2]) =\n0,\n(b) for every nonzero object E ∈ D there is a ﬁnite sequence of integers\nk1 >k 2 > · · ·>k n\nand a collection of triangles",
+      "mathematical_statement": "Lemma 3.2. Let A ⊂ D be a full additive subcategory of a triangulated category\nD. Then A is the heart of a bounded t-structure F ⊂ D if and only if the following\ntwo conditions hold:\n(a) ifk1 >k 2 are integers andA andB are objects of A then HomD(A[k1],B [k2]) =\n0,\n(b) for every nonzero object E ∈ D there is a ﬁnite sequence of integers\nk1 >k 2 > · · ·>k n\nand a collection of triangles",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "A为三角范畴D的满加法子范畴。",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 9,
+          "start_offset": 51,
+          "end_offset": 440,
+          "text": "Lemma 3.2. Let A ⊂ D be a full additive subcategory of a triangulated category\nD. Then A is the heart of a bounded t-structure F ⊂ D if and only if the following\ntwo conditions hold:\n(a) ifk1 >k 2 are integers andA andB are objects of A then HomD(A[k1],B [k2]) =\n0,\n(b) for every nonzero object E ∈ D there is a ﬁnite sequence of integers\nk1 >k 2 > · · ·>k n\nand a collection of triangles\n"
+        }
+      ]
+    },
+    {
+      "id": "n0005",
+      "label": "切片三角不等式",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Lemma 3.4. Let P be a slicing of a triangulated category D and let I ⊂ R be an\ninterval of length at most one. Suppose\nA /d47/d47E\n/d1/d1/d3/d3/d3/d3/d3/d3/d3\nB\n/d93/d93/d59 /d59 /d59 /d59\nis a triangle in D, all of whose vertices are nonzero objects of P(I). Then there are\ninequalitiesφ+(A) ⩽φ+(E) and φ−(E) ⩽φ−(B).\n",
+      "source_page": 11,
+      "source_statement": "Lemma 3.4. Let P be a slicing of a triangulated category D and let I ⊂ R be an\ninterval of length at most one. Suppose\nA /d47/d47E\n/d1/d1/d3/d3/d3/d3/d3/d3/d3\nB\n/d93/d93/d59 /d59 /d59 /d59\nis a triangle in D, all of whose vertices are nonzero objects of P(I). Then there are\ninequalitiesφ+(A) ⩽φ+(E) and φ−(E) ⩽φ−(B).",
+      "canonical_statement": "Lemma 3.4. Let P be a slicing of a triangulated category D and let I ⊂ R be an\ninterval of length at most one. Suppose\nA /d47/d47E\n/d1/d1/d3/d3/d3/d3/d3/d3/d3\nB\n/d93/d93/d59 /d59 /d59 /d59\nis a triangle in D, all of whose vertices are nonzero objects of P(I). Then there are\ninequalitiesφ+(A) ⩽φ+(E) and φ−(E) ⩽φ−(B).",
+      "mathematical_statement": "Lemma 3.4. Let P be a slicing of a triangulated category D and let I ⊂ R be an\ninterval of length at most one. Suppose\nA /d47/d47E\n/d1/d1/d3/d3/d3/d3/d3/d3/d3\nB\n/d93/d93/d59 /d59 /d59 /d59\nis a triangle in D, all of whose vertices are nonzero objects of P(I). Then there are\ninequalitiesφ+(A) ⩽φ+(E) and φ−(E) ⩽φ−(B).",
+      "dependencies": [
+        "n0039",
+        "n0041"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "\\(P(I)\\) 表示由区间 \\(I\\) 内的切片生成的子范畴，\\(\\phi_+\\) 与 \\(\\phi_-\\) 分别是对象的最大和最小相位；三角形为 \\(A\\to E\\to B\\to A[1]\\)。",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 19,
+          "start_offset": 651,
+          "end_offset": 1125,
+          "text": "Proof. It is enough to prove the ﬁrst inequality, the second t hen follows in the same\nway. One can also assume that I = [t,t + 1] for some t ∈ R. By deﬁnition, if\nφ = φ+(A) there is an object A+ ∈ P (φ) with a nonzero morphism f : A+ → A.\nSuppose for a contradiction that φ>φ +(E). Then there are no nonzero morphisms\nA+ →E and so f factors via B[−1]. But B[−1] ∈ P (⩽t) so this implies that φ ⩽t.\nSince φ+(E) /greaterorequalslantt this gives the required contradiction. □\n"
+        },
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 6,
+          "end_line": 13,
+          "start_offset": 333,
+          "end_offset": 651,
+          "text": "Lemma 3.4. Let P be a slicing of a triangulated category D and let I ⊂ R be an\ninterval of length at most one. Suppose\nA /d47/d47E\n/d1/d1/d3/d3/d3/d3/d3/d3/d3\nB\n/d93/d93/d59 /d59 /d59 /d59\nis a triangle in D, all of whose vertices are nonzero objects of P(I). Then there are\ninequalitiesφ+(A) ⩽φ+(E) and φ−(E) ⩽φ−(B).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0006",
+      "label": "准阿贝尔范畴的嵌入刻画",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "external",
+      "source_text": "Lemma 4.2. An additive category A is quasi-abelian if and only if there are abelian\ncategories A♯ and A♭ and fully faithful embeddings A ⊂ A ♯ and A ⊂ A ♭ such that\n(a) if A →E is a monomorphism in A♯ with E ∈ A then A ∈ A also,\n(b) if E →B is an epimorphism in A♭ with E ∈ A then B ∈ A also.\nIf these conditions hold, the strict short exact sequences i n A are precisely those\nsequences (∗) which are exact in both A♯ and A♭. □\nA good example to bear in mind is the category A of torsion-free sheaves on a\nsmooth projective variety. I leave it to the reader to check t hat this category is\nquasi-abelian. A monomorphism in A is just an injective morphism of sheaves. An\nepimorphism is a morphism of sheaves whose cokernel is torsi on. The kernel of a\nmorphism of torsion-free sheaves in A is just the usual sheaf-theoretic kernel, but\nthe cokernel in A is the usual cokernel modded out by its torsion subsheaf. All\nepimorphisms are strict, whereas a monomorphism is strict p recisely if its cokernel\nas a map of sheaves is torsion-free.\n",
+      "source_page": 13,
+      "source_statement": "Lemma 4.2. An additive category A is quasi-abelian if and only if there are abelian\ncategories A♯ and A♭ and fully faithful embeddings A ⊂ A ♯ and A ⊂ A ♭ such that\n(a) if A →E is a monomorphism in A♯ with E ∈ A then A ∈ A also,\n(b) if E →B is an epimorphism in A♭ with E ∈ A then B ∈ A also.\nIf these conditions hold, the strict short exact sequences i n A are precisely those\nsequences (∗) which are exact in both A♯ and A♭. □\nA good example to bear in mind is the category A of torsion-free sheaves on a\nsmooth projective variety. I leave it to the reader to check t hat this category is\nquasi-abelian. A monomorphism in A is just an injective morphism of sheaves. An\nepimorphism is a morphism of sheaves whose cokernel is torsi on. The kernel of a\nmorphism of torsion-free sheaves in A is just the usual sheaf-theoretic kernel, but\nthe cokernel in A is the usual cokernel modded out by its torsion subsheaf. All\nepimorphisms are strict, whereas a monomorphism is strict p recisely if its cokernel\nas a map of sheaves is torsion-free.",
+      "canonical_statement": "Lemma 4.2. An additive category A is quasi-abelian if and only if there are abelian\ncategories A♯ and A♭ and fully faithful embeddings A ⊂ A ♯ and A ⊂ A ♭ such that\n(a) if A →E is a monomorphism in A♯ with E ∈ A then A ∈ A also,\n(b) if E →B is an epimorphism in A♭ with E ∈ A then B ∈ A also.\nIf these conditions hold, the strict short exact sequences i n A are precisely those\nsequences (∗) which are exact in both A♯ and A♭. □\nA good example to bear in mind is the category A of torsion-free sheaves on a\nsmooth projective variety. I leave it to the reader to check t hat this category is\nquasi-abelian. A monomorphism in A is just an injective morphism of sheaves. An\nepimorphism is a morphism of sheaves whose cokernel is torsi on. The kernel of a\nmorphism of torsion-free sheaves in A is just the usual sheaf-theoretic kernel, but\nthe cokernel in A is the usual cokernel modded out by its torsion subsheaf. All\nepimorphisms are strict, whereas a monomorphism is strict p recisely if its cokernel\nas a map of sheaves is torsion-free.",
+      "mathematical_statement": "Lemma 4.2. An additive category A is quasi-abelian if and only if there are abelian\ncategories A♯ and A♭ and fully faithful embeddings A ⊂ A ♯ and A ⊂ A ♭ such that\n(a) if A →E is a monomorphism in A♯ with E ∈ A then A ∈ A also,\n(b) if E →B is an epimorphism in A♭ with E ∈ A then B ∈ A also.\nIf these conditions hold, the strict short exact sequences i n A are precisely those\nsequences (∗) which are exact in both A♯ and A♭. □\nA good example to bear in mind is the category A of torsion-free sheaves on a\nsmooth projective variety. I leave it to the reader to check t hat this category is\nquasi-abelian. A monomorphism in A is just an injective morphism of sheaves. An\nepimorphism is a morphism of sheaves whose cokernel is torsi on. The kernel of a\nmorphism of torsion-free sheaves in A is just the usual sheaf-theoretic kernel, but\nthe cokernel in A is the usual cokernel modded out by its torsion subsheaf. All\nepimorphisms are strict, whereas a monomorphism is strict p recisely if its cokernel\nas a map of sheaves is torsion-free.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "加法范畴具有核与余核。",
+      "source_spans": [
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 6,
+          "end_line": 19,
+          "start_offset": 328,
+          "end_offset": 1366,
+          "text": "Lemma 4.2. An additive category A is quasi-abelian if and only if there are abelian\ncategories A♯ and A♭ and fully faithful embeddings A ⊂ A ♯ and A ⊂ A ♭ such that\n(a) if A →E is a monomorphism in A♯ with E ∈ A then A ∈ A also,\n(b) if E →B is an epimorphism in A♭ with E ∈ A then B ∈ A also.\nIf these conditions hold, the strict short exact sequences i n A are precisely those\nsequences (∗) which are exact in both A♯ and A♭. □\nA good example to bear in mind is the category A of torsion-free sheaves on a\nsmooth projective variety. I leave it to the reader to check t hat this category is\nquasi-abelian. A monomorphism in A is just an injective morphism of sheaves. An\nepimorphism is a morphism of sheaves whose cokernel is torsi on. The kernel of a\nmorphism of torsion-free sheaves in A is just the usual sheaf-theoretic kernel, but\nthe cokernel in A is the usual cokernel modded out by its torsion subsheaf. All\nepimorphisms are strict, whereas a monomorphism is strict p recisely if its cokernel\nas a map of sheaves is torsion-free.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0007",
+      "label": "切片区间的准阿贝尔性",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Lemma 4.3. Let P be a slicing of a triangulated category D. For any interval\nI ⊂ R of length < 1, the full subcategory P(I) ⊂ D is quasi-abelian. The strict\nshort exact sequences in A are in one-to-one correspondence with triangles in D all\nof whose vertices are objects of D.\n",
+      "source_page": 13,
+      "source_statement": "Lemma 4.3. Let P be a slicing of a triangulated category D. For any interval\nI ⊂ R of length < 1, the full subcategory P(I) ⊂ D is quasi-abelian. The strict\nshort exact sequences in A are in one-to-one correspondence with triangles in D all\nof whose vertices are objects of D.",
+      "canonical_statement": "Lemma 4.3. Let P be a slicing of a triangulated category D. For any interval\nI ⊂ R of length < 1, the full subcategory P(I) ⊂ D is quasi-abelian. The strict\nshort exact sequences in A are in one-to-one correspondence with triangles in D all\nof whose vertices are objects of D.",
+      "mathematical_statement": "Lemma 4.3. Let P be a slicing of a triangulated category D. For any interval\nI ⊂ R of length < 1, the full subcategory P(I) ⊂ D is quasi-abelian. The strict\nshort exact sequences in A are in one-to-one correspondence with triangles in D all\nof whose vertices are objects of D.",
+      "dependencies": [
+        "n0006",
+        "n0005"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "P为D的切片，I长度小于1。",
+      "source_spans": [
+        {
+          "page": 13,
+          "role": "proof",
+          "start_line": 24,
+          "end_line": 26,
+          "start_offset": 1643,
+          "end_offset": 1886,
+          "text": "Proof. Assume for deﬁniteness that I = (a,b ) with 0 <b −a< 1. The other cases\nare equally easy. The result then follows by applying Lemma 4 .2 to the embeddings\nP((a,b )) ⊂ P ((a,a + 1]) and P((a,b )) ⊂ P (([b − 1,b )) and using Lemma 3.4. □\n"
+        },
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 20,
+          "end_line": 23,
+          "start_offset": 1366,
+          "end_offset": 1643,
+          "text": "Lemma 4.3. Let P be a slicing of a triangulated category D. For any interval\nI ⊂ R of length < 1, the full subcategory P(I) ⊂ D is quasi-abelian. The strict\nshort exact sequences in A are in one-to-one correspondence with triangles in D all\nof whose vertices are objects of D.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0009",
+      "label": "切片单相位范畴为阿贝尔",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Lemma 5.2. If σ = (Z, P) is a stability condition on a triangulated category D\nthen each subcategory P(φ) ⊂ D is abelian.\n",
+      "source_page": 15,
+      "source_statement": "Lemma 5.2. If σ = (Z, P) is a stability condition on a triangulated category D\nthen each subcategory P(φ) ⊂ D is abelian.",
+      "canonical_statement": "Lemma 5.2. If σ = (Z, P) is a stability condition on a triangulated category D\nthen each subcategory P(φ) ⊂ D is abelian.",
+      "mathematical_statement": "Lemma 5.2. If σ = (Z, P) is a stability condition on a triangulated category D\nthen each subcategory P(φ) ⊂ D is abelian.",
+      "dependencies": [
+        "n0005"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "σ=(Z,P)为D上的稳定条件。",
+      "source_spans": [
+        {
+          "page": 15,
+          "role": "proof",
+          "start_line": 11,
+          "end_line": 17,
+          "start_offset": 675,
+          "end_offset": 1118,
+          "text": "Proof. The category P(φ) is a full additive subcategory of the abelian category\nA = P((φ − 1,φ ]). It will therefore be enough to show that if f : E → F is a\nmorphism in P(φ) then the kernel and cokernel of f , considered as a morphism of\nA, actually lie in P(φ). But if\n0 − →A − →E − →B − →0\nis a short exact sequence in A and E is an object of P(φ) then Lemma 3.4 implies\nthat B ∈ P (φ) and drawing a picture one sees that A ∈ P (φ) also. □\n"
+        },
+        {
+          "page": 15,
+          "role": "statement",
+          "start_line": 9,
+          "end_line": 10,
+          "start_offset": 553,
+          "end_offset": 675,
+          "text": "Lemma 5.2. If σ = (Z, P) is a stability condition on a triangulated category D\nthen each subcategory P(φ) ⊂ D is abelian.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0010",
+      "label": "稳定条件与心上的HN稳定函数等价",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Proposition 5.3. To give a stability condition on a triangulated category D is\nequivalent to giving a bounded t-structure on D and a stability function on its heart\nwith the Harder-Narasimhan property.\n",
+      "source_page": 15,
+      "source_statement": "Proposition 5.3. To give a stability condition on a triangulated category D is\nequivalent to giving a bounded t-structure on D and a stability function on its heart\nwith the Harder-Narasimhan property.",
+      "canonical_statement": "Proposition 5.3. To give a stability condition on a triangulated category D is\nequivalent to giving a bounded t-structure on D and a stability function on its heart\nwith the Harder-Narasimhan property.",
+      "mathematical_statement": "Proposition 5.3. To give a stability condition on a triangulated category D is\nequivalent to giving a bounded t-structure on D and a stability function on its heart\nwith the Harder-Narasimhan property.",
+      "dependencies": [
+        "n0008"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "D为三角范畴；右侧稳定函数定义在有界t结构的心上。",
+      "source_spans": [
+        {
+          "page": 15,
+          "role": "proof",
+          "start_line": 31,
+          "end_line": 37,
+          "start_offset": 2047,
+          "end_offset": 2544,
+          "text": "Proof. Note ﬁrst that if A is the heart of a bounded t-structure on D thenK(A) can\nbe identiﬁed with K(D). If σ = (Z, P) is a stability condition on D, the t-structure\nP(> 0) is bounded with heart A = P((0, 1]). The central charge Z deﬁnes a\nstability function on A and it is easy to check that the corresponding semistable\nobjects are precisely the nonzero objects of the categories P(φ) for 0 <φ ⩽ 1. The\ndecompositions of objects of A given by Deﬁnition 3.3(c) are Harder-Narasimhan\nﬁltrations."
+        },
+        {
+          "page": 16,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 10,
+          "start_offset": 0,
+          "end_offset": 709,
+          "text": "STABILITY CONDITIONS ON TRIANGULATED CATEGORIES 16\nFor the converse, suppose A is the heart of a bounded t-structure on D and\nZ : K(A) → C is a stability function on A with the Harder-Narasimhan property.\nDeﬁne a stability condition σ = (Z, P) on D as follows. For each φ ∈ (0, 1] let\nP(φ) be the full additive subcategory of D consisting of semistable objects of A\nwith phase φ, together with the zero objects of D. The ﬁrst condition of Deﬁnition\n3.3 then determines P(φ) for all φ ∈ R and condition (b) is easily veriﬁed. For any\nnonzeroE ∈ D a ﬁltration as in Deﬁnition 3.3(c) can be obtained by combini ng the\ndecompositions of Lemma 3.2 with the Harder-Narasimhan ﬁlt rations of nonzero\nobjects of A. □\n"
+        },
+        {
+          "page": 15,
+          "role": "statement",
+          "start_line": 28,
+          "end_line": 30,
+          "start_offset": 1845,
+          "end_offset": 2047,
+          "text": "Proposition 5.3. To give a stability condition on a triangulated category D is\nequivalent to giving a bounded t-structure on D and a stability function on its heart\nwith the Harder-Narasimhan property.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0016",
+      "label": "切片距离的区间包含刻画",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Lemma 6.1. If P and Q are slicings of a triangulated category D then\nd(P, Q) = inf\n{\nǫ ∈ R/greaterorequalslant0 : Q(φ) ⊂ P ([φ −ǫ,φ +ǫ]) for all φ ∈ R\n}\n",
+      "source_page": 17,
+      "source_statement": "Lemma 6.1. If P and Q are slicings of a triangulated category D then\nd(P, Q) = inf\n{\nǫ ∈ R/greaterorequalslant0 : Q(φ) ⊂ P ([φ −ǫ,φ +ǫ]) for all φ ∈ R\n}",
+      "canonical_statement": "Lemma 6.1. If P and Q are slicings of a triangulated category D then\nd(P, Q) = inf\n{\nǫ ∈ R/greaterorequalslant0 : Q(φ) ⊂ P ([φ −ǫ,φ +ǫ]) for all φ ∈ R\n}",
+      "mathematical_statement": "Lemma 6.1. If P and Q are slicings of a triangulated category D then\nd(P, Q) = inf\n{\nǫ ∈ R/greaterorequalslant0 : Q(φ) ⊂ P ([φ −ǫ,φ +ǫ]) for all φ ∈ R\n}",
+      "dependencies": [
+        "n0049"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "P、Q 为三角范畴 D 上的切片；P(I) 表示区间 I 对应的扩张闭子范畴；φ+(E)、φ−(E) 表示对象相对于切片的极值相位。\n原文沿用的对象：n0039、n0041",
+      "source_spans": [
+        {
+          "page": 17,
+          "role": "proof",
+          "start_line": 33,
+          "end_line": 42,
+          "start_offset": 1722,
+          "end_offset": 2402,
+          "text": "Proof. Write d′(P, Q) for the expression in the statement of the Lemma. First\nnote that if d(P, Q) ⩽ ǫ then for any nonzero E ∈ Q (φ) one has φ+(E) ⩽ φ +ǫ\nand similarly φ−(E) /greaterorequalslant φ −ǫ. This implies that Q(φ) ⊂ P ([φ −ǫ,φ +ǫ]) and so\nd′(P, Q) ⩽ǫ.\nFor the reverse inequality suppose d′(P, Q) ⩽ǫ and take a nonzero object E ∈ D.\nClearly if E ∈ Q (⩽ ψ) then E ∈ P (⩽ ψ +ǫ). But in the other direction, if\nE /∈ Q (⩽ ψ) then there is some object A ∈ Q (φ) with φ > ψand a nonzero map\nA →E. Since Q(φ) ⊂ P ([φ −ǫ,φ +ǫ]) it follows that E /∈ P (⩽ψ −ǫ).\nThese arguments show that |φ+P (E) −φ+Q(E)| ⩽ǫ, and a similar argument with\nφ− completes the proof that d(P, Q) ⩽ǫ. □\n"
+        },
+        {
+          "page": 17,
+          "role": "context",
+          "start_line": 28,
+          "end_line": 42,
+          "start_offset": 1569,
+          "end_offset": 2402,
+          "text": "Lemma 6.1. If P and Q are slicings of a triangulated category D then\nd(P, Q) = inf\n{\nǫ ∈ R/greaterorequalslant0 : Q(φ) ⊂ P ([φ −ǫ,φ +ǫ]) for all φ ∈ R\n}\nProof. Write d′(P, Q) for the expression in the statement of the Lemma. First\nnote that if d(P, Q) ⩽ ǫ then for any nonzero E ∈ Q (φ) one has φ+(E) ⩽ φ +ǫ\nand similarly φ−(E) /greaterorequalslant φ −ǫ. This implies that Q(φ) ⊂ P ([φ −ǫ,φ +ǫ]) and so\nd′(P, Q) ⩽ǫ.\nFor the reverse inequality suppose d′(P, Q) ⩽ǫ and take a nonzero object E ∈ D.\nClearly if E ∈ Q (⩽ ψ) then E ∈ P (⩽ ψ +ǫ). But in the other direction, if\nE /∈ Q (⩽ ψ) then there is some object A ∈ Q (φ) with φ > ψand a nonzero map\nA →E. Since Q(φ) ⊂ P ([φ −ǫ,φ +ǫ]) it follows that E /∈ P (⩽ψ −ǫ).\nThese arguments show that |φ+P (E) −φ+Q(E)| ⩽ǫ, and a similar argument with\nφ− completes the proof that d(P, Q) ⩽ǫ. □\n"
+        },
+        {
+          "page": 17,
+          "role": "statement",
+          "start_line": 28,
+          "end_line": 32,
+          "start_offset": 1569,
+          "end_offset": 1722,
+          "text": "Lemma 6.1. If P and Q are slicings of a triangulated category D then\nd(P, Q) = inf\n{\nǫ ∈ R/greaterorequalslant0 : Q(φ) ⊂ P ([φ −ǫ,φ +ǫ]) for all φ ∈ R\n}\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0039",
+          "quote": "Lemma 6.1. If P and Q are slicings of a triangulated category D then\nd(P, Q) = inf\n{\nǫ ∈ R/greaterorequalslant0 : Q(φ) ⊂ P ([φ −ǫ,φ +ǫ]) for all φ ∈ R\n}\nProof. Write d′(P, Q) for the expression in the statement of the Lemma. First\nnote that if d(P, Q) ⩽ ǫ then for any nonzero E ∈ Q (φ) one has φ+(E) ⩽ φ +ǫ\nand similarly φ−(E) /greaterorequalslant φ −ǫ. This implies that Q(φ) ⊂ P ([φ −ǫ,φ +ǫ]) and so\nd′(P, Q) ⩽ǫ.\nFor the reverse inequality suppose d′(P, Q) ⩽ǫ and take a nonzero object E ∈ D.\nClearly if E ∈ Q (⩽ ψ) then E ∈ P (⩽ ψ +ǫ). But in the other direction, if\nE /∈ Q (⩽ ψ) then there is some object A ∈ Q (φ) with φ > ψand a nonzero map\nA →E. Since Q(φ) ⊂ P ([φ −ǫ,φ +ǫ]) it follows that E /∈ P (⩽ψ −ǫ).\nThese arguments show that |φ+P (E) −φ+Q(E)| ⩽ǫ, and a similar argument with\nφ− completes the proof that d(P, Q) ⩽ǫ. □",
+          "evidence": {
+            "page": 17,
+            "start_line": 28,
+            "end_line": 42
+          }
+        },
+        {
+          "id": "n0041",
+          "quote": "Lemma 6.1. If P and Q are slicings of a triangulated category D then\nd(P, Q) = inf\n{\nǫ ∈ R/greaterorequalslant0 : Q(φ) ⊂ P ([φ −ǫ,φ +ǫ]) for all φ ∈ R\n}\nProof. Write d′(P, Q) for the expression in the statement of the Lemma. First\nnote that if d(P, Q) ⩽ ǫ then for any nonzero E ∈ Q (φ) one has φ+(E) ⩽ φ +ǫ\nand similarly φ−(E) /greaterorequalslant φ −ǫ. This implies that Q(φ) ⊂ P ([φ −ǫ,φ +ǫ]) and so\nd′(P, Q) ⩽ǫ.\nFor the reverse inequality suppose d′(P, Q) ⩽ǫ and take a nonzero object E ∈ D.\nClearly if E ∈ Q (⩽ ψ) then E ∈ P (⩽ ψ +ǫ). But in the other direction, if\nE /∈ Q (⩽ ψ) then there is some object A ∈ Q (φ) with φ > ψand a nonzero map\nA →E. Since Q(φ) ⊂ P ([φ −ǫ,φ +ǫ]) it follows that E /∈ P (⩽ψ −ǫ).\nThese arguments show that |φ+P (E) −φ+Q(E)| ⩽ǫ, and a similar argument with\nφ− completes the proof that d(P, Q) ⩽ǫ. □",
+          "evidence": {
+            "page": 17,
+            "start_line": 28,
+            "end_line": 42
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0012",
+      "label": "邻近稳定条件下范数等价",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "local",
+      "source_text": "Lemma 6.2. If τ = (W, Q) ∈Bǫ(σ) then there are constants ki > 0 such that\nk1‖U ‖σ < ‖U ‖τ <k 2‖U ‖σ\nfor all U ∈ HomZ(K(D), C).\n",
+      "source_page": 18,
+      "source_statement": "Lemma 6.2. If τ = (W, Q) ∈Bǫ(σ) then there are constants ki > 0 such that\nk1‖U ‖σ < ‖U ‖τ <k 2‖U ‖σ\nfor all U ∈ HomZ(K(D), C).",
+      "canonical_statement": "Lemma 6.2. If τ = (W, Q) ∈Bǫ(σ) then there are constants ki > 0 such that\nk1‖U ‖σ < ‖U ‖τ <k 2‖U ‖σ\nfor all U ∈ HomZ(K(D), C).",
+      "mathematical_statement": "Lemma 6.2. If τ = (W, Q) ∈Bǫ(σ) then there are constants ki > 0 such that\nk1‖U ‖σ < ‖U ‖τ <k 2‖U ‖σ\nfor all U ∈ HomZ(K(D), C).",
+      "dependencies": [
+        "n0031"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "\\(\\sigma,\\tau\\) 为稳定条件，\\(B_\\varepsilon(\\sigma)\\) 为正文定义的邻域；范数 \\(\\|U\\|_\\sigma\\) 按稳定条件定义。",
+      "source_spans": [
+        {
+          "page": 18,
+          "role": "proof",
+          "start_line": 30,
+          "end_line": 37,
+          "start_offset": 1362,
+          "end_offset": 1805,
+          "text": "Proof. First, note that for any stability condition σ = (Z, P) on D, and any real\nnumber 0 ⩽η< 12 , one has\n(∗) |U (E)|< ‖U ‖σ\ncos(πη) |Z(E)|,\nfor every 0 ⁄= E ∈ D satisfying φ+σ (E) − φ−σ (E) < η, and for all linear maps\nU : K(D) → C. To see this, just decompose E into semistable factors A1, · · ·,A n\nin σ, apply the deﬁnition of ‖U ‖σ to each object Ai, and note that the points\nZ(Ai) ∈ C lie in a sector bounded by an angle of at most πη."
+        },
+        {
+          "page": 19,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 8,
+          "start_offset": 0,
+          "end_offset": 541,
+          "text": "STABILITY CONDITIONS ON TRIANGULATED CATEGORIES 19\nNow consider the situation of the Lemma. Since d(P, Q)< 14 and ‖Z −W ‖σ < ∞,\none can apply ( ∗) with U = W −Z to show that there is a constant κ > 0 with\n|Z(E)| < κ|W (E)| for all E semistable in τ . Take a linear map U : K(D) → C\nand suppose E is semistable in τ . Since d(P, Q) < ǫit follows that ( ∗) holds with\nη = 2ǫ. Combining this with the above inequality gives ‖U ‖τ < k2‖U ‖σ. But now\n‖Z −W ‖τ < ∞ so one can swap σ and τ and repeat the argument to give the\nreverse inequality. □\n"
+        },
+        {
+          "page": 18,
+          "role": "statement",
+          "start_line": 27,
+          "end_line": 29,
+          "start_offset": 1235,
+          "end_offset": 1362,
+          "text": "Lemma 6.2. If τ = (W, Q) ∈Bǫ(σ) then there are constants ki > 0 such that\nk1‖U ‖σ < ‖U ‖τ <k 2‖U ‖σ\nfor all U ∈ HomZ(K(D), C).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0013",
+      "label": "中心荷映射连续性",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "component",
+      "source_text": "Proposition 6.3. For each connected component Σ ⊂ Stab(D) there is a linear\nsubspaceV (Σ) ⊂ HomZ(K(D), C) with a well-deﬁned linear topology and a continu-\nous map Z : Σ →V (Σ) which sends a stability condition (Z, P) to its central charge\nZ. □\nThe proof of Theorem 1.2 will be completed in Section 7 by show ing that the\nmap Z of Proposition 6.3 is a local homeomorphism. The following l emma shows\nthat Z is at least locally injective.\n",
+      "source_page": 19,
+      "source_statement": "Proposition 6.3. For each connected component Σ ⊂ Stab(D) there is a linear\nsubspaceV (Σ) ⊂ HomZ(K(D), C) with a well-deﬁned linear topology and a continu-\nous map Z : Σ →V (Σ) which sends a stability condition (Z, P) to its central charge\nZ. □\nThe proof of Theorem 1.2 will be completed in Section 7 by show ing that the\nmap Z of Proposition 6.3 is a local homeomorphism. The following l emma shows\nthat Z is at least locally injective.",
+      "canonical_statement": "Proposition 6.3. For each connected component Σ ⊂ Stab(D) there is a linear\nsubspaceV (Σ) ⊂ HomZ(K(D), C) with a well-deﬁned linear topology and a continu-\nous map Z : Σ →V (Σ) which sends a stability condition (Z, P) to its central charge\nZ. □\nThe proof of Theorem 1.2 will be completed in Section 7 by show ing that the\nmap Z of Proposition 6.3 is a local homeomorphism. The following l emma shows\nthat Z is at least locally injective.",
+      "mathematical_statement": "Proposition 6.3. For each connected component Σ ⊂ Stab(D) there is a linear\nsubspaceV (Σ) ⊂ HomZ(K(D), C) with a well-deﬁned linear topology and a continu-\nous map Z : Σ →V (Σ) which sends a stability condition (Z, P) to its central charge\nZ. □\nThe proof of Theorem 1.2 will be completed in Section 7 by show ing that the\nmap Z of Proposition 6.3 is a local homeomorphism. The following l emma shows\nthat Z is at least locally injective.",
+      "dependencies": [
+        "n0012"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "Σ为局部有限稳定条件空间的连通分支。",
+      "source_spans": [
+        {
+          "page": 19,
+          "role": "proof",
+          "start_line": 9,
+          "end_line": 19,
+          "start_offset": 541,
+          "end_offset": 1241,
+          "text": "Equip Stab( D) with the topology generated by the basis of open sets Bǫ(σ). Let\nΣ be a connected component of Stab( D). By Lemma 6.2, the subspace\n{U ∈ HomZ(K(D), C) : ‖U ‖σ < ∞} ⊂ HomZ(K(D), C)\nis locally constant on Stab( D) and hence constant on Σ. Denote it by V (Σ). Note\nthat if σ = (Z, P) ∈ Σ then Z ∈V (Σ). Note also that for each σ ∈ Σ the function\n‖·‖σ deﬁnes a norm on V (Σ), and that by Lemma 6.2, all these norms are equivalent.\nThus one has\nProposition 6.3. For each connected component Σ ⊂ Stab(D) there is a linear\nsubspaceV (Σ) ⊂ HomZ(K(D), C) with a well-deﬁned linear topology and a continu-\nous map Z : Σ →V (Σ) which sends a stability condition (Z, P) to its central charge\nZ. □\n"
+        },
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 16,
+          "end_line": 22,
+          "start_offset": 996,
+          "end_offset": 1434,
+          "text": "Proposition 6.3. For each connected component Σ ⊂ Stab(D) there is a linear\nsubspaceV (Σ) ⊂ HomZ(K(D), C) with a well-deﬁned linear topology and a continu-\nous map Z : Σ →V (Σ) which sends a stability condition (Z, P) to its central charge\nZ. □\nThe proof of Theorem 1.2 will be completed in Section 7 by show ing that the\nmap Z of Proposition 6.3 is a local homeomorphism. The following l emma shows\nthat Z is at least locally injective.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0014",
+      "label": "相同中心荷的局部唯一性",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "local",
+      "source_text": "Lemma 6.4. Supposeσ = (Z, P) andτ = (Z, Q) are stability conditions on D with\nthe same central charge Z. Suppose also that d(P, Q)< 1. Then σ =τ .\n",
+      "source_page": 19,
+      "source_statement": "Lemma 6.4. Supposeσ = (Z, P) andτ = (Z, Q) are stability conditions on D with\nthe same central charge Z. Suppose also that d(P, Q)< 1. Then σ =τ .",
+      "canonical_statement": "Lemma 6.4. Supposeσ = (Z, P) andτ = (Z, Q) are stability conditions on D with\nthe same central charge Z. Suppose also that d(P, Q)< 1. Then σ =τ .",
+      "mathematical_statement": "Lemma 6.4. Supposeσ = (Z, P) andτ = (Z, Q) are stability conditions on D with\nthe same central charge Z. Suppose also that d(P, Q)< 1. Then σ =τ .",
+      "dependencies": [
+        "n0047",
+        "n0048",
+        "n0039",
+        "n0005"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "同一三角范畴 D 上的稳定条件 σ=(Z,P)、τ=(Z,Q)，中心荷相同。\n原文沿用的对象：n0039",
+      "source_spans": [
+        {
+          "page": 19,
+          "role": "context",
+          "start_line": 25,
+          "end_line": 36,
+          "start_offset": 1581,
+          "end_offset": 2269,
+          "text": "Proof. Suppose on the contrary that σ ⁄=τ . Then there is a nonzero object E ∈ P (φ)\nwhich is not an element of Q(φ). One could not have E ∈ Q (/greaterorequalslant φ) because the\nassumption that d(σ1,σ 2) < 1 would then imply that E ∈ Q ([φ,φ + 1)) which\ncontradicts the fact that σ andτ have the same central charge. Similarly one could\nnot have E ∈ Q(⩽φ). Thus there is a triangle\nA /d47/d47E\n/d1/d1/d3/d3/d3/d3/d3/d3/d3\nB\n/d93/d93/d58 /d58 /d58 /d58\nwithA ∈ Q((φ,φ +1)) and B ∈ Q((φ−1,φ ]) nonzero. One cannot have A ∈ P (⩽φ)\nbecause this would imply A ∈ P ((φ − 1,φ ]) contradicting the fact that σ andτ have\nthe same central charge. Thus there is an object C ∈ P (ψ) with ψ > φand a"
+        },
+        {
+          "page": 20,
+          "role": "context",
+          "start_line": 1,
+          "end_line": 3,
+          "start_offset": 0,
+          "end_offset": 194,
+          "text": "STABILITY CONDITIONS ON TRIANGULATED CATEGORIES 20\nnonzero morphism f : C → A. The composite map C → E must be zero so f\nfactors via B[−1]. Since B[−1] ∈ Q(⩽φ − 1) this gives a contradiction. □\n"
+        },
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 24,
+          "start_offset": 1434,
+          "end_offset": 1581,
+          "text": "Lemma 6.4. Supposeσ = (Z, P) andτ = (Z, Q) are stability conditions on D with\nthe same central charge Z. Suppose also that d(P, Q)< 1. Then σ =τ .\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0039",
+          "quote": "Proof. Suppose on the contrary that σ ⁄=τ . Then there is a nonzero object E ∈ P (φ)\nwhich is not an element of Q(φ). One could not have E ∈ Q (/greaterorequalslant φ) because the\nassumption that d(σ1,σ 2) < 1 would then imply that E ∈ Q ([φ,φ + 1)) which\ncontradicts the fact that σ andτ have the same central charge. Similarly one could\nnot have E ∈ Q(⩽φ). Thus there is a triangle\nA /d47/d47E\n/d1/d1/d3/d3/d3/d3/d3/d3/d3\nB\n/d93/d93/d58 /d58 /d58 /d58\nwithA ∈ Q((φ,φ +1)) and B ∈ Q((φ−1,φ ]) nonzero. One cannot have A ∈ P (⩽φ)\nbecause this would imply A ∈ P ((φ − 1,φ ]) contradicting the fact that σ andτ have\nthe same central charge. Thus there is an object C ∈ P (ψ) with ψ > φand a",
+          "evidence": {
+            "page": 19,
+            "start_line": 25,
+            "end_line": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0015",
+      "label": "小中心荷扰动的稳定条件提升",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "local",
+      "source_text": "Theorem 7.1. Letσ = (Z, P) be a locally-ﬁnite stability condition on a triangulated\ncategory D. Then there is an ǫ0 > 0 such that if 0<ǫ< ǫ 0 and W : K(D) → C is\na group homomorphism satisfying\n|W (E) −Z(E)|< sin(πǫ)|Z(E)|\nfor all E ∈ D semistable in σ, then there is a locally-ﬁnite stability condition τ =\n(W, Q) on D with d(P, Q)<ǫ .\nAfter what was proved in Section 6 this will be enough to give T heorem 1.2.\nNote that Lemma 6.4 shows that, providing ǫ0 < 1/2, the stability condition τ of\n",
+      "source_page": 20,
+      "source_statement": "Theorem 7.1. Letσ = (Z, P) be a locally-ﬁnite stability condition on a triangulated\ncategory D. Then there is an ǫ0 > 0 such that if 0<ǫ< ǫ 0 and W : K(D) → C is\na group homomorphism satisfying\n|W (E) −Z(E)|< sin(πǫ)|Z(E)|\nfor all E ∈ D semistable in σ, then there is a locally-ﬁnite stability condition τ =\n(W, Q) on D with d(P, Q)<ǫ .\nAfter what was proved in Section 6 this will be enough to give T heorem 1.2.\nNote that Lemma 6.4 shows that, providing ǫ0 < 1/2, the stability condition τ of",
+      "canonical_statement": "Theorem 7.1. Letσ = (Z, P) be a locally-ﬁnite stability condition on a triangulated\ncategory D. Then there is an ǫ0 > 0 such that if 0<ǫ< ǫ 0 and W : K(D) → C is\na group homomorphism satisfying\n|W (E) −Z(E)|< sin(πǫ)|Z(E)|\nfor all E ∈ D semistable in σ, then there is a locally-ﬁnite stability condition τ =\n(W, Q) on D with d(P, Q)<ǫ .\nAfter what was proved in Section 6 this will be enough to give T heorem 1.2.\nNote that Lemma 6.4 shows that, providing ǫ0 < 1/2, the stability condition τ of",
+      "mathematical_statement": "Theorem 7.1. Letσ = (Z, P) be a locally-ﬁnite stability condition on a triangulated\ncategory D. Then there is an ǫ0 > 0 such that if 0<ǫ< ǫ 0 and W : K(D) → C is\na group homomorphism satisfying\n|W (E) −Z(E)|< sin(πǫ)|Z(E)|\nfor all E ∈ D semistable in σ, then there is a locally-ﬁnite stability condition τ =\n(W, Q) on D with d(P, Q)<ǫ .\nAfter what was proved in Section 6 this will be enough to give T heorem 1.2.\nNote that Lemma 6.4 shows that, providing ǫ0 < 1/2, the stability condition τ of",
+      "dependencies": [
+        "n0017",
+        "n0018",
+        "n0020",
+        "n0021"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "\\(\\mathcal D\\) 为三角范畴，\\(\\sigma=(Z,\\mathcal P)\\) 为局部有限稳定条件；\\(\\varepsilon_0>0\\)，\\(0<\\varepsilon<\\varepsilon_0\\)，且 \\(W:K(\\mathcal D)\\to\\mathbb C\\) 是群同态并满足定理中的误差条件。",
+      "source_spans": [
+        {
+          "page": 20,
+          "role": "proof",
+          "start_line": 21,
+          "end_line": 34,
+          "start_offset": 1309,
+          "end_offset": 2322,
+          "text": "proof of the theorem will be broken up into a series of lemmas. Throughout notation\nwill be ﬁxed as in the statement of the Theorem. In particular , W : K(D) → C is\na group homomorphism satisfying the hypotheses of the Theor em, and 0 < ǫ < ǫ0\nis a ﬁxed real number.\nDeﬁnition 7.2. A thin subcategory of D is a full subcategory of the form P((a,b )) ⊂\nD where a and b are real numbers with 0 <b −a< 1 − 2ǫ.\nNote that any thin subcategory of D is quasi-abelian. Recall that the condition\non W in the statement of the theorem implies that if E is semistable in σ, then\nthe phases of the points W (E) and Z(E) diﬀer by at most ǫ. It follows that\nif A = P((a,b )) is thin then W deﬁnes a skewed stability function on A. To\navoid confusion, the objects of A which are semistable with respect to this stability\nfunction will be called W -semistable. Also, given a nonzero object E ∈ A , write\nφ(E) for the phase of Z(E) lying in the interval ( a,b ), and ψ(E) for the phase of\nW (E) lying in the interval ( a −ǫ,b +ǫ).\n"
+        },
+        {
+          "page": 21,
+          "role": "proof",
+          "start_line": 11,
+          "end_line": 19,
+          "start_offset": 614,
+          "end_offset": 1289,
+          "text": "Deﬁnition 7.4. Suppose A = P((a,b )) is a thin subcategory of D. A nonzero\nobject E ∈ A is said to be enveloped by A if a +ǫ ⩽ψ(E) ⩽b −ǫ.\nThe next Lemma shows that with this idea one gets a notion of se mistability\nwhich is independent of a particular choice of thin subcateg ory.\nLemma 7.5. Suppose an object E ∈ D is enveloped by thin subcategories B and C\nof D. Then E is W -semistable in B precisely if it is W -semistable in C.\nProof. After Lemma 7.3 one may as well assume that E is enveloped by the thin\nsubcategory P((ψ(E)−ǫ,ψ (E)+ǫ)). Thus it is enough to treat the case when B ⊂ C ,\nand in fact, by the symmetry of the situation, one can assume t hat B = P((a,b ))\n"
+        },
+        {
+          "page": 22,
+          "role": "proof",
+          "start_line": 11,
+          "end_line": 30,
+          "start_offset": 370,
+          "end_offset": 1689,
+          "text": "For each ψ ∈ R deﬁne Q(ψ) ⊂ D to be the full additive subcategory of D\nconsisting of the zero objects of D together with those objects E ∈ D which are\nW -semistable of phase ψ in some thin enveloping subcategory P((a,b )). To prove\nTheorem 7.1 it must be shown that the pair ( W, Q) deﬁnes a stability condition on\nD. The following Lemma gives axiom (c) of Deﬁnition 1.1.\nLemma 7.6. If E ∈ Q(ψ1) and F ∈ Q(ψ2) and ψ1 >ψ 2 then HomD(E,F ) = 0 .\nProof. Suppose instead that there is a nonzero map f : E → F . By Lemma 7.3\nthis implies that ψ1 −ψ2 < 2ǫ. Set a = (ψ1 +ψ2)/2 − 1/2 and consider the abelian\nsubcategory A = P((a,a +1]) ⊂ D which containsE andF . In the abelian category\nA there are short exact sequences\n0 − →kerf − →E − →imf − →0\nand\n0 − →imf − →F − →cokerf − →0.\nBy Lemmas 3.4 and 7.3, one has ker f ∈ P ((a,ψ 1 +ǫ)), cokerf ∈ P ((ψ2 −ǫ,a + 1])\nand im f ∈ P ((ψ1 −ǫ,ψ 2 +ǫ)). Providing ǫ is small enough (say ǫ < 1/8), there\nis a thin subcategory of D envelopingE in which the ﬁrst sequence is strict short\nexact, and similarly a thin subcategory enveloping F in which the second sequence\nis strict short exact. Since E and F are W -semistable in any enveloping category\nit follows that ψ1 ⩽ψ(imf ) ⩽ψ2, a contradiction. □\nThe last step in the proof of Theorem 7.1 is to construct ﬁltra tions of objects of\n"
+        },
+        {
+          "page": 23,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 38,
+          "start_offset": 51,
+          "end_offset": 2697,
+          "text": "Lemma 7.7. Let A = P((a,b )) ⊂ D be a thin subcategory of ﬁnite length. Then\nevery nonzero object of P((a + 2ǫ,b − 4ǫ)) has a ﬁnite Harder-Narasimhan ﬁltration\nwhose factors are W -semistable objects of A which are enveloped by A.\nProof. The proof goes along the same lines as that of Proposit ion 2.4, replacing\nsubobjects by strict subobjects and quotients by strict quo tients. Here I just indicate\nthe necessary changes. Clearly the chain conditions hold be cause of the assumption\nthat A has ﬁnite length. Note also that if an object E ∈ P ((a + 2ǫ,b − 4ǫ)) has a\nHarder-Narasimhan ﬁltration with W -semistable factors F1, · · ·,F n, then ψ(F1) /greaterorequalslant\nψ(E) > a+ǫ, and the fact that there is a nonzero map F1 → E together with\nLemma 7.3 ensures that ψ(F1)<b − 3ǫ. In this way one sees that the factors of E\nare automatically enveloped by A.\nDeﬁne G be the class of of nonzero objects E ∈ P ((a,b − 4ǫ)) for which every\nnonzero strict quotient E ։ B in A satisﬁes ψ(B) > a+ǫ. By Lemma 3.4 the\nclass G contains all nonzero objects of P((a + 2ǫ,b − 4ǫ)), so it will be enough to\nshow that all objects of G have a Harder-Narasimhan ﬁltration. The commutative\ndiagram ( †) and Lemma 3.4 show that if\n0 − →E′ − →E − →B − →0\nis a strict short exact sequence in A withE ։B a maximally destabilising quotient\n(mdq) and E ∈ G then E′ ∈ G also. Thus the inductive step in the proof of\nProposition 2.4 stays within the class G and it will be enough to show that every\nobject in G has a mdq.\nTo make the induction work it is helpful to prove the existenc e of maximally\ndestabilising quotients for a larger class of objects H, namely nonzero objects E ∈ A\nwith ψ(E) < b− 3ǫ such that every nonzero strict quotient E ։ B in A satisﬁes\nψ(B) > a+ǫ. Note that if E ∈ H and E ։ E′ is a nonzero strict quotient with\nψ(E) /greaterorequalslantψ(E′) then E′ ∈ H also.\nSuppose then that E ∈ H. The key observation is that I can always assume that\nφ+(E)<ψ (E) +ǫ. Otherwise there is a strict short exact sequence\n0 − →A − →E − →E′ − →0\nwith A ∈ P (/greaterorequalslant ψ(E) + ǫ) and E′ ∈ P (< ψ(E) + ǫ). Note that ψ(A) > ψ(E) >\nψ(E′). I claim that if E′ ։ B is a maximally destabilising quotient for E′ then\nthe composite map E ։B is a maximally destabilising quotient for E. Indeed, if\nE ։ B′ is a W -semistable quotient in A with ψ(B′) ⩽ ψ(B) then ψ(B′) ⩽ ψ(E)\nand so by Lemma 7.3 one has φ+(B′)<ψ (E) +ǫ. It follows that Hom A(A,B ′) = 0\nand hence E ։B′ factors via E′. This proves the claim.\nBy Lemmas 3.4 and 7.3, the inequalities φ+(E) < ψ(E) +ǫ and ψ(E) < b− 3ǫ\nare enough to guarantee that every W -semistable strict subobject of E is enveloped"
+        },
+        {
+          "page": 24,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 24,
+          "start_offset": 0,
+          "end_offset": 1508,
+          "text": "STABILITY CONDITIONS ON TRIANGULATED CATEGORIES 24\nby A. By deﬁnition of the class H, every W -semistable strict quotient of E is also\nenveloped by A. Thus, using Lemma 7.6, the argument of Proposition 2.4 can\nbe applied as in the abelian case to show that E has a maximally destabilising\nquotient. □\nFor each real numbert deﬁne Q(>t ) to be the full extension-closed subcategory of\nD generated by the subcategories Q(ψ) for ψ >t. Similarly deﬁne full subcategories\nQ(⩽t) ⊂ D and Q(<t ) ⊂ D.\nI claim that Q(> t) is a t-structure on D. To prove this I must show that for\neveryE ∈ D there is a triangle\nA − →E − →B\nwithA ∈ Q(>t ) andB ∈ Q(⩽t). But note that Lemmas 7.3 and 7.7 show that P(s)\nis contained in the subcategory Q(>t ) for s /greaterorequalslantt +ǫ and in the subcategory Q(<t )\nfors ⩽t −ǫ. Thus it will be enough to consider the case when E ∈ P ((t −ǫ,t +ǫ)).\nConsider E as an object of the quasi-abelian category P((t − 3ǫ,t + 5ǫ)) which\nhas ﬁnite length by the assumptions on ǫ. Applying Lemma 7.7 gives a Harder-\nNarasimhan ﬁltration of E which is enough to prove the claim.\nThe ﬁnal step in the proof of Theorem 7.1 is to show that every n onzero object\nof D has a ﬁnite ﬁltration by objects of the subcategories Q(ψ). It will be enough\nto prove this for objects in each of the full subcategories\nQ((t,t +δ)) = Q(>t ) ∩ Q(<t +δ)\nfor some small δ > 0. The result then follows by embedding Q((t,t +δ)) in the\nﬁnite length quasi-abelian subcategory P((t − 3ǫ,t + 5ǫ +δ)) and applying Lemma\n7.7.\n"
+        },
+        {
+          "page": 20,
+          "role": "statement",
+          "start_line": 9,
+          "end_line": 16,
+          "start_offset": 484,
+          "end_offset": 979,
+          "text": "Theorem 7.1. Letσ = (Z, P) be a locally-ﬁnite stability condition on a triangulated\ncategory D. Then there is an ǫ0 > 0 such that if 0<ǫ< ǫ 0 and W : K(D) → C is\na group homomorphism satisfying\n|W (E) −Z(E)|< sin(πǫ)|Z(E)|\nfor all E ∈ D semistable in σ, then there is a locally-ﬁnite stability condition τ =\n(W, Q) on D with d(P, Q)<ǫ .\nAfter what was proved in Section 6 this will be enough to give T heorem 1.2.\nNote that Lemma 6.4 shows that, providing ǫ0 < 1/2, the stability condition τ of\n"
+        }
+      ]
+    },
+    {
+      "id": "n0017",
+      "label": "薄子范畴中半稳定对象的相位控制",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "local",
+      "source_text": "Lemma 7.3. SupposeE is W -semistable in some thin subcategory A ⊂ D , and set\nψ =ψ(E). Then E ∈ P ((ψ −ǫ,ψ +ǫ)).",
+      "source_page": 20,
+      "source_statement": "Lemma 7.3. SupposeE is W -semistable in some thin subcategory A ⊂ D , and set\nψ =ψ(E). Then E ∈ P ((ψ −ǫ,ψ +ǫ)).",
+      "canonical_statement": "Lemma 7.3. SupposeE is W -semistable in some thin subcategory A ⊂ D , and set\nψ =ψ(E). Then E ∈ P ((ψ −ǫ,ψ +ǫ)).",
+      "mathematical_statement": "Lemma 7.3. SupposeE is W -semistable in some thin subcategory A ⊂ D , and set\nψ =ψ(E). Then E ∈ P ((ψ −ǫ,ψ +ǫ)).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿定理7.1的设定：σ=(Z,P)局部有限，W满足该定理对σ-半稳定对象的扰动界；A=P((a,b))为薄子范畴，φ(E)与ψ(E)分别是区间内的Z相位与W相位。",
+      "source_spans": [
+        {
+          "page": 21,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 6,
+          "start_offset": 51,
+          "end_offset": 336,
+          "text": "Proof. Put φ =φ+(E). There is a strict short exact sequence\n0 − →A − →E − →B − →0\nin A such that A ∈ P (φ) and B ∈ P (< φ). Then ψ(A) ⩽ ψ(E) because E is\nW -semistable. But as above, one has ψ(A) ∈ (φ −ǫ,φ +ǫ) and so it follows that\nφ<ψ +ǫ. A similar argument shows that φ−(E)>ψ −ǫ. □\n"
+        },
+        {
+          "page": 20,
+          "role": "statement",
+          "start_line": 35,
+          "end_line": 36,
+          "start_offset": 2322,
+          "end_offset": 2434,
+          "text": "Lemma 7.3. SupposeE is W -semistable in some thin subcategory A ⊂ D , and set\nψ =ψ(E). Then E ∈ P ((ψ −ǫ,ψ +ǫ))."
+        }
+      ]
+    },
+    {
+      "id": "n0018",
+      "label": "包络薄子范畴中的半稳定性无关于选择",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "local",
+      "source_text": "Lemma 7.5. Suppose an object E ∈ D is enveloped by thin subcategories B and C\nof D. Then E is W -semistable in B precisely if it is W -semistable in C.\n",
+      "source_page": 21,
+      "source_statement": "Lemma 7.5. Suppose an object E ∈ D is enveloped by thin subcategories B and C\nof D. Then E is W -semistable in B precisely if it is W -semistable in C.",
+      "canonical_statement": "Lemma 7.5. Suppose an object E ∈ D is enveloped by thin subcategories B and C\nof D. Then E is W -semistable in B precisely if it is W -semistable in C.",
+      "mathematical_statement": "Lemma 7.5. Suppose an object E ∈ D is enveloped by thin subcategories B and C\nof D. Then E is W -semistable in B precisely if it is W -semistable in C.",
+      "dependencies": [
+        "n0017",
+        "n0005"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "D 带有切片 P；W 是定理7.1所考虑的中心荷数据，ψ(E)为相应相位，φ⁺为切片的最大相位，ε为薄子范畴宽度参数；包络概念见定义7.4。\n原文沿用的对象：n0034",
+      "source_spans": [
+        {
+          "page": 21,
+          "role": "proof",
+          "start_line": 17,
+          "end_line": 30,
+          "start_offset": 1047,
+          "end_offset": 1934,
+          "text": "Proof. After Lemma 7.3 one may as well assume that E is enveloped by the thin\nsubcategory P((ψ(E)−ǫ,ψ (E)+ǫ)). Thus it is enough to treat the case when B ⊂ C ,\nand in fact, by the symmetry of the situation, one can assume t hat B = P((a,b ))\nand C = P((a,c )) for real numbers a<b<c . Of course, if E is W -semistable in C\nthen it is also W -semistable in B, because any strict short exact sequence in B is\nalso a strict short exact sequence in C.\nFor the converse, suppose E is unstable in C so that there is a strict short exact\nsequence in C\n0 − →A − →E − →B − →0\nwithψ(A)>ψ (E)>ψ (B). Then, by Lemma 3.4, one has φ+(A) ⩽φ+(E), so since\nE ∈ B , one has A ∈ B also. There is a strict short exact sequence\n0 − →B1 − →B − →B2 − →0\nin C with B1 ∈ P ([b,c )) and B2 ∈ B . Note that because E is enveloped by B one\nhas ψ(E) ⩽b −ǫ< ψ(B1). Consider the commuting diagram of strict short exact"
+        },
+        {
+          "page": 22,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 10,
+          "start_offset": 0,
+          "end_offset": 370,
+          "text": "STABILITY CONDITIONS ON TRIANGULATED CATEGORIES 22\nsequences in C\n0 0↓ ↓\nA A↓ ↓\n0 − − − − →K − − − − →E − − − − →B2 − − − − →0↓ ↓ ‖‖‖\n0 − − − − →B1 − − − − →B − − − − →B2 − − − − →0↓ ↓\n0 0\nThen by Lemma 3.4 again, φ+(K) ⩽φ+(E) and hence 0 →K → E →B2 → 0\nis a strict short exact sequence in B. But ψ(K) > ψ(E) and therefore E is not\nW -semistable in B. □\n"
+        },
+        {
+          "page": 21,
+          "role": "context",
+          "start_line": 17,
+          "end_line": 19,
+          "start_offset": 1047,
+          "end_offset": 1289,
+          "text": "Proof. After Lemma 7.3 one may as well assume that E is enveloped by the thin\nsubcategory P((ψ(E)−ǫ,ψ (E)+ǫ)). Thus it is enough to treat the case when B ⊂ C ,\nand in fact, by the symmetry of the situation, one can assume t hat B = P((a,b ))\n"
+        },
+        {
+          "page": 21,
+          "role": "context",
+          "start_line": 26,
+          "end_line": 27,
+          "start_offset": 1614,
+          "end_offset": 1754,
+          "text": "withψ(A)>ψ (E)>ψ (B). Then, by Lemma 3.4, one has φ+(A) ⩽φ+(E), so since\nE ∈ B , one has A ∈ B also. There is a strict short exact sequence\n"
+        },
+        {
+          "page": 22,
+          "role": "context",
+          "start_line": 8,
+          "end_line": 9,
+          "start_offset": 205,
+          "end_offset": 348,
+          "text": "Then by Lemma 3.4 again, φ+(K) ⩽φ+(E) and hence 0 →K → E →B2 → 0\nis a strict short exact sequence in B. But ψ(K) > ψ(E) and therefore E is not\n"
+        },
+        {
+          "page": 21,
+          "role": "statement",
+          "start_line": 15,
+          "end_line": 16,
+          "start_offset": 895,
+          "end_offset": 1047,
+          "text": "Lemma 7.5. Suppose an object E ∈ D is enveloped by thin subcategories B and C\nof D. Then E is W -semistable in B precisely if it is W -semistable in C.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0034",
+          "quote": "Proof. After Lemma 7.3 one may as well assume that E is enveloped by the thin\nsubcategory P((ψ(E)−ǫ,ψ (E)+ǫ)). Thus it is enough to treat the case when B ⊂ C ,\nand in fact, by the symmetry of the situation, one can assume t hat B = P((a,b ))",
+          "evidence": {
+            "page": 21,
+            "start_line": 17,
+            "end_line": 19
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0020",
+      "label": "不同相位对象之间的正交性",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "local",
+      "source_text": "Lemma 7.6. If E ∈ Q(ψ1) and F ∈ Q(ψ2) and ψ1 >ψ 2 then HomD(E,F ) = 0 .\n",
+      "source_page": 22,
+      "source_statement": "Lemma 7.6. If E ∈ Q(ψ1) and F ∈ Q(ψ2) and ψ1 >ψ 2 then HomD(E,F ) = 0 .",
+      "canonical_statement": "Lemma 7.6. If E ∈ Q(ψ1) and F ∈ Q(ψ2) and ψ1 >ψ 2 then HomD(E,F ) = 0 .",
+      "mathematical_statement": "Lemma 7.6. If E ∈ Q(ψ1) and F ∈ Q(ψ2) and ψ1 >ψ 2 then HomD(E,F ) = 0 .",
+      "dependencies": [
+        "n0017",
+        "n0005"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用定理7.1的设定：\\(\\sigma=(Z,P)\\) 局部有限，\\(W\\) 满足该定理的中心荷扰动条件，且 \\(0<\\epsilon<\\epsilon_0\\)（取 \\(\\epsilon\\) 足够小，如 \\(\\epsilon<1/8\\)）。\\(Q(\\psi)\\) 由某个薄子范畴中相位为 \\(\\psi\\) 的 \\(W\\)-半稳定对象组成。",
+      "source_spans": [
+        {
+          "page": 22,
+          "role": "proof",
+          "start_line": 17,
+          "end_line": 29,
+          "start_offset": 814,
+          "end_offset": 1605,
+          "text": "Proof. Suppose instead that there is a nonzero map f : E → F . By Lemma 7.3\nthis implies that ψ1 −ψ2 < 2ǫ. Set a = (ψ1 +ψ2)/2 − 1/2 and consider the abelian\nsubcategory A = P((a,a +1]) ⊂ D which containsE andF . In the abelian category\nA there are short exact sequences\n0 − →kerf − →E − →imf − →0\nand\n0 − →imf − →F − →cokerf − →0.\nBy Lemmas 3.4 and 7.3, one has ker f ∈ P ((a,ψ 1 +ǫ)), cokerf ∈ P ((ψ2 −ǫ,a + 1])\nand im f ∈ P ((ψ1 −ǫ,ψ 2 +ǫ)). Providing ǫ is small enough (say ǫ < 1/8), there\nis a thin subcategory of D envelopingE in which the ﬁrst sequence is strict short\nexact, and similarly a thin subcategory enveloping F in which the second sequence\nis strict short exact. Since E and F are W -semistable in any enveloping category\nit follows that ψ1 ⩽ψ(imf ) ⩽ψ2, a contradiction. □\n"
+        },
+        {
+          "page": 22,
+          "role": "statement",
+          "start_line": 16,
+          "end_line": 16,
+          "start_offset": 742,
+          "end_offset": 814,
+          "text": "Lemma 7.6. If E ∈ Q(ψ1) and F ∈ Q(ψ2) and ψ1 >ψ 2 then HomD(E,F ) = 0 .\n"
+        }
+      ]
+    },
+    {
+      "id": "n0021",
+      "label": "薄子范畴中的有限HN过滤",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "局部",
+      "source_text": "Lemma 7.7. Let A = P((a,b )) ⊂ D be a thin subcategory of ﬁnite length. Then\nevery nonzero object of P((a + 2ǫ,b − 4ǫ)) has a ﬁnite Harder-Narasimhan ﬁltration\nwhose factors are W -semistable objects of A which are enveloped by A.\n",
+      "source_page": 23,
+      "source_statement": "Lemma 7.7. Let A = P((a,b )) ⊂ D be a thin subcategory of ﬁnite length. Then\nevery nonzero object of P((a + 2ǫ,b − 4ǫ)) has a ﬁnite Harder-Narasimhan ﬁltration\nwhose factors are W -semistable objects of A which are enveloped by A.",
+      "canonical_statement": "Lemma 7.7. Let A = P((a,b )) ⊂ D be a thin subcategory of ﬁnite length. Then\nevery nonzero object of P((a + 2ǫ,b − 4ǫ)) has a ﬁnite Harder-Narasimhan ﬁltration\nwhose factors are W -semistable objects of A which are enveloped by A.",
+      "mathematical_statement": "Lemma 7.7. Let A = P((a,b )) ⊂ D be a thin subcategory of ﬁnite length. Then\nevery nonzero object of P((a + 2ǫ,b − 4ǫ)) has a ﬁnite Harder-Narasimhan ﬁltration\nwhose factors are W -semistable objects of A which are enveloped by A.",
+      "dependencies": [
+        "n0032",
+        "n0017",
+        "n0005",
+        "n0007"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿定理7.1的局部设置：σ=(Z,P)局部有限，W满足该定理的扰动条件，ε足够小；A=P((a,b))为有限长度薄子范畴。",
+      "source_spans": [
+        {
+          "page": 23,
+          "role": "proof",
+          "start_line": 5,
+          "end_line": 38,
+          "start_offset": 282,
+          "end_offset": 2697,
+          "text": "Proof. The proof goes along the same lines as that of Proposit ion 2.4, replacing\nsubobjects by strict subobjects and quotients by strict quo tients. Here I just indicate\nthe necessary changes. Clearly the chain conditions hold be cause of the assumption\nthat A has ﬁnite length. Note also that if an object E ∈ P ((a + 2ǫ,b − 4ǫ)) has a\nHarder-Narasimhan ﬁltration with W -semistable factors F1, · · ·,F n, then ψ(F1) /greaterorequalslant\nψ(E) > a+ǫ, and the fact that there is a nonzero map F1 → E together with\nLemma 7.3 ensures that ψ(F1)<b − 3ǫ. In this way one sees that the factors of E\nare automatically enveloped by A.\nDeﬁne G be the class of of nonzero objects E ∈ P ((a,b − 4ǫ)) for which every\nnonzero strict quotient E ։ B in A satisﬁes ψ(B) > a+ǫ. By Lemma 3.4 the\nclass G contains all nonzero objects of P((a + 2ǫ,b − 4ǫ)), so it will be enough to\nshow that all objects of G have a Harder-Narasimhan ﬁltration. The commutative\ndiagram ( †) and Lemma 3.4 show that if\n0 − →E′ − →E − →B − →0\nis a strict short exact sequence in A withE ։B a maximally destabilising quotient\n(mdq) and E ∈ G then E′ ∈ G also. Thus the inductive step in the proof of\nProposition 2.4 stays within the class G and it will be enough to show that every\nobject in G has a mdq.\nTo make the induction work it is helpful to prove the existenc e of maximally\ndestabilising quotients for a larger class of objects H, namely nonzero objects E ∈ A\nwith ψ(E) < b− 3ǫ such that every nonzero strict quotient E ։ B in A satisﬁes\nψ(B) > a+ǫ. Note that if E ∈ H and E ։ E′ is a nonzero strict quotient with\nψ(E) /greaterorequalslantψ(E′) then E′ ∈ H also.\nSuppose then that E ∈ H. The key observation is that I can always assume that\nφ+(E)<ψ (E) +ǫ. Otherwise there is a strict short exact sequence\n0 − →A − →E − →E′ − →0\nwith A ∈ P (/greaterorequalslant ψ(E) + ǫ) and E′ ∈ P (< ψ(E) + ǫ). Note that ψ(A) > ψ(E) >\nψ(E′). I claim that if E′ ։ B is a maximally destabilising quotient for E′ then\nthe composite map E ։B is a maximally destabilising quotient for E. Indeed, if\nE ։ B′ is a W -semistable quotient in A with ψ(B′) ⩽ ψ(B) then ψ(B′) ⩽ ψ(E)\nand so by Lemma 7.3 one has φ+(B′)<ψ (E) +ǫ. It follows that Hom A(A,B ′) = 0\nand hence E ։B′ factors via E′. This proves the claim.\nBy Lemmas 3.4 and 7.3, the inequalities φ+(E) < ψ(E) +ǫ and ψ(E) < b− 3ǫ\nare enough to guarantee that every W -semistable strict subobject of E is enveloped"
+        },
+        {
+          "page": 24,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 5,
+          "start_offset": 0,
+          "end_offset": 301,
+          "text": "STABILITY CONDITIONS ON TRIANGULATED CATEGORIES 24\nby A. By deﬁnition of the class H, every W -semistable strict quotient of E is also\nenveloped by A. Thus, using Lemma 7.6, the argument of Proposition 2.4 can\nbe applied as in the abelian case to show that E has a maximally destabilising\nquotient. □\n"
+        },
+        {
+          "page": 23,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 4,
+          "start_offset": 51,
+          "end_offset": 282,
+          "text": "Lemma 7.7. Let A = P((a,b )) ⊂ D be a thin subcategory of ﬁnite length. Then\nevery nonzero object of P((a + 2ǫ,b − 4ǫ)) has a ﬁnite Harder-Narasimhan ﬁltration\nwhose factors are W -semistable objects of A which are enveloped by A.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0025",
+      "label": "稳定条件空间的自然广义度量",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Proposition 8.1. Let D be a triangulated category. The function\nd(σ1,σ 2) = sup\n0⁄=E∈D\n{\n|φ−σ2 (E) −φ−σ1(E)|, |φ+σ2 (E) −φ+σ1(E)|, | logmσ2(E)mσ1(E) |} ∈ [0, ∞]\ndeﬁnes a generalised metric on Stab(D). The induced topology is the same as that\ndeﬁned in Section 6.",
+      "source_page": 24,
+      "source_statement": "Proposition 8.1. Let D be a triangulated category. The function\nd(σ1,σ 2) = sup\n0⁄=E∈D\n{\n|φ−σ2 (E) −φ−σ1(E)|, |φ+σ2 (E) −φ+σ1(E)|, | logmσ2(E)mσ1(E) |} ∈ [0, ∞]\ndeﬁnes a generalised metric on Stab(D). The induced topology is the same as that\ndeﬁned in Section 6.\nSTABILITY CONDITIONS ON TRIANGULATED CATEGORIES 25",
+      "canonical_statement": "Proposition 8.1. Let D be a triangulated category. The function\nd(σ1,σ 2) = sup\n0⁄=E∈D\n{\n|φ−σ2 (E) −φ−σ1(E)|, |φ+σ2 (E) −φ+σ1(E)|, | logmσ2(E)mσ1(E) |} ∈ [0, ∞]\ndeﬁnes a generalised metric on Stab(D). The induced topology is the same as that\ndeﬁned in Section 6.\nSTABILITY CONDITIONS ON TRIANGULATED CATEGORIES 25",
+      "mathematical_statement": "Proposition 8.1. Let D be a triangulated category. The function\nd(σ1,σ 2) = sup\n0⁄=E∈D\n{\n|φ−σ2 (E) −φ−σ1(E)|, |φ+σ2 (E) −φ+σ1(E)|, | logmσ2(E)mσ1(E) |} ∈ [0, ∞]\ndeﬁnes a generalised metric on Stab(D). The induced topology is the same as that\ndeﬁned in Section 6.\nSTABILITY CONDITIONS ON TRIANGULATED CATEGORIES 25",
+      "dependencies": [
+        "n0012"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "三角范畴D；稳定条件σ=(Z,P)，相位函数φ±σ与质量mσ按文中定义。",
+      "source_spans": [
+        {
+          "page": 25,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 53,
+          "start_offset": 51,
+          "end_offset": 2173,
+          "text": "Proof. It is easy to see that the given formula deﬁnes a genera lised metric, the only\nthing to check is that if d(σ1,σ 2) = 0 then σ1 = σ2. But d(σ1,σ 2) = 0 implies\nthat an object E ∈ D is semistable in σ1 precisely if it is semistable in σ2, and\nthat for any nonzero E one has mσ1(E) = mσ2(E). It follows that the central\ncharges of σ1 and σ2 are the same, since they agree on semistables and these span\nthe Grothendieck group K(D).\nTo prove that the topology induced by d(−, −) is the same as the one given\nby the basis of open sets Bǫ(σ) one must ﬁrst show that the sets Bǫ(σ) are open\nin the topology induced by the metric. This boils down to the s tatement that if\nτ = (W, Q) ∈ Stab(D) is a small enough distance from σ = (Z, P) then\n|W (E) −Z(E)|< sin(πǫ)|Z(E)|\nfor all objects E ∈ D semistable in σ. This is easy enough to see and is probably\nbest done privately with a picture.\nThe reverse implication requires a little more care. Take σ = (Z, P) ∈ Stab(D)\nand ﬁx a constant κ >1. What one needs to show is that for small enough ǫ >0\nthe set Bǫ(σ) has the property that\nτ = (W, Q) ∈Bǫ(σ) = ⇒ mτ (E)<κm σ(E) for all 0 ⁄=E ∈ D.\nSuppose then that τ ∈Bǫ(σ) and consider ﬁrst the case when φ+σ (E)−φ−σ (E)<η\nfor some η ∈ (0, 12 ). Split E into semistable factors Ai with respect to τ . Then\nφ+σ (Ai) −φ−σ (Ai) < 2ǫ for each i, so that equation ( ∗) of the proof of Lemma 6.2\ngives\n|W (Ai)|<\n(\n1 + sin(πǫ)cos(2πǫ) )|Z(Ai)|.\nSince the vectors Z(Ai) lie in a sector bounded by an angle of at most π(4ǫ +η),\nand |Z(E)| ⩽mσ(E), it follows that there is a constant r(ǫ,η )> 1 such that\nmτ (E)<r (ǫ,η )mσ(E),\nand that moreover r(ǫ,η ) → 1 as max(ǫ,η ) → 0.\nConsider now a general nonzero object E ∈ D . Fix real numbers φ and a positive\nintegern. For each integer k, deﬁne intervals\nIk =\n[\nφ +knǫ,φ + (k + 1)nǫ\n)\n, J k =\n[\nφ + (kn − 1)ǫ,φ + ((k + 1)n + 1))ǫ\n)\n,\nand letαk andβk be the truncation functors projecting into the subcategori es Q(Ik)\nand P(Jk) respectively. It is an easy enough exercise to check that d(P, Q) < ǫ\nimplies αk ◦βk =αk so that\nmτ (E) =\n∑\nk\nmτ (αk(E)) ⩽\n∑\nk\nmτ (βk(E))<r (ǫ, (n + 2)ǫ)\n∑\nk\nmσ(βk(E))."
+        },
+        {
+          "page": 26,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 9,
+          "start_offset": 0,
+          "end_offset": 266,
+          "text": "STABILITY CONDITIONS ON TRIANGULATED CATEGORIES 26\nBut now one can choose φ so that\n∑\nk\nmσ(βk(E)) ⩽\n(\n1 + 2n )mσ(E),\nso that if one lets ǫ → 0 and n → ∞ in such a way that nǫ → 0 then one sees that\nfor small enough ǫ one has mτ (E)<κm σ(E) for all nonzero E ∈ D . □\n"
+        },
+        {
+          "page": 24,
+          "role": "statement",
+          "start_line": 30,
+          "end_line": 36,
+          "start_offset": 1854,
+          "end_offset": 2116,
+          "text": "Proposition 8.1. Let D be a triangulated category. The function\nd(σ1,σ 2) = sup\n0⁄=E∈D\n{\n|φ−σ2 (E) −φ−σ1(E)|, |φ+σ2 (E) −φ+σ1(E)|, | logmσ2(E)mσ1(E) |} ∈ [0, ∞]\ndeﬁnes a generalised metric on Stab(D). The induced topology is the same as that\ndeﬁned in Section 6."
+        },
+        {
+          "page": 25,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 1,
+          "start_offset": 0,
+          "end_offset": 51,
+          "text": "STABILITY CONDITIONS ON TRIANGULATED CATEGORIES 25\n"
+        }
+      ]
+    },
+    {
+      "id": "n0026",
+      "label": "自同构群作用命题索引误命中",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "catalogue-repair",
+      "source_text": "Lemma 8.2. The generalised metric space Stab(D) carries a right action of the\ngroup ˜GL+(2, R), the universal covering space of GL+(2, R), and a left action by\nisometries of the group Aut(D) of exact autoequivalences of D. These two actions\ncommute.\n",
+      "source_page": 26,
+      "source_statement": "Lemma 8.2. The generalised metric space Stab(D) carries a right action of the\ngroup ˜GL+(2, R), the universal covering space of GL+(2, R), and a left action by\nisometries of the group Aut(D) of exact autoequivalences of D. These two actions\ncommute.",
+      "canonical_statement": "Lemma 8.2. The generalised metric space Stab(D) carries a right action of the\ngroup ˜GL+(2, R), the universal covering space of GL+(2, R), and a left action by\nisometries of the group Aut(D) of exact autoequivalences of D. These two actions\ncommute.",
+      "mathematical_statement": "Lemma 8.2. The generalised metric space Stab(D) carries a right action of the\ngroup ˜GL+(2, R), the universal covering space of GL+(2, R), and a left action by\nisometries of the group Aut(D) of exact autoequivalences of D. These two actions\ncommute.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "参见实际正文引理8.2。",
+      "source_spans": [
+        {
+          "page": 26,
+          "role": "proof",
+          "start_line": 21,
+          "end_line": 32,
+          "start_offset": 946,
+          "end_offset": 1833,
+          "text": "Proof. First note that the group ˜GL+(2, R) can be thought of as the set of pairs\n(T,f ) where f : R → R is an increasing map with f (φ + 1) =f (φ) + 1, andT : R2 →\nR2 is an orientation-preserving linear isomorphism, such tha t the induced maps on\nS1 = R/2Z = R2/R>0 are the same.\nGiven a stability condition σ = (Z, P) ∈ Stab(D), and a pair ( T,f ) ∈ ˜GL+(2, R),\ndeﬁne a new stability condition σ′ = (Z ′, P ′) by setting Z ′ =T −1 ◦Z and P ′(φ) =\nP(f (φ)). Note that the semistable objects of the stability condit ions σ and σ′ are\nthe same, but the phases have been relabelled.\nFor the second action, note that an element Φ ∈ Aut(D) induces an automor-\nphism φ of K(D). If σ = (Z, P) is a stability condition on D deﬁne Φ(σ) to be the\nstability condition (Z ◦φ−1, P ′), where P ′(t)=Φ(P(t)). The reader can easily check\nthat this action is by isometries and commutes with the ﬁrst. □\n"
+        },
+        {
+          "page": 26,
+          "role": "statement",
+          "start_line": 17,
+          "end_line": 20,
+          "start_offset": 696,
+          "end_offset": 946,
+          "text": "Lemma 8.2. The generalised metric space Stab(D) carries a right action of the\ngroup ˜GL+(2, R), the universal covering space of GL+(2, R), and a left action by\nisometries of the group Aut(D) of exact autoequivalences of D. These two actions\ncommute.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0033",
+      "label": "椭圆曲线中心荷映射的局部同胚",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "elliptic-curve",
+      "source_text": "Lemma 8.2 and Theorem 1.2 that there is a local homeomorphism\nZ : Stab(X) → HomZ(N (X), C)\nwhose image is some open subset of the two-dimensional vecto r space HomZ(N (X), C).\n",
+      "source_page": 27,
+      "source_statement": "Lemma 8.2 and Theorem 1.2 that there is a local homeomorphism\nZ : Stab(X) → HomZ(N (X), C)\nwhose image is some open subset of the two-dimensional vecto r space HomZ(N (X), C).",
+      "canonical_statement": "Lemma 8.2 and Theorem 1.2 that there is a local homeomorphism\nZ : Stab(X) → HomZ(N (X), C)\nwhose image is some open subset of the two-dimensional vecto r space HomZ(N (X), C).",
+      "mathematical_statement": "Lemma 8.2 and Theorem 1.2 that there is a local homeomorphism\nZ : Stab(X) → HomZ(N (X), C)\nwhose image is some open subset of the two-dimensional vecto r space HomZ(N (X), C).",
+      "dependencies": [
+        "n0001"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "令 \\(X\\) 为椭圆曲线，\\(\\operatorname{Stab}(X)\\) 为 \\(D(X)\\) 上局部有限的数值稳定条件空间；\\(N(X)\\cong\\mathbb Z\\oplus\\mathbb Z\\)。",
+      "source_spans": [
+        {
+          "page": 27,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 16,
+          "start_offset": 51,
+          "end_offset": 946,
+          "text": "Stab(X) will denote the space of locally-ﬁnite numerical stabilit y conditions on\nD(X).\nSet K(X) = K(D(X)) and write N (X) for the numerical Grothendieck group\nN (D(X)) deﬁned in Section 1.3. The Riemann-Roch theorem shows tha t N (X)\ncan be identiﬁed with Z ⊕ Z, with the quotient map K(X) → N (X) sending a class\n[E] ∈K(X) to the pair consisting of its rank and degree. The Euler form on N (X)\nis then given by\nχ((r1,d 1), (r2,d 2)) = r1d2 −r2d1.\nAs in Example 5.4, there is a stability condition σ = (Z, P) ∈ Stab(X) with\nZ(E) = − deg(E) +i rank(E),\nin which the objects of the subcategories P(φ) consist of shifts of semistable sheaves\non X, and whose heart is the category of coherent OX -modules. It follows from\nLemma 8.2 and Theorem 1.2 that there is a local homeomorphism\nZ : Stab(X) → HomZ(N (X), C)\nwhose image is some open subset of the two-dimensional vecto r space HomZ(N (X), C).\n"
+        },
+        {
+          "page": 27,
+          "role": "statement",
+          "start_line": 14,
+          "end_line": 16,
+          "start_offset": 770,
+          "end_offset": 946,
+          "text": "Lemma 8.2 and Theorem 1.2 that there is a local homeomorphism\nZ : Stab(X) → HomZ(N (X), C)\nwhose image is some open subset of the two-dimensional vecto r space HomZ(N (X), C).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0028",
+      "label": "椭圆曲线稳定条件空间的群作用",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "elliptic-curve",
+      "source_text": "Theorem 9.1. The action of the group ˜GL+(2, R) on Stab(X) is free and transitive,\nso that\nStab(X) ∼= ˜GL+(2, R).\n",
+      "source_page": 27,
+      "source_statement": "Theorem 9.1. The action of the group ˜GL+(2, R) on Stab(X) is free and transitive,\nso that\nStab(X) ∼= ˜GL+(2, R).",
+      "canonical_statement": "Theorem 9.1. The action of the group ˜GL+(2, R) on Stab(X) is free and transitive,\nso that\nStab(X) ∼= ˜GL+(2, R).",
+      "mathematical_statement": "Theorem 9.1. The action of the group ˜GL+(2, R) on Stab(X) is free and transitive,\nso that\nStab(X) ∼= ˜GL+(2, R).",
+      "dependencies": [
+        "n0002",
+        "n0029",
+        "n0030",
+        "n0040"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "\\(X\\) 为椭圆曲线，\\(\\sigma=(Z,\\mathcal P)\\in\\mathrm{Stab}(X)\\)；使用椭圆曲线上的Serre对偶、线丛态射及标准稳定条件。",
+      "source_spans": [
+        {
+          "page": 27,
+          "role": "proof",
+          "start_line": 20,
+          "end_line": 37,
+          "start_offset": 1060,
+          "end_offset": 2228,
+          "text": "Proof. First note that if E is an indecomposable sheaf on X then E must be\nsemistable in any stability condition σ ∈ Stab(X) because otherwise there is a\nnontrivial triangle A → E → B with Hom D(X)(A,B ) = 0, and then Serre duality\ngives\nHom1D(X)(B,A ) = Hom D(X)(A,B )∗ = 0,\nwhich implies that E is a direct sum A ⊕B.\nTake an element σ = (Z, P) ∈ Stab(X). Suppose for a contradiction that the\nimage of the central charge Z is contained in a real line in C. Since σ is locally-ﬁnite,\nthe heart A of σ must then be of ﬁnite length. If A andB are simple objects of A\nthen\nHomD(X)(A,B ) = Hom D(X)(B,A ) = 0,\nand it follows from this that χ(A,B ) = 0. But this implies that all simple objects\nof A lie on the same line in N (X), and hence that all objects of D( X) do too, which\ngives a contradiction. Thus Z, considered as a map from N (X) ⊗ R = R2 to C ∼= R2\nis an isomorphism, and it follows that the action of ˜GL+(2, R) on Stab(X) is free.\nSuppose A and B are line bundles on X with deg(A)< deg(B). Since A and B\nare indecomposable they are semistable in σ with phasesφ andψ say. The existence\nof mapsA →B andB →A[1] gives inequalitiesφ ⩽ψ ⩽φ+1, which implies that Z"
+        },
+        {
+          "page": 28,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 6,
+          "start_offset": 0,
+          "end_offset": 433,
+          "text": "STABILITY CONDITIONS ON TRIANGULATED CATEGORIES 28\nis orientation preserving. Thus acting by an element of ˜GL+(2, R), one can assume\nthat Z(E) = − deg(E) +i rank(E), and that for some point x ∈X the skyscraper\nsheaf Ox has phase 1. Then all semistable vector bundles on X are semistable in\nσ with phase in the interval (0 , 1), and it follows quickly from this that σ is the\nstandard stability condition described in Example 5.4. □\n"
+        },
+        {
+          "page": 27,
+          "role": "statement",
+          "start_line": 17,
+          "end_line": 19,
+          "start_offset": 946,
+          "end_offset": 1060,
+          "text": "Theorem 9.1. The action of the group ˜GL+(2, R) on Stab(X) is free and transitive,\nso that\nStab(X) ∼= ˜GL+(2, R).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0040",
+      "label": "椭圆曲线上的中心荷局部同胚及标准稳定条件",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "elliptic-curve",
+      "source_text": "As in Example 5.4, there is a stability condition σ = (Z, P) ∈ Stab(X) with\nZ(E) = − deg(E) +i rank(E),\nin which the objects of the subcategories P(φ) consist of shifts of semistable sheaves\non X, and whose heart is the category of coherent OX -modules. It follows from\nLemma 8.2 and Theorem 1.2 that there is a local homeomorphism\nZ : Stab(X) → HomZ(N (X), C)\nwhose image is some open subset of the two-dimensional vecto r space HomZ(N (X), C).\n",
+      "source_page": 27,
+      "source_statement": "As in Example 5.4, there is a stability condition σ = (Z, P) ∈ Stab(X) with\nZ(E) = − deg(E) +i rank(E),\nin which the objects of the subcategories P(φ) consist of shifts of semistable sheaves\non X, and whose heart is the category of coherent OX -modules. It follows from\nLemma 8.2 and Theorem 1.2 that there is a local homeomorphism\nZ : Stab(X) → HomZ(N (X), C)\nwhose image is some open subset of the two-dimensional vecto r space HomZ(N (X), C).\nis orientation preserving. Thus acting by an element of ˜GL+(2, R), one can assume\nthat Z(E) = − deg(E) +i rank(E), and that for some point x ∈X the skyscraper\nsheaf Ox has phase 1. Then all semistable vector bundles on X are semistable in\nσ with phase in the interval (0 , 1), and it follows quickly from this that σ is the\nstandard stability condition described in Example 5.4. □",
+      "canonical_statement": "As in Example 5.4, there is a stability condition σ = (Z, P) ∈ Stab(X) with\nZ(E) = − deg(E) +i rank(E),\nin which the objects of the subcategories P(φ) consist of shifts of semistable sheaves\non X, and whose heart is the category of coherent OX -modules. It follows from\nLemma 8.2 and Theorem 1.2 that there is a local homeomorphism\nZ : Stab(X) → HomZ(N (X), C)\nwhose image is some open subset of the two-dimensional vecto r space HomZ(N (X), C).\nis orientation preserving. Thus acting by an element of ˜GL+(2, R), one can assume\nthat Z(E) = − deg(E) +i rank(E), and that for some point x ∈X the skyscraper\nsheaf Ox has phase 1. Then all semistable vector bundles on X are semistable in\nσ with phase in the interval (0 , 1), and it follows quickly from this that σ is the\nstandard stability condition described in Example 5.4. □",
+      "mathematical_statement": "As in Example 5.4, there is a stability condition σ = (Z, P) ∈ Stab(X) with\nZ(E) = − deg(E) +i rank(E),\nin which the objects of the subcategories P(φ) consist of shifts of semistable sheaves\non X, and whose heart is the category of coherent OX -modules. It follows from\nLemma 8.2 and Theorem 1.2 that there is a local homeomorphism\nZ : Stab(X) → HomZ(N (X), C)\nwhose image is some open subset of the two-dimensional vecto r space HomZ(N (X), C).\nis orientation preserving. Thus acting by an element of ˜GL+(2, R), one can assume\nthat Z(E) = − deg(E) +i rank(E), and that for some point x ∈X the skyscraper\nsheaf Ox has phase 1. Then all semistable vector bundles on X are semistable in\nσ with phase in the interval (0 , 1), and it follows quickly from this that σ is the\nstandard stability condition described in Example 5.4. □",
+      "dependencies": [
+        "n0001",
+        "n0033"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X为椭圆曲线，稳定条件记为σ=(Z,P)；N(X)由秩与次数坐标表示。",
+      "source_spans": [
+        {
+          "page": 27,
+          "role": "statement",
+          "start_line": 10,
+          "end_line": 16,
+          "start_offset": 500,
+          "end_offset": 946,
+          "text": "As in Example 5.4, there is a stability condition σ = (Z, P) ∈ Stab(X) with\nZ(E) = − deg(E) +i rank(E),\nin which the objects of the subcategories P(φ) consist of shifts of semistable sheaves\non X, and whose heart is the category of coherent OX -modules. It follows from\nLemma 8.2 and Theorem 1.2 that there is a local homeomorphism\nZ : Stab(X) → HomZ(N (X), C)\nwhose image is some open subset of the two-dimensional vecto r space HomZ(N (X), C).\n"
+        },
+        {
+          "page": 28,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 6,
+          "start_offset": 51,
+          "end_offset": 433,
+          "text": "is orientation preserving. Thus acting by an element of ˜GL+(2, R), one can assume\nthat Z(E) = − deg(E) +i rank(E), and that for some point x ∈X the skyscraper\nsheaf Ox has phase 1. Then all semistable vector bundles on X are semistable in\nσ with phase in the interval (0 , 1), and it follows quickly from this that σ is the\nstandard stability condition described in Example 5.4. □\n"
+        }
+      ]
+    },
+    {
+      "id": "n0002",
+      "label": "不可分解层对象必为半稳定",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "elliptic-curve",
+      "source_text": "Proof. First note that if E is an indecomposable sheaf on X then E must be\nsemistable in any stability condition σ ∈ Stab(X) because otherwise there is a\nnontrivial triangle A → E → B with Hom D(X)(A,B ) = 0, and then Serre duality\ngives\nHom1D(X)(B,A ) = Hom D(X)(A,B )∗ = 0,\nwhich implies that E is a direct sum A ⊕B.\n",
+      "source_page": 27,
+      "source_statement": "Proof. First note that if E is an indecomposable sheaf on X then E must be\nsemistable in any stability condition σ ∈ Stab(X) because otherwise there is a\nnontrivial triangle A → E → B with Hom D(X)(A,B ) = 0, and then Serre duality\ngives\nHom1D(X)(B,A ) = Hom D(X)(A,B )∗ = 0,\nwhich implies that E is a direct sum A ⊕B.",
+      "canonical_statement": "Proof. First note that if E is an indecomposable sheaf on X then E must be\nsemistable in any stability condition σ ∈ Stab(X) because otherwise there is a\nnontrivial triangle A → E → B with Hom D(X)(A,B ) = 0, and then Serre duality\ngives\nHom1D(X)(B,A ) = Hom D(X)(A,B )∗ = 0,\nwhich implies that E is a direct sum A ⊕B.",
+      "mathematical_statement": "Proof. First note that if E is an indecomposable sheaf on X then E must be\nsemistable in any stability condition σ ∈ Stab(X) because otherwise there is a\nnontrivial triangle A → E → B with Hom D(X)(A,B ) = 0, and then Serre duality\ngives\nHom1D(X)(B,A ) = Hom D(X)(A,B )∗ = 0,\nwhich implies that E is a direct sum A ⊕B.",
+      "dependencies": [
+        "n0042"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X为椭圆曲线，σ为其导出范畴上的局部有限数值稳定条件；A、B来自假设E不半稳定时的非平凡三角。\n原文沿用的对象：n0039",
+      "source_spans": [
+        {
+          "page": 27,
+          "role": "statement",
+          "start_line": 20,
+          "end_line": 25,
+          "start_offset": 1060,
+          "end_offset": 1379,
+          "text": "Proof. First note that if E is an indecomposable sheaf on X then E must be\nsemistable in any stability condition σ ∈ Stab(X) because otherwise there is a\nnontrivial triangle A → E → B with Hom D(X)(A,B ) = 0, and then Serre duality\ngives\nHom1D(X)(B,A ) = Hom D(X)(A,B )∗ = 0,\nwhich implies that E is a direct sum A ⊕B.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0039",
+          "quote": "Proof. First note that if E is an indecomposable sheaf on X then E must be\nsemistable in any stability condition σ ∈ Stab(X) because otherwise there is a\nnontrivial triangle A → E → B with Hom D(X)(A,B ) = 0, and then Serre duality\ngives\nHom1D(X)(B,A ) = Hom D(X)(A,B )∗ = 0,\nwhich implies that E is a direct sum A ⊕B.",
+          "evidence": {
+            "page": 27,
+            "start_line": 20,
+            "end_line": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0029",
+      "label": "不可分解层对象在任意稳定条件下半稳定",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "elliptic-curve",
+      "source_text": "Take an element σ = (Z, P) ∈ Stab(X). Suppose for a contradiction that the\nimage of the central charge Z is contained in a real line in C. Since σ is locally-ﬁnite,\nthe heart A of σ must then be of ﬁnite length. If A andB are simple objects of A\nthen\nHomD(X)(A,B ) = Hom D(X)(B,A ) = 0,\nand it follows from this that χ(A,B ) = 0. But this implies that all simple objects\nof A lie on the same line in N (X), and hence that all objects of D( X) do too, which\ngives a contradiction. Thus Z, considered as a map from N (X) ⊗ R = R2 to C ∼= R2\nis an isomorphism, and it follows that the action of ˜GL+(2, R) on Stab(X) is free.\n",
+      "source_page": 27,
+      "source_statement": "Take an element σ = (Z, P) ∈ Stab(X). Suppose for a contradiction that the\nimage of the central charge Z is contained in a real line in C. Since σ is locally-ﬁnite,\nthe heart A of σ must then be of ﬁnite length. If A andB are simple objects of A\nthen\nHomD(X)(A,B ) = Hom D(X)(B,A ) = 0,\nand it follows from this that χ(A,B ) = 0. But this implies that all simple objects\nof A lie on the same line in N (X), and hence that all objects of D( X) do too, which\ngives a contradiction. Thus Z, considered as a map from N (X) ⊗ R = R2 to C ∼= R2\nis an isomorphism, and it follows that the action of ˜GL+(2, R) on Stab(X) is free.",
+      "canonical_statement": "Take an element σ = (Z, P) ∈ Stab(X). Suppose for a contradiction that the\nimage of the central charge Z is contained in a real line in C. Since σ is locally-ﬁnite,\nthe heart A of σ must then be of ﬁnite length. If A andB are simple objects of A\nthen\nHomD(X)(A,B ) = Hom D(X)(B,A ) = 0,\nand it follows from this that χ(A,B ) = 0. But this implies that all simple objects\nof A lie on the same line in N (X), and hence that all objects of D( X) do too, which\ngives a contradiction. Thus Z, considered as a map from N (X) ⊗ R = R2 to C ∼= R2\nis an isomorphism, and it follows that the action of ˜GL+(2, R) on Stab(X) is free.",
+      "mathematical_statement": "Take an element σ = (Z, P) ∈ Stab(X). Suppose for a contradiction that the\nimage of the central charge Z is contained in a real line in C. Since σ is locally-ﬁnite,\nthe heart A of σ must then be of ﬁnite length. If A andB are simple objects of A\nthen\nHomD(X)(A,B ) = Hom D(X)(B,A ) = 0,\nand it follows from this that χ(A,B ) = 0. But this implies that all simple objects\nof A lie on the same line in N (X), and hence that all objects of D( X) do too, which\ngives a contradiction. Thus Z, considered as a map from N (X) ⊗ R = R2 to C ∼= R2\nis an isomorphism, and it follows that the action of ˜GL+(2, R) on Stab(X) is free.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X为椭圆曲线，D(X)为其导出范畴，σ为任意稳定条件；E为不可分解层对象。",
+      "source_spans": [
+        {
+          "page": 27,
+          "role": "proof",
+          "start_line": 20,
+          "end_line": 25,
+          "start_offset": 1060,
+          "end_offset": 1379,
+          "text": "Proof. First note that if E is an indecomposable sheaf on X then E must be\nsemistable in any stability condition σ ∈ Stab(X) because otherwise there is a\nnontrivial triangle A → E → B with Hom D(X)(A,B ) = 0, and then Serre duality\ngives\nHom1D(X)(B,A ) = Hom D(X)(A,B )∗ = 0,\nwhich implies that E is a direct sum A ⊕B.\n"
+        },
+        {
+          "page": 27,
+          "role": "statement",
+          "start_line": 26,
+          "end_line": 34,
+          "start_offset": 1379,
+          "end_offset": 2002,
+          "text": "Take an element σ = (Z, P) ∈ Stab(X). Suppose for a contradiction that the\nimage of the central charge Z is contained in a real line in C. Since σ is locally-ﬁnite,\nthe heart A of σ must then be of ﬁnite length. If A andB are simple objects of A\nthen\nHomD(X)(A,B ) = Hom D(X)(B,A ) = 0,\nand it follows from this that χ(A,B ) = 0. But this implies that all simple objects\nof A lie on the same line in N (X), and hence that all objects of D( X) do too, which\ngives a contradiction. Thus Z, considered as a map from N (X) ⊗ R = R2 to C ∼= R2\nis an isomorphism, and it follows that the action of ˜GL+(2, R) on Stab(X) is free.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0030",
+      "label": "线丛相位确定取向并识别标准稳定条件",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "elliptic-curve",
+      "source_text": "Suppose A and B are line bundles on X with deg(A)< deg(B). Since A and B\nare indecomposable they are semistable in σ with phasesφ andψ say. The existence\nof mapsA →B andB →A[1] gives inequalitiesφ ⩽ψ ⩽φ+1, which implies that Z",
+      "source_page": 27,
+      "source_statement": "Suppose A and B are line bundles on X with deg(A)< deg(B). Since A and B\nare indecomposable they are semistable in σ with phasesφ andψ say. The existence\nof mapsA →B andB →A[1] gives inequalitiesφ ⩽ψ ⩽φ+1, which implies that Z\nis orientation preserving. Thus acting by an element of ˜GL+(2, R), one can assume\nthat Z(E) = − deg(E) +i rank(E), and that for some point x ∈X the skyscraper\nsheaf Ox has phase 1. Then all semistable vector bundles on X are semistable in\nσ with phase in the interval (0 , 1), and it follows quickly from this that σ is the\nstandard stability condition described in Example 5.4. □",
+      "canonical_statement": "Suppose A and B are line bundles on X with deg(A)< deg(B). Since A and B\nare indecomposable they are semistable in σ with phasesφ andψ say. The existence\nof mapsA →B andB →A[1] gives inequalitiesφ ⩽ψ ⩽φ+1, which implies that Z\nis orientation preserving. Thus acting by an element of ˜GL+(2, R), one can assume\nthat Z(E) = − deg(E) +i rank(E), and that for some point x ∈X the skyscraper\nsheaf Ox has phase 1. Then all semistable vector bundles on X are semistable in\nσ with phase in the interval (0 , 1), and it follows quickly from this that σ is the\nstandard stability condition described in Example 5.4. □",
+      "mathematical_statement": "Suppose A and B are line bundles on X with deg(A)< deg(B). Since A and B\nare indecomposable they are semistable in σ with phasesφ andψ say. The existence\nof mapsA →B andB →A[1] gives inequalitiesφ ⩽ψ ⩽φ+1, which implies that Z\nis orientation preserving. Thus acting by an element of ˜GL+(2, R), one can assume\nthat Z(E) = − deg(E) +i rank(E), and that for some point x ∈X the skyscraper\nsheaf Ox has phase 1. Then all semistable vector bundles on X are semistable in\nσ with phase in the interval (0 , 1), and it follows quickly from this that σ is the\nstandard stability condition described in Example 5.4. □",
+      "dependencies": [
+        "n0002",
+        "n0040"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "\\(X\\) 为椭圆曲线，\\(\\sigma=(Z,\\mathcal P)\\in\\operatorname{Stab}(X)\\)；线丛 \\(A,B\\) 满足 \\(\\deg(A)<\\deg(B)\\)。",
+      "source_spans": [
+        {
+          "page": 27,
+          "role": "statement",
+          "start_line": 35,
+          "end_line": 37,
+          "start_offset": 2002,
+          "end_offset": 2228,
+          "text": "Suppose A and B are line bundles on X with deg(A)< deg(B). Since A and B\nare indecomposable they are semistable in σ with phasesφ andψ say. The existence\nof mapsA →B andB →A[1] gives inequalitiesφ ⩽ψ ⩽φ+1, which implies that Z"
+        },
+        {
+          "page": 28,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 6,
+          "start_offset": 51,
+          "end_offset": 433,
+          "text": "is orientation preserving. Thus acting by an element of ˜GL+(2, R), one can assume\nthat Z(E) = − deg(E) +i rank(E), and that for some point x ∈X the skyscraper\nsheaf Ox has phase 1. Then all semistable vector bundles on X are semistable in\nσ with phase in the interval (0 , 1), and it follows quickly from this that σ is the\nstandard stability condition described in Example 5.4. □\n"
+        }
+      ]
+    },
+    {
+      "id": "n0031",
+      "label": "邻近稳定条件下范数等价",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "local",
+      "source_text": "Proof. First, note that for any stability condition σ = (Z, P) on D, and any real\nnumber 0 ⩽η< 12 , one has\n(∗) |U (E)|< ‖U ‖σ\ncos(πη) |Z(E)|,\nfor every 0 ⁄= E ∈ D satisfying φ+σ (E) − φ−σ (E) < η, and for all linear maps\n",
+      "source_page": 18,
+      "source_statement": "Proof. First, note that for any stability condition σ = (Z, P) on D, and any real\nnumber 0 ⩽η< 12 , one has\n(∗) |U (E)|< ‖U ‖σ\ncos(πη) |Z(E)|,\nfor every 0 ⁄= E ∈ D satisfying φ+σ (E) − φ−σ (E) < η, and for all linear maps",
+      "canonical_statement": "Proof. First, note that for any stability condition σ = (Z, P) on D, and any real\nnumber 0 ⩽η< 12 , one has\n(∗) |U (E)|< ‖U ‖σ\ncos(πη) |Z(E)|,\nfor every 0 ⁄= E ∈ D satisfying φ+σ (E) − φ−σ (E) < η, and for all linear maps",
+      "mathematical_statement": "Proof. First, note that for any stability condition σ = (Z, P) on D, and any real\nnumber 0 ⩽η< 12 , one has\n(∗) |U (E)|< ‖U ‖σ\ncos(πη) |Z(E)|,\nfor every 0 ⁄= E ∈ D satisfying φ+σ (E) − φ−σ (E) < η, and for all linear maps",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "\\(\\sigma=(Z,P)\\) 为稳定条件，\\(\\tau=(W,Q)\\in B_\\epsilon(\\sigma)\\)，其中 \\(0<\\epsilon<1/4\\)；范数及邻域按第18页定义。\n原文沿用的对象：n0043",
+      "source_spans": [
+        {
+          "page": 18,
+          "role": "context",
+          "start_line": 30,
+          "end_line": 37,
+          "start_offset": 1362,
+          "end_offset": 1805,
+          "text": "Proof. First, note that for any stability condition σ = (Z, P) on D, and any real\nnumber 0 ⩽η< 12 , one has\n(∗) |U (E)|< ‖U ‖σ\ncos(πη) |Z(E)|,\nfor every 0 ⁄= E ∈ D satisfying φ+σ (E) − φ−σ (E) < η, and for all linear maps\nU : K(D) → C. To see this, just decompose E into semistable factors A1, · · ·,A n\nin σ, apply the deﬁnition of ‖U ‖σ to each object Ai, and note that the points\nZ(Ai) ∈ C lie in a sector bounded by an angle of at most πη."
+        },
+        {
+          "page": 18,
+          "role": "statement",
+          "start_line": 30,
+          "end_line": 34,
+          "start_offset": 1362,
+          "end_offset": 1584,
+          "text": "Proof. First, note that for any stability condition σ = (Z, P) on D, and any real\nnumber 0 ⩽η< 12 , one has\n(∗) |U (E)|< ‖U ‖σ\ncos(πη) |Z(E)|,\nfor every 0 ⁄= E ∈ D satisfying φ+σ (E) − φ−σ (E) < η, and for all linear maps\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0043",
+          "quote": "Proof. First, note that for any stability condition σ = (Z, P) on D, and any real\nnumber 0 ⩽η< 12 , one has\n(∗) |U (E)|< ‖U ‖σ\ncos(πη) |Z(E)|,\nfor every 0 ⁄= E ∈ D satisfying φ+σ (E) − φ−σ (E) < η, and for all linear maps\nU : K(D) → C. To see this, just decompose E into semistable factors A1, · · ·,A n\nin σ, apply the deﬁnition of ‖U ‖σ to each object Ai, and note that the points\nZ(Ai) ∈ C lie in a sector bounded by an angle of at most πη.",
+          "evidence": {
+            "page": 18,
+            "start_line": 30,
+            "end_line": 37
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0032",
+      "label": "H类对象存在极大破坏商",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "local",
+      "source_text": "To make the induction work it is helpful to prove the existenc e of maximally\ndestabilising quotients for a larger class of objects H, namely nonzero objects E ∈ A\nwith ψ(E) < b− 3ǫ such that every nonzero strict quotient E ։ B in A satisﬁes\nψ(B) > a+ǫ. Note that if E ∈ H and E ։ E′ is a nonzero strict quotient with\nψ(E) /greaterorequalslantψ(E′) then E′ ∈ H also.\nSuppose then that E ∈ H. The key observation is that I can always assume that\nφ+(E)<ψ (E) +ǫ. Otherwise there is a strict short exact sequence\n0 − →A − →E − →E′ − →0\nwith A ∈ P (/greaterorequalslant ψ(E) + ǫ) and E′ ∈ P (< ψ(E) + ǫ). Note that ψ(A) > ψ(E) >\nψ(E′). I claim that if E′ ։ B is a maximally destabilising quotient for E′ then\nthe composite map E ։B is a maximally destabilising quotient for E. Indeed, if\nE ։ B′ is a W -semistable quotient in A with ψ(B′) ⩽ ψ(B) then ψ(B′) ⩽ ψ(E)\nand so by Lemma 7.3 one has φ+(B′)<ψ (E) +ǫ. It follows that Hom A(A,B ′) = 0\nand hence E ։B′ factors via E′. This proves the claim.\n",
+      "source_page": 23,
+      "source_statement": "To make the induction work it is helpful to prove the existenc e of maximally\ndestabilising quotients for a larger class of objects H, namely nonzero objects E ∈ A\nwith ψ(E) < b− 3ǫ such that every nonzero strict quotient E ։ B in A satisﬁes\nψ(B) > a+ǫ. Note that if E ∈ H and E ։ E′ is a nonzero strict quotient with\nψ(E) /greaterorequalslantψ(E′) then E′ ∈ H also.\nSuppose then that E ∈ H. The key observation is that I can always assume that\nφ+(E)<ψ (E) +ǫ. Otherwise there is a strict short exact sequence\n0 − →A − →E − →E′ − →0\nwith A ∈ P (/greaterorequalslant ψ(E) + ǫ) and E′ ∈ P (< ψ(E) + ǫ). Note that ψ(A) > ψ(E) >\nψ(E′). I claim that if E′ ։ B is a maximally destabilising quotient for E′ then\nthe composite map E ։B is a maximally destabilising quotient for E. Indeed, if\nE ։ B′ is a W -semistable quotient in A with ψ(B′) ⩽ ψ(B) then ψ(B′) ⩽ ψ(E)\nand so by Lemma 7.3 one has φ+(B′)<ψ (E) +ǫ. It follows that Hom A(A,B ′) = 0\nand hence E ։B′ factors via E′. This proves the claim.\nSTABILITY CONDITIONS ON TRIANGULATED CATEGORIES 24\nby A. By deﬁnition of the class H, every W -semistable strict quotient of E is also\nenveloped by A. Thus, using Lemma 7.6, the argument of Proposition 2.4 can\nbe applied as in the abelian case to show that E has a maximally destabilising\nquotient. □",
+      "canonical_statement": "To make the induction work it is helpful to prove the existenc e of maximally\ndestabilising quotients for a larger class of objects H, namely nonzero objects E ∈ A\nwith ψ(E) < b− 3ǫ such that every nonzero strict quotient E ։ B in A satisﬁes\nψ(B) > a+ǫ. Note that if E ∈ H and E ։ E′ is a nonzero strict quotient with\nψ(E) /greaterorequalslantψ(E′) then E′ ∈ H also.\nSuppose then that E ∈ H. The key observation is that I can always assume that\nφ+(E)<ψ (E) +ǫ. Otherwise there is a strict short exact sequence\n0 − →A − →E − →E′ − →0\nwith A ∈ P (/greaterorequalslant ψ(E) + ǫ) and E′ ∈ P (< ψ(E) + ǫ). Note that ψ(A) > ψ(E) >\nψ(E′). I claim that if E′ ։ B is a maximally destabilising quotient for E′ then\nthe composite map E ։B is a maximally destabilising quotient for E. Indeed, if\nE ։ B′ is a W -semistable quotient in A with ψ(B′) ⩽ ψ(B) then ψ(B′) ⩽ ψ(E)\nand so by Lemma 7.3 one has φ+(B′)<ψ (E) +ǫ. It follows that Hom A(A,B ′) = 0\nand hence E ։B′ factors via E′. This proves the claim.\nSTABILITY CONDITIONS ON TRIANGULATED CATEGORIES 24\nby A. By deﬁnition of the class H, every W -semistable strict quotient of E is also\nenveloped by A. Thus, using Lemma 7.6, the argument of Proposition 2.4 can\nbe applied as in the abelian case to show that E has a maximally destabilising\nquotient. □",
+      "mathematical_statement": "To make the induction work it is helpful to prove the existenc e of maximally\ndestabilising quotients for a larger class of objects H, namely nonzero objects E ∈ A\nwith ψ(E) < b− 3ǫ such that every nonzero strict quotient E ։ B in A satisﬁes\nψ(B) > a+ǫ. Note that if E ∈ H and E ։ E′ is a nonzero strict quotient with\nψ(E) /greaterorequalslantψ(E′) then E′ ∈ H also.\nSuppose then that E ∈ H. The key observation is that I can always assume that\nφ+(E)<ψ (E) +ǫ. Otherwise there is a strict short exact sequence\n0 − →A − →E − →E′ − →0\nwith A ∈ P (/greaterorequalslant ψ(E) + ǫ) and E′ ∈ P (< ψ(E) + ǫ). Note that ψ(A) > ψ(E) >\nψ(E′). I claim that if E′ ։ B is a maximally destabilising quotient for E′ then\nthe composite map E ։B is a maximally destabilising quotient for E. Indeed, if\nE ։ B′ is a W -semistable quotient in A with ψ(B′) ⩽ ψ(B) then ψ(B′) ⩽ ψ(E)\nand so by Lemma 7.3 one has φ+(B′)<ψ (E) +ǫ. It follows that Hom A(A,B ′) = 0\nand hence E ։B′ factors via E′. This proves the claim.\nSTABILITY CONDITIONS ON TRIANGULATED CATEGORIES 24\nby A. By deﬁnition of the class H, every W -semistable strict quotient of E is also\nenveloped by A. Thus, using Lemma 7.6, the argument of Proposition 2.4 can\nbe applied as in the abelian case to show that E has a maximally destabilising\nquotient. □",
+      "dependencies": [
+        "n0017",
+        "n0005",
+        "n0020",
+        "n0003"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "采用定理7.1的固定记号：薄子范畴 A=P((a,b))、稳定函数 W、相位 ψ，以及文中定义的 H 类对象。\n原文沿用的对象：n0034",
+      "source_spans": [
+        {
+          "page": 23,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 36,
+          "start_offset": 1548,
+          "end_offset": 2541,
+          "text": "To make the induction work it is helpful to prove the existenc e of maximally\ndestabilising quotients for a larger class of objects H, namely nonzero objects E ∈ A\nwith ψ(E) < b− 3ǫ such that every nonzero strict quotient E ։ B in A satisﬁes\nψ(B) > a+ǫ. Note that if E ∈ H and E ։ E′ is a nonzero strict quotient with\nψ(E) /greaterorequalslantψ(E′) then E′ ∈ H also.\nSuppose then that E ∈ H. The key observation is that I can always assume that\nφ+(E)<ψ (E) +ǫ. Otherwise there is a strict short exact sequence\n0 − →A − →E − →E′ − →0\nwith A ∈ P (/greaterorequalslant ψ(E) + ǫ) and E′ ∈ P (< ψ(E) + ǫ). Note that ψ(A) > ψ(E) >\nψ(E′). I claim that if E′ ։ B is a maximally destabilising quotient for E′ then\nthe composite map E ։B is a maximally destabilising quotient for E. Indeed, if\nE ։ B′ is a W -semistable quotient in A with ψ(B′) ⩽ ψ(B) then ψ(B′) ⩽ ψ(E)\nand so by Lemma 7.3 one has φ+(B′)<ψ (E) +ǫ. It follows that Hom A(A,B ′) = 0\nand hence E ։B′ factors via E′. This proves the claim.\n"
+        },
+        {
+          "page": 24,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 5,
+          "start_offset": 0,
+          "end_offset": 301,
+          "text": "STABILITY CONDITIONS ON TRIANGULATED CATEGORIES 24\nby A. By deﬁnition of the class H, every W -semistable strict quotient of E is also\nenveloped by A. Thus, using Lemma 7.6, the argument of Proposition 2.4 can\nbe applied as in the abelian case to show that E has a maximally destabilising\nquotient. □\n"
+        },
+        {
+          "page": 23,
+          "role": "context",
+          "start_line": 28,
+          "end_line": 36,
+          "start_offset": 1915,
+          "end_offset": 2541,
+          "text": "Suppose then that E ∈ H. The key observation is that I can always assume that\nφ+(E)<ψ (E) +ǫ. Otherwise there is a strict short exact sequence\n0 − →A − →E − →E′ − →0\nwith A ∈ P (/greaterorequalslant ψ(E) + ǫ) and E′ ∈ P (< ψ(E) + ǫ). Note that ψ(A) > ψ(E) >\nψ(E′). I claim that if E′ ։ B is a maximally destabilising quotient for E′ then\nthe composite map E ։B is a maximally destabilising quotient for E. Indeed, if\nE ։ B′ is a W -semistable quotient in A with ψ(B′) ⩽ ψ(B) then ψ(B′) ⩽ ψ(E)\nand so by Lemma 7.3 one has φ+(B′)<ψ (E) +ǫ. It follows that Hom A(A,B ′) = 0\nand hence E ։B′ factors via E′. This proves the claim.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0034",
+          "quote": "Suppose then that E ∈ H. The key observation is that I can always assume that\nφ+(E)<ψ (E) +ǫ. Otherwise there is a strict short exact sequence\n0 − →A − →E − →E′ − →0\nwith A ∈ P (/greaterorequalslant ψ(E) + ǫ) and E′ ∈ P (< ψ(E) + ǫ). Note that ψ(A) > ψ(E) >\nψ(E′). I claim that if E′ ։ B is a maximally destabilising quotient for E′ then\nthe composite map E ։B is a maximally destabilising quotient for E. Indeed, if\nE ։ B′ is a W -semistable quotient in A with ψ(B′) ⩽ ψ(B) then ψ(B′) ⩽ ψ(E)\nand so by Lemma 7.3 one has φ+(B′)<ψ (E) +ǫ. It follows that Hom A(A,B ′) = 0\nand hence E ։B′ factors via E′. This proves the claim.",
+          "evidence": {
+            "page": 23,
+            "start_line": 28,
+            "end_line": 36
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0034",
+      "label": "包络对象",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "薄子范畴",
+      "source_text": "Deﬁnition 7.4. Suppose A = P((a,b )) is a thin subcategory of D. A nonzero\nobject E ∈ A is said to be enveloped by A if a +ǫ ⩽ψ(E) ⩽b −ǫ.\n",
+      "source_page": 21,
+      "source_statement": "Deﬁnition 7.4. Suppose A = P((a,b )) is a thin subcategory of D. A nonzero\nobject E ∈ A is said to be enveloped by A if a +ǫ ⩽ψ(E) ⩽b −ǫ.",
+      "canonical_statement": "Deﬁnition 7.4. Suppose A = P((a,b )) is a thin subcategory of D. A nonzero\nobject E ∈ A is said to be enveloped by A if a +ǫ ⩽ψ(E) ⩽b −ǫ.",
+      "mathematical_statement": "Deﬁnition 7.4. Suppose A = P((a,b )) is a thin subcategory of D. A nonzero\nobject E ∈ A is said to be enveloped by A if a +ǫ ⩽ψ(E) ⩽b −ǫ.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "A=P((a,b)) 是 D 的薄子范畴；ψ(E) 表示相位，ε 为文中已使用的正数。",
+      "source_spans": [
+        {
+          "page": 21,
+          "role": "statement",
+          "start_line": 11,
+          "end_line": 12,
+          "start_offset": 614,
+          "end_offset": 752,
+          "text": "Deﬁnition 7.4. Suppose A = P((a,b )) is a thin subcategory of D. A nonzero\nobject E ∈ A is said to be enveloped by A if a +ǫ ⩽ψ(E) ⩽b −ǫ.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0039",
+      "label": "切片的定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Taking Lemma 3.2 as a guide, one can now replace the integers kj with real\nnumbersφj to give the notion of a slicing. This is the key ingredient in t he deﬁnition\nof a stability condition on a triangulated category. Some ex plicit examples will be\ngiven in Section 5.\nDeﬁnition 3.3. A slicing P of a triangulated category D consists of full additive\nsubcategories P(φ) ⊂ D for each φ ∈ R satisfying the following axioms:\n(a) for all φ ∈ R, P(φ + 1) = P(φ)[1],\n(b) if φ1 >φ 2 and Aj ∈ P (φj ) then Hom D(A1,A 2) = 0,\n(c) for each nonzero object E ∈ D there is a ﬁnite sequence of real numbers\nφ1 >φ 2> · · ·>φ n\nand a collection of triangles\n",
+      "source_page": 10,
+      "source_statement": "Taking Lemma 3.2 as a guide, one can now replace the integers kj with real\nnumbersφj to give the notion of a slicing. This is the key ingredient in t he deﬁnition\nof a stability condition on a triangulated category. Some ex plicit examples will be\ngiven in Section 5.\nDeﬁnition 3.3. A slicing P of a triangulated category D consists of full additive\nsubcategories P(φ) ⊂ D for each φ ∈ R satisfying the following axioms:\n(a) for all φ ∈ R, P(φ + 1) = P(φ)[1],\n(b) if φ1 >φ 2 and Aj ∈ P (φj ) then Hom D(A1,A 2) = 0,\n(c) for each nonzero object E ∈ D there is a ﬁnite sequence of real numbers\nφ1 >φ 2> · · ·>φ n\nand a collection of triangles\nSTABILITY CONDITIONS ON TRIANGULATED CATEGORIES 11\nFor any interval I ⊂ R, deﬁne P(I) to be the extension-closed subcategory of",
+      "canonical_statement": "Taking Lemma 3.2 as a guide, one can now replace the integers kj with real\nnumbersφj to give the notion of a slicing. This is the key ingredient in t he deﬁnition\nof a stability condition on a triangulated category. Some ex plicit examples will be\ngiven in Section 5.\nDeﬁnition 3.3. A slicing P of a triangulated category D consists of full additive\nsubcategories P(φ) ⊂ D for each φ ∈ R satisfying the following axioms:\n(a) for all φ ∈ R, P(φ + 1) = P(φ)[1],\n(b) if φ1 >φ 2 and Aj ∈ P (φj ) then Hom D(A1,A 2) = 0,\n(c) for each nonzero object E ∈ D there is a ﬁnite sequence of real numbers\nφ1 >φ 2> · · ·>φ n\nand a collection of triangles\nSTABILITY CONDITIONS ON TRIANGULATED CATEGORIES 11\nFor any interval I ⊂ R, deﬁne P(I) to be the extension-closed subcategory of",
+      "mathematical_statement": "Taking Lemma 3.2 as a guide, one can now replace the integers kj with real\nnumbersφj to give the notion of a slicing. This is the key ingredient in t he deﬁnition\nof a stability condition on a triangulated category. Some ex plicit examples will be\ngiven in Section 5.\nDeﬁnition 3.3. A slicing P of a triangulated category D consists of full additive\nsubcategories P(φ) ⊂ D for each φ ∈ R satisfying the following axioms:\n(a) for all φ ∈ R, P(φ + 1) = P(φ)[1],\n(b) if φ1 >φ 2 and Aj ∈ P (φj ) then Hom D(A1,A 2) = 0,\n(c) for each nonzero object E ∈ D there is a ﬁnite sequence of real numbers\nφ1 >φ 2> · · ·>φ n\nand a collection of triangles\nSTABILITY CONDITIONS ON TRIANGULATED CATEGORIES 11\nFor any interval I ⊂ R, deﬁne P(I) to be the extension-closed subcategory of",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "三角范畴 D；各 P(φ) 为 D 的满加性子范畴，φ∈R。",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 24,
+          "end_line": 34,
+          "start_offset": 713,
+          "end_offset": 1354,
+          "text": "Taking Lemma 3.2 as a guide, one can now replace the integers kj with real\nnumbersφj to give the notion of a slicing. This is the key ingredient in t he deﬁnition\nof a stability condition on a triangulated category. Some ex plicit examples will be\ngiven in Section 5.\nDeﬁnition 3.3. A slicing P of a triangulated category D consists of full additive\nsubcategories P(φ) ⊂ D for each φ ∈ R satisfying the following axioms:\n(a) for all φ ∈ R, P(φ + 1) = P(φ)[1],\n(b) if φ1 >φ 2 and Aj ∈ P (φj ) then Hom D(A1,A 2) = 0,\n(c) for each nonzero object E ∈ D there is a ﬁnite sequence of real numbers\nφ1 >φ 2> · · ·>φ n\nand a collection of triangles\n"
+        },
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 2,
+          "start_offset": 0,
+          "end_offset": 128,
+          "text": "STABILITY CONDITIONS ON TRIANGULATED CATEGORIES 11\nFor any interval I ⊂ R, deﬁne P(I) to be the extension-closed subcategory of\n"
+        }
+      ]
+    },
+    {
+      "id": "n0041",
+      "label": "区间对应的扩张闭子范畴",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "D generated by the subcategories P(φ) for φ ∈ I. Thus, for example, the full\nsubcategory P((a,b )) consists of the zero objects of D together with those objects\n0 ⁄=E ∈ D which satisfy a<φ −(E) ⩽φ+(E)<b .\n",
+      "source_page": 11,
+      "source_statement": "D generated by the subcategories P(φ) for φ ∈ I. Thus, for example, the full\nsubcategory P((a,b )) consists of the zero objects of D together with those objects\n0 ⁄=E ∈ D which satisfy a<φ −(E) ⩽φ+(E)<b .",
+      "canonical_statement": "D generated by the subcategories P(φ) for φ ∈ I. Thus, for example, the full\nsubcategory P((a,b )) consists of the zero objects of D together with those objects\n0 ⁄=E ∈ D which satisfy a<φ −(E) ⩽φ+(E)<b .",
+      "mathematical_statement": "D generated by the subcategories P(φ) for φ ∈ I. Thus, for example, the full\nsubcategory P((a,b )) consists of the zero objects of D together with those objects\n0 ⁄=E ∈ D which satisfy a<φ −(E) ⩽φ+(E)<b .",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "\\(\\mathcal D\\) 为带切片 \\(\\mathcal P\\) 的三角范畴；\\(\\mathcal P(\\phi)\\) 表示相位为 \\(\\phi\\) 的子范畴。",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 3,
+          "end_line": 5,
+          "start_offset": 128,
+          "end_offset": 333,
+          "text": "D generated by the subcategories P(φ) for φ ∈ I. Thus, for example, the full\nsubcategory P((a,b )) consists of the zero objects of D together with those objects\n0 ⁄=E ∈ D which satisfy a<φ −(E) ⩽φ+(E)<b .\n"
+        }
+      ]
+    },
+    {
+      "id": "n0042",
+      "label": "Serre 对偶给出的正交性",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "elliptic-curve",
+      "source_text": "nontrivial triangle A → E → B with Hom D(X)(A,B ) = 0, and then Serre duality\ngives\nHom1D(X)(B,A ) = Hom D(X)(A,B )∗ = 0,\n",
+      "source_page": 27,
+      "source_statement": "nontrivial triangle A → E → B with Hom D(X)(A,B ) = 0, and then Serre duality\ngives\nHom1D(X)(B,A ) = Hom D(X)(A,B )∗ = 0,",
+      "canonical_statement": "nontrivial triangle A → E → B with Hom D(X)(A,B ) = 0, and then Serre duality\ngives\nHom1D(X)(B,A ) = Hom D(X)(A,B )∗ = 0,",
+      "mathematical_statement": "nontrivial triangle A → E → B with Hom D(X)(A,B ) = 0, and then Serre duality\ngives\nHom1D(X)(B,A ) = Hom D(X)(A,B )∗ = 0,",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "\\(X\\) 为椭圆曲线，\\(D(X)\\) 为其导出范畴；\\(A\\to E\\to B\\) 是证明中假设存在的非平凡三角。",
+      "source_spans": [
+        {
+          "page": 27,
+          "role": "proof",
+          "start_line": 20,
+          "end_line": 25,
+          "start_offset": 1060,
+          "end_offset": 1379,
+          "text": "Proof. First note that if E is an indecomposable sheaf on X then E must be\nsemistable in any stability condition σ ∈ Stab(X) because otherwise there is a\nnontrivial triangle A → E → B with Hom D(X)(A,B ) = 0, and then Serre duality\ngives\nHom1D(X)(B,A ) = Hom D(X)(A,B )∗ = 0,\nwhich implies that E is a direct sum A ⊕B.\n"
+        },
+        {
+          "page": 27,
+          "role": "statement",
+          "start_line": 22,
+          "end_line": 24,
+          "start_offset": 1214,
+          "end_offset": 1336,
+          "text": "nontrivial triangle A → E → B with Hom D(X)(A,B ) = 0, and then Serre duality\ngives\nHom1D(X)(B,A ) = Hom D(X)(A,B )∗ = 0,\n"
+        }
+      ]
+    },
+    {
+      "id": "n0043",
+      "label": "稳定条件空间的局部邻域与范数",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "For each σ = (Z, P) ∈ Stab(D), deﬁne a function\n‖ · ‖σ : Hom Z(K(D), C) → [0, ∞]\nby sending a linear map U : K(D) ⊗ C → C to\n‖U ‖σ = sup\n{ |U (E)|\n|Z(E)| :E semistable in σ\n}\n.\nNote that ‖ · ‖ σ has all the properties of a norm on the complex vector space\nHomZ(K(D), C), except that it may not be ﬁnite.\nFor each real number ǫ ∈ (0, 14 ), deﬁne a subset\nBǫ(σ) = {τ = (W, Q) : ‖W −Z‖σ < sin(πǫ) and d(P, Q)<ǫ } ⊂ Stab(D).\n",
+      "source_page": 18,
+      "source_statement": "For each σ = (Z, P) ∈ Stab(D), deﬁne a function\n‖ · ‖σ : Hom Z(K(D), C) → [0, ∞]\nby sending a linear map U : K(D) ⊗ C → C to\n‖U ‖σ = sup\n{ |U (E)|\n|Z(E)| :E semistable in σ\n}\n.\nNote that ‖ · ‖ σ has all the properties of a norm on the complex vector space\nHomZ(K(D), C), except that it may not be ﬁnite.\nFor each real number ǫ ∈ (0, 14 ), deﬁne a subset\nBǫ(σ) = {τ = (W, Q) : ‖W −Z‖σ < sin(πǫ) and d(P, Q)<ǫ } ⊂ Stab(D).",
+      "canonical_statement": "For each σ = (Z, P) ∈ Stab(D), deﬁne a function\n‖ · ‖σ : Hom Z(K(D), C) → [0, ∞]\nby sending a linear map U : K(D) ⊗ C → C to\n‖U ‖σ = sup\n{ |U (E)|\n|Z(E)| :E semistable in σ\n}\n.\nNote that ‖ · ‖ σ has all the properties of a norm on the complex vector space\nHomZ(K(D), C), except that it may not be ﬁnite.\nFor each real number ǫ ∈ (0, 14 ), deﬁne a subset\nBǫ(σ) = {τ = (W, Q) : ‖W −Z‖σ < sin(πǫ) and d(P, Q)<ǫ } ⊂ Stab(D).",
+      "mathematical_statement": "For each σ = (Z, P) ∈ Stab(D), deﬁne a function\n‖ · ‖σ : Hom Z(K(D), C) → [0, ∞]\nby sending a linear map U : K(D) ⊗ C → C to\n‖U ‖σ = sup\n{ |U (E)|\n|Z(E)| :E semistable in σ\n}\n.\nNote that ‖ · ‖ σ has all the properties of a norm on the complex vector space\nHomZ(K(D), C), except that it may not be ﬁnite.\nFor each real number ǫ ∈ (0, 14 ), deﬁne a subset\nBǫ(σ) = {τ = (W, Q) : ‖W −Z‖σ < sin(πǫ) and d(P, Q)<ǫ } ⊂ Stab(D).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "σ=(Z,P)∈Stab(D)，U∈Hom_Z(K(D)⊗C,C)，ε∈(0,1/4)。",
+      "source_spans": [
+        {
+          "page": 18,
+          "role": "statement",
+          "start_line": 8,
+          "end_line": 19,
+          "start_offset": 379,
+          "end_offset": 800,
+          "text": "For each σ = (Z, P) ∈ Stab(D), deﬁne a function\n‖ · ‖σ : Hom Z(K(D), C) → [0, ∞]\nby sending a linear map U : K(D) ⊗ C → C to\n‖U ‖σ = sup\n{ |U (E)|\n|Z(E)| :E semistable in σ\n}\n.\nNote that ‖ · ‖ σ has all the properties of a norm on the complex vector space\nHomZ(K(D), C), except that it may not be ﬁnite.\nFor each real number ǫ ∈ (0, 14 ), deﬁne a subset\nBǫ(σ) = {τ = (W, Q) : ‖W −Z‖σ < sin(πǫ) and d(P, Q)<ǫ } ⊂ Stab(D).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0044",
+      "label": "阿贝尔范畴上的稳定函数",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Deﬁnition 2.1. A stability function on an abelian category A is a group homo-\nmorphism Z : K(A) → C such that for all 0 ⁄= E ∈ A the complex number Z(E)\nlies in the strict upper half-plane H = {r exp(iπφ) : r> 0 and 0 <φ ⩽ 1} ⊂ C.\nGiven a stability function Z : K(A) → C, the phase of an object 0 ⁄= E ∈ A is\ndeﬁned to be\nφ(E) = (1/π) argZ(E) ∈ (0, 1].\n",
+      "source_page": 6,
+      "source_statement": "Deﬁnition 2.1. A stability function on an abelian category A is a group homo-\nmorphism Z : K(A) → C such that for all 0 ⁄= E ∈ A the complex number Z(E)\nlies in the strict upper half-plane H = {r exp(iπφ) : r> 0 and 0 <φ ⩽ 1} ⊂ C.\nGiven a stability function Z : K(A) → C, the phase of an object 0 ⁄= E ∈ A is\ndeﬁned to be\nφ(E) = (1/π) argZ(E) ∈ (0, 1].",
+      "canonical_statement": "Deﬁnition 2.1. A stability function on an abelian category A is a group homo-\nmorphism Z : K(A) → C such that for all 0 ⁄= E ∈ A the complex number Z(E)\nlies in the strict upper half-plane H = {r exp(iπφ) : r> 0 and 0 <φ ⩽ 1} ⊂ C.\nGiven a stability function Z : K(A) → C, the phase of an object 0 ⁄= E ∈ A is\ndeﬁned to be\nφ(E) = (1/π) argZ(E) ∈ (0, 1].",
+      "mathematical_statement": "Deﬁnition 2.1. A stability function on an abelian category A is a group homo-\nmorphism Z : K(A) → C such that for all 0 ⁄= E ∈ A the complex number Z(E)\nlies in the strict upper half-plane H = {r exp(iπφ) : r> 0 and 0 <φ ⩽ 1} ⊂ C.\nGiven a stability function Z : K(A) → C, the phase of an object 0 ⁄= E ∈ A is\ndeﬁned to be\nφ(E) = (1/π) argZ(E) ∈ (0, 1].",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "阿贝尔范畴 A；非零对象 E 的像 Z(E) 位于 H={r exp(iπφ): r>0, 0<φ≤1}。",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 29,
+          "end_line": 34,
+          "start_offset": 1826,
+          "end_offset": 2179,
+          "text": "Deﬁnition 2.1. A stability function on an abelian category A is a group homo-\nmorphism Z : K(A) → C such that for all 0 ⁄= E ∈ A the complex number Z(E)\nlies in the strict upper half-plane H = {r exp(iπφ) : r> 0 and 0 <φ ⩽ 1} ⊂ C.\nGiven a stability function Z : K(A) → C, the phase of an object 0 ⁄= E ∈ A is\ndeﬁned to be\nφ(E) = (1/π) argZ(E) ∈ (0, 1].\n"
+        }
+      ]
+    },
+    {
+      "id": "n0045",
+      "label": "半稳定对象的定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Deﬁnition 2.2. Let Z : K(A) → C be a stability function on an abelian category\nA. An object 0 ⁄= E ∈ A is said to be semistable (with respect to Z) if every\nsubobject 0 ⁄=A ⊂E satisﬁes φ(A) ⩽φ(E).\n",
+      "source_page": 7,
+      "source_statement": "Deﬁnition 2.2. Let Z : K(A) → C be a stability function on an abelian category\nA. An object 0 ⁄= E ∈ A is said to be semistable (with respect to Z) if every\nsubobject 0 ⁄=A ⊂E satisﬁes φ(A) ⩽φ(E).",
+      "canonical_statement": "Deﬁnition 2.2. Let Z : K(A) → C be a stability function on an abelian category\nA. An object 0 ⁄= E ∈ A is said to be semistable (with respect to Z) if every\nsubobject 0 ⁄=A ⊂E satisﬁes φ(A) ⩽φ(E).",
+      "mathematical_statement": "Deﬁnition 2.2. Let Z : K(A) → C be a stability function on an abelian category\nA. An object 0 ⁄= E ∈ A is said to be semistable (with respect to Z) if every\nsubobject 0 ⁄=A ⊂E satisﬁes φ(A) ⩽φ(E).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "Z:K(A)→C是阿贝尔范畴A上的稳定函数；φ为其相位。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 4,
+          "start_offset": 50,
+          "end_offset": 247,
+          "text": "Deﬁnition 2.2. Let Z : K(A) → C be a stability function on an abelian category\nA. An object 0 ⁄= E ∈ A is said to be semistable (with respect to Z) if every\nsubobject 0 ⁄=A ⊂E satisﬁes φ(A) ⩽φ(E).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0046",
+      "label": "Harder–Narasimhan 过滤",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Deﬁnition 2.3. Let Z : K(A) → C be a stability function on an abelian category\nA. A Harder-Narasimhan ﬁltration of an object 0 ⁄= E ∈ A is a ﬁnite chain of\nsubobjects\n0 = E0 ⊂E1 ⊂ · · · ⊂ En−1 ⊂En =E\nwhose factors Fj =Ej/Ej−1 are semistable objects of A with\nφ(F1)>φ (F2)> · · ·>φ (Fn).\nThe stability function Z is said to have the Harder-Narasimhan property if every\nnonzero object of A has a Harder-Narasimhan ﬁltration.\n",
+      "source_page": 7,
+      "source_statement": "Deﬁnition 2.3. Let Z : K(A) → C be a stability function on an abelian category\nA. A Harder-Narasimhan ﬁltration of an object 0 ⁄= E ∈ A is a ﬁnite chain of\nsubobjects\n0 = E0 ⊂E1 ⊂ · · · ⊂ En−1 ⊂En =E\nwhose factors Fj =Ej/Ej−1 are semistable objects of A with\nφ(F1)>φ (F2)> · · ·>φ (Fn).\nThe stability function Z is said to have the Harder-Narasimhan property if every\nnonzero object of A has a Harder-Narasimhan ﬁltration.",
+      "canonical_statement": "Deﬁnition 2.3. Let Z : K(A) → C be a stability function on an abelian category\nA. A Harder-Narasimhan ﬁltration of an object 0 ⁄= E ∈ A is a ﬁnite chain of\nsubobjects\n0 = E0 ⊂E1 ⊂ · · · ⊂ En−1 ⊂En =E\nwhose factors Fj =Ej/Ej−1 are semistable objects of A with\nφ(F1)>φ (F2)> · · ·>φ (Fn).\nThe stability function Z is said to have the Harder-Narasimhan property if every\nnonzero object of A has a Harder-Narasimhan ﬁltration.",
+      "mathematical_statement": "Deﬁnition 2.3. Let Z : K(A) → C be a stability function on an abelian category\nA. A Harder-Narasimhan ﬁltration of an object 0 ⁄= E ∈ A is a ﬁnite chain of\nsubobjects\n0 = E0 ⊂E1 ⊂ · · · ⊂ En−1 ⊂En =E\nwhose factors Fj =Ej/Ej−1 are semistable objects of A with\nφ(F1)>φ (F2)> · · ·>φ (Fn).\nThe stability function Z is said to have the Harder-Narasimhan property if every\nnonzero object of A has a Harder-Narasimhan ﬁltration.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "阿贝尔范畴 \\(\\mathcal A\\) 上的稳定函数 \\(Z:K(\\mathcal A)\\to\\mathbb C\\)；非零对象的过滤因子为半稳定对象，且相位严格递减。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 10,
+          "end_line": 17,
+          "start_offset": 588,
+          "end_offset": 1011,
+          "text": "Deﬁnition 2.3. Let Z : K(A) → C be a stability function on an abelian category\nA. A Harder-Narasimhan ﬁltration of an object 0 ⁄= E ∈ A is a ﬁnite chain of\nsubobjects\n0 = E0 ⊂E1 ⊂ · · · ⊂ En−1 ⊂En =E\nwhose factors Fj =Ej/Ej−1 are semistable objects of A with\nφ(F1)>φ (F2)> · · ·>φ (Fn).\nThe stability function Z is said to have the Harder-Narasimhan property if every\nnonzero object of A has a Harder-Narasimhan ﬁltration.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0047",
+      "label": "稳定条件的定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Deﬁnition 5.1. A stability condition σ = (Z, P) on a triangulated category D\nconsists of a group homomorphism Z : K(D) → C and a slicing P of D such that if\n0 ⁄=E ∈ P (φ) then Z(E) = m(E) exp(iπφ) for some m(E) ∈ R>0.\nThe linear map Z : K(D) → C will be referred to as the central charge of the\nstability condition. The following Lemma shows that each ca tegory P(φ) is abelian.\nThe nonzero objects of P(φ) are said to be semistable inσ of phaseφ, and the simple\nobjects of P(φ) are said to be stable.\n",
+      "source_page": 15,
+      "source_statement": "Deﬁnition 5.1. A stability condition σ = (Z, P) on a triangulated category D\nconsists of a group homomorphism Z : K(D) → C and a slicing P of D such that if\n0 ⁄=E ∈ P (φ) then Z(E) = m(E) exp(iπφ) for some m(E) ∈ R>0.\nThe linear map Z : K(D) → C will be referred to as the central charge of the\nstability condition. The following Lemma shows that each ca tegory P(φ) is abelian.\nThe nonzero objects of P(φ) are said to be semistable inσ of phaseφ, and the simple\nobjects of P(φ) are said to be stable.",
+      "canonical_statement": "Deﬁnition 5.1. A stability condition σ = (Z, P) on a triangulated category D\nconsists of a group homomorphism Z : K(D) → C and a slicing P of D such that if\n0 ⁄=E ∈ P (φ) then Z(E) = m(E) exp(iπφ) for some m(E) ∈ R>0.\nThe linear map Z : K(D) → C will be referred to as the central charge of the\nstability condition. The following Lemma shows that each ca tegory P(φ) is abelian.\nThe nonzero objects of P(φ) are said to be semistable inσ of phaseφ, and the simple\nobjects of P(φ) are said to be stable.",
+      "mathematical_statement": "Deﬁnition 5.1. A stability condition σ = (Z, P) on a triangulated category D\nconsists of a group homomorphism Z : K(D) → C and a slicing P of D such that if\n0 ⁄=E ∈ P (φ) then Z(E) = m(E) exp(iπφ) for some m(E) ∈ R>0.\nThe linear map Z : K(D) → C will be referred to as the central charge of the\nstability condition. The following Lemma shows that each ca tegory P(φ) is abelian.\nThe nonzero objects of P(φ) are said to be semistable inσ of phaseφ, and the simple\nobjects of P(φ) are said to be stable.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "三角范畴D及其Grothendieck群K(D)；切片P。",
+      "source_spans": [
+        {
+          "page": 15,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 8,
+          "start_offset": 51,
+          "end_offset": 553,
+          "text": "Deﬁnition 5.1. A stability condition σ = (Z, P) on a triangulated category D\nconsists of a group homomorphism Z : K(D) → C and a slicing P of D such that if\n0 ⁄=E ∈ P (φ) then Z(E) = m(E) exp(iπφ) for some m(E) ∈ R>0.\nThe linear map Z : K(D) → C will be referred to as the central charge of the\nstability condition. The following Lemma shows that each ca tegory P(φ) is abelian.\nThe nonzero objects of P(φ) are said to be semistable inσ of phaseφ, and the simple\nobjects of P(φ) are said to be stable.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0048",
+      "label": "切片空间上的广义度量",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "The ﬁrst observation to be made is that the function\nd(P, Q) = sup\n0⁄=E∈D\n{\n|φ−P (E) −φ−Q(E)|, |φ+P (E) −φ+Q(E)|\n}\n∈ [0, ∞]\ndeﬁnes a generalised metric 2 on Slice( D). To check this one just needs to note that\nif d(P, Q) = 0 then every nonzero object of P(φ) is also an object of Q(φ) so that\nP = Q. The following Lemma gives another way of writing this metri c.\n",
+      "source_page": 17,
+      "source_statement": "The ﬁrst observation to be made is that the function\nd(P, Q) = sup\n0⁄=E∈D\n{\n|φ−P (E) −φ−Q(E)|, |φ+P (E) −φ+Q(E)|\n}\n∈ [0, ∞]\ndeﬁnes a generalised metric 2 on Slice( D). To check this one just needs to note that\nif d(P, Q) = 0 then every nonzero object of P(φ) is also an object of Q(φ) so that\nP = Q. The following Lemma gives another way of writing this metri c.",
+      "canonical_statement": "The ﬁrst observation to be made is that the function\nd(P, Q) = sup\n0⁄=E∈D\n{\n|φ−P (E) −φ−Q(E)|, |φ+P (E) −φ+Q(E)|\n}\n∈ [0, ∞]\ndeﬁnes a generalised metric 2 on Slice( D). To check this one just needs to note that\nif d(P, Q) = 0 then every nonzero object of P(φ) is also an object of Q(φ) so that\nP = Q. The following Lemma gives another way of writing this metri c.",
+      "mathematical_statement": "The ﬁrst observation to be made is that the function\nd(P, Q) = sup\n0⁄=E∈D\n{\n|φ−P (E) −φ−Q(E)|, |φ+P (E) −φ+Q(E)|\n}\n∈ [0, ∞]\ndeﬁnes a generalised metric 2 on Slice( D). To check this one just needs to note that\nif d(P, Q) = 0 then every nonzero object of P(φ) is also an object of Q(φ) so that\nP = Q. The following Lemma gives another way of writing this metri c.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "D 为三角范畴，P、Q 为其切片；d 的定义取所有非零对象 E 上相位端点差的上确界。\n原文沿用的对象：n0039",
+      "source_spans": [
+        {
+          "page": 17,
+          "role": "proof",
+          "start_line": 25,
+          "end_line": 27,
+          "start_offset": 1330,
+          "end_offset": 1569,
+          "text": "deﬁnes a generalised metric 2 on Slice( D). To check this one just needs to note that\nif d(P, Q) = 0 then every nonzero object of P(φ) is also an object of Q(φ) so that\nP = Q. The following Lemma gives another way of writing this metri c.\n"
+        },
+        {
+          "page": 17,
+          "role": "statement",
+          "start_line": 18,
+          "end_line": 27,
+          "start_offset": 1206,
+          "end_offset": 1569,
+          "text": "The ﬁrst observation to be made is that the function\nd(P, Q) = sup\n0⁄=E∈D\n{\n|φ−P (E) −φ−Q(E)|, |φ+P (E) −φ+Q(E)|\n}\n∈ [0, ∞]\ndeﬁnes a generalised metric 2 on Slice( D). To check this one just needs to note that\nif d(P, Q) = 0 then every nonzero object of P(φ) is also an object of Q(φ) so that\nP = Q. The following Lemma gives another way of writing this metri c.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0039",
+          "quote": "The ﬁrst observation to be made is that the function\nd(P, Q) = sup\n0⁄=E∈D\n{\n|φ−P (E) −φ−Q(E)|, |φ+P (E) −φ+Q(E)|\n}\n∈ [0, ∞]\ndeﬁnes a generalised metric 2 on Slice( D). To check this one just needs to note that\nif d(P, Q) = 0 then every nonzero object of P(φ) is also an object of Q(φ) so that\nP = Q. The following Lemma gives another way of writing this metri c.",
+          "evidence": {
+            "page": 17,
+            "start_line": 18,
+            "end_line": 27
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0049",
+      "label": "切片上的广义度量",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "The ﬁrst observation to be made is that the function\nd(P, Q) = sup\n0⁄=E∈D\n{\n|φ−P (E) −φ−Q(E)|, |φ+P (E) −φ+Q(E)|\n}\n∈ [0, ∞]\ndeﬁnes a generalised metric 2 on Slice( D). To check this one just needs to note that\nif d(P, Q) = 0 then every nonzero object of P(φ) is also an object of Q(φ) so that\nP = Q. The following Lemma gives another way of writing this metri c.\n",
+      "source_page": 17,
+      "source_statement": "The ﬁrst observation to be made is that the function\nd(P, Q) = sup\n0⁄=E∈D\n{\n|φ−P (E) −φ−Q(E)|, |φ+P (E) −φ+Q(E)|\n}\n∈ [0, ∞]\ndeﬁnes a generalised metric 2 on Slice( D). To check this one just needs to note that\nif d(P, Q) = 0 then every nonzero object of P(φ) is also an object of Q(φ) so that\nP = Q. The following Lemma gives another way of writing this metri c.",
+      "canonical_statement": "The ﬁrst observation to be made is that the function\nd(P, Q) = sup\n0⁄=E∈D\n{\n|φ−P (E) −φ−Q(E)|, |φ+P (E) −φ+Q(E)|\n}\n∈ [0, ∞]\ndeﬁnes a generalised metric 2 on Slice( D). To check this one just needs to note that\nif d(P, Q) = 0 then every nonzero object of P(φ) is also an object of Q(φ) so that\nP = Q. The following Lemma gives another way of writing this metri c.",
+      "mathematical_statement": "The ﬁrst observation to be made is that the function\nd(P, Q) = sup\n0⁄=E∈D\n{\n|φ−P (E) −φ−Q(E)|, |φ+P (E) −φ+Q(E)|\n}\n∈ [0, ∞]\ndeﬁnes a generalised metric 2 on Slice( D). To check this one just needs to note that\nif d(P, Q) = 0 then every nonzero object of P(φ) is also an object of Q(φ) so that\nP = Q. The following Lemma gives another way of writing this metri c.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "D 为三角范畴，Slice(D) 为其局部有限切片集合；P、Q 为切片。",
+      "source_spans": [
+        {
+          "page": 17,
+          "role": "proof",
+          "start_line": 25,
+          "end_line": 27,
+          "start_offset": 1330,
+          "end_offset": 1569,
+          "text": "deﬁnes a generalised metric 2 on Slice( D). To check this one just needs to note that\nif d(P, Q) = 0 then every nonzero object of P(φ) is also an object of Q(φ) so that\nP = Q. The following Lemma gives another way of writing this metri c.\n"
+        },
+        {
+          "page": 17,
+          "role": "statement",
+          "start_line": 18,
+          "end_line": 27,
+          "start_offset": 1206,
+          "end_offset": 1569,
+          "text": "The ﬁrst observation to be made is that the function\nd(P, Q) = sup\n0⁄=E∈D\n{\n|φ−P (E) −φ−Q(E)|, |φ+P (E) −φ+Q(E)|\n}\n∈ [0, ∞]\ndeﬁnes a generalised metric 2 on Slice( D). To check this one just needs to note that\nif d(P, Q) = 0 then every nonzero object of P(φ) is also an object of Q(φ) so that\nP = Q. The following Lemma gives another way of writing this metri c.\n"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_n0001",
+      "inputs": [
+        "n0013",
+        "n0015"
+      ],
+      "outputs": [
+        "n0001"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0004",
+      "inputs": [
+        "n0001"
+      ],
+      "outputs": [
+        "n0004"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0003",
+      "inputs": [],
+      "outputs": [
+        "n0003"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0008",
+      "inputs": [],
+      "outputs": [
+        "n0008"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0005",
+      "inputs": [
+        "n0039",
+        "n0041"
+      ],
+      "outputs": [
+        "n0005"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 11
+    },
+    {
+      "id": "e_n0006",
+      "inputs": [],
+      "outputs": [
+        "n0006"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 13
+    },
+    {
+      "id": "e_n0007",
+      "inputs": [
+        "n0006",
+        "n0005"
+      ],
+      "outputs": [
+        "n0007"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 13
+    },
+    {
+      "id": "e_n0009",
+      "inputs": [
+        "n0005"
+      ],
+      "outputs": [
+        "n0009"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 15
+    },
+    {
+      "id": "e_n0010",
+      "inputs": [
+        "n0008"
+      ],
+      "outputs": [
+        "n0010"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 15
+    },
+    {
+      "id": "e_n0016",
+      "inputs": [
+        "n0049"
+      ],
+      "outputs": [
+        "n0016"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 17
+    },
+    {
+      "id": "e_n0012",
+      "inputs": [
+        "n0031"
+      ],
+      "outputs": [
+        "n0012"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 18
+    },
+    {
+      "id": "e_n0013",
+      "inputs": [
+        "n0012"
+      ],
+      "outputs": [
+        "n0013"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 19
+    },
+    {
+      "id": "e_n0014",
+      "inputs": [
+        "n0047",
+        "n0048",
+        "n0039",
+        "n0005"
+      ],
+      "outputs": [
+        "n0014"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 19
+    },
+    {
+      "id": "e_n0015",
+      "inputs": [
+        "n0017",
+        "n0018",
+        "n0020",
+        "n0021"
+      ],
+      "outputs": [
+        "n0015"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 20
+    },
+    {
+      "id": "e_n0017",
+      "inputs": [],
+      "outputs": [
+        "n0017"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 20
+    },
+    {
+      "id": "e_n0018",
+      "inputs": [
+        "n0017",
+        "n0005"
+      ],
+      "outputs": [
+        "n0018"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 21
+    },
+    {
+      "id": "e_n0020",
+      "inputs": [
+        "n0017",
+        "n0005"
+      ],
+      "outputs": [
+        "n0020"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 22
+    },
+    {
+      "id": "e_n0021",
+      "inputs": [
+        "n0032",
+        "n0017",
+        "n0005",
+        "n0007"
+      ],
+      "outputs": [
+        "n0021"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 23
+    },
+    {
+      "id": "e_n0025",
+      "inputs": [
+        "n0012"
+      ],
+      "outputs": [
+        "n0025"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 24
+    },
+    {
+      "id": "e_n0026",
+      "inputs": [],
+      "outputs": [
+        "n0026"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 26
+    },
+    {
+      "id": "e_n0033",
+      "inputs": [
+        "n0001"
+      ],
+      "outputs": [
+        "n0033"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 27
+    },
+    {
+      "id": "e_n0028",
+      "inputs": [
+        "n0002",
+        "n0029",
+        "n0030",
+        "n0040"
+      ],
+      "outputs": [
+        "n0028"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 27
+    },
+    {
+      "id": "e_n0040",
+      "inputs": [
+        "n0001",
+        "n0033"
+      ],
+      "outputs": [
+        "n0040"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 27
+    },
+    {
+      "id": "e_n0002",
+      "inputs": [
+        "n0042"
+      ],
+      "outputs": [
+        "n0002"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 27
+    },
+    {
+      "id": "e_n0029",
+      "inputs": [],
+      "outputs": [
+        "n0029"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 27
+    },
+    {
+      "id": "e_n0030",
+      "inputs": [
+        "n0002",
+        "n0040"
+      ],
+      "outputs": [
+        "n0030"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 27
+    },
+    {
+      "id": "e_n0031",
+      "inputs": [],
+      "outputs": [
+        "n0031"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 18
+    },
+    {
+      "id": "e_n0032",
+      "inputs": [
+        "n0017",
+        "n0005",
+        "n0020",
+        "n0003"
+      ],
+      "outputs": [
+        "n0032"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 23
+    },
+    {
+      "id": "e_n0034",
+      "inputs": [],
+      "outputs": [
+        "n0034"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 21
+    },
+    {
+      "id": "e_n0039",
+      "inputs": [],
+      "outputs": [
+        "n0039"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0041",
+      "inputs": [],
+      "outputs": [
+        "n0041"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 11
+    },
+    {
+      "id": "e_n0042",
+      "inputs": [],
+      "outputs": [
+        "n0042"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 27
+    },
+    {
+      "id": "e_n0043",
+      "inputs": [],
+      "outputs": [
+        "n0043"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 18
+    },
+    {
+      "id": "e_n0044",
+      "inputs": [],
+      "outputs": [
+        "n0044"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0045",
+      "inputs": [],
+      "outputs": [
+        "n0045"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0046",
+      "inputs": [],
+      "outputs": [
+        "n0046"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0047",
+      "inputs": [],
+      "outputs": [
+        "n0047"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 15
+    },
+    {
+      "id": "e_n0048",
+      "inputs": [],
+      "outputs": [
+        "n0048"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 17
+    },
+    {
+      "id": "e_n0049",
+      "inputs": [],
+      "outputs": [
+        "n0049"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 17
+    }
+  ]
+}

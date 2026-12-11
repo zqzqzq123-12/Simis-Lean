@@ -1,0 +1,1857 @@
+{
+  "title": "Functional Linear Regression Analysis for Longitudinal Data",
+  "nodes": [
+    {
+      "id": "n0001",
+      "label": "稀疏含误差的预测函数观测模型",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "各观测个体的预测函数观测",
+      "source_text": "irregular and sparse measurements, we assume that there is a random number ofLi\n(resp. Ni ) random measurement times for Xi (resp. Yi )f o rt h eith subject, which\nare denoted as Si1,...,S iLi (resp. Ti1,...,T iNi ). The random variables Li and Ni\na r ea s s u m e dt ob ei . i . d .a sL and N respectively, whereL and N may be correlated\nbut are independent of all other random variables. Let Uil (resp. Vij ) denote the\nobservation of the random trajectory Xi (resp. Yi ) at a random time Sil (resp. Tij ),\ncontaminated with measurement errors εil (resp. ϵij ), 1 ≤ l ≤ Li ,1 ≤ j ≤ Ni ,\n1 ≤ i ≤ n. The errors are assumed to be i.i.d. with Eεil = 0, E[ε2il ]= σ 2X (resp.\nEϵij = 0, E[ϵ2ij]= σ 2Y ), and independent of functional principal component scores\nζim (resp. ξik ) that satisfy Eζim = 0, E[ζimζim′]= 0f o r m ⁄= m′, E[ζ 2im]= ρm\n(resp. Eξik = 0, E[ξikξik′]= 0f o rk ⁄= k′, E[ξ2ik]= λk). Then we may represent\npredictor and response measurements as follows:\nUil = Xi(Sil ) + εil\n(1)\n= µX(Sil ) +\n∞∑\nm=1\nζimψm(Sil ) + εil ,S il ∈ S, 1 ≤ i ≤ n, 1 ≤ l ≤ Li,\n",
+      "source_page": 4,
+      "source_statement": "irregular and sparse measurements, we assume that there is a random number ofLi\n(resp. Ni ) random measurement times for Xi (resp. Yi )f o rt h eith subject, which\nare denoted as Si1,...,S iLi (resp. Ti1,...,T iNi ). The random variables Li and Ni\na r ea s s u m e dt ob ei . i . d .a sL and N respectively, whereL and N may be correlated\nbut are independent of all other random variables. Let Uil (resp. Vij ) denote the\nobservation of the random trajectory Xi (resp. Yi ) at a random time Sil (resp. Tij ),\ncontaminated with measurement errors εil (resp. ϵij ), 1 ≤ l ≤ Li ,1 ≤ j ≤ Ni ,\n1 ≤ i ≤ n. The errors are assumed to be i.i.d. with Eεil = 0, E[ε2il ]= σ 2X (resp.\nEϵij = 0, E[ϵ2ij]= σ 2Y ), and independent of functional principal component scores\nζim (resp. ξik ) that satisfy Eζim = 0, E[ζimζim′]= 0f o r m ⁄= m′, E[ζ 2im]= ρm\n(resp. Eξik = 0, E[ξikξik′]= 0f o rk ⁄= k′, E[ξ2ik]= λk). Then we may represent\npredictor and response measurements as follows:\nUil = Xi(Sil ) + εil\n(1)\n= µX(Sil ) +\n∞∑\nm=1\nζimψm(Sil ) + εil ,S il ∈ S, 1 ≤ i ≤ n, 1 ≤ l ≤ Li,",
+      "canonical_statement": "irregular and sparse measurements, we assume that there is a random number ofLi\n(resp. Ni ) random measurement times for Xi (resp. Yi )f o rt h eith subject, which\nare denoted as Si1,...,S iLi (resp. Ti1,...,T iNi ). The random variables Li and Ni\na r ea s s u m e dt ob ei . i . d .a sL and N respectively, whereL and N may be correlated\nbut are independent of all other random variables. Let Uil (resp. Vij ) denote the\nobservation of the random trajectory Xi (resp. Yi ) at a random time Sil (resp. Tij ),\ncontaminated with measurement errors εil (resp. ϵij ), 1 ≤ l ≤ Li ,1 ≤ j ≤ Ni ,\n1 ≤ i ≤ n. The errors are assumed to be i.i.d. with Eεil = 0, E[ε2il ]= σ 2X (resp.\nEϵij = 0, E[ϵ2ij]= σ 2Y ), and independent of functional principal component scores\nζim (resp. ξik ) that satisfy Eζim = 0, E[ζimζim′]= 0f o r m ⁄= m′, E[ζ 2im]= ρm\n(resp. Eξik = 0, E[ξikξik′]= 0f o rk ⁄= k′, E[ξ2ik]= λk). Then we may represent\npredictor and response measurements as follows:\nUil = Xi(Sil ) + εil\n(1)\n= µX(Sil ) +\n∞∑\nm=1\nζimψm(Sil ) + εil ,S il ∈ S, 1 ≤ i ≤ n, 1 ≤ l ≤ Li,",
+      "mathematical_statement": "irregular and sparse measurements, we assume that there is a random number ofLi\n(resp. Ni ) random measurement times for Xi (resp. Yi )f o rt h eith subject, which\nare denoted as Si1,...,S iLi (resp. Ti1,...,T iNi ). The random variables Li and Ni\na r ea s s u m e dt ob ei . i . d .a sL and N respectively, whereL and N may be correlated\nbut are independent of all other random variables. Let Uil (resp. Vij ) denote the\nobservation of the random trajectory Xi (resp. Yi ) at a random time Sil (resp. Tij ),\ncontaminated with measurement errors εil (resp. ϵij ), 1 ≤ l ≤ Li ,1 ≤ j ≤ Ni ,\n1 ≤ i ≤ n. The errors are assumed to be i.i.d. with Eεil = 0, E[ε2il ]= σ 2X (resp.\nEϵij = 0, E[ϵ2ij]= σ 2Y ), and independent of functional principal component scores\nζim (resp. ξik ) that satisfy Eζim = 0, E[ζimζim′]= 0f o r m ⁄= m′, E[ζ 2im]= ρm\n(resp. Eξik = 0, E[ξikξik′]= 0f o rk ⁄= k′, E[ξ2ik]= λk). Then we may represent\npredictor and response measurements as follows:\nUil = Xi(Sil ) + εil\n(1)\n= µX(Sil ) +\n∞∑\nm=1\nζimψm(Sil ) + εil ,S il ∈ S, 1 ≤ i ≤ n, 1 ≤ l ≤ Li,",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "个体 i 的 predictor 轨迹 Xi；观测数 Li 和测量时点 Sil；测量误差 εil；主成分得分 ζim、特征值 ρm 与特征函数 ψm。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 8,
+          "end_line": 25,
+          "start_offset": 458,
+          "end_offset": 1521,
+          "text": "irregular and sparse measurements, we assume that there is a random number ofLi\n(resp. Ni ) random measurement times for Xi (resp. Yi )f o rt h eith subject, which\nare denoted as Si1,...,S iLi (resp. Ti1,...,T iNi ). The random variables Li and Ni\na r ea s s u m e dt ob ei . i . d .a sL and N respectively, whereL and N may be correlated\nbut are independent of all other random variables. Let Uil (resp. Vij ) denote the\nobservation of the random trajectory Xi (resp. Yi ) at a random time Sil (resp. Tij ),\ncontaminated with measurement errors εil (resp. ϵij ), 1 ≤ l ≤ Li ,1 ≤ j ≤ Ni ,\n1 ≤ i ≤ n. The errors are assumed to be i.i.d. with Eεil = 0, E[ε2il ]= σ 2X (resp.\nEϵij = 0, E[ϵ2ij]= σ 2Y ), and independent of functional principal component scores\nζim (resp. ξik ) that satisfy Eζim = 0, E[ζimζim′]= 0f o r m ⁄= m′, E[ζ 2im]= ρm\n(resp. Eξik = 0, E[ξikξik′]= 0f o rk ⁄= k′, E[ξ2ik]= λk). Then we may represent\npredictor and response measurements as follows:\nUil = Xi(Sil ) + εil\n(1)\n= µX(Sil ) +\n∞∑\nm=1\nζimψm(Sil ) + εil ,S il ∈ S, 1 ≤ i ≤ n, 1 ≤ l ≤ Li,\n"
+        }
+      ]
+    },
+    {
+      "id": "n0003",
+      "label": "函数线性回归模型",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "全局函数线性回归设定",
+      "source_text": "2.2. Functional linear regression model and estimation of the regression func-\ntion. Consider a functional linear regression model in which both the predictorX\nand response Y are smooth random functions,\nE[Y(t) |X]= α(t) +\n∫\nS\nβ(s,t)X(s)ds.(3)\nHere the bivariate regression function β(s,t) is smooth and square integrable,\nthat is,\n∫\nT\n∫\nS β2(s,t)ds dt < ∞. Centralizing X(t) by Xc(s) = X(s) − µX(s),\n",
+      "source_page": 4,
+      "source_statement": "2.2. Functional linear regression model and estimation of the regression func-\ntion. Consider a functional linear regression model in which both the predictorX\nand response Y are smooth random functions,\nE[Y(t) |X]= α(t) +\n∫\nS\nβ(s,t)X(s)ds.(3)\nHere the bivariate regression function β(s,t) is smooth and square integrable,\nthat is,\n∫\nT\n∫\nS β2(s,t)ds dt < ∞. Centralizing X(t) by Xc(s) = X(s) − µX(s),",
+      "canonical_statement": "2.2. Functional linear regression model and estimation of the regression func-\ntion. Consider a functional linear regression model in which both the predictorX\nand response Y are smooth random functions,\nE[Y(t) |X]= α(t) +\n∫\nS\nβ(s,t)X(s)ds.(3)\nHere the bivariate regression function β(s,t) is smooth and square integrable,\nthat is,\n∫\nT\n∫\nS β2(s,t)ds dt < ∞. Centralizing X(t) by Xc(s) = X(s) − µX(s),",
+      "mathematical_statement": "2.2. Functional linear regression model and estimation of the regression func-\ntion. Consider a functional linear regression model in which both the predictorX\nand response Y are smooth random functions,\nE[Y(t) |X]= α(t) +\n∫\nS\nβ(s,t)X(s)ds.(3)\nHere the bivariate regression function β(s,t) is smooth and square integrable,\nthat is,\n∫\nT\n∫\nS β2(s,t)ds dt < ∞. Centralizing X(t) by Xc(s) = X(s) − µX(s),",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X、Y为光滑随机函数，S、T分别为预测域与响应域。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 34,
+          "end_line": 46,
+          "start_offset": 1783,
+          "end_offset": 2184,
+          "text": "2.2. Functional linear regression model and estimation of the regression func-\ntion. Consider a functional linear regression model in which both the predictorX\nand response Y are smooth random functions,\nE[Y(t) |X]= α(t) +\n∫\nS\nβ(s,t)X(s)ds.(3)\nHere the bivariate regression function β(s,t) is smooth and square integrable,\nthat is,\n∫\nT\n∫\nS β2(s,t)ds dt < ∞. Centralizing X(t) by Xc(s) = X(s) − µX(s),\n"
+        }
+      ]
+    },
+    {
+      "id": "n0004",
+      "label": "中心化后的函数线性回归式",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "S β2(s,t)ds dt < ∞. Centralizing X(t) by Xc(s) = X(s) − µX(s),\nand observing E[Y(t) ]= µY (t) = α(t) +\n∫\nS β(s,t)µ X(s)ds , the functional linear\nregression model becomes\nE[Y(t) |X]= µY (t) +\n∫\nS\nβ(s,t)X c(s)ds.(4)",
+      "source_page": 4,
+      "source_statement": "S β2(s,t)ds dt < ∞. Centralizing X(t) by Xc(s) = X(s) − µX(s),\nand observing E[Y(t) ]= µY (t) = α(t) +\n∫\nS β(s,t)µ X(s)ds , the functional linear\nregression model becomes\nE[Y(t) |X]= µY (t) +\n∫\nS\nβ(s,t)X c(s)ds.(4)",
+      "canonical_statement": "S β2(s,t)ds dt < ∞. Centralizing X(t) by Xc(s) = X(s) − µX(s),\nand observing E[Y(t) ]= µY (t) = α(t) +\n∫\nS β(s,t)µ X(s)ds , the functional linear\nregression model becomes\nE[Y(t) |X]= µY (t) +\n∫\nS\nβ(s,t)X c(s)ds.(4)",
+      "mathematical_statement": "S β2(s,t)ds dt < ∞. Centralizing X(t) by Xc(s) = X(s) − µX(s),\nand observing E[Y(t) ]= µY (t) = α(t) +\n∫\nS β(s,t)µ X(s)ds , the functional linear\nregression model becomes\nE[Y(t) |X]= µY (t) +\n∫\nS\nβ(s,t)X c(s)ds.(4)",
+      "dependencies": [
+        "n0003"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "在函数线性回归模型(3)及平方可积回归函数的设定下；\\(X_c(s)=X(s)-\\mu_X(s)\\)，且\\(\\mu_Y(t)=\\alpha(t)+\\int_S\\beta(s,t)\\mu_X(s)ds\\)。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 46,
+          "end_line": 54,
+          "start_offset": 2121,
+          "end_offset": 2335,
+          "text": "S β2(s,t)ds dt < ∞. Centralizing X(t) by Xc(s) = X(s) − µX(s),\nand observing E[Y(t) ]= µY (t) = α(t) +\n∫\nS β(s,t)µ X(s)ds , the functional linear\nregression model becomes\nE[Y(t) |X]= µY (t) +\n∫\nS\nβ(s,t)X c(s)ds.(4)"
+        }
+      ]
+    },
+    {
+      "id": "n0005",
+      "label": "回归函数的谱展开",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "所述正则条件下",
+      "source_text": "β(s,t) =\n∞∑\nk=1\n∞∑\nm=1\nE[ζmξk]\nE[ζ 2m] ψm(s)φk(t).(5)\n",
+      "source_page": 5,
+      "source_statement": "β(s,t) =\n∞∑\nk=1\n∞∑\nm=1\nE[ζmξk]\nE[ζ 2m] ψm(s)φk(t).(5)",
+      "canonical_statement": "β(s,t) =\n∞∑\nk=1\n∞∑\nm=1\nE[ζmξk]\nE[ζ 2m] ψm(s)φk(t).(5)",
+      "mathematical_statement": "β(s,t) =\n∞∑\nk=1\n∞∑\nm=1\nE[ζmξk]\nE[ζ 2m] ψm(s)φk(t).(5)",
+      "dependencies": [
+        "n0070",
+        "n0057",
+        "n0003",
+        "n0058"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "函数线性回归模型及中心化过程的特征函数、特征值与得分；谱级数的收敛意义由正则条件确定。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "proof",
+          "start_line": 6,
+          "end_line": 21,
+          "start_offset": 363,
+          "end_offset": 1113,
+          "text": "An important step is to estimate the regression function β(s,t) .W eu s et h ef o l -\nlowing basis representation of β(s,t) , which is a consequence of the population\nleast squares property of conditional expectation and the fact that the predictors are\nuncorrelated, generalizing the representation β1 = cov(X,Y)/ var(X) of the slope\nparameter in the simple linear regression model E(Y |X) = β0 + β1X to the func-\ntional case. This representation holds under certain regularity conditions which are\noutlined in [20] and is given by\nβ(s,t) =\n∞∑\nk=1\n∞∑\nm=1\nE[ζmξk]\nE[ζ 2m] ψm(s)φk(t).(5)\nThe convergence of the right-hand side of ( 5) is discussed in Lemma A.2 (Ap-\npendix A.3). When referring to β, we always assume that the limit ( 5)e x i s t si n\n"
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 13,
+          "end_line": 19,
+          "start_offset": 896,
+          "end_offset": 950,
+          "text": "β(s,t) =\n∞∑\nk=1\n∞∑\nm=1\nE[ζmξk]\nE[ζ 2m] ψm(s)φk(t).(5)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0007",
+      "label": "交叉协方差谱系数估计",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "有限谱指标",
+      "source_text": "obtain estimates for σkm = E[ζmξk],\nˆσkm =\n∫\nT\n∫\nS\nˆψm(s) ˆC(s,t) ˆφk(t)ds dt,\n(7)\nm = 1,...,M,k = 1,...,K.\n",
+      "source_page": 5,
+      "source_statement": "obtain estimates for σkm = E[ζmξk],\nˆσkm =\n∫\nT\n∫\nS\nˆψm(s) ˆC(s,t) ˆφk(t)ds dt,\n(7)\nm = 1,...,M,k = 1,...,K.",
+      "canonical_statement": "obtain estimates for σkm = E[ζmξk],\nˆσkm =\n∫\nT\n∫\nS\nˆψm(s) ˆC(s,t) ˆφk(t)ds dt,\n(7)\nm = 1,...,M,k = 1,...,K.",
+      "mathematical_statement": "obtain estimates for σkm = E[ζmξk],\nˆσkm =\n∫\nT\n∫\nS\nˆψm(s) ˆC(s,t) ˆφk(t)ds dt,\n(7)\nm = 1,...,M,k = 1,...,K.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "在交叉协方差面及预测、响应两侧特征系统的估计已构造后，对有限指标 m=1,...,M、k=1,...,K 定义系数估计。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 43,
+          "end_line": 51,
+          "start_offset": 2013,
+          "end_offset": 2121,
+          "text": "obtain estimates for σkm = E[ζmξk],\nˆσkm =\n∫\nT\n∫\nS\nˆψm(s) ˆC(s,t) ˆφk(t)ds dt,\n(7)\nm = 1,...,M,k = 1,...,K.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0008",
+      "label": "回归函数估计",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "obtain estimates for σkm = E[ζmξk],\nˆσkm =\n∫\nT\n∫\nS\nˆψm(s) ˆC(s,t) ˆφk(t)ds dt,\n(7)\nm = 1,...,M,k = 1,...,K.\nWith estimates (33), the resulting estimate for β(s,t) is\nˆβ(s,t) =\nK∑\nk=1\nM∑\nm=1\nˆσkm\nˆρm\nˆψm(s) ˆφk(t).(8)\nIn practice, the numbers M and K of included eigenfunctions can be chosen by\none-curve-leave-out cross-validation (34), or by an AIC type criterion (35). For the\nasymptotic analysis, we consider M(n),K(n) →∞ as the sample size n →∞ .\n",
+      "source_page": 5,
+      "source_statement": "obtain estimates for σkm = E[ζmξk],\nˆσkm =\n∫\nT\n∫\nS\nˆψm(s) ˆC(s,t) ˆφk(t)ds dt,\n(7)\nm = 1,...,M,k = 1,...,K.\nWith estimates (33), the resulting estimate for β(s,t) is\nˆβ(s,t) =\nK∑\nk=1\nM∑\nm=1\nˆσkm\nˆρm\nˆψm(s) ˆφk(t).(8)\nIn practice, the numbers M and K of included eigenfunctions can be chosen by\none-curve-leave-out cross-validation (34), or by an AIC type criterion (35). For the\nasymptotic analysis, we consider M(n),K(n) →∞ as the sample size n →∞ .",
+      "canonical_statement": "obtain estimates for σkm = E[ζmξk],\nˆσkm =\n∫\nT\n∫\nS\nˆψm(s) ˆC(s,t) ˆφk(t)ds dt,\n(7)\nm = 1,...,M,k = 1,...,K.\nWith estimates (33), the resulting estimate for β(s,t) is\nˆβ(s,t) =\nK∑\nk=1\nM∑\nm=1\nˆσkm\nˆρm\nˆψm(s) ˆφk(t).(8)\nIn practice, the numbers M and K of included eigenfunctions can be chosen by\none-curve-leave-out cross-validation (34), or by an AIC type criterion (35). For the\nasymptotic analysis, we consider M(n),K(n) →∞ as the sample size n →∞ .",
+      "mathematical_statement": "obtain estimates for σkm = E[ζmξk],\nˆσkm =\n∫\nT\n∫\nS\nˆψm(s) ˆC(s,t) ˆφk(t)ds dt,\n(7)\nm = 1,...,M,k = 1,...,K.\nWith estimates (33), the resulting estimate for β(s,t) is\nˆβ(s,t) =\nK∑\nk=1\nM∑\nm=1\nˆσkm\nˆρm\nˆψm(s) ˆφk(t).(8)\nIn practice, the numbers M and K of included eigenfunctions can be chosen by\none-curve-leave-out cross-validation (34), or by an AIC type criterion (35). For the\nasymptotic analysis, we consider M(n),K(n) →∞ as the sample size n →∞ .",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "在稀疏函数线性回归估计步骤中，M、K为纳入的特征函数个数；相关估计量见式（7）和式（33）。\n原文沿用的对象：n0007、n0039",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "context",
+          "start_line": 43,
+          "end_line": 60,
+          "start_offset": 2013,
+          "end_offset": 2230,
+          "text": "obtain estimates for σkm = E[ζmξk],\nˆσkm =\n∫\nT\n∫\nS\nˆψm(s) ˆC(s,t) ˆφk(t)ds dt,\n(7)\nm = 1,...,M,k = 1,...,K.\nWith estimates (33), the resulting estimate for β(s,t) is\nˆβ(s,t) =\nK∑\nk=1\nM∑\nm=1\nˆσkm\nˆρm\nˆψm(s) ˆφk(t).(8)\n"
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 43,
+          "end_line": 63,
+          "start_offset": 2013,
+          "end_offset": 2464,
+          "text": "obtain estimates for σkm = E[ζmξk],\nˆσkm =\n∫\nT\n∫\nS\nˆψm(s) ˆC(s,t) ˆφk(t)ds dt,\n(7)\nm = 1,...,M,k = 1,...,K.\nWith estimates (33), the resulting estimate for β(s,t) is\nˆβ(s,t) =\nK∑\nk=1\nM∑\nm=1\nˆσkm\nˆρm\nˆψm(s) ˆφk(t).(8)\nIn practice, the numbers M and K of included eigenfunctions can be chosen by\none-curve-leave-out cross-validation (34), or by an AIC type criterion (35). For the\nasymptotic analysis, we consider M(n),K(n) →∞ as the sample size n →∞ .\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0007",
+          "quote": "obtain estimates for σkm = E[ζmξk],\nˆσkm =\n∫\nT\n∫\nS\nˆψm(s) ˆC(s,t) ˆφk(t)ds dt,\n(7)\nm = 1,...,M,k = 1,...,K.\nWith estimates (33), the resulting estimate for β(s,t) is\nˆβ(s,t) =\nK∑\nk=1\nM∑\nm=1\nˆσkm\nˆρm\nˆψm(s) ˆφk(t).(8)",
+          "evidence": {
+            "page": 5,
+            "start_line": 43,
+            "end_line": 60
+          }
+        },
+        {
+          "id": "n0039",
+          "quote": "obtain estimates for σkm = E[ζmξk],\nˆσkm =\n∫\nT\n∫\nS\nˆψm(s) ˆC(s,t) ˆφk(t)ds dt,\n(7)\nm = 1,...,M,k = 1,...,K.\nWith estimates (33), the resulting estimate for β(s,t) is\nˆβ(s,t) =\nK∑\nk=1\nM∑\nm=1\nˆσkm\nˆρm\nˆψm(s) ˆφk(t).(8)",
+          "evidence": {
+            "page": 5,
+            "start_line": 43,
+            "end_line": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0010",
+      "label": "新个体得分的最佳线性预测",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "新个体给定观测设计",
+      "source_text": "tion of ζ∗m, and for this step we invoke Gaussian assumptions in order to handle the\nsparsity of the data.\nLet U∗l be the lth measurement made for the predictor function X∗ at time S∗l ,\naccording to (1), where l = 1,...,L ∗, with L∗ a random number. Assume that the\nfunctional principal component scores ζ∗m and the measurement errors ε∗l for the\npredictor trajectories are jointly Gaussian. Following Yao, Müller and Wang [31],\nthe best prediction of the scores ζ∗m is then obtained through the best linear pre-\ndiction, given the observations ~U∗ = (U∗1 ,...,U ∗L∗), and the number and loca-\ntions of these observations, L∗ and S∗ = (S∗1,...,S ∗L∗)T .L e tX∗(S∗l ) be the value\nof the predictor function X∗ at time S∗l . Write ~X∗ = (X∗(S∗1),...,X ∗(S∗L∗))T ,\nµ∗X = (µX(S∗1),...,µ X(S∗L∗))T and ψ∗m = (ψm(S∗1),...,ψ m(S∗L∗))T . Then the\nbest linear prediction for ζ∗m is\n˜ζ∗m = ρmψ∗mT /Sigma1−1U∗ ( ~U∗ − µ∗X),(10)\nwhere /Sigma1U∗ = cov( ~U∗|L∗,S ∗) = cov( ~X∗|L∗,S ∗) + σ 2XIL∗ , IL∗ being the L∗ × L∗\nidentity matrix, that is, the (j,l) entry of the L∗ × L∗ matrix /Sigma1U∗ is (/Sigma1U∗)j,l =\nGX(Sij,Sil ) + σ 2Xδjl with δjl = 1i f j = l and 0 if j ⁄= l.\n",
+      "source_page": 6,
+      "source_statement": "tion of ζ∗m, and for this step we invoke Gaussian assumptions in order to handle the\nsparsity of the data.\nLet U∗l be the lth measurement made for the predictor function X∗ at time S∗l ,\naccording to (1), where l = 1,...,L ∗, with L∗ a random number. Assume that the\nfunctional principal component scores ζ∗m and the measurement errors ε∗l for the\npredictor trajectories are jointly Gaussian. Following Yao, Müller and Wang [31],\nthe best prediction of the scores ζ∗m is then obtained through the best linear pre-\ndiction, given the observations ~U∗ = (U∗1 ,...,U ∗L∗), and the number and loca-\ntions of these observations, L∗ and S∗ = (S∗1,...,S ∗L∗)T .L e tX∗(S∗l ) be the value\nof the predictor function X∗ at time S∗l . Write ~X∗ = (X∗(S∗1),...,X ∗(S∗L∗))T ,\nµ∗X = (µX(S∗1),...,µ X(S∗L∗))T and ψ∗m = (ψm(S∗1),...,ψ m(S∗L∗))T . Then the\nbest linear prediction for ζ∗m is\n˜ζ∗m = ρmψ∗mT /Sigma1−1U∗ ( ~U∗ − µ∗X),(10)\nwhere /Sigma1U∗ = cov( ~U∗|L∗,S ∗) = cov( ~X∗|L∗,S ∗) + σ 2XIL∗ , IL∗ being the L∗ × L∗\nidentity matrix, that is, the (j,l) entry of the L∗ × L∗ matrix /Sigma1U∗ is (/Sigma1U∗)j,l =\nGX(Sij,Sil ) + σ 2Xδjl with δjl = 1i f j = l and 0 if j ⁄= l.",
+      "canonical_statement": "tion of ζ∗m, and for this step we invoke Gaussian assumptions in order to handle the\nsparsity of the data.\nLet U∗l be the lth measurement made for the predictor function X∗ at time S∗l ,\naccording to (1), where l = 1,...,L ∗, with L∗ a random number. Assume that the\nfunctional principal component scores ζ∗m and the measurement errors ε∗l for the\npredictor trajectories are jointly Gaussian. Following Yao, Müller and Wang [31],\nthe best prediction of the scores ζ∗m is then obtained through the best linear pre-\ndiction, given the observations ~U∗ = (U∗1 ,...,U ∗L∗), and the number and loca-\ntions of these observations, L∗ and S∗ = (S∗1,...,S ∗L∗)T .L e tX∗(S∗l ) be the value\nof the predictor function X∗ at time S∗l . Write ~X∗ = (X∗(S∗1),...,X ∗(S∗L∗))T ,\nµ∗X = (µX(S∗1),...,µ X(S∗L∗))T and ψ∗m = (ψm(S∗1),...,ψ m(S∗L∗))T . Then the\nbest linear prediction for ζ∗m is\n˜ζ∗m = ρmψ∗mT /Sigma1−1U∗ ( ~U∗ − µ∗X),(10)\nwhere /Sigma1U∗ = cov( ~U∗|L∗,S ∗) = cov( ~X∗|L∗,S ∗) + σ 2XIL∗ , IL∗ being the L∗ × L∗\nidentity matrix, that is, the (j,l) entry of the L∗ × L∗ matrix /Sigma1U∗ is (/Sigma1U∗)j,l =\nGX(Sij,Sil ) + σ 2Xδjl with δjl = 1i f j = l and 0 if j ⁄= l.",
+      "mathematical_statement": "tion of ζ∗m, and for this step we invoke Gaussian assumptions in order to handle the\nsparsity of the data.\nLet U∗l be the lth measurement made for the predictor function X∗ at time S∗l ,\naccording to (1), where l = 1,...,L ∗, with L∗ a random number. Assume that the\nfunctional principal component scores ζ∗m and the measurement errors ε∗l for the\npredictor trajectories are jointly Gaussian. Following Yao, Müller and Wang [31],\nthe best prediction of the scores ζ∗m is then obtained through the best linear pre-\ndiction, given the observations ~U∗ = (U∗1 ,...,U ∗L∗), and the number and loca-\ntions of these observations, L∗ and S∗ = (S∗1,...,S ∗L∗)T .L e tX∗(S∗l ) be the value\nof the predictor function X∗ at time S∗l . Write ~X∗ = (X∗(S∗1),...,X ∗(S∗L∗))T ,\nµ∗X = (µX(S∗1),...,µ X(S∗L∗))T and ψ∗m = (ψm(S∗1),...,ψ m(S∗L∗))T . Then the\nbest linear prediction for ζ∗m is\n˜ζ∗m = ρmψ∗mT /Sigma1−1U∗ ( ~U∗ − µ∗X),(10)\nwhere /Sigma1U∗ = cov( ~U∗|L∗,S ∗) = cov( ~X∗|L∗,S ∗) + σ 2XIL∗ , IL∗ being the L∗ × L∗\nidentity matrix, that is, the (j,l) entry of the L∗ × L∗ matrix /Sigma1U∗ is (/Sigma1U∗)j,l =\nGX(Sij,Sil ) + σ 2Xδjl with δjl = 1i f j = l and 0 if j ⁄= l.",
+      "dependencies": [
+        "n0001",
+        "n0065"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "新个体的观测数L*和设计S*给定；U*为观测向量，Sigma_U*为给定设计下观测协方差，rho_m和psi_m*为得分方差及特征函数取值。",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 19,
+          "end_line": 34,
+          "start_offset": 760,
+          "end_offset": 1922,
+          "text": "tion of ζ∗m, and for this step we invoke Gaussian assumptions in order to handle the\nsparsity of the data.\nLet U∗l be the lth measurement made for the predictor function X∗ at time S∗l ,\naccording to (1), where l = 1,...,L ∗, with L∗ a random number. Assume that the\nfunctional principal component scores ζ∗m and the measurement errors ε∗l for the\npredictor trajectories are jointly Gaussian. Following Yao, Müller and Wang [31],\nthe best prediction of the scores ζ∗m is then obtained through the best linear pre-\ndiction, given the observations ~U∗ = (U∗1 ,...,U ∗L∗), and the number and loca-\ntions of these observations, L∗ and S∗ = (S∗1,...,S ∗L∗)T .L e tX∗(S∗l ) be the value\nof the predictor function X∗ at time S∗l . Write ~X∗ = (X∗(S∗1),...,X ∗(S∗L∗))T ,\nµ∗X = (µX(S∗1),...,µ X(S∗L∗))T and ψ∗m = (ψm(S∗1),...,ψ m(S∗L∗))T . Then the\nbest linear prediction for ζ∗m is\n˜ζ∗m = ρmψ∗mT /Sigma1−1U∗ ( ~U∗ − µ∗X),(10)\nwhere /Sigma1U∗ = cov( ~U∗|L∗,S ∗) = cov( ~X∗|L∗,S ∗) + σ 2XIL∗ , IL∗ being the L∗ × L∗\nidentity matrix, that is, the (j,l) entry of the L∗ × L∗ matrix /Sigma1U∗ is (/Sigma1U∗)j,l =\nGX(Sij,Sil ) + σ 2Xδjl with δjl = 1i f j = l and 0 if j ⁄= l.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0012",
+      "label": "稀疏观测下的线性得分预测",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "新个体给定观测设计",
+      "source_text": "Let U∗l be the lth measurement made for the predictor function X∗ at time S∗l ,\naccording to (1), where l = 1,...,L ∗, with L∗ a random number. Assume that the\nfunctional principal component scores ζ∗m and the measurement errors ε∗l for the\npredictor trajectories are jointly Gaussian. Following Yao, Müller and Wang [31],\nthe best prediction of the scores ζ∗m is then obtained through the best linear pre-\ndiction, given the observations ~U∗ = (U∗1 ,...,U ∗L∗), and the number and loca-\ntions of these observations, L∗ and S∗ = (S∗1,...,S ∗L∗)T .L e tX∗(S∗l ) be the value\nof the predictor function X∗ at time S∗l . Write ~X∗ = (X∗(S∗1),...,X ∗(S∗L∗))T ,\nµ∗X = (µX(S∗1),...,µ X(S∗L∗))T and ψ∗m = (ψm(S∗1),...,ψ m(S∗L∗))T . Then the\nbest linear prediction for ζ∗m is\n˜ζ∗m = ρmψ∗mT /Sigma1−1U∗ ( ~U∗ − µ∗X),(10)\nwhere /Sigma1U∗ = cov( ~U∗|L∗,S ∗) = cov( ~X∗|L∗,S ∗) + σ 2XIL∗ , IL∗ being the L∗ × L∗\nidentity matrix, that is, the (j,l) entry of the L∗ × L∗ matrix /Sigma1U∗ is (/Sigma1U∗)j,l =\nGX(Sij,Sil ) + σ 2Xδjl with δjl = 1i f j = l and 0 if j ⁄= l.\nA c c o r d i n gt o(10), estimates for the functional principal component scores\nζ∗m are obtained by substituting estimates of µ∗X, ρm and ψ∗m that are based on\nthe entire data collection, leading to\nˆζ∗m =ˆρm ˆψ∗Tm ˆ/Sigma1−1U∗ ( ~U∗ −ˆµ∗X),(11)\nwhere (ˆ/Sigma1U∗)jl = ˆGX(Sij,Sil ) +ˆσ 2Xδjl . The predicted trajectory is then obtained\nas\nˆY∗KM (t) =ˆµY (t) +\nK∑\nk=1\nM∑\nm=1\nˆσkm\nˆρm\nˆζ∗m ˆφk(t).(12)\n",
+      "source_page": 6,
+      "source_statement": "Let U∗l be the lth measurement made for the predictor function X∗ at time S∗l ,\naccording to (1), where l = 1,...,L ∗, with L∗ a random number. Assume that the\nfunctional principal component scores ζ∗m and the measurement errors ε∗l for the\npredictor trajectories are jointly Gaussian. Following Yao, Müller and Wang [31],\nthe best prediction of the scores ζ∗m is then obtained through the best linear pre-\ndiction, given the observations ~U∗ = (U∗1 ,...,U ∗L∗), and the number and loca-\ntions of these observations, L∗ and S∗ = (S∗1,...,S ∗L∗)T .L e tX∗(S∗l ) be the value\nof the predictor function X∗ at time S∗l . Write ~X∗ = (X∗(S∗1),...,X ∗(S∗L∗))T ,\nµ∗X = (µX(S∗1),...,µ X(S∗L∗))T and ψ∗m = (ψm(S∗1),...,ψ m(S∗L∗))T . Then the\nbest linear prediction for ζ∗m is\n˜ζ∗m = ρmψ∗mT /Sigma1−1U∗ ( ~U∗ − µ∗X),(10)\nwhere /Sigma1U∗ = cov( ~U∗|L∗,S ∗) = cov( ~X∗|L∗,S ∗) + σ 2XIL∗ , IL∗ being the L∗ × L∗\nidentity matrix, that is, the (j,l) entry of the L∗ × L∗ matrix /Sigma1U∗ is (/Sigma1U∗)j,l =\nGX(Sij,Sil ) + σ 2Xδjl with δjl = 1i f j = l and 0 if j ⁄= l.\nA c c o r d i n gt o(10), estimates for the functional principal component scores\nζ∗m are obtained by substituting estimates of µ∗X, ρm and ψ∗m that are based on\nthe entire data collection, leading to\nˆζ∗m =ˆρm ˆψ∗Tm ˆ/Sigma1−1U∗ ( ~U∗ −ˆµ∗X),(11)\nwhere (ˆ/Sigma1U∗)jl = ˆGX(Sij,Sil ) +ˆσ 2Xδjl . The predicted trajectory is then obtained\nas\nˆY∗KM (t) =ˆµY (t) +\nK∑\nk=1\nM∑\nm=1\nˆσkm\nˆρm\nˆζ∗m ˆφk(t).(12)",
+      "canonical_statement": "Let U∗l be the lth measurement made for the predictor function X∗ at time S∗l ,\naccording to (1), where l = 1,...,L ∗, with L∗ a random number. Assume that the\nfunctional principal component scores ζ∗m and the measurement errors ε∗l for the\npredictor trajectories are jointly Gaussian. Following Yao, Müller and Wang [31],\nthe best prediction of the scores ζ∗m is then obtained through the best linear pre-\ndiction, given the observations ~U∗ = (U∗1 ,...,U ∗L∗), and the number and loca-\ntions of these observations, L∗ and S∗ = (S∗1,...,S ∗L∗)T .L e tX∗(S∗l ) be the value\nof the predictor function X∗ at time S∗l . Write ~X∗ = (X∗(S∗1),...,X ∗(S∗L∗))T ,\nµ∗X = (µX(S∗1),...,µ X(S∗L∗))T and ψ∗m = (ψm(S∗1),...,ψ m(S∗L∗))T . Then the\nbest linear prediction for ζ∗m is\n˜ζ∗m = ρmψ∗mT /Sigma1−1U∗ ( ~U∗ − µ∗X),(10)\nwhere /Sigma1U∗ = cov( ~U∗|L∗,S ∗) = cov( ~X∗|L∗,S ∗) + σ 2XIL∗ , IL∗ being the L∗ × L∗\nidentity matrix, that is, the (j,l) entry of the L∗ × L∗ matrix /Sigma1U∗ is (/Sigma1U∗)j,l =\nGX(Sij,Sil ) + σ 2Xδjl with δjl = 1i f j = l and 0 if j ⁄= l.\nA c c o r d i n gt o(10), estimates for the functional principal component scores\nζ∗m are obtained by substituting estimates of µ∗X, ρm and ψ∗m that are based on\nthe entire data collection, leading to\nˆζ∗m =ˆρm ˆψ∗Tm ˆ/Sigma1−1U∗ ( ~U∗ −ˆµ∗X),(11)\nwhere (ˆ/Sigma1U∗)jl = ˆGX(Sij,Sil ) +ˆσ 2Xδjl . The predicted trajectory is then obtained\nas\nˆY∗KM (t) =ˆµY (t) +\nK∑\nk=1\nM∑\nm=1\nˆσkm\nˆρm\nˆζ∗m ˆφk(t).(12)",
+      "mathematical_statement": "Let U∗l be the lth measurement made for the predictor function X∗ at time S∗l ,\naccording to (1), where l = 1,...,L ∗, with L∗ a random number. Assume that the\nfunctional principal component scores ζ∗m and the measurement errors ε∗l for the\npredictor trajectories are jointly Gaussian. Following Yao, Müller and Wang [31],\nthe best prediction of the scores ζ∗m is then obtained through the best linear pre-\ndiction, given the observations ~U∗ = (U∗1 ,...,U ∗L∗), and the number and loca-\ntions of these observations, L∗ and S∗ = (S∗1,...,S ∗L∗)T .L e tX∗(S∗l ) be the value\nof the predictor function X∗ at time S∗l . Write ~X∗ = (X∗(S∗1),...,X ∗(S∗L∗))T ,\nµ∗X = (µX(S∗1),...,µ X(S∗L∗))T and ψ∗m = (ψm(S∗1),...,ψ m(S∗L∗))T . Then the\nbest linear prediction for ζ∗m is\n˜ζ∗m = ρmψ∗mT /Sigma1−1U∗ ( ~U∗ − µ∗X),(10)\nwhere /Sigma1U∗ = cov( ~U∗|L∗,S ∗) = cov( ~X∗|L∗,S ∗) + σ 2XIL∗ , IL∗ being the L∗ × L∗\nidentity matrix, that is, the (j,l) entry of the L∗ × L∗ matrix /Sigma1U∗ is (/Sigma1U∗)j,l =\nGX(Sij,Sil ) + σ 2Xδjl with δjl = 1i f j = l and 0 if j ⁄= l.\nA c c o r d i n gt o(10), estimates for the functional principal component scores\nζ∗m are obtained by substituting estimates of µ∗X, ρm and ψ∗m that are based on\nthe entire data collection, leading to\nˆζ∗m =ˆρm ˆψ∗Tm ˆ/Sigma1−1U∗ ( ~U∗ −ˆµ∗X),(11)\nwhere (ˆ/Sigma1U∗)jl = ˆGX(Sij,Sil ) +ˆσ 2Xδjl . The predicted trajectory is then obtained\nas\nˆY∗KM (t) =ˆµY (t) +\nK∑\nk=1\nM∑\nm=1\nˆσkm\nˆρm\nˆζ∗m ˆφk(t).(12)",
+      "dependencies": [
+        "n0065",
+        "n0001"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "新个体；给定观测数 L* 和观测位置 S*；使用预测函数均值、协方差、主成分特征函数及测量误差方差。",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "proof",
+          "start_line": 19,
+          "end_line": 34,
+          "start_offset": 760,
+          "end_offset": 1922,
+          "text": "tion of ζ∗m, and for this step we invoke Gaussian assumptions in order to handle the\nsparsity of the data.\nLet U∗l be the lth measurement made for the predictor function X∗ at time S∗l ,\naccording to (1), where l = 1,...,L ∗, with L∗ a random number. Assume that the\nfunctional principal component scores ζ∗m and the measurement errors ε∗l for the\npredictor trajectories are jointly Gaussian. Following Yao, Müller and Wang [31],\nthe best prediction of the scores ζ∗m is then obtained through the best linear pre-\ndiction, given the observations ~U∗ = (U∗1 ,...,U ∗L∗), and the number and loca-\ntions of these observations, L∗ and S∗ = (S∗1,...,S ∗L∗)T .L e tX∗(S∗l ) be the value\nof the predictor function X∗ at time S∗l . Write ~X∗ = (X∗(S∗1),...,X ∗(S∗L∗))T ,\nµ∗X = (µX(S∗1),...,µ X(S∗L∗))T and ψ∗m = (ψm(S∗1),...,ψ m(S∗L∗))T . Then the\nbest linear prediction for ζ∗m is\n˜ζ∗m = ρmψ∗mT /Sigma1−1U∗ ( ~U∗ − µ∗X),(10)\nwhere /Sigma1U∗ = cov( ~U∗|L∗,S ∗) = cov( ~X∗|L∗,S ∗) + σ 2XIL∗ , IL∗ being the L∗ × L∗\nidentity matrix, that is, the (j,l) entry of the L∗ × L∗ matrix /Sigma1U∗ is (/Sigma1U∗)j,l =\nGX(Sij,Sil ) + σ 2Xδjl with δjl = 1i f j = l and 0 if j ⁄= l.\n"
+        },
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 21,
+          "end_line": 48,
+          "start_offset": 867,
+          "end_offset": 2325,
+          "text": "Let U∗l be the lth measurement made for the predictor function X∗ at time S∗l ,\naccording to (1), where l = 1,...,L ∗, with L∗ a random number. Assume that the\nfunctional principal component scores ζ∗m and the measurement errors ε∗l for the\npredictor trajectories are jointly Gaussian. Following Yao, Müller and Wang [31],\nthe best prediction of the scores ζ∗m is then obtained through the best linear pre-\ndiction, given the observations ~U∗ = (U∗1 ,...,U ∗L∗), and the number and loca-\ntions of these observations, L∗ and S∗ = (S∗1,...,S ∗L∗)T .L e tX∗(S∗l ) be the value\nof the predictor function X∗ at time S∗l . Write ~X∗ = (X∗(S∗1),...,X ∗(S∗L∗))T ,\nµ∗X = (µX(S∗1),...,µ X(S∗L∗))T and ψ∗m = (ψm(S∗1),...,ψ m(S∗L∗))T . Then the\nbest linear prediction for ζ∗m is\n˜ζ∗m = ρmψ∗mT /Sigma1−1U∗ ( ~U∗ − µ∗X),(10)\nwhere /Sigma1U∗ = cov( ~U∗|L∗,S ∗) = cov( ~X∗|L∗,S ∗) + σ 2XIL∗ , IL∗ being the L∗ × L∗\nidentity matrix, that is, the (j,l) entry of the L∗ × L∗ matrix /Sigma1U∗ is (/Sigma1U∗)j,l =\nGX(Sij,Sil ) + σ 2Xδjl with δjl = 1i f j = l and 0 if j ⁄= l.\nA c c o r d i n gt o(10), estimates for the functional principal component scores\nζ∗m are obtained by substituting estimates of µ∗X, ρm and ψ∗m that are based on\nthe entire data collection, leading to\nˆζ∗m =ˆρm ˆψ∗Tm ˆ/Sigma1−1U∗ ( ~U∗ −ˆµ∗X),(11)\nwhere (ˆ/Sigma1U∗)jl = ˆGX(Sij,Sil ) +ˆσ 2Xδjl . The predicted trajectory is then obtained\nas\nˆY∗KM (t) =ˆµY (t) +\nK∑\nk=1\nM∑\nm=1\nˆσkm\nˆρm\nˆζ∗m ˆφk(t).(12)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0022",
+      "label": "回归函数估计的一致性",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "THEOREM 1. Under (A1) and the assumptions of Lemma A.1 and (B5) (see\nAppendix A.1),\nlimn→∞\n∫\nT\n∫\nS\n[ ˆβ(s,t) − β(s,t) ]2 dsdt = 0 in probability,(22)",
+      "source_page": 18,
+      "source_statement": "THEOREM 1. Under (A1) and the assumptions of Lemma A.1 and (B5) (see\nAppendix A.1),\nlimn→∞\n∫\nT\n∫\nS\n[ ˆβ(s,t) − β(s,t) ]2 dsdt = 0 in probability,(22)\nFUNCTIONAL REGRESSION ANALYSIS 2891\nand if (A1) is replaced with (A2),\nlimn→∞ sup(s,t)∈S×T | ˆβ(s,t) − β(s,t) |= 0 in probability.(23)",
+      "canonical_statement": "THEOREM 1. Under (A1) and the assumptions of Lemma A.1 and (B5) (see\nAppendix A.1),\nlimn→∞\n∫\nT\n∫\nS\n[ ˆβ(s,t) − β(s,t) ]2 dsdt = 0 in probability,(22)\nFUNCTIONAL REGRESSION ANALYSIS 2891\nand if (A1) is replaced with (A2),\nlimn→∞ sup(s,t)∈S×T | ˆβ(s,t) − β(s,t) |= 0 in probability.(23)",
+      "mathematical_statement": "THEOREM 1. Under (A1) and the assumptions of Lemma A.1 and (B5) (see\nAppendix A.1),\nlimn→∞\n∫\nT\n∫\nS\n[ ˆβ(s,t) − β(s,t) ]2 dsdt = 0 in probability,(22)\nFUNCTIONAL REGRESSION ANALYSIS 2891\nand if (A1) is replaced with (A2),\nlimn→∞ sup(s,t)∈S×T | ˆβ(s,t) − β(s,t) |= 0 in probability.(23)",
+      "dependencies": [
+        "n0023",
+        "n0024",
+        "n0041",
+        "n0057",
+        "n0058",
+        "n0062",
+        "n0005",
+        "n0047"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "回归函数 β 由谱展开 (5) 表示；估计量采用样本量相关的截断阶数 M(n)、K(n)。\n原文沿用的对象：n0008",
+      "source_spans": [
+        {
+          "page": 28,
+          "role": "context",
+          "start_line": 3,
+          "end_line": 76,
+          "start_offset": 76,
+          "end_offset": 1135,
+          "text": "PROOF OF THEOREM 1. To prove ( 22), observing the orthonormality of the\neigenfunction basis,\n∫\nT\n∫\nS\n[ ˆβ(s,t) − β(s,t) ]2 dsdt\n=\n∫\nT\n∫\nS\n{K−1∑\nk=1\nM−1∑\nm=1\n[ ˆσkm\nˆρm\nˆψm(s) ˆφk(t) − σkmρm ψm(s)φk(t)]}2 dsdt\n+\n∞∑\nk=K\n∞∑\nm=M\nσ 2km\nρ2m\n+\n∫\nT\n∫\nS\n[ ∞∑\nk=K\n∞∑\nm=M\nσkm\nρm\nψm(s)φk(t)\n]\n×\n{K−1∑\nk=1\nM−1∑\nm=1\n[\nˆσkm\nˆρm\nˆψm(s) ˆφk(t) − σkmρm ψm(s)φk(t)\n]}\ndsdt\n≡ Q1(n) + Q2(n) + Q3(n).\nThen (A1) and (B5) imply that Q2(n) → 0a s M(n),K(n) →∞ ,t h a ti s ,n →∞ .\nBy (37), (38), (40) and (B5), Slutsky’s theorem implies\nQ1(n) = Op\n{ M∑\nm=1\nδXmAδXm√nh2X − AδXm + K∑k=1 δYk AδYk√nh2Y − AδYk + KM√nh1h2 } p−→0,(44)\nas n →∞ .F o rQ3(n), using the Cauchy–Schwarz inequality, Q3(n)2 ≤ Q1(n) ×\nQ2(n), thus Q3(n)\np\n→ 0a s n →∞ .T h e n(22) follows. To prove (23), note that\nsup\ns,t\n| ˆβ(s,t) − β(s,t) |≤ sup\ns,t\n⏐⏐⏐⏐⏐K−1∑k=1 M−1∑m=1 [ ˆσkmˆρm ˆψm(s) ˆφk(t) − σkmρm ψm(s)φk(t)]⏐⏐⏐⏐⏐\n+ sup\ns,t\n⏐⏐⏐⏐⏐ ∞∑k=K ∞∑m=M σkmρm ψm(s)φk(t)⏐⏐⏐⏐⏐\n≡ Q4(n) + Q5(n).\nOne has Q5(n) → 0a s M(n),K(n) →∞ if (A2) holds. Observing (37), (38), (40)\nand (B5), Q4(n)\np\n→ 0a s n →∞ , leading to (23). □\n"
+        },
+        {
+          "page": 18,
+          "role": "statement",
+          "start_line": 15,
+          "end_line": 22,
+          "start_offset": 947,
+          "end_offset": 1096,
+          "text": "THEOREM 1. Under (A1) and the assumptions of Lemma A.1 and (B5) (see\nAppendix A.1),\nlimn→∞\n∫\nT\n∫\nS\n[ ˆβ(s,t) − β(s,t) ]2 dsdt = 0 in probability,(22)"
+        },
+        {
+          "page": 19,
+          "role": "context",
+          "start_line": 1,
+          "end_line": 23,
+          "start_offset": 0,
+          "end_offset": 1106,
+          "text": "FUNCTIONAL REGRESSION ANALYSIS 2891\nand if (A1) is replaced with (A2),\nlimn→∞ sup(s,t)∈S×T | ˆβ(s,t) − β(s,t) |= 0 in probability.(23)\nThe rate of convergence in ( 22)a n d( 23) depends on speciﬁc properties of\nprocesses X and Y in the following way: If τn,υn and ςn are deﬁned as in (B.5)\nof Appendix A.1,a n dθn, ϑn are deﬁned as in (41) in Appendix A.2, then, for (22)\nwe obtain the rate\n∫\nT\n∫\nS\n[ ˆβ(s,t) − β(s,t) ]2 dsdt = Op(τn + υn + ςn + θn),\nand for (23) the rate is\nsup\n(s,t)∈S×T\n| ˆβ(s,t) − β(s,t) |= Op(τn + υn + ςn + ϑn),\nas n →∞ .H e r eςn depends on bandwidths h1 and h2 that are used in the smooth-\ning step ( 36) for the cross-covariance function C(s,t) = cov(X(s),Y(t)) .T h e s e\nrates depend on speciﬁc properties of the processes X and Y , such as the spac-\nings of the eigenvalues of their autocovariance operators. We note that, due to the\nsparsity of the data (at most, ﬁnitely many observations are made per random tra-\njectory), fast rates of convergence cannot be expected in this situation, in contrast\nto the case where entire trajectories are observed or are densely sampled.\n"
+        },
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 3,
+          "start_offset": 0,
+          "end_offset": 135,
+          "text": "FUNCTIONAL REGRESSION ANALYSIS 2891\nand if (A1) is replaced with (A2),\nlimn→∞ sup(s,t)∈S×T | ˆβ(s,t) − β(s,t) |= 0 in probability.(23)\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0008",
+          "quote": "THEOREM 1. Under (A1) and the assumptions of Lemma A.1 and (B5) (see\nAppendix A.1),\nlimn→∞\n∫\nT\n∫\nS\n[ ˆβ(s,t) − β(s,t) ]2 dsdt = 0 in probability,(22)",
+          "evidence": {
+            "page": 18,
+            "start_line": 15,
+            "end_line": 22
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0023",
+      "label": "回归函数估计的积分平方一致性",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局",
+      "source_text": "limn→∞\n∫\nT\n∫\nS\n[ ˆβ(s,t) − β(s,t) ]2 dsdt = 0 in probability,(22)",
+      "source_page": 18,
+      "source_statement": "limn→∞\n∫\nT\n∫\nS\n[ ˆβ(s,t) − β(s,t) ]2 dsdt = 0 in probability,(22)",
+      "canonical_statement": "limn→∞\n∫\nT\n∫\nS\n[ ˆβ(s,t) − β(s,t) ]2 dsdt = 0 in probability,(22)",
+      "mathematical_statement": "limn→∞\n∫\nT\n∫\nS\n[ ˆβ(s,t) − β(s,t) ]2 dsdt = 0 in probability,(22)",
+      "dependencies": [
+        "n0041",
+        "n0057",
+        "n0062",
+        "n0047"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "采用式(8)的截断回归函数估计；假设(A1)、引理A.1的假设及(B5)。\n原文沿用的对象：n0008",
+      "source_spans": [
+        {
+          "page": 28,
+          "role": "context",
+          "start_line": 3,
+          "end_line": 63,
+          "start_offset": 76,
+          "end_offset": 833,
+          "text": "PROOF OF THEOREM 1. To prove ( 22), observing the orthonormality of the\neigenfunction basis,\n∫\nT\n∫\nS\n[ ˆβ(s,t) − β(s,t) ]2 dsdt\n=\n∫\nT\n∫\nS\n{K−1∑\nk=1\nM−1∑\nm=1\n[ ˆσkm\nˆρm\nˆψm(s) ˆφk(t) − σkmρm ψm(s)φk(t)]}2 dsdt\n+\n∞∑\nk=K\n∞∑\nm=M\nσ 2km\nρ2m\n+\n∫\nT\n∫\nS\n[ ∞∑\nk=K\n∞∑\nm=M\nσkm\nρm\nψm(s)φk(t)\n]\n×\n{K−1∑\nk=1\nM−1∑\nm=1\n[\nˆσkm\nˆρm\nˆψm(s) ˆφk(t) − σkmρm ψm(s)φk(t)\n]}\ndsdt\n≡ Q1(n) + Q2(n) + Q3(n).\nThen (A1) and (B5) imply that Q2(n) → 0a s M(n),K(n) →∞ ,t h a ti s ,n →∞ .\nBy (37), (38), (40) and (B5), Slutsky’s theorem implies\nQ1(n) = Op\n{ M∑\nm=1\nδXmAδXm√nh2X − AδXm + K∑k=1 δYk AδYk√nh2Y − AδYk + KM√nh1h2 } p−→0,(44)\nas n →∞ .F o rQ3(n), using the Cauchy–Schwarz inequality, Q3(n)2 ≤ Q1(n) ×\nQ2(n), thus Q3(n)\np\n→ 0a s n →∞ .T h e n(22) follows. To prove (23), note that\n"
+        },
+        {
+          "page": 18,
+          "role": "statement",
+          "start_line": 17,
+          "end_line": 22,
+          "start_offset": 1031,
+          "end_offset": 1096,
+          "text": "limn→∞\n∫\nT\n∫\nS\n[ ˆβ(s,t) − β(s,t) ]2 dsdt = 0 in probability,(22)"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0008",
+          "quote": "PROOF OF THEOREM 1. To prove ( 22), observing the orthonormality of the\neigenfunction basis,\n∫\nT\n∫\nS\n[ ˆβ(s,t) − β(s,t) ]2 dsdt\n=\n∫\nT\n∫\nS\n{K−1∑\nk=1\nM−1∑\nm=1\n[ ˆσkm\nˆρm\nˆψm(s) ˆφk(t) − σkmρm ψm(s)φk(t)]}2 dsdt\n+\n∞∑\nk=K\n∞∑\nm=M\nσ 2km\nρ2m\n+\n∫\nT\n∫\nS\n[ ∞∑\nk=K\n∞∑\nm=M\nσkm\nρm\nψm(s)φk(t)\n]\n×\n{K−1∑\nk=1\nM−1∑\nm=1\n[\nˆσkm\nˆρm\nˆψm(s) ˆφk(t) − σkmρm ψm(s)φk(t)\n]}\ndsdt\n≡ Q1(n) + Q2(n) + Q3(n).\nThen (A1) and (B5) imply that Q2(n) → 0a s M(n),K(n) →∞ ,t h a ti s ,n →∞ .\nBy (37), (38), (40) and (B5), Slutsky’s theorem implies\nQ1(n) = Op\n{ M∑\nm=1\nδXmAδXm√nh2X − AδXm + K∑k=1 δYk AδYk√nh2Y − AδYk + KM√nh1h2 } p−→0,(44)\nas n →∞ .F o rQ3(n), using the Cauchy–Schwarz inequality, Q3(n)2 ≤ Q1(n) ×\nQ2(n), thus Q3(n)\np\n→ 0a s n →∞ .T h e n(22) follows. To prove (23), note that",
+          "evidence": {
+            "page": 28,
+            "start_line": 3,
+            "end_line": 63
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0024",
+      "label": "回归函数一致收敛的上确界结论",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局；S×T上一致",
+      "source_text": "FUNCTIONAL REGRESSION ANALYSIS 2891\nand if (A1) is replaced with (A2),\nlimn→∞ sup(s,t)∈S×T | ˆβ(s,t) − β(s,t) |= 0 in probability.(23)\n",
+      "source_page": 19,
+      "source_statement": "FUNCTIONAL REGRESSION ANALYSIS 2891\nand if (A1) is replaced with (A2),\nlimn→∞ sup(s,t)∈S×T | ˆβ(s,t) − β(s,t) |= 0 in probability.(23)",
+      "canonical_statement": "FUNCTIONAL REGRESSION ANALYSIS 2891\nand if (A1) is replaced with (A2),\nlimn→∞ sup(s,t)∈S×T | ˆβ(s,t) − β(s,t) |= 0 in probability.(23)",
+      "mathematical_statement": "FUNCTIONAL REGRESSION ANALYSIS 2891\nand if (A1) is replaced with (A2),\nlimn→∞ sup(s,t)∈S×T | ˆβ(s,t) − β(s,t) |= 0 in probability.(23)",
+      "dependencies": [
+        "n0041",
+        "n0062",
+        "n0058",
+        "n0054"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "回归函数估计\\hat{\\beta}及其谱展开；M(n)、K(n)随样本量增长，(B5)给出谱截断增长条件。",
+      "source_spans": [
+        {
+          "page": 28,
+          "role": "proof",
+          "start_line": 64,
+          "end_line": 76,
+          "start_offset": 833,
+          "end_offset": 1135,
+          "text": "sup\ns,t\n| ˆβ(s,t) − β(s,t) |≤ sup\ns,t\n⏐⏐⏐⏐⏐K−1∑k=1 M−1∑m=1 [ ˆσkmˆρm ˆψm(s) ˆφk(t) − σkmρm ψm(s)φk(t)]⏐⏐⏐⏐⏐\n+ sup\ns,t\n⏐⏐⏐⏐⏐ ∞∑k=K ∞∑m=M σkmρm ψm(s)φk(t)⏐⏐⏐⏐⏐\n≡ Q4(n) + Q5(n).\nOne has Q5(n) → 0a s M(n),K(n) →∞ if (A2) holds. Observing (37), (38), (40)\nand (B5), Q4(n)\np\n→ 0a s n →∞ , leading to (23). □\n"
+        },
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 3,
+          "start_offset": 0,
+          "end_offset": 135,
+          "text": "FUNCTIONAL REGRESSION ANALYSIS 2891\nand if (A1) is replaced with (A2),\nlimn→∞ sup(s,t)∈S×T | ˆβ(s,t) − β(s,t) |= 0 in probability.(23)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0025",
+      "label": "预测轨迹一致性",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "给定L*和S*",
+      "source_text": "THEOREM 2. Under (A3), (A4) and the assumptions of Lemma A.1 and (B5)\n(see Appendix A.1), given L∗ and S∗, for all t ∈ T ,\nlimn→∞ ˆY∗KM (t) = ~Y∗(t) in probability.(24)\nThis provides the consistency of the predictionˆY∗KM for the target trajectory ~Y∗.\n",
+      "source_page": 19,
+      "source_statement": "THEOREM 2. Under (A3), (A4) and the assumptions of Lemma A.1 and (B5)\n(see Appendix A.1), given L∗ and S∗, for all t ∈ T ,\nlimn→∞ ˆY∗KM (t) = ~Y∗(t) in probability.(24)\nThis provides the consistency of the predictionˆY∗KM for the target trajectory ~Y∗.",
+      "canonical_statement": "THEOREM 2. Under (A3), (A4) and the assumptions of Lemma A.1 and (B5)\n(see Appendix A.1), given L∗ and S∗, for all t ∈ T ,\nlimn→∞ ˆY∗KM (t) = ~Y∗(t) in probability.(24)\nThis provides the consistency of the predictionˆY∗KM for the target trajectory ~Y∗.",
+      "mathematical_statement": "THEOREM 2. Under (A3), (A4) and the assumptions of Lemma A.1 and (B5)\n(see Appendix A.1), given L∗ and S∗, for all t ∈ T ,\nlimn→∞ ˆY∗KM (t) = ~Y∗(t) in probability.(24)\nThis provides the consistency of the predictionˆY∗KM for the target trajectory ~Y∗.",
+      "dependencies": [
+        "n0026",
+        "n0041",
+        "n0050",
+        "n0046",
+        "n0059",
+        "n0062",
+        "n0010",
+        "n0012",
+        "n0001"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "条件于L*和S*；对所有t∈T；截断阶数K、M随样本量增长。",
+      "source_spans": [
+        {
+          "page": 28,
+          "role": "proof",
+          "start_line": 77,
+          "end_line": 80,
+          "start_offset": 1135,
+          "end_offset": 1292,
+          "text": "PROOF OF THEOREM 2. For given L∗ and S∗,d e ﬁ n e~Y∗KM (t) = µY (t) +∑K\nk=1\n∑M\nm=1 σkm ˜ζ∗mφk(t)/ρm,w h e r e˜ζ∗m is deﬁned in (10). Recall ~Y∗(t) = µY (t) +"
+        },
+        {
+          "page": 29,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 12,
+          "start_offset": 0,
+          "end_offset": 543,
+          "text": "FUNCTIONAL REGRESSION ANALYSIS 2901\n∑∞\nk=1\n∑∞\nm=1 σkm ˜ζ∗mφk(t)/ρm, ˆY∗KM (t) =ˆµY (t) + ∑Kk=1 ∑Mm=1 ˆσkm ˆζ∗m ˆφk(t)/ ˆρm,\nwith ˆζ∗m deﬁned in (11). Note that\n|ˆY∗KM (t) − ~Y∗(t)|≤| ˆY∗KM (t) − ~Y∗KM (t)|+| ~Y∗KM (t) − ~Y∗(t)|.\nLemma A.3 implies ~Y∗KM (t) p→ ~Y∗(t) as K,M →∞ and n →∞ . Applying\nTheorem 1 in [ 31], Lemma A.1 and (B5), one has sup t∈T |ˆµY (t) − µY (t)|=\nOp(1/(√nbY )) and |ˆζ∗m − ˜ζ∗m|= Op(δXmAδXm /(√nh2X − AδXm )) as n →∞ .T h e n\nsupt∈T |ˆY∗KM (t) − ~Y∗KM (t)| p→ 0a s n →∞ by Slutsky’s theorem, and ( 24)f o l -\nlows. □\n"
+        },
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 35,
+          "end_line": 38,
+          "start_offset": 1739,
+          "end_offset": 1992,
+          "text": "THEOREM 2. Under (A3), (A4) and the assumptions of Lemma A.1 and (B5)\n(see Appendix A.1), given L∗ and S∗, for all t ∈ T ,\nlimn→∞ ˆY∗KM (t) = ~Y∗(t) in probability.(24)\nThis provides the consistency of the predictionˆY∗KM for the target trajectory ~Y∗.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0026",
+      "label": "预测轨迹一致性",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "给定L*和S*",
+      "source_text": "limn→∞ ˆY∗KM (t) = ~Y∗(t) in probability.(24)\n",
+      "source_page": 19,
+      "source_statement": "limn→∞ ˆY∗KM (t) = ~Y∗(t) in probability.(24)",
+      "canonical_statement": "limn→∞ ˆY∗KM (t) = ~Y∗(t) in probability.(24)",
+      "mathematical_statement": "limn→∞ ˆY∗KM (t) = ~Y∗(t) in probability.(24)",
+      "dependencies": [
+        "n0046",
+        "n0059",
+        "n0041",
+        "n0062",
+        "n0050",
+        "n0068",
+        "n0012"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "固定新个体的测量数量与位置L*、S*；A3给出预测极限的可积性，A4固定测量设计。",
+      "source_spans": [
+        {
+          "page": 29,
+          "role": "proof",
+          "start_line": 7,
+          "end_line": 12,
+          "start_offset": 160,
+          "end_offset": 543,
+          "text": "|ˆY∗KM (t) − ~Y∗(t)|≤| ˆY∗KM (t) − ~Y∗KM (t)|+| ~Y∗KM (t) − ~Y∗(t)|.\nLemma A.3 implies ~Y∗KM (t) p→ ~Y∗(t) as K,M →∞ and n →∞ . Applying\nTheorem 1 in [ 31], Lemma A.1 and (B5), one has sup t∈T |ˆµY (t) − µY (t)|=\nOp(1/(√nbY )) and |ˆζ∗m − ˜ζ∗m|= Op(δXmAδXm /(√nh2X − AδXm )) as n →∞ .T h e n\nsupt∈T |ˆY∗KM (t) − ~Y∗KM (t)| p→ 0a s n →∞ by Slutsky’s theorem, and ( 24)f o l -\nlows. □\n"
+        },
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 37,
+          "end_line": 37,
+          "start_offset": 1862,
+          "end_offset": 1908,
+          "text": "limn→∞ ˆY∗KM (t) = ~Y∗(t) in probability.(24)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0027",
+      "label": "预测轨迹的点态标准正态极限",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "给定L*和S*；逐点t∈T",
+      "source_text": "THEOREM 3. Under (A3)–(A6) and the assumptions of Lemma A.1 and (B5)\n(see Appendix A.1), given L∗ and S∗, for all t ∈ T , x ∈ℜ ,\nlimn→∞ P\n{ ˆY∗KM (t) − E[Y∗(t)|X∗]√\nˆωKM (t,t) ≤ x\n}\n= /Phi1(x).(25)\n",
+      "source_page": 20,
+      "source_statement": "THEOREM 3. Under (A3)–(A6) and the assumptions of Lemma A.1 and (B5)\n(see Appendix A.1), given L∗ and S∗, for all t ∈ T , x ∈ℜ ,\nlimn→∞ P\n{ ˆY∗KM (t) − E[Y∗(t)|X∗]√\nˆωKM (t,t) ≤ x\n}\n= /Phi1(x).(25)",
+      "canonical_statement": "THEOREM 3. Under (A3)–(A6) and the assumptions of Lemma A.1 and (B5)\n(see Appendix A.1), given L∗ and S∗, for all t ∈ T , x ∈ℜ ,\nlimn→∞ P\n{ ˆY∗KM (t) − E[Y∗(t)|X∗]√\nˆωKM (t,t) ≤ x\n}\n= /Phi1(x).(25)",
+      "mathematical_statement": "THEOREM 3. Under (A3)–(A6) and the assumptions of Lemma A.1 and (B5)\n(see Appendix A.1), given L∗ and S∗, for all t ∈ T , x ∈ℜ ,\nlimn→∞ P\n{ ˆY∗KM (t) − E[Y∗(t)|X∗]√\nˆωKM (t,t) ≤ x\n}\n= /Phi1(x).(25)",
+      "dependencies": [
+        "n0066",
+        "n0046",
+        "n0061",
+        "n0041",
+        "n0062",
+        "n0067",
+        "n0012"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "在条件给定的 L*、S* 下，对每个 t∈T 及 x∈ℝ；满足 (A3)–(A6)、引理A.1假设及(B5)。",
+      "source_spans": [
+        {
+          "page": 29,
+          "role": "proof",
+          "start_line": 13,
+          "end_line": 14,
+          "start_offset": 543,
+          "end_offset": 692,
+          "text": "PROOF OF THEOREM 3. Analogous to the proof of Theorem 4 in [ 31] with\nslight modiﬁcations similar to the arguments used in the proof of Theorem 1. □\n"
+        },
+        {
+          "page": 20,
+          "role": "statement",
+          "start_line": 9,
+          "end_line": 15,
+          "start_offset": 609,
+          "end_offset": 807,
+          "text": "THEOREM 3. Under (A3)–(A6) and the assumptions of Lemma A.1 and (B5)\n(see Appendix A.1), given L∗ and S∗, for all t ∈ T , x ∈ℜ ,\nlimn→∞ P\n{ ˆY∗KM (t) − E[Y∗(t)|X∗]√\nˆωKM (t,t) ≤ x\n}\n= /Phi1(x).(25)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0029",
+      "label": "THEOREM 4",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "THEOREM 4. Under the assumptions of Lemma A.1 and (B5) ( see Appen-\ndix A.1),\nlimn→∞ ˆR 2 = R2 in probability,(26)\nand if (A7) is assumed,\nlimn→∞ supt∈T | ˆR 2(t) − R2(t)|= 0 in probability,(27)\nlimn→∞ ˆ~R2 = ~R 2 in probability.(28)\nWe note that the rate of convergence in ( 26) is the same as in the remark after\n",
+      "source_page": 20,
+      "source_statement": "THEOREM 4. Under the assumptions of Lemma A.1 and (B5) ( see Appen-\ndix A.1),\nlimn→∞ ˆR 2 = R2 in probability,(26)\nand if (A7) is assumed,\nlimn→∞ supt∈T | ˆR 2(t) − R2(t)|= 0 in probability,(27)\nlimn→∞ ˆ~R2 = ~R 2 in probability.(28)\nWe note that the rate of convergence in ( 26) is the same as in the remark after",
+      "canonical_statement": "THEOREM 4. Under the assumptions of Lemma A.1 and (B5) ( see Appen-\ndix A.1),\nlimn→∞ ˆR 2 = R2 in probability,(26)\nand if (A7) is assumed,\nlimn→∞ supt∈T | ˆR 2(t) − R2(t)|= 0 in probability,(27)\nlimn→∞ ˆ~R2 = ~R 2 in probability.(28)\nWe note that the rate of convergence in ( 26) is the same as in the remark after",
+      "mathematical_statement": "THEOREM 4. Under the assumptions of Lemma A.1 and (B5) ( see Appen-\ndix A.1),\nlimn→∞ ˆR 2 = R2 in probability,(26)\nand if (A7) is assumed,\nlimn→∞ supt∈T | ˆR 2(t) − R2(t)|= 0 in probability,(27)\nlimn→∞ ˆ~R2 = ~R 2 in probability.(28)\nWe note that the rate of convergence in ( 26) is the same as in the remark after",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "",
+      "source_spans": [
+        {
+          "page": 20,
+          "role": "statement",
+          "start_line": 24,
+          "end_line": 30,
+          "start_offset": 1281,
+          "end_offset": 1596,
+          "text": "THEOREM 4. Under the assumptions of Lemma A.1 and (B5) ( see Appen-\ndix A.1),\nlimn→∞ ˆR 2 = R2 in probability,(26)\nand if (A7) is assumed,\nlimn→∞ supt∈T | ˆR 2(t) − R2(t)|= 0 in probability,(27)\nlimn→∞ ˆ~R2 = ~R 2 in probability.(28)\nWe note that the rate of convergence in ( 26) is the same as in the remark after\n"
+        }
+      ]
+    },
+    {
+      "id": "n0039",
+      "label": "估计特征系统的定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "预测过程",
+      "source_text": "The estimates of {ρm,ψm}m≥1 correspond to the solutions {ˆρm, ˆψm}m≥1 of the\neigenequations\n∫\nS\nˆGX(s1,s 2) ˆψm(s1)ds 1 =ˆρm ˆψm(s2),(33)\nwith orthonormal constraints on { ˆψm}m≥1.\n",
+      "source_page": 24,
+      "source_statement": "The estimates of {ρm,ψm}m≥1 correspond to the solutions {ˆρm, ˆψm}m≥1 of the\neigenequations\n∫\nS\nˆGX(s1,s 2) ˆψm(s1)ds 1 =ˆρm ˆψm(s2),(33)\nwith orthonormal constraints on { ˆψm}m≥1.",
+      "canonical_statement": "The estimates of {ρm,ψm}m≥1 correspond to the solutions {ˆρm, ˆψm}m≥1 of the\neigenequations\n∫\nS\nˆGX(s1,s 2) ˆψm(s1)ds 1 =ˆρm ˆψm(s2),(33)\nwith orthonormal constraints on { ˆψm}m≥1.",
+      "mathematical_statement": "The estimates of {ρm,ψm}m≥1 correspond to the solutions {ˆρm, ˆψm}m≥1 of the\neigenequations\n∫\nS\nˆGX(s1,s 2) ˆψm(s1)ds 1 =ˆρm ˆψm(s2),(33)\nwith orthonormal constraints on { ˆψm}m≥1.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "在预测过程的估计步骤中，\\(\\widehat G_X\\) 为估计协方差核；\\(\\{\\widehat\\psi_m\\}\\) 满足正交约束。",
+      "source_spans": [
+        {
+          "page": 24,
+          "role": "statement",
+          "start_line": 45,
+          "end_line": 50,
+          "start_offset": 1366,
+          "end_offset": 1547,
+          "text": "The estimates of {ρm,ψm}m≥1 correspond to the solutions {ˆρm, ˆψm}m≥1 of the\neigenequations\n∫\nS\nˆGX(s1,s 2) ˆψm(s1)ds 1 =ˆρm ˆψm(s2),(33)\nwith orthonormal constraints on { ˆψm}m≥1.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0041",
+      "label": "预备一致性引理A.1",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "统一于所纳入的谱指标",
+      "source_text": "LEMMA A.1. Under (B1.1)–(B5), and appropriate regularity assumptions for\nfS(s), fT (t), g1(s,u) , g2(t,v) , gX(s1,s 2,u 1,u 2) and gY (t1,t 2,v 1,v 2),\n|ˆρm − ρm|= Op\n{ δXmAδXm√nh2X − AδXm }, |ˆλk − λk|= Op{ δYk AδYk√nh2Y − AδYk }.(37)\nConsidering eigenvalues ρm and λk of multiplicity one respectively , ˆψm and ˆφk\ncan be chosen such that\nsup\ns∈S\n| ˆψm(s) − ψm(s)|= Op\n{ δXmAδXm√nh2X − AδXm },(38)\nsup\nt∈T\n| ˆφk(t) − φk(t)|= Op\n{ δYk AδYk√nh2Y − AδYk },",
+      "source_page": 25,
+      "source_statement": "LEMMA A.1. Under (B1.1)–(B5), and appropriate regularity assumptions for\nfS(s), fT (t), g1(s,u) , g2(t,v) , gX(s1,s 2,u 1,u 2) and gY (t1,t 2,v 1,v 2),\n|ˆρm − ρm|= Op\n{ δXmAδXm√nh2X − AδXm }, |ˆλk − λk|= Op{ δYk AδYk√nh2Y − AδYk }.(37)\nConsidering eigenvalues ρm and λk of multiplicity one respectively , ˆψm and ˆφk\ncan be chosen such that\nsup\ns∈S\n| ˆψm(s) − ψm(s)|= Op\n{ δXmAδXm√nh2X − AδXm },(38)\nsup\nt∈T\n| ˆφk(t) − φk(t)|= Op\n{ δYk AδYk√nh2Y − AδYk },\n2898 F. Y AO, H.-G. MÜLLER AND J.-L. W ANG\nand, furthermore,\nsup\n(s,t)∈S×T\n| ˆC(s,t) − C(s,t) |= Op\n{ 1√nh1h2 }.(39)\nAs a consequence of (38) and (39),\n|ˆσkm − σkm|= Op\n{\nmax\n{ δXmAδXm√nh2X − AδXm , δYk AδYk√nh2Y − AδYk , 1√nh1h2 }},(40)\nwhere the Op(·) terms in (37), (38) and (40) hold uniformly over all k and m.",
+      "canonical_statement": "LEMMA A.1. Under (B1.1)–(B5), and appropriate regularity assumptions for\nfS(s), fT (t), g1(s,u) , g2(t,v) , gX(s1,s 2,u 1,u 2) and gY (t1,t 2,v 1,v 2),\n|ˆρm − ρm|= Op\n{ δXmAδXm√nh2X − AδXm }, |ˆλk − λk|= Op{ δYk AδYk√nh2Y − AδYk }.(37)\nConsidering eigenvalues ρm and λk of multiplicity one respectively , ˆψm and ˆφk\ncan be chosen such that\nsup\ns∈S\n| ˆψm(s) − ψm(s)|= Op\n{ δXmAδXm√nh2X − AδXm },(38)\nsup\nt∈T\n| ˆφk(t) − φk(t)|= Op\n{ δYk AδYk√nh2Y − AδYk },\n2898 F. Y AO, H.-G. MÜLLER AND J.-L. W ANG\nand, furthermore,\nsup\n(s,t)∈S×T\n| ˆC(s,t) − C(s,t) |= Op\n{ 1√nh1h2 }.(39)\nAs a consequence of (38) and (39),\n|ˆσkm − σkm|= Op\n{\nmax\n{ δXmAδXm√nh2X − AδXm , δYk AδYk√nh2Y − AδYk , 1√nh1h2 }},(40)\nwhere the Op(·) terms in (37), (38) and (40) hold uniformly over all k and m.",
+      "mathematical_statement": "LEMMA A.1. Under (B1.1)–(B5), and appropriate regularity assumptions for\nfS(s), fT (t), g1(s,u) , g2(t,v) , gX(s1,s 2,u 1,u 2) and gY (t1,t 2,v 1,v 2),\n|ˆρm − ρm|= Op\n{ δXmAδXm√nh2X − AδXm }, |ˆλk − λk|= Op{ δYk AδYk√nh2Y − AδYk }.(37)\nConsidering eigenvalues ρm and λk of multiplicity one respectively , ˆψm and ˆφk\ncan be chosen such that\nsup\ns∈S\n| ˆψm(s) − ψm(s)|= Op\n{ δXmAδXm√nh2X − AδXm },(38)\nsup\nt∈T\n| ˆφk(t) − φk(t)|= Op\n{ δYk AδYk√nh2Y − AδYk },\n2898 F. Y AO, H.-G. MÜLLER AND J.-L. W ANG\nand, furthermore,\nsup\n(s,t)∈S×T\n| ˆC(s,t) − C(s,t) |= Op\n{ 1√nh1h2 }.(39)\nAs a consequence of (38) and (39),\n|ˆσkm − σkm|= Op\n{\nmax\n{ δXmAδXm√nh2X − AδXm , δYk AδYk√nh2Y − AδYk , 1√nh1h2 }},(40)\nwhere the Op(·) terms in (37), (38) and (40) hold uniformly over all k and m.",
+      "dependencies": [
+        "n0072",
+        "n0062",
+        "n0063"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "预测过程特征值和特征函数记为\\(\\rho_m,\\psi_m\\)，响应过程对应为\\(\\lambda_k,\\phi_k\\)；\\(\\delta_{Xm},\\delta_{Yk}\\)为相邻特征值间隔，误差界对所有纳入截断的\\(m,k\\)一致。",
+      "source_spans": [
+        {
+          "page": 26,
+          "role": "proof",
+          "start_line": 13,
+          "end_line": 30,
+          "start_offset": 316,
+          "end_offset": 1044,
+          "text": "PROOF. Part of the proof follows that of Theorem 2 in [ 31]. Additional ar-\nguments are needed to obtain the convergence rates in ( 38). Since ˆRX(z) =\nRX(z)[I + (ˆGX − GX)RX(z)]−1 = RX(z) ∑∞l=0[(ˆGX − GX)RX(z)]l, ‖ˆRX(z) −\nRX(z)‖F ≤ (‖ˆGX − GX‖F ‖RX(z)‖F )/(1 −‖ ˆGX − GX‖F ‖RX(z)‖F ). Note that\nPXj = (2πi)−1 ∫/Lambda1δXj RX(z)dz , ˆPXj = (2πi)−1 ∫/Lambda1δXj ˆRX(z)dz . Therefore,\n‖ˆPXj − PXj ‖F ≤\n∫\n/Lambda1δXj\n‖ˆRX(z) − RX(z)‖F dz/(2π)\n≤ δXj\n‖ˆGX − GX‖F AδXj\n1 −‖ ˆGX − GX‖F AδXj\n≤\nδXj AδXj\n√nh2X − AδXj .\nApplying the arguments used in the proof of Theorem 2 in [ 31] leads to\n(37)a n d( 38). Under (A2.3), the uniform convergence of ˆC is an extension of\nTheorem 1 in [31]. Then (40) follows by applying (38)a n d(39). □\n"
+        },
+        {
+          "page": 25,
+          "role": "statement",
+          "start_line": 49,
+          "end_line": 62,
+          "start_offset": 1182,
+          "end_offset": 1637,
+          "text": "LEMMA A.1. Under (B1.1)–(B5), and appropriate regularity assumptions for\nfS(s), fT (t), g1(s,u) , g2(t,v) , gX(s1,s 2,u 1,u 2) and gY (t1,t 2,v 1,v 2),\n|ˆρm − ρm|= Op\n{ δXmAδXm√nh2X − AδXm }, |ˆλk − λk|= Op{ δYk AδYk√nh2Y − AδYk }.(37)\nConsidering eigenvalues ρm and λk of multiplicity one respectively , ˆψm and ˆφk\ncan be chosen such that\nsup\ns∈S\n| ˆψm(s) − ψm(s)|= Op\n{ δXmAδXm√nh2X − AδXm },(38)\nsup\nt∈T\n| ˆφk(t) − φk(t)|= Op\n{ δYk AδYk√nh2Y − AδYk },"
+        },
+        {
+          "page": 26,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 12,
+          "start_offset": 0,
+          "end_offset": 316,
+          "text": "2898 F. Y AO, H.-G. MÜLLER AND J.-L. W ANG\nand, furthermore,\nsup\n(s,t)∈S×T\n| ˆC(s,t) − C(s,t) |= Op\n{ 1√nh1h2 }.(39)\nAs a consequence of (38) and (39),\n|ˆσkm − σkm|= Op\n{\nmax\n{ δXmAδXm√nh2X − AδXm , δYk AδYk√nh2Y − AδYk , 1√nh1h2 }},(40)\nwhere the Op(·) terms in (37), (38) and (40) hold uniformly over all k and m.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0046",
+      "label": "预测轨迹级数可积性条件（A3）",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "预测部分",
+      "source_text": "(A3) ∑∞k=1 ∑∞m=1 σ 2km/(λkρm)< ∞.\nThen E[Y∗(t)|X∗] and ~Y∗ are deﬁned as the limits of Y∗KM (t) and ~Y∗KM (t) in the\nL2 sense; see Lemma A.3 in Appendix A.3. Furthermore, we assume:\n",
+      "source_page": 19,
+      "source_statement": "(A3) ∑∞k=1 ∑∞m=1 σ 2km/(λkρm)< ∞.\nThen E[Y∗(t)|X∗] and ~Y∗ are deﬁned as the limits of Y∗KM (t) and ~Y∗KM (t) in the\nL2 sense; see Lemma A.3 in Appendix A.3. Furthermore, we assume:",
+      "canonical_statement": "(A3) ∑∞k=1 ∑∞m=1 σ 2km/(λkρm)< ∞.\nThen E[Y∗(t)|X∗] and ~Y∗ are deﬁned as the limits of Y∗KM (t) and ~Y∗KM (t) in the\nL2 sense; see Lemma A.3 in Appendix A.3. Furthermore, we assume:",
+      "mathematical_statement": "(A3) ∑∞k=1 ∑∞m=1 σ 2km/(λkρm)< ∞.\nThen E[Y∗(t)|X∗] and ~Y∗ are deﬁned as the limits of Y∗KM (t) and ~Y∗KM (t) in the\nL2 sense; see Lemma A.3 in Appendix A.3. Furthermore, we assume:",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "预测部分；\\(\\lambda_k,\\rho_m\\) 为相应协方差算子的谱值，\\(\\sigma_{km}\\) 为交叉协方差谱系数。",
+      "source_spans": [
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 30,
+          "end_line": 32,
+          "start_offset": 1437,
+          "end_offset": 1619,
+          "text": "(A3) ∑∞k=1 ∑∞m=1 σ 2km/(λkρm)< ∞.\nThen E[Y∗(t)|X∗] and ~Y∗ are deﬁned as the limits of Y∗KM (t) and ~Y∗KM (t) in the\nL2 sense; see Lemma A.3 in Appendix A.3. Furthermore, we assume:\n"
+        }
+      ]
+    },
+    {
+      "id": "n0047",
+      "label": "回归函数谱展开的收敛性",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "L² 或 S×T 上一致",
+      "source_text": "LEMMA A.2. Under (A1) the right-hand side of (5) converges in the L2\nsense. Furthermore, under (A2) the right-hand side of (5) converges uniformly\non S × T .\n",
+      "source_page": 26,
+      "source_statement": "LEMMA A.2. Under (A1) the right-hand side of (5) converges in the L2\nsense. Furthermore, under (A2) the right-hand side of (5) converges uniformly\non S × T .",
+      "canonical_statement": "LEMMA A.2. Under (A1) the right-hand side of (5) converges in the L2\nsense. Furthermore, under (A2) the right-hand side of (5) converges uniformly\non S × T .",
+      "mathematical_statement": "LEMMA A.2. Under (A1) the right-hand side of (5) converges in the L2\nsense. Furthermore, under (A2) the right-hand side of (5) converges uniformly\non S × T .",
+      "dependencies": [
+        "n0057",
+        "n0005",
+        "n0058"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "式 (5) 的部分和为 β_KM(s,t)=∑_{k=1}^K∑_{m=1}^M σ_km ψ_m(s)φ_k(t)/ρ_m；(A1) 是系数平方和条件，(A2) 是连续性与绝对收敛条件。",
+      "source_spans": [
+        {
+          "page": 26,
+          "role": "proof",
+          "start_line": 34,
+          "end_line": 46,
+          "start_offset": 1202,
+          "end_offset": 1747,
+          "text": "PROOF.L e t βKM (s,t) = ∑Kk=1 ∑Mm=1 σkmψm(s)φk(t)/ρm. Observing the or-\nthonormality of{ψm}m≥1 and {φk}k≥1,\n∫\nT\n∫\nS β2KM (s,t)dt = ∑Kk=1 ∑Mm=1 σ 2km/ρ2m,\nand it is obvious that βKM converges in the L2 sense under (A1), that is,∫\nT\n∫\nS[βKM (s,t) − β(s,t) ]2 dsdt → 0a s K,M →∞ .L e tβ = limK,M→∞ βKM .\nFor all(s,t) ∈ S× T ,l e tγKM (s,t) = ∑Kk=1 ∑Mm=1 |σkmψm(s)φk(t)|/ρm.B y( A 2 ) ,\nthe monotonically increasing net of continuous real-valued functions {γKM (s,t) }\nconverges pointwise to a continuous functionγ( s,t). By applying Dini’s theorem,"
+        },
+        {
+          "page": 27,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 15,
+          "start_offset": 0,
+          "end_offset": 354,
+          "text": "FUNCTIONAL REGRESSION ANALYSIS 2899\nthe net {γKM (s,t) } converges to γ( s,t) uniformly on the compact set S × T ,\nwhich implies the uniform convergence of the right-hand side of (5).\nWe denote the remainders in (A1) and (A2) as M(n),K(n) →∞ as\nθn =\n∞∑\nk=K(n)\n∞∑\nm=M(n)\nσ 2km\nρ2m ,\n(41)\nϑn = sup\ns,t∈T ×S\n⏐⏐⏐⏐⏐ ∞∑k=K(n) ∞∑m=M(n) σkmψm(s)φk(t)/ρm⏐⏐⏐⏐⏐. □\n"
+        },
+        {
+          "page": 26,
+          "role": "statement",
+          "start_line": 31,
+          "end_line": 33,
+          "start_offset": 1044,
+          "end_offset": 1202,
+          "text": "LEMMA A.2. Under (A1) the right-hand side of (5) converges in the L2\nsense. Furthermore, under (A2) the right-hand side of (5) converges uniformly\non S × T .\n"
+        }
+      ]
+    },
+    {
+      "id": "n0050",
+      "label": "条件预测轨迹的均方截断收敛",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全T上一致均方收敛",
+      "source_text": "LEMMA A.3. If (A4) holds, as K,M →∞ ,\nsup\nt∈T\nE\n[\nY∗KM (t) − E[Y∗(t)|X∗]]2 −→0,(42)\nand for given L∗ and S∗,\nsup\nt∈T\nE[~Y∗KM (t) − ~Y∗(t)]2 −→0.(43)\n",
+      "source_page": 27,
+      "source_statement": "LEMMA A.3. If (A4) holds, as K,M →∞ ,\nsup\nt∈T\nE\n[\nY∗KM (t) − E[Y∗(t)|X∗]]2 −→0,(42)\nand for given L∗ and S∗,\nsup\nt∈T\nE[~Y∗KM (t) − ~Y∗(t)]2 −→0.(43)",
+      "canonical_statement": "LEMMA A.3. If (A4) holds, as K,M →∞ ,\nsup\nt∈T\nE\n[\nY∗KM (t) − E[Y∗(t)|X∗]]2 −→0,(42)\nand for given L∗ and S∗,\nsup\nt∈T\nE[~Y∗KM (t) − ~Y∗(t)]2 −→0.(43)",
+      "mathematical_statement": "LEMMA A.3. If (A4) holds, as K,M →∞ ,\nsup\nt∈T\nE\n[\nY∗KM (t) − E[Y∗(t)|X∗]]2 −→0,(42)\nand for given L∗ and S∗,\nsup\nt∈T\nE[~Y∗KM (t) − ~Y∗(t)]2 −→0.(43)",
+      "dependencies": [
+        "n0046",
+        "n0059",
+        "n0012"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "使用第19页定义的Y*KM、~Y*KM及其极限；(A3)保证相应目标及条件期望按L²极限定义。",
+      "source_spans": [
+        {
+          "page": 27,
+          "role": "proof",
+          "start_line": 26,
+          "end_line": 83,
+          "start_offset": 503,
+          "end_offset": 1166,
+          "text": "PROOF. To prove ( 42), note that\nsup\nt∈T\nE\n[\nY∗KM (t) − E[Y∗(t)|X∗]]2 = ∞∑\nm=M+1\n∞∑\nk=K+1\nσ 2km\nρmλk\nsup\nt∈T\n{λkφ2k(t)}.\nFrom the Karhunen–Loève theorem, we know that ∑∞k=1 λkφ(s)φ(t) converges\nuniformly in s,t ∈ T , which implies that sup t∈T λkφk(t)2 converges to zero as\nk →∞ . If (A4) holds, then ( 42) follows. Given L∗ and S∗,s i n c e~Y∗KM (t) −~Y∗(t) = E[∑∞m=M+1 ∑∞k=K+1 σkmφk(t)ζ ∗m/ρm| ~U∗],\nsup\nt∈T\n{\nE\n[\nE\n[ ∞∑\nM+1\n∞∑\nK+1\nσkmφk(t)ζ ∗m\nρm\n⏐⏐⏐ ~U∗]2] + E[var{ ∞∑\nM+1\n∞∑\nK+1\nσkmφk(t)ζ ∗m\nρm\n⏐⏐⏐ ~U∗}]}\n=\n∞∑\nM+1\n∞∑\nK+1\nσ 2km\nρmλk\nsup\nt∈T\n{λkφ2k(t)}− →0,\nand\nE\n[\nvar\n{ ∞∑\nM+1\n∞∑\nK+1\nσkmφk(t)ζ ∗m/ρm| ~U∗\n}]\n≥ 0f o r a l l t ∈ T .\nThe result (43) follows. □"
+        },
+        {
+          "page": 27,
+          "role": "statement",
+          "start_line": 16,
+          "end_line": 25,
+          "start_offset": 354,
+          "end_offset": 503,
+          "text": "LEMMA A.3. If (A4) holds, as K,M →∞ ,\nsup\nt∈T\nE\n[\nY∗KM (t) − E[Y∗(t)|X∗]]2 −→0,(42)\nand for given L∗ and S∗,\nsup\nt∈T\nE[~Y∗KM (t) − ~Y∗(t)]2 −→0.(43)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0054",
+      "label": "回归估计误差的谱界控制",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "给定L*、S*",
+      "source_text": "sup\ns,t\n| ˆβ(s,t) − β(s,t) |≤ sup\ns,t\n⏐⏐⏐⏐⏐K−1∑k=1 M−1∑m=1 [ ˆσkmˆρm ˆψm(s) ˆφk(t) − σkmρm ψm(s)φk(t)]⏐⏐⏐⏐⏐\n+ sup\ns,t\n⏐⏐⏐⏐⏐ ∞∑k=K ∞∑m=M σkmρm ψm(s)φk(t)⏐⏐⏐⏐⏐\n≡ Q4(n) + Q5(n).\nOne has Q5(n) → 0a s M(n),K(n) →∞ if (A2) holds. Observing (37), (38), (40)\n",
+      "source_page": 28,
+      "source_statement": "sup\ns,t\n| ˆβ(s,t) − β(s,t) |≤ sup\ns,t\n⏐⏐⏐⏐⏐K−1∑k=1 M−1∑m=1 [ ˆσkmˆρm ˆψm(s) ˆφk(t) − σkmρm ψm(s)φk(t)]⏐⏐⏐⏐⏐\n+ sup\ns,t\n⏐⏐⏐⏐⏐ ∞∑k=K ∞∑m=M σkmρm ψm(s)φk(t)⏐⏐⏐⏐⏐\n≡ Q4(n) + Q5(n).\nOne has Q5(n) → 0a s M(n),K(n) →∞ if (A2) holds. Observing (37), (38), (40)",
+      "canonical_statement": "sup\ns,t\n| ˆβ(s,t) − β(s,t) |≤ sup\ns,t\n⏐⏐⏐⏐⏐K−1∑k=1 M−1∑m=1 [ ˆσkmˆρm ˆψm(s) ˆφk(t) − σkmρm ψm(s)φk(t)]⏐⏐⏐⏐⏐\n+ sup\ns,t\n⏐⏐⏐⏐⏐ ∞∑k=K ∞∑m=M σkmρm ψm(s)φk(t)⏐⏐⏐⏐⏐\n≡ Q4(n) + Q5(n).\nOne has Q5(n) → 0a s M(n),K(n) →∞ if (A2) holds. Observing (37), (38), (40)",
+      "mathematical_statement": "sup\ns,t\n| ˆβ(s,t) − β(s,t) |≤ sup\ns,t\n⏐⏐⏐⏐⏐K−1∑k=1 M−1∑m=1 [ ˆσkmˆρm ˆψm(s) ˆφk(t) − σkmρm ψm(s)φk(t)]⏐⏐⏐⏐⏐\n+ sup\ns,t\n⏐⏐⏐⏐⏐ ∞∑k=K ∞∑m=M σkmρm ψm(s)φk(t)⏐⏐⏐⏐⏐\n≡ Q4(n) + Q5(n).\nOne has Q5(n) → 0a s M(n),K(n) →∞ if (A2) holds. Observing (37), (38), (40)",
+      "dependencies": [
+        "n0041",
+        "n0062",
+        "n0058"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "给定L*、S*；谱截断阶数M(n)、K(n)趋于无穷，使用附录A.1的估计误差界。",
+      "source_spans": [
+        {
+          "page": 28,
+          "role": "proof",
+          "start_line": 73,
+          "end_line": 76,
+          "start_offset": 1008,
+          "end_offset": 1135,
+          "text": "One has Q5(n) → 0a s M(n),K(n) →∞ if (A2) holds. Observing (37), (38), (40)\nand (B5), Q4(n)\np\n→ 0a s n →∞ , leading to (23). □\n"
+        },
+        {
+          "page": 28,
+          "role": "statement",
+          "start_line": 64,
+          "end_line": 73,
+          "start_offset": 833,
+          "end_offset": 1084,
+          "text": "sup\ns,t\n| ˆβ(s,t) − β(s,t) |≤ sup\ns,t\n⏐⏐⏐⏐⏐K−1∑k=1 M−1∑m=1 [ ˆσkmˆρm ˆψm(s) ˆφk(t) − σkmρm ψm(s)φk(t)]⏐⏐⏐⏐⏐\n+ sup\ns,t\n⏐⏐⏐⏐⏐ ∞∑k=K ∞∑m=M σkmρm ψm(s)φk(t)⏐⏐⏐⏐⏐\n≡ Q4(n) + Q5(n).\nOne has Q5(n) → 0a s M(n),K(n) →∞ if (A2) holds. Observing (37), (38), (40)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0055",
+      "label": "条件预测轨迹的均方截断收敛",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全T上一致均方收敛",
+      "source_text": "Lemma A.3 implies ~Y∗KM (t) p→ ~Y∗(t) as K,M →∞ and n →∞ . Applying\n",
+      "source_page": 29,
+      "source_statement": "Lemma A.3 implies ~Y∗KM (t) p→ ~Y∗(t) as K,M →∞ and n →∞ . Applying",
+      "canonical_statement": "Lemma A.3 implies ~Y∗KM (t) p→ ~Y∗(t) as K,M →∞ and n →∞ . Applying",
+      "mathematical_statement": "Lemma A.3 implies ~Y∗KM (t) p→ ~Y∗(t) as K,M →∞ and n →∞ . Applying",
+      "dependencies": [
+        "n0059",
+        "n0069"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "采用文中预测轨迹谱展开及截断指标K、M；第二个结论在给定L*和S*时成立。",
+      "source_spans": [
+        {
+          "page": 27,
+          "role": "proof",
+          "start_line": 26,
+          "end_line": 83,
+          "start_offset": 503,
+          "end_offset": 1166,
+          "text": "PROOF. To prove ( 42), note that\nsup\nt∈T\nE\n[\nY∗KM (t) − E[Y∗(t)|X∗]]2 = ∞∑\nm=M+1\n∞∑\nk=K+1\nσ 2km\nρmλk\nsup\nt∈T\n{λkφ2k(t)}.\nFrom the Karhunen–Loève theorem, we know that ∑∞k=1 λkφ(s)φ(t) converges\nuniformly in s,t ∈ T , which implies that sup t∈T λkφk(t)2 converges to zero as\nk →∞ . If (A4) holds, then ( 42) follows. Given L∗ and S∗,s i n c e~Y∗KM (t) −~Y∗(t) = E[∑∞m=M+1 ∑∞k=K+1 σkmφk(t)ζ ∗m/ρm| ~U∗],\nsup\nt∈T\n{\nE\n[\nE\n[ ∞∑\nM+1\n∞∑\nK+1\nσkmφk(t)ζ ∗m\nρm\n⏐⏐⏐ ~U∗]2] + E[var{ ∞∑\nM+1\n∞∑\nK+1\nσkmφk(t)ζ ∗m\nρm\n⏐⏐⏐ ~U∗}]}\n=\n∞∑\nM+1\n∞∑\nK+1\nσ 2km\nρmλk\nsup\nt∈T\n{λkφ2k(t)}− →0,\nand\nE\n[\nvar\n{ ∞∑\nM+1\n∞∑\nK+1\nσkmφk(t)ζ ∗m/ρm| ~U∗\n}]\n≥ 0f o r a l l t ∈ T .\nThe result (43) follows. □"
+        },
+        {
+          "page": 29,
+          "role": "statement",
+          "start_line": 8,
+          "end_line": 8,
+          "start_offset": 229,
+          "end_offset": 297,
+          "text": "Lemma A.3 implies ~Y∗KM (t) p→ ~Y∗(t) as K,M →∞ and n →∞ . Applying\n"
+        }
+      ]
+    },
+    {
+      "id": "n0057",
+      "label": "回归谱展开的L²收敛条件",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "全局，L²收敛",
+      "source_text": "To deﬁne the convergence of the right-hand side of ( 5)i nt h e L2 sense, we\nrequire that\n(A1) ∑∞k=1 ∑∞m=1 σ 2km/ρ2m < ∞.",
+      "source_page": 17,
+      "source_statement": "To deﬁne the convergence of the right-hand side of ( 5)i nt h e L2 sense, we\nrequire that\n(A1) ∑∞k=1 ∑∞m=1 σ 2km/ρ2m < ∞.",
+      "canonical_statement": "To deﬁne the convergence of the right-hand side of ( 5)i nt h e L2 sense, we\nrequire that\n(A1) ∑∞k=1 ∑∞m=1 σ 2km/ρ2m < ∞.",
+      "mathematical_statement": "To deﬁne the convergence of the right-hand side of ( 5)i nt h e L2 sense, we\nrequire that\n(A1) ∑∞k=1 ∑∞m=1 σ 2km/ρ2m < ∞.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "记 σ_{km} 为得分交叉协方差，ρ_m 为响应协方差算子的特征值；对应展开见式 (5)。",
+      "source_spans": [
+        {
+          "page": 17,
+          "role": "statement",
+          "start_line": 18,
+          "end_line": 20,
+          "start_offset": 1229,
+          "end_offset": 1350,
+          "text": "To deﬁne the convergence of the right-hand side of ( 5)i nt h e L2 sense, we\nrequire that\n(A1) ∑∞k=1 ∑∞m=1 σ 2km/ρ2m < ∞."
+        }
+      ]
+    },
+    {
+      "id": "n0058",
+      "label": "回归函数展开的一致收敛条件",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "全局；\\(S\\times T\\) 上一致收敛",
+      "source_text": "Furthermore, the right-hand side of ( 5) converges uniformly on S × T , provided\nthat\n(A2) γ( s,t) = ∑∞k=1 ∑∞m=1 |σkmψm(s)φk(t)|/ρm is continuous in s and t,a n dt h e\nfunction βKM (s,t) = ∑Kk=1 ∑Mm=1 σkmψm(s)φk(t)/ρm absolutely converges\nto β(s,t) for all s ∈ S, t ∈ T as M,K →∞ .\n",
+      "source_page": 18,
+      "source_statement": "Furthermore, the right-hand side of ( 5) converges uniformly on S × T , provided\nthat\n(A2) γ( s,t) = ∑∞k=1 ∑∞m=1 |σkmψm(s)φk(t)|/ρm is continuous in s and t,a n dt h e\nfunction βKM (s,t) = ∑Kk=1 ∑Mm=1 σkmψm(s)φk(t)/ρm absolutely converges\nto β(s,t) for all s ∈ S, t ∈ T as M,K →∞ .",
+      "canonical_statement": "Furthermore, the right-hand side of ( 5) converges uniformly on S × T , provided\nthat\n(A2) γ( s,t) = ∑∞k=1 ∑∞m=1 |σkmψm(s)φk(t)|/ρm is continuous in s and t,a n dt h e\nfunction βKM (s,t) = ∑Kk=1 ∑Mm=1 σkmψm(s)φk(t)/ρm absolutely converges\nto β(s,t) for all s ∈ S, t ∈ T as M,K →∞ .",
+      "mathematical_statement": "Furthermore, the right-hand side of ( 5) converges uniformly on S × T , provided\nthat\n(A2) γ( s,t) = ∑∞k=1 ∑∞m=1 |σkmψm(s)φk(t)|/ρm is continuous in s and t,a n dt h e\nfunction βKM (s,t) = ∑Kk=1 ∑Mm=1 σkmψm(s)φk(t)/ρm absolutely converges\nto β(s,t) for all s ∈ S, t ∈ T as M,K →∞ .",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "\\(\\sigma_{km}=E[\\zeta_m\\xi_k]\\)，\\(\\rho_m=E[\\zeta_m^2]\\)，\\(\\psi_m,\\phi_k\\) 分别为预测与响应协方差算子的特征函数；\\(\\beta\\) 为回归函数。",
+      "source_spans": [
+        {
+          "page": 28,
+          "role": "proof",
+          "start_line": 64,
+          "end_line": 76,
+          "start_offset": 833,
+          "end_offset": 1135,
+          "text": "sup\ns,t\n| ˆβ(s,t) − β(s,t) |≤ sup\ns,t\n⏐⏐⏐⏐⏐K−1∑k=1 M−1∑m=1 [ ˆσkmˆρm ˆψm(s) ˆφk(t) − σkmρm ψm(s)φk(t)]⏐⏐⏐⏐⏐\n+ sup\ns,t\n⏐⏐⏐⏐⏐ ∞∑k=K ∞∑m=M σkmρm ψm(s)φk(t)⏐⏐⏐⏐⏐\n≡ Q4(n) + Q5(n).\nOne has Q5(n) → 0a s M(n),K(n) →∞ if (A2) holds. Observing (37), (38), (40)\nand (B5), Q4(n)\np\n→ 0a s n →∞ , leading to (23). □\n"
+        },
+        {
+          "page": 18,
+          "role": "statement",
+          "start_line": 6,
+          "end_line": 10,
+          "start_offset": 375,
+          "end_offset": 657,
+          "text": "Furthermore, the right-hand side of ( 5) converges uniformly on S × T , provided\nthat\n(A2) γ( s,t) = ∑∞k=1 ∑∞m=1 |σkmψm(s)φk(t)|/ρm is continuous in s and t,a n dt h e\nfunction βKM (s,t) = ∑Kk=1 ∑Mm=1 σkmψm(s)φk(t)/ρm absolutely converges\nto β(s,t) for all s ∈ S, t ∈ T as M,K →∞ .\n"
+        }
+      ]
+    },
+    {
+      "id": "n0059",
+      "label": "测量设计固定",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "全局",
+      "source_text": "(A4) The number and locations of measurements for a given subject or cluster\nremain unaltered as the sample size n →∞ .\n",
+      "source_page": 19,
+      "source_statement": "(A4) The number and locations of measurements for a given subject or cluster\nremain unaltered as the sample size n →∞ .",
+      "canonical_statement": "(A4) The number and locations of measurements for a given subject or cluster\nremain unaltered as the sample size n →∞ .",
+      "mathematical_statement": "(A4) The number and locations of measurements for a given subject or cluster\nremain unaltered as the sample size n →∞ .",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "样本量 n 趋于无穷；针对给定受试者或簇。",
+      "source_spans": [
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 33,
+          "end_line": 34,
+          "start_offset": 1619,
+          "end_offset": 1739,
+          "text": "(A4) The number and locations of measurements for a given subject or cluster\nremain unaltered as the sample size n →∞ .\n"
+        }
+      ]
+    },
+    {
+      "id": "n0060",
+      "label": "联合高斯假设（A5）",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "预测轨迹及其测量误差；全局",
+      "source_text": "For the following results, we require Gaussian assumptions.\n(A5) For all 1 ≤ i ≤ n, m ≥ 1a n d1 ≤ l ≤ Li , the functional principal component\nscores ζim and the measurement errors εil in (1) are jointly Gaussian.",
+      "source_page": 19,
+      "source_statement": "For the following results, we require Gaussian assumptions.\n(A5) For all 1 ≤ i ≤ n, m ≥ 1a n d1 ≤ l ≤ Li , the functional principal component\nscores ζim and the measurement errors εil in (1) are jointly Gaussian.",
+      "canonical_statement": "For the following results, we require Gaussian assumptions.\n(A5) For all 1 ≤ i ≤ n, m ≥ 1a n d1 ≤ l ≤ Li , the functional principal component\nscores ζim and the measurement errors εil in (1) are jointly Gaussian.",
+      "mathematical_statement": "For the following results, we require Gaussian assumptions.\n(A5) For all 1 ≤ i ≤ n, m ≥ 1a n d1 ≤ l ≤ Li , the functional principal component\nscores ζim and the measurement errors εil in (1) are jointly Gaussian.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "对1≤i≤n、m≥1及1≤l≤L_i，函数主成分得分ζ_im与模型(1)中的测量误差ε_il联合高斯。",
+      "source_spans": [
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 39,
+          "end_line": 41,
+          "start_offset": 1992,
+          "end_offset": 2204,
+          "text": "For the following results, we require Gaussian assumptions.\n(A5) For all 1 ≤ i ≤ n, m ≥ 1a n d1 ≤ l ≤ Li , the functional principal component\nscores ζim and the measurement errors εil in (1) are jointly Gaussian."
+        }
+      ]
+    },
+    {
+      "id": "n0061",
+      "label": "预测误差方差核的极限条件（A6）",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "预测误差方差核的极限条件",
+      "source_text": "Deﬁne ωKM (t1,t 2) = φTt1KPKM /Omega1MPTKM φt2K ,f o r t1,t 2 ∈ T .T h e nωKM (t1,t 2)\nis a sequence of continuous positive deﬁnite functions, and ˆωKM (t1,t 2) =\nˆφTt1K ˆPKM ˆ/Omega1M ˆP TKM ˆφt2K is an estimate of ωKM (t1,t 2). We require existence ofa limiting function and, therefore, the following analytical condition:\n(A6) There exists a continuous positive deﬁnite function ω(t1,t 2) such that\nωKM (t1,t 2) → ω(t1,t 2) as K,M →∞ .\n",
+      "source_page": 20,
+      "source_statement": "Deﬁne ωKM (t1,t 2) = φTt1KPKM /Omega1MPTKM φt2K ,f o r t1,t 2 ∈ T .T h e nωKM (t1,t 2)\nis a sequence of continuous positive deﬁnite functions, and ˆωKM (t1,t 2) =\nˆφTt1K ˆPKM ˆ/Omega1M ˆP TKM ˆφt2K is an estimate of ωKM (t1,t 2). We require existence ofa limiting function and, therefore, the following analytical condition:\n(A6) There exists a continuous positive deﬁnite function ω(t1,t 2) such that\nωKM (t1,t 2) → ω(t1,t 2) as K,M →∞ .",
+      "canonical_statement": "Deﬁne ωKM (t1,t 2) = φTt1KPKM /Omega1MPTKM φt2K ,f o r t1,t 2 ∈ T .T h e nωKM (t1,t 2)\nis a sequence of continuous positive deﬁnite functions, and ˆωKM (t1,t 2) =\nˆφTt1K ˆPKM ˆ/Omega1M ˆP TKM ˆφt2K is an estimate of ωKM (t1,t 2). We require existence ofa limiting function and, therefore, the following analytical condition:\n(A6) There exists a continuous positive deﬁnite function ω(t1,t 2) such that\nωKM (t1,t 2) → ω(t1,t 2) as K,M →∞ .",
+      "mathematical_statement": "Deﬁne ωKM (t1,t 2) = φTt1KPKM /Omega1MPTKM φt2K ,f o r t1,t 2 ∈ T .T h e nωKM (t1,t 2)\nis a sequence of continuous positive deﬁnite functions, and ˆωKM (t1,t 2) =\nˆφTt1K ˆPKM ˆ/Omega1M ˆP TKM ˆφt2K is an estimate of ωKM (t1,t 2). We require existence ofa limiting function and, therefore, the following analytical condition:\n(A6) There exists a continuous positive deﬁnite function ω(t1,t 2) such that\nωKM (t1,t 2) → ω(t1,t 2) as K,M →∞ .",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "在预测轨迹的点态渐近分布部分，\\(t_1,t_2\\in T\\)；\\(\\omega_{KM}\\) 为预测误差方差核。",
+      "source_spans": [
+        {
+          "page": 20,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 6,
+          "start_offset": 43,
+          "end_offset": 482,
+          "text": "Deﬁne ωKM (t1,t 2) = φTt1KPKM /Omega1MPTKM φt2K ,f o r t1,t 2 ∈ T .T h e nωKM (t1,t 2)\nis a sequence of continuous positive deﬁnite functions, and ˆωKM (t1,t 2) =\nˆφTt1K ˆPKM ˆ/Omega1M ˆP TKM ˆφt2K is an estimate of ωKM (t1,t 2). We require existence ofa limiting function and, therefore, the following analytical condition:\n(A6) There exists a continuous positive deﬁnite function ω(t1,t 2) such that\nωKM (t1,t 2) → ω(t1,t 2) as K,M →∞ .\n"
+        }
+      ]
+    },
+    {
+      "id": "n0062",
+      "label": "谱截断阶数的渐近条件（B5）",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "global",
+      "source_text": "assume that the numbers M = M(n) and K = M(n) of included eigenfunctions\ndepend on the sample sizen, such that asn →∞ ,i f M(n) →∞ and K(n) →∞ ,\nτn =\nM(n)∑\nm=1\nδXmAδXm√nh2X − AδXm → 0,\nυn =\nK(n)∑\nk=1\nδYk AδYk√nh2Y − AδYk → 0,(B5)\nςn = KM√nh1h2 → 0.\nThe main effect of this assumption is to impose certain constraints on the rate of\nK and M in relation to n and the bandwidths.\n",
+      "source_page": 23,
+      "source_statement": "assume that the numbers M = M(n) and K = M(n) of included eigenfunctions\ndepend on the sample sizen, such that asn →∞ ,i f M(n) →∞ and K(n) →∞ ,\nτn =\nM(n)∑\nm=1\nδXmAδXm√nh2X − AδXm → 0,\nυn =\nK(n)∑\nk=1\nδYk AδYk√nh2Y − AδYk → 0,(B5)\nςn = KM√nh1h2 → 0.\nThe main effect of this assumption is to impose certain constraints on the rate of\nK and M in relation to n and the bandwidths.",
+      "canonical_statement": "assume that the numbers M = M(n) and K = M(n) of included eigenfunctions\ndepend on the sample sizen, such that asn →∞ ,i f M(n) →∞ and K(n) →∞ ,\nτn =\nM(n)∑\nm=1\nδXmAδXm√nh2X − AδXm → 0,\nυn =\nK(n)∑\nk=1\nδYk AδYk√nh2Y − AδYk → 0,(B5)\nςn = KM√nh1h2 → 0.\nThe main effect of this assumption is to impose certain constraints on the rate of\nK and M in relation to n and the bandwidths.",
+      "mathematical_statement": "assume that the numbers M = M(n) and K = M(n) of included eigenfunctions\ndepend on the sample sizen, such that asn →∞ ,i f M(n) →∞ and K(n) →∞ ,\nτn =\nM(n)∑\nm=1\nδXmAδXm√nh2X − AδXm → 0,\nυn =\nK(n)∑\nk=1\nδYk AδYk√nh2Y − AδYk → 0,(B5)\nςn = KM√nh1h2 → 0.\nThe main effect of this assumption is to impose certain constraints on the rate of\nK and M in relation to n and the bandwidths.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "M(n)、K(n) 为纳入的预测过程与响应过程特征函数数目；h_X、h_Y 为带宽。",
+      "source_spans": [
+        {
+          "page": 28,
+          "role": "proof",
+          "start_line": 3,
+          "end_line": 76,
+          "start_offset": 76,
+          "end_offset": 1135,
+          "text": "PROOF OF THEOREM 1. To prove ( 22), observing the orthonormality of the\neigenfunction basis,\n∫\nT\n∫\nS\n[ ˆβ(s,t) − β(s,t) ]2 dsdt\n=\n∫\nT\n∫\nS\n{K−1∑\nk=1\nM−1∑\nm=1\n[ ˆσkm\nˆρm\nˆψm(s) ˆφk(t) − σkmρm ψm(s)φk(t)]}2 dsdt\n+\n∞∑\nk=K\n∞∑\nm=M\nσ 2km\nρ2m\n+\n∫\nT\n∫\nS\n[ ∞∑\nk=K\n∞∑\nm=M\nσkm\nρm\nψm(s)φk(t)\n]\n×\n{K−1∑\nk=1\nM−1∑\nm=1\n[\nˆσkm\nˆρm\nˆψm(s) ˆφk(t) − σkmρm ψm(s)φk(t)\n]}\ndsdt\n≡ Q1(n) + Q2(n) + Q3(n).\nThen (A1) and (B5) imply that Q2(n) → 0a s M(n),K(n) →∞ ,t h a ti s ,n →∞ .\nBy (37), (38), (40) and (B5), Slutsky’s theorem implies\nQ1(n) = Op\n{ M∑\nm=1\nδXmAδXm√nh2X − AδXm + K∑k=1 δYk AδYk√nh2Y − AδYk + KM√nh1h2 } p−→0,(44)\nas n →∞ .F o rQ3(n), using the Cauchy–Schwarz inequality, Q3(n)2 ≤ Q1(n) ×\nQ2(n), thus Q3(n)\np\n→ 0a s n →∞ .T h e n(22) follows. To prove (23), note that\nsup\ns,t\n| ˆβ(s,t) − β(s,t) |≤ sup\ns,t\n⏐⏐⏐⏐⏐K−1∑k=1 M−1∑m=1 [ ˆσkmˆρm ˆψm(s) ˆφk(t) − σkmρm ψm(s)φk(t)]⏐⏐⏐⏐⏐\n+ sup\ns,t\n⏐⏐⏐⏐⏐ ∞∑k=K ∞∑m=M σkmρm ψm(s)φk(t)⏐⏐⏐⏐⏐\n≡ Q4(n) + Q5(n).\nOne has Q5(n) → 0a s M(n),K(n) →∞ if (A2) holds. Observing (37), (38), (40)\nand (B5), Q4(n)\np\n→ 0a s n →∞ , leading to (23). □\n"
+        },
+        {
+          "page": 23,
+          "role": "statement",
+          "start_line": 26,
+          "end_line": 38,
+          "start_offset": 1273,
+          "end_offset": 1650,
+          "text": "assume that the numbers M = M(n) and K = M(n) of included eigenfunctions\ndepend on the sample sizen, such that asn →∞ ,i f M(n) →∞ and K(n) →∞ ,\nτn =\nM(n)∑\nm=1\nδXmAδXm√nh2X − AδXm → 0,\nυn =\nK(n)∑\nk=1\nδYk AδYk√nh2Y − AδYk → 0,(B5)\nςn = KM√nh1h2 → 0.\nThe main effect of this assumption is to impose certain constraints on the rate of\nK and M in relation to n and the bandwidths.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0063",
+      "label": "交叉协方差估计的一致性条件（A2.3）",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "全局",
+      "source_text": "Applying the arguments used in the proof of Theorem 2 in [ 31] leads to\n(37)a n d( 38). Under (A2.3), the uniform convergence of ˆC is an extension of\nTheorem 1 in [31]. Then (40) follows by applying (38)a n d(39). □\n",
+      "source_page": 26,
+      "source_statement": "Applying the arguments used in the proof of Theorem 2 in [ 31] leads to\n(37)a n d( 38). Under (A2.3), the uniform convergence of ˆC is an extension of\nTheorem 1 in [31]. Then (40) follows by applying (38)a n d(39). □",
+      "canonical_statement": "Applying the arguments used in the proof of Theorem 2 in [ 31] leads to\n(37)a n d( 38). Under (A2.3), the uniform convergence of ˆC is an extension of\nTheorem 1 in [31]. Then (40) follows by applying (38)a n d(39). □",
+      "mathematical_statement": "Applying the arguments used in the proof of Theorem 2 in [ 31] leads to\n(37)a n d( 38). Under (A2.3), the uniform convergence of ˆC is an extension of\nTheorem 1 in [31]. Then (40) follows by applying (38)a n d(39). □",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "稀疏纵向观测的函数线性回归设定；交叉协方差估计及其平滑带宽满足文中正则条件。",
+      "source_spans": [
+        {
+          "page": 26,
+          "role": "statement",
+          "start_line": 28,
+          "end_line": 30,
+          "start_offset": 827,
+          "end_offset": 1044,
+          "text": "Applying the arguments used in the proof of Theorem 2 in [ 31] leads to\n(37)a n d( 38). Under (A2.3), the uniform convergence of ˆC is an extension of\nTheorem 1 in [31]. Then (40) follows by applying (38)a n d(39). □\n"
+        }
+      ]
+    },
+    {
+      "id": "n0065",
+      "label": "得分与测量误差的联合高斯假设",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "预测轨迹及其测量误差",
+      "source_text": "tion of ζ∗m, and for this step we invoke Gaussian assumptions in order to handle the\nsparsity of the data.\nLet U∗l be the lth measurement made for the predictor function X∗ at time S∗l ,\naccording to (1), where l = 1,...,L ∗, with L∗ a random number. Assume that the\nfunctional principal component scores ζ∗m and the measurement errors ε∗l for the\npredictor trajectories are jointly Gaussian. Following Yao, Müller and Wang [31],\n",
+      "source_page": 6,
+      "source_statement": "tion of ζ∗m, and for this step we invoke Gaussian assumptions in order to handle the\nsparsity of the data.\nLet U∗l be the lth measurement made for the predictor function X∗ at time S∗l ,\naccording to (1), where l = 1,...,L ∗, with L∗ a random number. Assume that the\nfunctional principal component scores ζ∗m and the measurement errors ε∗l for the\npredictor trajectories are jointly Gaussian. Following Yao, Müller and Wang [31],",
+      "canonical_statement": "tion of ζ∗m, and for this step we invoke Gaussian assumptions in order to handle the\nsparsity of the data.\nLet U∗l be the lth measurement made for the predictor function X∗ at time S∗l ,\naccording to (1), where l = 1,...,L ∗, with L∗ a random number. Assume that the\nfunctional principal component scores ζ∗m and the measurement errors ε∗l for the\npredictor trajectories are jointly Gaussian. Following Yao, Müller and Wang [31],",
+      "mathematical_statement": "tion of ζ∗m, and for this step we invoke Gaussian assumptions in order to handle the\nsparsity of the data.\nLet U∗l be the lth measurement made for the predictor function X∗ at time S∗l ,\naccording to (1), where l = 1,...,L ∗, with L∗ a random number. Assume that the\nfunctional principal component scores ζ∗m and the measurement errors ε∗l for the\npredictor trajectories are jointly Gaussian. Following Yao, Müller and Wang [31],",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "预测轨迹的观测数及观测位置给定；测量遵循式(1)。",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 19,
+          "end_line": 24,
+          "start_offset": 760,
+          "end_offset": 1190,
+          "text": "tion of ζ∗m, and for this step we invoke Gaussian assumptions in order to handle the\nsparsity of the data.\nLet U∗l be the lth measurement made for the predictor function X∗ at time S∗l ,\naccording to (1), where l = 1,...,L ∗, with L∗ a random number. Assume that the\nfunctional principal component scores ζ∗m and the measurement errors ε∗l for the\npredictor trajectories are jointly Gaussian. Following Yao, Müller and Wang [31],\n"
+        }
+      ]
+    },
+    {
+      "id": "n0066",
+      "label": "预测误差协方差的有限维表达",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "给定L*和S*；有限得分维数M",
+      "source_text": "able for the underlying predictor function. For M ≥ 1, let ζ∗M = (ζ∗1 ,...,ζ ∗M)T ,\n˜ζ∗M = (˜ζ∗1 ,..., ˜ζ∗M)T ,w h e r e˜ζ∗m is as in ( 10), and deﬁne the M × L∗ matrix\nH = cov(ζ∗M, ~U∗|L∗,S ∗) = (ρ1ψ∗1 ,...,ρ Mψ∗M)T . The covariance matrix of˜ζ∗M\nis cov(˜ζ∗M|L∗,S ∗) = H/Sigma1 −1U∗ HT . Because ˜ζ∗M = E[ζ∗M| ~U∗,L∗,S ∗] is the pro-\njection of ζ∗M on the space spanned by the linear functions of~U∗ given L∗ and S∗,\ncov(˜ζ∗M − ζ∗M|L∗,S ∗) = cov(ζ∗M|L∗,S ∗) − cov(˜ζ∗M|L∗,S ∗) ≡ /Omega1M ,w h e r e\n/Omega1M = D − H/Sigma1 −1U∗ HT ,a n dD = diag{ρ1,...,ρ M}. Under the Gaussian assump-\ntion and conditioning on L∗ and S∗,t h e n˜ζ∗M − ζ∗M ∼ N (0,/Omega1M).\n",
+      "source_page": 7,
+      "source_statement": "able for the underlying predictor function. For M ≥ 1, let ζ∗M = (ζ∗1 ,...,ζ ∗M)T ,\n˜ζ∗M = (˜ζ∗1 ,..., ˜ζ∗M)T ,w h e r e˜ζ∗m is as in ( 10), and deﬁne the M × L∗ matrix\nH = cov(ζ∗M, ~U∗|L∗,S ∗) = (ρ1ψ∗1 ,...,ρ Mψ∗M)T . The covariance matrix of˜ζ∗M\nis cov(˜ζ∗M|L∗,S ∗) = H/Sigma1 −1U∗ HT . Because ˜ζ∗M = E[ζ∗M| ~U∗,L∗,S ∗] is the pro-\njection of ζ∗M on the space spanned by the linear functions of~U∗ given L∗ and S∗,\ncov(˜ζ∗M − ζ∗M|L∗,S ∗) = cov(ζ∗M|L∗,S ∗) − cov(˜ζ∗M|L∗,S ∗) ≡ /Omega1M ,w h e r e\n/Omega1M = D − H/Sigma1 −1U∗ HT ,a n dD = diag{ρ1,...,ρ M}. Under the Gaussian assump-\ntion and conditioning on L∗ and S∗,t h e n˜ζ∗M − ζ∗M ∼ N (0,/Omega1M).",
+      "canonical_statement": "able for the underlying predictor function. For M ≥ 1, let ζ∗M = (ζ∗1 ,...,ζ ∗M)T ,\n˜ζ∗M = (˜ζ∗1 ,..., ˜ζ∗M)T ,w h e r e˜ζ∗m is as in ( 10), and deﬁne the M × L∗ matrix\nH = cov(ζ∗M, ~U∗|L∗,S ∗) = (ρ1ψ∗1 ,...,ρ Mψ∗M)T . The covariance matrix of˜ζ∗M\nis cov(˜ζ∗M|L∗,S ∗) = H/Sigma1 −1U∗ HT . Because ˜ζ∗M = E[ζ∗M| ~U∗,L∗,S ∗] is the pro-\njection of ζ∗M on the space spanned by the linear functions of~U∗ given L∗ and S∗,\ncov(˜ζ∗M − ζ∗M|L∗,S ∗) = cov(ζ∗M|L∗,S ∗) − cov(˜ζ∗M|L∗,S ∗) ≡ /Omega1M ,w h e r e\n/Omega1M = D − H/Sigma1 −1U∗ HT ,a n dD = diag{ρ1,...,ρ M}. Under the Gaussian assump-\ntion and conditioning on L∗ and S∗,t h e n˜ζ∗M − ζ∗M ∼ N (0,/Omega1M).",
+      "mathematical_statement": "able for the underlying predictor function. For M ≥ 1, let ζ∗M = (ζ∗1 ,...,ζ ∗M)T ,\n˜ζ∗M = (˜ζ∗1 ,..., ˜ζ∗M)T ,w h e r e˜ζ∗m is as in ( 10), and deﬁne the M × L∗ matrix\nH = cov(ζ∗M, ~U∗|L∗,S ∗) = (ρ1ψ∗1 ,...,ρ Mψ∗M)T . The covariance matrix of˜ζ∗M\nis cov(˜ζ∗M|L∗,S ∗) = H/Sigma1 −1U∗ HT . Because ˜ζ∗M = E[ζ∗M| ~U∗,L∗,S ∗] is the pro-\njection of ζ∗M on the space spanned by the linear functions of~U∗ given L∗ and S∗,\ncov(˜ζ∗M − ζ∗M|L∗,S ∗) = cov(ζ∗M|L∗,S ∗) − cov(˜ζ∗M|L∗,S ∗) ≡ /Omega1M ,w h e r e\n/Omega1M = D − H/Sigma1 −1U∗ HT ,a n dD = diag{ρ1,...,ρ M}. Under the Gaussian assump-\ntion and conditioning on L∗ and S∗,t h e n˜ζ∗M − ζ∗M ∼ N (0,/Omega1M).",
+      "dependencies": [
+        "n0065"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "给定 \\(L^*,S^*\\)，对有限得分维数 \\(M\\)；\\(H=\\operatorname{cov}(\\zeta_M^*,\\widetilde U^*\\mid L^*,S^*)\\)。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 11,
+          "end_line": 16,
+          "start_offset": 747,
+          "end_offset": 1236,
+          "text": "H = cov(ζ∗M, ~U∗|L∗,S ∗) = (ρ1ψ∗1 ,...,ρ Mψ∗M)T . The covariance matrix of˜ζ∗M\nis cov(˜ζ∗M|L∗,S ∗) = H/Sigma1 −1U∗ HT . Because ˜ζ∗M = E[ζ∗M| ~U∗,L∗,S ∗] is the pro-\njection of ζ∗M on the space spanned by the linear functions of~U∗ given L∗ and S∗,\ncov(˜ζ∗M − ζ∗M|L∗,S ∗) = cov(ζ∗M|L∗,S ∗) − cov(˜ζ∗M|L∗,S ∗) ≡ /Omega1M ,w h e r e\n/Omega1M = D − H/Sigma1 −1U∗ HT ,a n dD = diag{ρ1,...,ρ M}. Under the Gaussian assump-\ntion and conditioning on L∗ and S∗,t h e n˜ζ∗M − ζ∗M ∼ N (0,/Omega1M).\n"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 9,
+          "end_line": 16,
+          "start_offset": 578,
+          "end_offset": 1236,
+          "text": "able for the underlying predictor function. For M ≥ 1, let ζ∗M = (ζ∗1 ,...,ζ ∗M)T ,\n˜ζ∗M = (˜ζ∗1 ,..., ˜ζ∗M)T ,w h e r e˜ζ∗m is as in ( 10), and deﬁne the M × L∗ matrix\nH = cov(ζ∗M, ~U∗|L∗,S ∗) = (ρ1ψ∗1 ,...,ρ Mψ∗M)T . The covariance matrix of˜ζ∗M\nis cov(˜ζ∗M|L∗,S ∗) = H/Sigma1 −1U∗ HT . Because ˜ζ∗M = E[ζ∗M| ~U∗,L∗,S ∗] is the pro-\njection of ζ∗M on the space spanned by the linear functions of~U∗ given L∗ and S∗,\ncov(˜ζ∗M − ζ∗M|L∗,S ∗) = cov(ζ∗M|L∗,S ∗) − cov(˜ζ∗M|L∗,S ∗) ≡ /Omega1M ,w h e r e\n/Omega1M = D − H/Sigma1 −1U∗ HT ,a n dD = diag{ρ1,...,ρ M}. Under the Gaussian assump-\ntion and conditioning on L∗ and S∗,t h e n˜ζ∗M − ζ∗M ∼ N (0,/Omega1M).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0067",
+      "label": "预测轨迹的点态标准正态极限",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "给定L*和S*；逐点t∈T",
+      "source_text": "PROOF OF THEOREM 3. Analogous to the proof of Theorem 4 in [ 31] with\nslight modiﬁcations similar to the arguments used in the proof of Theorem 1. □\n",
+      "source_page": 29,
+      "source_statement": "PROOF OF THEOREM 3. Analogous to the proof of Theorem 4 in [ 31] with\nslight modiﬁcations similar to the arguments used in the proof of Theorem 1. □",
+      "canonical_statement": "PROOF OF THEOREM 3. Analogous to the proof of Theorem 4 in [ 31] with\nslight modiﬁcations similar to the arguments used in the proof of Theorem 1. □",
+      "mathematical_statement": "PROOF OF THEOREM 3. Analogous to the proof of Theorem 4 in [ 31] with\nslight modiﬁcations similar to the arguments used in the proof of Theorem 1. □",
+      "dependencies": [
+        "n0046",
+        "n0059",
+        "n0060",
+        "n0061",
+        "n0041",
+        "n0062",
+        "n0022"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "条件于新个体的观测设计 L*、S*；假设 (A3)–(A6)、引理 A.1 的条件及 (B5)。",
+      "source_spans": [
+        {
+          "page": 29,
+          "role": "statement",
+          "start_line": 13,
+          "end_line": 14,
+          "start_offset": 543,
+          "end_offset": 692,
+          "text": "PROOF OF THEOREM 3. Analogous to the proof of Theorem 4 in [ 31] with\nslight modiﬁcations similar to the arguments used in the proof of Theorem 1. □\n"
+        }
+      ]
+    },
+    {
+      "id": "n0068",
+      "label": "预测轨迹一致性的证明步骤",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "给定L*和S*",
+      "source_text": "Theorem 1 in [ 31], Lemma A.1 and (B5), one has sup t∈T |ˆµY (t) − µY (t)|=\nOp(1/(√nbY )) and |ˆζ∗m − ˜ζ∗m|= Op(δXmAδXm /(√nh2X − AδXm )) as n →∞ .T h e n\n",
+      "source_page": 29,
+      "source_statement": "Theorem 1 in [ 31], Lemma A.1 and (B5), one has sup t∈T |ˆµY (t) − µY (t)|=\nOp(1/(√nbY )) and |ˆζ∗m − ˜ζ∗m|= Op(δXmAδXm /(√nh2X − AδXm )) as n →∞ .T h e n",
+      "canonical_statement": "Theorem 1 in [ 31], Lemma A.1 and (B5), one has sup t∈T |ˆµY (t) − µY (t)|=\nOp(1/(√nbY )) and |ˆζ∗m − ˜ζ∗m|= Op(δXmAδXm /(√nh2X − AδXm )) as n →∞ .T h e n",
+      "mathematical_statement": "Theorem 1 in [ 31], Lemma A.1 and (B5), one has sup t∈T |ˆµY (t) − µY (t)|=\nOp(1/(√nbY )) and |ˆζ∗m − ˜ζ∗m|= Op(δXmAδXm /(√nh2X − AδXm )) as n →∞ .T h e n",
+      "dependencies": [
+        "n0055"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "定理2中给定L*与S*；比较估计预测轨迹与条件预测目标及其有限截断版本。",
+      "source_spans": [
+        {
+          "page": 29,
+          "role": "statement",
+          "start_line": 9,
+          "end_line": 10,
+          "start_offset": 297,
+          "end_offset": 452,
+          "text": "Theorem 1 in [ 31], Lemma A.1 and (B5), one has sup t∈T |ˆµY (t) − µY (t)|=\nOp(1/(√nbY )) and |ˆζ∗m − ˜ζ∗m|= Op(δXmAδXm /(√nh2X − AδXm )) as n →∞ .T h e n\n"
+        }
+      ]
+    },
+    {
+      "id": "n0069",
+      "label": "Karhunen–Loève 展开的均匀收敛性质",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "全局；紧集T上一致",
+      "source_text": "From the Karhunen–Loève theorem, we know that ∑∞k=1 λkφ(s)φ(t) converges\nuniformly in s,t ∈ T , which implies that sup t∈T λkφk(t)2 converges to zero as\nk →∞ . If (A4) holds, then ( 42) follows. Given L∗ and S∗,s i n c e~Y∗KM (t) −~Y∗(t) = E[∑∞m=M+1 ∑∞k=K+1 σkmφk(t)ζ ∗m/ρm| ~U∗],\n",
+      "source_page": 27,
+      "source_statement": "From the Karhunen–Loève theorem, we know that ∑∞k=1 λkφ(s)φ(t) converges\nuniformly in s,t ∈ T , which implies that sup t∈T λkφk(t)2 converges to zero as\nk →∞ . If (A4) holds, then ( 42) follows. Given L∗ and S∗,s i n c e~Y∗KM (t) −~Y∗(t) = E[∑∞m=M+1 ∑∞k=K+1 σkmφk(t)ζ ∗m/ρm| ~U∗],",
+      "canonical_statement": "From the Karhunen–Loève theorem, we know that ∑∞k=1 λkφ(s)φ(t) converges\nuniformly in s,t ∈ T , which implies that sup t∈T λkφk(t)2 converges to zero as\nk →∞ . If (A4) holds, then ( 42) follows. Given L∗ and S∗,s i n c e~Y∗KM (t) −~Y∗(t) = E[∑∞m=M+1 ∑∞k=K+1 σkmφk(t)ζ ∗m/ρm| ~U∗],",
+      "mathematical_statement": "From the Karhunen–Loève theorem, we know that ∑∞k=1 λkφ(s)φ(t) converges\nuniformly in s,t ∈ T , which implies that sup t∈T λkφk(t)2 converges to zero as\nk →∞ . If (A4) holds, then ( 42) follows. Given L∗ and S∗,s i n c e~Y∗KM (t) −~Y∗(t) = E[∑∞m=M+1 ∑∞k=K+1 σkmφk(t)ζ ∗m/ρm| ~U∗],",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "紧集 \\(T\\) 上的特征值 \\(\\lambda_k\\) 与特征函数 \\(\\phi_k\\)。",
+      "source_spans": [
+        {
+          "page": 27,
+          "role": "statement",
+          "start_line": 40,
+          "end_line": 42,
+          "start_offset": 624,
+          "end_offset": 905,
+          "text": "From the Karhunen–Loève theorem, we know that ∑∞k=1 λkφ(s)φ(t) converges\nuniformly in s,t ∈ T , which implies that sup t∈T λkφk(t)2 converges to zero as\nk →∞ . If (A4) holds, then ( 42) follows. Given L∗ and S∗,s i n c e~Y∗KM (t) −~Y∗(t) = E[∑∞m=M+1 ∑∞k=K+1 σkmφk(t)ζ ∗m/ρm| ~U∗],\n"
+        }
+      ]
+    },
+    {
+      "id": "n0070",
+      "label": "回归函数的谱表示",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "所述正则条件下；全局",
+      "source_text": "An important step is to estimate the regression function β(s,t) .W eu s et h ef o l -\nlowing basis representation of β(s,t) , which is a consequence of the population\nleast squares property of conditional expectation and the fact that the predictors are\nuncorrelated, generalizing the representation β1 = cov(X,Y)/ var(X) of the slope\nparameter in the simple linear regression model E(Y |X) = β0 + β1X to the func-\ntional case. This representation holds under certain regularity conditions which are\noutlined in [20] and is given by\nβ(s,t) =\n∞∑\nk=1\n∞∑\nm=1\nE[ζmξk]\nE[ζ 2m] ψm(s)φk(t).(5)\n",
+      "source_page": 5,
+      "source_statement": "An important step is to estimate the regression function β(s,t) .W eu s et h ef o l -\nlowing basis representation of β(s,t) , which is a consequence of the population\nleast squares property of conditional expectation and the fact that the predictors are\nuncorrelated, generalizing the representation β1 = cov(X,Y)/ var(X) of the slope\nparameter in the simple linear regression model E(Y |X) = β0 + β1X to the func-\ntional case. This representation holds under certain regularity conditions which are\noutlined in [20] and is given by\nβ(s,t) =\n∞∑\nk=1\n∞∑\nm=1\nE[ζmξk]\nE[ζ 2m] ψm(s)φk(t).(5)",
+      "canonical_statement": "An important step is to estimate the regression function β(s,t) .W eu s et h ef o l -\nlowing basis representation of β(s,t) , which is a consequence of the population\nleast squares property of conditional expectation and the fact that the predictors are\nuncorrelated, generalizing the representation β1 = cov(X,Y)/ var(X) of the slope\nparameter in the simple linear regression model E(Y |X) = β0 + β1X to the func-\ntional case. This representation holds under certain regularity conditions which are\noutlined in [20] and is given by\nβ(s,t) =\n∞∑\nk=1\n∞∑\nm=1\nE[ζmξk]\nE[ζ 2m] ψm(s)φk(t).(5)",
+      "mathematical_statement": "An important step is to estimate the regression function β(s,t) .W eu s et h ef o l -\nlowing basis representation of β(s,t) , which is a consequence of the population\nleast squares property of conditional expectation and the fact that the predictors are\nuncorrelated, generalizing the representation β1 = cov(X,Y)/ var(X) of the slope\nparameter in the simple linear regression model E(Y |X) = β0 + β1X to the func-\ntional case. This representation holds under certain regularity conditions which are\noutlined in [20] and is given by\nβ(s,t) =\n∞∑\nk=1\n∞∑\nm=1\nE[ζmξk]\nE[ζ 2m] ψm(s)φk(t).(5)",
+      "dependencies": [
+        "n0003",
+        "n0004",
+        "n0057",
+        "n0058"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "函数线性回归设定下，预测与响应过程的特征函数分别为\\(\\phi_k\\)、\\(\\psi_m\\)，得分为\\(\\xi_k\\)、\\(\\zeta_m\\)，响应特征值为\\(\\rho_m\\)。A1给出L²收敛条件，A2给出一致收敛条件。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "proof",
+          "start_line": 6,
+          "end_line": 21,
+          "start_offset": 363,
+          "end_offset": 1113,
+          "text": "An important step is to estimate the regression function β(s,t) .W eu s et h ef o l -\nlowing basis representation of β(s,t) , which is a consequence of the population\nleast squares property of conditional expectation and the fact that the predictors are\nuncorrelated, generalizing the representation β1 = cov(X,Y)/ var(X) of the slope\nparameter in the simple linear regression model E(Y |X) = β0 + β1X to the func-\ntional case. This representation holds under certain regularity conditions which are\noutlined in [20] and is given by\nβ(s,t) =\n∞∑\nk=1\n∞∑\nm=1\nE[ζmξk]\nE[ζ 2m] ψm(s)φk(t).(5)\nThe convergence of the right-hand side of ( 5) is discussed in Lemma A.2 (Ap-\npendix A.3). When referring to β, we always assume that the limit ( 5)e x i s t si n\n"
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 6,
+          "end_line": 19,
+          "start_offset": 363,
+          "end_offset": 950,
+          "text": "An important step is to estimate the regression function β(s,t) .W eu s et h ef o l -\nlowing basis representation of β(s,t) , which is a consequence of the population\nleast squares property of conditional expectation and the fact that the predictors are\nuncorrelated, generalizing the representation β1 = cov(X,Y)/ var(X) of the slope\nparameter in the simple linear regression model E(Y |X) = β0 + β1X to the func-\ntional case. This representation holds under certain regularity conditions which are\noutlined in [20] and is given by\nβ(s,t) =\n∞∑\nk=1\n∞∑\nm=1\nE[ζmξk]\nE[ζ 2m] ψm(s)φk(t).(5)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0072",
+      "label": "预解算子扰动界",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "PXj = (2πi)−1 ∫/Lambda1δXj RX(z)dz , ˆPXj = (2πi)−1 ∫/Lambda1δXj ˆRX(z)dz . Therefore,\n‖ˆPXj − PXj ‖F ≤\n∫\n/Lambda1δXj\n‖ˆRX(z) − RX(z)‖F dz/(2π)\n≤ δXj\n‖ˆGX − GX‖F AδXj\n1 −‖ ˆGX − GX‖F AδXj\n≤\nδXj AδXj\n√nh2X − AδXj .\n",
+      "source_page": 26,
+      "source_statement": "PXj = (2πi)−1 ∫/Lambda1δXj RX(z)dz , ˆPXj = (2πi)−1 ∫/Lambda1δXj ˆRX(z)dz . Therefore,\n‖ˆPXj − PXj ‖F ≤\n∫\n/Lambda1δXj\n‖ˆRX(z) − RX(z)‖F dz/(2π)\n≤ δXj\n‖ˆGX − GX‖F AδXj\n1 −‖ ˆGX − GX‖F AδXj\n≤\nδXj AδXj\n√nh2X − AδXj .",
+      "canonical_statement": "PXj = (2πi)−1 ∫/Lambda1δXj RX(z)dz , ˆPXj = (2πi)−1 ∫/Lambda1δXj ˆRX(z)dz . Therefore,\n‖ˆPXj − PXj ‖F ≤\n∫\n/Lambda1δXj\n‖ˆRX(z) − RX(z)‖F dz/(2π)\n≤ δXj\n‖ˆGX − GX‖F AδXj\n1 −‖ ˆGX − GX‖F AδXj\n≤\nδXj AδXj\n√nh2X − AδXj .",
+      "mathematical_statement": "PXj = (2πi)−1 ∫/Lambda1δXj RX(z)dz , ˆPXj = (2πi)−1 ∫/Lambda1δXj ˆRX(z)dz . Therefore,\n‖ˆPXj − PXj ‖F ≤\n∫\n/Lambda1δXj\n‖ˆRX(z) − RX(z)‖F dz/(2π)\n≤ δXj\n‖ˆGX − GX‖F AδXj\n1 −‖ ˆGX − GX‖F AδXj\n≤\nδXj AδXj\n√nh2X − AδXj .",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "在预测过程协方差算子及其估计的预解算子R_X(z)、\\hat R_X(z)下，围道\\Lambda_{1\\delta_{Xj}}位于相应谱簇周围；要求算子扰动足够小，使Neumann级数和分母中的正项成立。",
+      "source_spans": [
+        {
+          "page": 26,
+          "role": "proof",
+          "start_line": 13,
+          "end_line": 30,
+          "start_offset": 316,
+          "end_offset": 1044,
+          "text": "PROOF. Part of the proof follows that of Theorem 2 in [ 31]. Additional ar-\nguments are needed to obtain the convergence rates in ( 38). Since ˆRX(z) =\nRX(z)[I + (ˆGX − GX)RX(z)]−1 = RX(z) ∑∞l=0[(ˆGX − GX)RX(z)]l, ‖ˆRX(z) −\nRX(z)‖F ≤ (‖ˆGX − GX‖F ‖RX(z)‖F )/(1 −‖ ˆGX − GX‖F ‖RX(z)‖F ). Note that\nPXj = (2πi)−1 ∫/Lambda1δXj RX(z)dz , ˆPXj = (2πi)−1 ∫/Lambda1δXj ˆRX(z)dz . Therefore,\n‖ˆPXj − PXj ‖F ≤\n∫\n/Lambda1δXj\n‖ˆRX(z) − RX(z)‖F dz/(2π)\n≤ δXj\n‖ˆGX − GX‖F AδXj\n1 −‖ ˆGX − GX‖F AδXj\n≤\nδXj AδXj\n√nh2X − AδXj .\nApplying the arguments used in the proof of Theorem 2 in [ 31] leads to\n(37)a n d( 38). Under (A2.3), the uniform convergence of ˆC is an extension of\nTheorem 1 in [31]. Then (40) follows by applying (38)a n d(39). □\n"
+        },
+        {
+          "page": 26,
+          "role": "statement",
+          "start_line": 17,
+          "end_line": 27,
+          "start_offset": 613,
+          "end_offset": 827,
+          "text": "PXj = (2πi)−1 ∫/Lambda1δXj RX(z)dz , ˆPXj = (2πi)−1 ∫/Lambda1δXj ˆRX(z)dz . Therefore,\n‖ˆPXj − PXj ‖F ≤\n∫\n/Lambda1δXj\n‖ˆRX(z) − RX(z)‖F dz/(2π)\n≤ δXj\n‖ˆGX − GX‖F AδXj\n1 −‖ ˆGX − GX‖F AδXj\n≤\nδXj AδXj\n√nh2X − AδXj .\n"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_n0001",
+      "inputs": [],
+      "outputs": [
+        "n0001"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0003",
+      "inputs": [],
+      "outputs": [
+        "n0003"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0004",
+      "inputs": [
+        "n0003"
+      ],
+      "outputs": [
+        "n0004"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0005",
+      "inputs": [
+        "n0070",
+        "n0057",
+        "n0003",
+        "n0058"
+      ],
+      "outputs": [
+        "n0005"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0007",
+      "inputs": [],
+      "outputs": [
+        "n0007"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0008",
+      "inputs": [],
+      "outputs": [
+        "n0008"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0010",
+      "inputs": [
+        "n0001",
+        "n0065"
+      ],
+      "outputs": [
+        "n0010"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0012",
+      "inputs": [
+        "n0065",
+        "n0001"
+      ],
+      "outputs": [
+        "n0012"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0022",
+      "inputs": [
+        "n0023",
+        "n0024",
+        "n0041",
+        "n0057",
+        "n0058",
+        "n0062",
+        "n0005",
+        "n0047"
+      ],
+      "outputs": [
+        "n0022"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 18
+    },
+    {
+      "id": "e_n0023",
+      "inputs": [
+        "n0041",
+        "n0057",
+        "n0062",
+        "n0047"
+      ],
+      "outputs": [
+        "n0023"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 18
+    },
+    {
+      "id": "e_n0024",
+      "inputs": [
+        "n0041",
+        "n0062",
+        "n0058",
+        "n0054"
+      ],
+      "outputs": [
+        "n0024"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 19
+    },
+    {
+      "id": "e_n0025",
+      "inputs": [
+        "n0026",
+        "n0041",
+        "n0050",
+        "n0046",
+        "n0059",
+        "n0062",
+        "n0010",
+        "n0012",
+        "n0001"
+      ],
+      "outputs": [
+        "n0025"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 19
+    },
+    {
+      "id": "e_n0026",
+      "inputs": [
+        "n0046",
+        "n0059",
+        "n0041",
+        "n0062",
+        "n0050",
+        "n0068",
+        "n0012"
+      ],
+      "outputs": [
+        "n0026"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 19
+    },
+    {
+      "id": "e_n0027",
+      "inputs": [
+        "n0066",
+        "n0046",
+        "n0061",
+        "n0041",
+        "n0062",
+        "n0067",
+        "n0012"
+      ],
+      "outputs": [
+        "n0027"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 20
+    },
+    {
+      "id": "e_n0029",
+      "inputs": [],
+      "outputs": [
+        "n0029"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 20
+    },
+    {
+      "id": "e_n0039",
+      "inputs": [],
+      "outputs": [
+        "n0039"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 24
+    },
+    {
+      "id": "e_n0041",
+      "inputs": [
+        "n0072",
+        "n0062",
+        "n0063"
+      ],
+      "outputs": [
+        "n0041"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 25
+    },
+    {
+      "id": "e_n0046",
+      "inputs": [],
+      "outputs": [
+        "n0046"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 19
+    },
+    {
+      "id": "e_n0047",
+      "inputs": [
+        "n0057",
+        "n0005",
+        "n0058"
+      ],
+      "outputs": [
+        "n0047"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 26
+    },
+    {
+      "id": "e_n0050",
+      "inputs": [
+        "n0046",
+        "n0059",
+        "n0012"
+      ],
+      "outputs": [
+        "n0050"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 27
+    },
+    {
+      "id": "e_n0054",
+      "inputs": [
+        "n0041",
+        "n0062",
+        "n0058"
+      ],
+      "outputs": [
+        "n0054"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 28
+    },
+    {
+      "id": "e_n0055",
+      "inputs": [
+        "n0059",
+        "n0069"
+      ],
+      "outputs": [
+        "n0055"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 29
+    },
+    {
+      "id": "e_n0057",
+      "inputs": [],
+      "outputs": [
+        "n0057"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 17
+    },
+    {
+      "id": "e_n0058",
+      "inputs": [],
+      "outputs": [
+        "n0058"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 18
+    },
+    {
+      "id": "e_n0059",
+      "inputs": [],
+      "outputs": [
+        "n0059"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 19
+    },
+    {
+      "id": "e_n0060",
+      "inputs": [],
+      "outputs": [
+        "n0060"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 19
+    },
+    {
+      "id": "e_n0061",
+      "inputs": [],
+      "outputs": [
+        "n0061"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 20
+    },
+    {
+      "id": "e_n0062",
+      "inputs": [],
+      "outputs": [
+        "n0062"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 23
+    },
+    {
+      "id": "e_n0063",
+      "inputs": [],
+      "outputs": [
+        "n0063"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 26
+    },
+    {
+      "id": "e_n0065",
+      "inputs": [],
+      "outputs": [
+        "n0065"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0066",
+      "inputs": [
+        "n0065"
+      ],
+      "outputs": [
+        "n0066"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0067",
+      "inputs": [
+        "n0046",
+        "n0059",
+        "n0060",
+        "n0061",
+        "n0041",
+        "n0062",
+        "n0022"
+      ],
+      "outputs": [
+        "n0067"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 29
+    },
+    {
+      "id": "e_n0068",
+      "inputs": [
+        "n0055"
+      ],
+      "outputs": [
+        "n0068"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 29
+    },
+    {
+      "id": "e_n0069",
+      "inputs": [],
+      "outputs": [
+        "n0069"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 27
+    },
+    {
+      "id": "e_n0070",
+      "inputs": [
+        "n0003",
+        "n0004",
+        "n0057",
+        "n0058"
+      ],
+      "outputs": [
+        "n0070"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0072",
+      "inputs": [],
+      "outputs": [
+        "n0072"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 26
+    }
+  ]
+}

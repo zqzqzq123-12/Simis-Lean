@@ -1,0 +1,1110 @@
+{
+  "title": "Econometric Analysis of Realized Volatility",
+  "nodes": [
+    {
+      "id": "n0001",
+      "label": "随机波动率模型",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "global",
+      "source_text": "dy∗(t)= {µ + βσ2(t)}dt + σ(t)dw(t), (1)\n",
+      "source_page": 2,
+      "source_statement": "dy∗(t)= {µ + βσ2(t)}dt + σ(t)dw(t), (1)",
+      "canonical_statement": "dy∗(t)= {µ + βσ2(t)}dt + σ(t)dw(t), (1)",
+      "mathematical_statement": "dy∗(t)= {µ + βσ2(t)}dt + σ(t)dw(t), (1)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "σ²平稳、局部平方可积，并与标准布朗运动独立。",
+      "source_spans": [
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 6,
+          "end_line": 6,
+          "start_offset": 311,
+          "end_offset": 351,
+          "text": "dy∗(t)= {µ + βσ2(t)}dt + σ(t)dw(t), (1)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0002",
+      "label": "实际波动率二阶性质",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "global",
+      "source_text": "E\n(\nσ2n\n)\n= ξ∆, Var\n(\nσ2n\n)\n=2 ω2r∗∗(∆) and Cov {σ2n,σ 2n+s} = ω2♦r∗∗(∆s), (3)\n",
+      "source_page": 2,
+      "source_statement": "E\n(\nσ2n\n)\n= ξ∆, Var\n(\nσ2n\n)\n=2 ω2r∗∗(∆) and Cov {σ2n,σ 2n+s} = ω2♦r∗∗(∆s), (3)",
+      "canonical_statement": "E\n(\nσ2n\n)\n= ξ∆, Var\n(\nσ2n\n)\n=2 ω2r∗∗(∆) and Cov {σ2n,σ 2n+s} = ω2♦r∗∗(∆s), (3)",
+      "mathematical_statement": "E\n(\nσ2n\n)\n= ξ∆, Var\n(\nσ2n\n)\n=2 ω2r∗∗(∆) and Cov {σ2n,σ 2n+s} = ω2♦r∗∗(∆s), (3)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "ξ、ω²和r分别为σ²(t)的均值、方差和自相关函数。",
+      "source_spans": [
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 26,
+          "end_line": 34,
+          "start_offset": 1520,
+          "end_offset": 1599,
+          "text": "E\n(\nσ2n\n)\n= ξ∆, Var\n(\nσ2n\n)\n=2 ω2r∗∗(∆) and Cov {σ2n,σ 2n+s} = ω2♦r∗∗(∆s), (3)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0004",
+      "label": "积分自相关函数",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "and\nr∗(t)=\n∫ t\n0\nr(u)du and r∗∗(t)=\n∫ t\n0\nr∗(u)du. (5)\n",
+      "source_page": 2,
+      "source_statement": "and\nr∗(t)=\n∫ t\n0\nr(u)du and r∗∗(t)=\n∫ t\n0\nr∗(u)du. (5)",
+      "canonical_statement": "and\nr∗(t)=\n∫ t\n0\nr(u)du and r∗∗(t)=\n∫ t\n0\nr∗(u)du. (5)",
+      "mathematical_statement": "and\nr∗(t)=\n∫ t\n0\nr(u)du and r∗∗(t)=\n∫ t\n0\nr∗(u)du. (5)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "r为瞬时波动率自相关函数。",
+      "source_spans": [
+        {
+          "page": 2,
+          "role": "statement",
+          "start_line": 37,
+          "end_line": 44,
+          "start_offset": 1651,
+          "end_offset": 1706,
+          "text": "and\nr∗(t)=\n∫ t\n0\nr(u)du and r∗∗(t)=\n∫ t\n0\nr∗(u)du. (5)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0005",
+      "label": "实现波动率定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "{y}n =\nM∑\nj=1\n{\ny∗\n(\n(n − 1)∆ + ∆jM) − y∗((n − 1)∆ + ∆(j − 1)M )}2 , (7)\n",
+      "source_page": 3,
+      "source_statement": "{y}n =\nM∑\nj=1\n{\ny∗\n(\n(n − 1)∆ + ∆jM) − y∗((n − 1)∆ + ∆(j − 1)M )}2 , (7)",
+      "canonical_statement": "{y}n =\nM∑\nj=1\n{\ny∗\n(\n(n − 1)∆ + ∆jM) − y∗((n − 1)∆ + ∆(j − 1)M )}2 , (7)",
+      "mathematical_statement": "{y}n =\nM∑\nj=1\n{\ny∗\n(\n(n − 1)∆ + ∆jM) − y∗((n − 1)∆ + ∆(j − 1)M )}2 , (7)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "M为日内观测数，子区间长度为Δ/M。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 27,
+          "end_line": 33,
+          "start_offset": 1957,
+          "end_offset": 2030,
+          "text": "{y}n =\nM∑\nj=1\n{\ny∗\n(\n(n − 1)∆ + ∆jM) − y∗((n − 1)∆ + ∆(j − 1)M )}2 , (7)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0006",
+      "label": "实现波动率误差分解",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "{y}n = σ2n + un, where un = {y}n − σ2n. (8)\n",
+      "source_page": 6,
+      "source_statement": "{y}n = σ2n + un, where un = {y}n − σ2n. (8)",
+      "canonical_statement": "{y}n = σ2n + un, where un = {y}n − σ2n. (8)",
+      "mathematical_statement": "{y}n = σ2n + un, where un = {y}n − σ2n. (8)",
+      "dependencies": [
+        "n0001",
+        "n0005"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "主要在μ=β=0时分析。",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "proof",
+          "start_line": 24,
+          "end_line": 30,
+          "start_offset": 1516,
+          "end_offset": 1904,
+          "text": "In SV models we can always make the decomposition\n{y}n = σ2n + un, where un = {y}n − σ2n. (8)\nHere we call un therealised volatility error, which has the property that E\n(\nun|σ2n) = 0. Hence\nrealised volatility is an unbiased estimator of actual volatility. We know that asM →∞ then\n{y}n a.s.→ σ2n, so it also consistent. However, the purpose of this section is to discuss the properties\n"
+        },
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 25,
+          "end_line": 25,
+          "start_offset": 1566,
+          "end_offset": 1610,
+          "text": "{y}n = σ2n + un, where un = {y}n − σ2n. (8)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0007",
+      "label": "实现误差方差",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Var(un)=2 ME\n{(\nσ21,n\n)2}\n(9)\n",
+      "source_page": 7,
+      "source_statement": "Var(un)=2 ME\n{(\nσ21,n\n)2}\n(9)",
+      "canonical_statement": "Var(un)=2 ME\n{(\nσ21,n\n)2}\n(9)",
+      "mathematical_statement": "Var(un)=2 ME\n{(\nσ21,n\n)2}\n(9)",
+      "dependencies": [
+        "n0006",
+        "n0001"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "μ=β=0；子区间实际波动率具有相同边际分布。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 5,
+          "end_line": 22,
+          "start_offset": 168,
+          "end_offset": 353,
+          "text": "Now unconditionally,\nVar(un)=2 ME\n{(\nσ21,n\n)2}\n(9)\n=2 M\n{\nVar\n(\nσ21,n\n)\n+E\n(\nσ21,n\n)2}\n,\nfor σ21,n has the same marginal distribution as each element of{σ2j,n}. In general we have from\n"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 6,
+          "end_line": 10,
+          "start_offset": 189,
+          "end_offset": 219,
+          "text": "Var(un)=2 ME\n{(\nσ21,n\n)2}\n(9)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0008",
+      "label": "子区间实际波动率矩",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "(3) that\nE\n(\nσ21,n\n)\n=∆ M −1ξ,V a r(σ21,n) =2 ω2r∗∗(∆M −1). (10)\n",
+      "source_page": 7,
+      "source_statement": "(3) that\nE\n(\nσ21,n\n)\n=∆ M −1ξ,V a r(σ21,n) =2 ω2r∗∗(∆M −1). (10)",
+      "canonical_statement": "(3) that\nE\n(\nσ21,n\n)\n=∆ M −1ξ,V a r(σ21,n) =2 ω2r∗∗(∆M −1). (10)",
+      "mathematical_statement": "(3) that\nE\n(\nσ21,n\n)\n=∆ M −1ξ,V a r(σ21,n) =2 ω2r∗∗(∆M −1). (10)",
+      "dependencies": [
+        "n0002",
+        "n0004"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "子区间长度为Δ/M。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 22,
+          "end_line": 29,
+          "start_offset": 257,
+          "end_offset": 508,
+          "text": "for σ21,n has the same marginal distribution as each element of{σ2j,n}. In general we have from\n(3) that\nE\n(\nσ21,n\n)\n=∆ M −1ξ,V a r(σ21,n) =2 ω2r∗∗(∆M −1). (10)\nHence we can compute Var(un) for all SV models whenµ = β = 0. In turn, having established\n"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 28,
+          "start_offset": 353,
+          "end_offset": 418,
+          "text": "(3) that\nE\n(\nσ21,n\n)\n=∆ M −1ξ,V a r(σ21,n) =2 ω2r∗∗(∆M −1). (10)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0009",
+      "label": "子区间平方和渐近方差",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "lim\nM →∞\nM 2Var(σ21,n) =∆ 2ω2, (11)\n",
+      "source_page": 7,
+      "source_statement": "lim\nM →∞\nM 2Var(σ21,n) =∆ 2ω2, (11)",
+      "canonical_statement": "lim\nM →∞\nM 2Var(σ21,n) =∆ 2ω2, (11)",
+      "mathematical_statement": "lim\nM →∞\nM 2Var(σ21,n) =∆ 2ω2, (11)",
+      "dependencies": [
+        "n0002",
+        "n0004"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "M趋于无穷，使用r**在零点附近的展开。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 46,
+          "end_line": 54,
+          "start_offset": 1423,
+          "end_offset": 1862,
+          "text": "In practice we tend to use realised volatility measures withM being moderately large. Hence\nit is of interest to think of a central limit approximation to the distribution of un. This will\ndepend upon the limit oft−2r∗∗(t)a s t → 0 from above. Now, by Taylor expansion\nr∗∗(t)= r∗∗(0+) +tr∗(0+) +12t2r(0+) +o(t2)= 12t2r(0+) +o(t2).\nThis means the limit oft−2r∗∗(t)i s1 /2. A consequence of this is that\nlim\nM →∞\nM 2Var(σ21,n) =∆ 2ω2, (11)\n7"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 51,
+          "end_line": 53,
+          "start_offset": 1825,
+          "end_offset": 1861,
+          "text": "lim\nM →∞\nM 2Var(σ21,n) =∆ 2ω2, (11)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0010",
+      "label": "指数相关波动率模型",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "local example",
+      "source_text": "dσ2(t)= −λσ2(t)dt +d z(λt), (12)\n",
+      "source_page": 8,
+      "source_statement": "dσ2(t)= −λσ2(t)dt +d z(λt), (12)",
+      "canonical_statement": "dσ2(t)= −λσ2(t)dt +d z(λt), (12)",
+      "mathematical_statement": "dσ2(t)= −λσ2(t)dt +d z(λt), (12)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "λ>0；CEV和OU过程均具有指数自相关。",
+      "source_spans": [
+        {
+          "page": 8,
+          "role": "statement",
+          "start_line": 32,
+          "end_line": 32,
+          "start_offset": 1044,
+          "end_offset": 1077,
+          "text": "dσ2(t)= −λσ2(t)dt +d z(λt), (12)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0014",
+      "label": "线性状态空间表示",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "local model class",
+      "source_text": "{y}n =∆ ξ +(1 0 ) αn + σuv1n,\nαn+1 =\n(\nφ 1\n00\n)\nαn +\n(\nσσ\nσσθ\n)\nv2n, (16)\n",
+      "source_page": 12,
+      "source_statement": "{y}n =∆ ξ +(1 0 ) αn + σuv1n,\nαn+1 =\n(\nφ 1\n00\n)\nαn +\n(\nσσ\nσσθ\n)\nv2n, (16)",
+      "canonical_statement": "{y}n =∆ ξ +(1 0 ) αn + σuv1n,\nαn+1 =\n(\nφ 1\n00\n)\nαn +\n(\nσσ\nσσθ\n)\nv2n, (16)",
+      "mathematical_statement": "{y}n =∆ ξ +(1 0 ) αn + σuv1n,\nαn+1 =\n(\nφ 1\n00\n)\nαn +\n(\nσσ\nσσθ\n)\nv2n, (16)",
+      "dependencies": [
+        "n0006",
+        "n0007",
+        "n0008",
+        "n0010"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "OU或CEV模型；参数φ、θ、σ²σ和σ²u按文中定义。",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 64,
+          "end_line": 90,
+          "start_offset": 850,
+          "end_offset": 1994,
+          "text": "3 Eﬃciencygains: modelbasedestimatorsofvolatility\n3.1 Statespacerepresentation\nIf σ2(t) is OU or CEV thenσ2n has an ARMA(1,1) representation and so it is computationally\nconvenient to place (8) into a linear state space representation (see, for example, Harvey (1989,\nCh. 3) and Hamilton (1994, Ch. 13)). In particular we writeα1n =\n(\nσ2n − ∆ξ) and un = σuv1n,\nthen the state space is explicitly\n{y}n =∆ ξ +(1 0 ) αn + σuv1n,\nαn+1 =\n(\nφ 1\n00\n)\nαn +\n(\nσσ\nσσθ\n)\nv2n, (16)\nwhere vn is a zero mean, white noise sequence with an identity covariance matrix. The parame-\nters φ, θ and σ2σ represent the autoregressive root, the moving average root and the variance of\nthe innovation to this process, whileσ2u is found from (9) and (10). Software for handling linear\nstate space models is available in Koopman, Shephard, and Doornik (1999). Having constructed\nthis representation we can use a Kalman ﬁlter to unbiasedly and eﬃciently (in a linear sense)\nestimate σ2n by prediction (that is the estimate of σ2n,u s i n g{y}1 ,..., {y}n−1) and smoothing\n(that is the estimate ofσ2n,u s i n g{y}1 ,..., {y}T where T is the sample size). Biproducts of the\n"
+        },
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 72,
+          "end_line": 83,
+          "start_offset": 1246,
+          "end_offset": 1320,
+          "text": "{y}n =∆ ξ +(1 0 ) αn + σuv1n,\nαn+1 =\n(\nφ 1\n00\n)\nαn +\n(\nσσ\nσσθ\n)\nv2n, (16)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0015",
+      "label": "实现波动率误差中心极限定理",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Theorem 1 For the SV model in (1) suppose the volatility processσ2 is of locally bounded\nvariation (i.e. with probability1 the paths ofσ2 are of bounded variation on any compact\nsubinterval of[0, ∞)). Then, for any positive∆ and M →∞\n{y}n − σ2n√\n2∑Mj=1(σ2j,n)2\nL→ N(0,1), (17)\nwhere\nσ2j,n = σ2∗\n(\n(n − 1)∆ + ∆jM) − σ2∗((n − 1)∆ + ∆(j − 1)M ).\nFurthermore,\n∆−1M M∑\nj=1\n(\nσ2j,n\n)2 a.s.→ σ[4]n (18)\n19",
+      "source_page": 19,
+      "source_statement": "Theorem 1 For the SV model in (1) suppose the volatility processσ2 is of locally bounded\nvariation (i.e. with probability1 the paths ofσ2 are of bounded variation on any compact\nsubinterval of[0, ∞)). Then, for any positive∆ and M →∞\n{y}n − σ2n√\n2∑Mj=1(σ2j,n)2\nL→ N(0,1), (17)\nwhere\nσ2j,n = σ2∗\n(\n(n − 1)∆ + ∆jM) − σ2∗((n − 1)∆ + ∆(j − 1)M ).\nFurthermore,\n∆−1M M∑\nj=1\n(\nσ2j,n\n)2 a.s.→ σ[4]n (18)\n19\nwhere\nσ[4]n =\n∫ n∆\n(n−1)∆\nσ4(s)ds\nIn particular, then, the limiting law of\n√\nM\n(\n{y}n − σ2n) is a normal variance mixture.✷",
+      "canonical_statement": "Theorem 1 For the SV model in (1) suppose the volatility processσ2 is of locally bounded\nvariation (i.e. with probability1 the paths ofσ2 are of bounded variation on any compact\nsubinterval of[0, ∞)). Then, for any positive∆ and M →∞\n{y}n − σ2n√\n2∑Mj=1(σ2j,n)2\nL→ N(0,1), (17)\nwhere\nσ2j,n = σ2∗\n(\n(n − 1)∆ + ∆jM) − σ2∗((n − 1)∆ + ∆(j − 1)M ).\nFurthermore,\n∆−1M M∑\nj=1\n(\nσ2j,n\n)2 a.s.→ σ[4]n (18)\n19\nwhere\nσ[4]n =\n∫ n∆\n(n−1)∆\nσ4(s)ds\nIn particular, then, the limiting law of\n√\nM\n(\n{y}n − σ2n) is a normal variance mixture.✷",
+      "mathematical_statement": "Theorem 1 For the SV model in (1) suppose the volatility processσ2 is of locally bounded\nvariation (i.e. with probability1 the paths ofσ2 are of bounded variation on any compact\nsubinterval of[0, ∞)). Then, for any positive∆ and M →∞\n{y}n − σ2n√\n2∑Mj=1(σ2j,n)2\nL→ N(0,1), (17)\nwhere\nσ2j,n = σ2∗\n(\n(n − 1)∆ + ∆jM) − σ2∗((n − 1)∆ + ∆(j − 1)M ).\nFurthermore,\n∆−1M M∑\nj=1\n(\nσ2j,n\n)2 a.s.→ σ[4]n (18)\n19\nwhere\nσ[4]n =\n∫ n∆\n(n−1)∆\nσ4(s)ds\nIn particular, then, the limiting law of\n√\nM\n(\n{y}n − σ2n) is a normal variance mixture.✷",
+      "dependencies": [
+        "n0001",
+        "n0019",
+        "n0023",
+        "n0024",
+        "n0025"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "SV模型(1)，σ²局部有界变差，Δ>0，M趋于无穷。",
+      "source_spans": [
+        {
+          "page": 20,
+          "role": "proof",
+          "start_line": 11,
+          "end_line": 48,
+          "start_offset": 124,
+          "end_offset": 1442,
+          "text": "Proof. Given in the Appendix.\nThis theorem implies\n√\nM\n(\n{y}n − σ2n\n)\n|σ[4]n L→ N(0,2∆σ[4]n ), (19)\nwhich has the important implication that we can strengthen the usual quadratic variation result\nthat the drift and risk premium has no impact on the limit of {y}n to the result that the\nasymptotic distribution of\n√\nM\n(\n{y}n − σ2n) does not depend upon µ or β. Thus the eﬀect on\nrealised volatility of drift and risk premium is of onlythird order, which suggests it maybe safe\nto ignore it in many cases.\nThe above theorem also implies that we would expect the variance of the realised volatility\nerror to depend positively on the level of volatility. We have already seen an example of this\nin the simulated data in Figure 2. Further, the marginal distribution of the realised volatility\nerror should be thicker than normal due to the normal variance mixture (19) averaged over the\nrandom σ[4]n . We call σ[4]n actual quarticity, while the associatedσ4(t) is thespot quarticity.\nWe should note that\nM∑\nj=1\n(\nσ2j,n\n)2\nis the realised volatility ofσ2∗(t). Of course the limit, as M →∞ , of this realised volatility is\nzero, however the above theorem shows that the scaled\nM\nM∑\nj=1\n(\nσ2j,n\n)2\nhas a stochastic limit. This is a special case of a more general lemma we prove in the Appendix\non what we callpower variation.\n"
+        },
+        {
+          "page": 28,
+          "role": "proof",
+          "start_line": 42,
+          "end_line": 68,
+          "start_offset": 754,
+          "end_offset": 1079,
+          "text": "Proof of Theorem 1. Note ﬁrst that (18) follows from Lemma 1. Next, rewrite (23) as\nC{ζ ‡ u|τ1,...,τ M } = iζ\nM∑\nj=1\nνj − ζ2\nM∑\nj=1\n(τ 2j +2 νjτj)\n−ζ2\nM∑\nj=1\n[\nτ 2j {Q0j(ζ) − 1} +2 νjτj {Q1j(ζ) − 1}]\n= 12ζ22 M∑j=1 τj + R(ζ),\nwhere\nR(ζ)= iζ\nM∑\nj=1\nνj − 2ζ2\nM∑\nj=1\nνjτj − ζ2\nM∑\nj=1\n[\nτ 2j {Q0j(ζ) − 1} +2 νjτj {Q1j(ζ) − 1}].\n28"
+        },
+        {
+          "page": 29,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 141,
+          "start_offset": 0,
+          "end_offset": 1100,
+          "text": "Thus, to verify (17) we must show that\nM∑\nj=1\nνj\n/√∑M\nj=1 τ 2j → 0,\nM∑\nj=1\nνjτj\n/∑M\nj=1 τ 2j → 0,\nM∑\nj=1\nτ 2j\n{\nQ0j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1\n}/∑M\nj=1 τ 2j → 0,\nand\nM∑\nj=1\nνjτj\n{\nQ1j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1\n}/∑M\nj=1 τ 2j → 0\nor, equivalently, by (20), that\n√\nM\nM∑\nj=1\nνj → 0,M\nM∑\nj=1\nνjτj → 0,\nM\nM∑\nj=1\nτ 2j\n{\nQ0j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1\n}\n→ 0, (24)\nand\nM\nM∑\nj=1\nνjτj\n{\nQ1j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1\n}\n→ 0. (25)\nWe have\n√\nM\nM∑\nj=1\nνj = M −1/2\n\n∆2µ2 +2 µ∆β\nM∑\nj=1\nτj + β2M\nM∑\nj=1\nτ 2j\n\n,\nwhich tends to zero on account of (20). Furthermore, also by (20) we ﬁnd\nM\nM∑\nj=1\nνjτj = M −1µ2∆2\nM∑\nj=1\nτj +2 µ∆β\nM∑\nj=1\nτ 2j + β2M\nM∑\nj=1\nτ 3j → 0.\nFinally, to show (24)-(25) we ﬁrst note that by (21), the local boundedness ofτ and (20),\nτj\n/√∑M\nj=1 τ 2j = √Mτ j/√M∑Mj=1 τ 2j = M −1/2∆cj/√M∑Mj=1 τ 2j = O(M −1/2)\nuniformly in j. Hence\nQ0j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1 → 0 (26)\nand\nQ1j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1 → 0 (27)\nuniformly in j. Moreover, again using (20), we have\nM\nM∑\nj=1\n(τ 2j + νjτj)=(1+∆ 2µ2)M\nM∑\nj=1\nτ 2j +2 ∆µβM\nM∑\nj=1\nτ 3j + β2M\nM∑\nj=1\nτ 4j = O(1)\nand (24)-(25) follows from this and (26)-(27). ✷\n"
+        },
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 27,
+          "end_line": 43,
+          "start_offset": 1618,
+          "end_offset": 2016,
+          "text": "Theorem 1 For the SV model in (1) suppose the volatility processσ2 is of locally bounded\nvariation (i.e. with probability1 the paths ofσ2 are of bounded variation on any compact\nsubinterval of[0, ∞)). Then, for any positive∆ and M →∞\n{y}n − σ2n√\n2∑Mj=1(σ2j,n)2\nL→ N(0,1), (17)\nwhere\nσ2j,n = σ2∗\n(\n(n − 1)∆ + ∆jM) − σ2∗((n − 1)∆ + ∆(j − 1)M ).\nFurthermore,\n∆−1M M∑\nj=1\n(\nσ2j,n\n)2 a.s.→ σ[4]n (18)\n19"
+        },
+        {
+          "page": 20,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 10,
+          "start_offset": 0,
+          "end_offset": 124,
+          "text": "where\nσ[4]n =\n∫ n∆\n(n−1)∆\nσ4(s)ds\nIn particular, then, the limiting law of\n√\nM\n(\n{y}n − σ2n) is a normal variance mixture.✷\n"
+        }
+      ]
+    },
+    {
+      "id": "n0019",
+      "label": "有界变差过程的幂变差引理",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Lemma 1. Assumethat τ(t)isoflocallyboundedvariation. Then,for M →∞ and r a positive\ninteger,\n∆−r+1M r−1 M∑\nj=1\nτ rj a.s.→ τ r∗(∆) (20)\nwhere\nτj = τ ∗(jM −1∆) − τ ∗((j − 1)M −1∆)\nand\nτ r∗(t)=\n∫ t\n0\nτ r(s)ds.\n20",
+      "source_page": 20,
+      "source_statement": "Lemma 1. Assumethat τ(t)isoflocallyboundedvariation. Then,for M →∞ and r a positive\ninteger,\n∆−r+1M r−1 M∑\nj=1\nτ rj a.s.→ τ r∗(∆) (20)\nwhere\nτj = τ ∗(jM −1∆) − τ ∗((j − 1)M −1∆)\nand\nτ r∗(t)=\n∫ t\n0\nτ r(s)ds.\n20\n✷",
+      "canonical_statement": "Lemma 1. Assumethat τ(t)isoflocallyboundedvariation. Then,for M →∞ and r a positive\ninteger,\n∆−r+1M r−1 M∑\nj=1\nτ rj a.s.→ τ r∗(∆) (20)\nwhere\nτj = τ ∗(jM −1∆) − τ ∗((j − 1)M −1∆)\nand\nτ r∗(t)=\n∫ t\n0\nτ r(s)ds.\n20\n✷",
+      "mathematical_statement": "Lemma 1. Assumethat τ(t)isoflocallyboundedvariation. Then,for M →∞ and r a positive\ninteger,\n∆−r+1M r−1 M∑\nj=1\nτ rj a.s.→ τ r∗(∆) (20)\nwhere\nτj = τ ∗(jM −1∆) − τ ∗((j − 1)M −1∆)\nand\nτ r∗(t)=\n∫ t\n0\nτ r(s)ds.\n20\n✷",
+      "dependencies": [
+        "n0022"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "τ局部有界变差，r为正整数。",
+      "source_spans": [
+        {
+          "page": 21,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 38,
+          "start_offset": 2,
+          "end_offset": 1509,
+          "text": "Proof. Given in the Appendix.\nWe intend to report fully on the implications of this result, and various possible extensions,\nelsewhere. One of these extensions is that, again writing\nyj,n = y∗((n − 1)∆ +j∆M −1) − y∗((n − 1)∆ + (j − 1)∆M −1),\nit can be shown that therealised quarticity\n1\n3M∆−1\nM∑\nj=1\ny4j,n a.s.→ σ[4]n .\nwhich is also the limit forM →∞ of M∆−1∑Mj=1(σ2j,n)2. Consequently, the former — known\n— sum can be used instead of the latter — unknown — sum in the denominator on the left\nhand side of the key limiting result (17). In particular\n{y}n − σ2n√\n2\n3\n∑M\nj=1 y4j,n\nL→ N(0,1).\nFollowing the ﬁrst draft of this paper we have used Monte Carlo methods to study the ﬁnite\nsample behaviour of this asymptotic approximation. Results are reported in Barndorﬀ-Nielsen\nand Shephard (2001b). These experiments suggest we need quite large values ofM for the result\nto be reliable, however a better performance is obtained by transforming the approximation on\nto the log scale. Then the approximation becomes\nlog {y}n − logσ2n/radicaltp/radicalvertex/radicalvertex√ 23 ∑Mj=1 y4j,n(∑M\nj=1 y2j,n\n)2\nL→ N(0,1).\nThis seems to be quite accurate even for moderate values ofM. Following the developments of\nthis paper, our further work on power variation has recently been reported in Barndorﬀ-Nielsen\nand Shephard (2001c).\nFinally we note that the theorem requires thatτ is of locally bounded variation. In the OU\ncase this is easily checked for we know that\nτ(t) = exp(−λt)τ(0) +\n∫ t\n0\nexp {−λ(t − s)}dz(λs).\n"
+        },
+        {
+          "page": 27,
+          "role": "proof",
+          "start_line": 7,
+          "end_line": 29,
+          "start_offset": 125,
+          "end_offset": 1052,
+          "text": "Proof of Lemma 1. By the deﬁnition ofτj, for everyj there exists a cj such that\ninf\n(j−1)M −1∆≤s≤jM −1∆ τ(s) ≤ cj ≤ sup(j−1)M −1∆≤s≤jM −1∆ τ(s)\nand\nτj = cj∆M −1. (21)\nThe local bounded variation of τ implies that τ r is locally bounded and Riemann integrable.\nConsequently\n∆−r+1M r−1 M∑\nj=1\nτ rj = M∑\nj=1\ncrj∆M −1 →\n∫ ∆\n0\nτ r(s)ds = τ r∗(∆).\n✷\nThe fact that τ r is Riemann integrable is perhaps not immediately obvious. However, we\nrecall that a bounded function f is Riemann integrable on an interval [0,t] if and only if the\nset of discontinuity points of f has Lebesgue measure 0 (see Hobson (1927, pp. 465–466),\nMunroe (1953, p. 174, Theorem 24.4) or Lebesgue (1902)). In our case the latter property\nfollows immediately from the bounded variation ofτ (any function of bounded variation is the\ndiﬀerence between an increasing and a decreasing function and any monotone function has at\nmost countably many discontinuities).\n"
+        },
+        {
+          "page": 20,
+          "role": "statement",
+          "start_line": 49,
+          "end_line": 61,
+          "start_offset": 1442,
+          "end_offset": 1651,
+          "text": "Lemma 1. Assumethat τ(t)isoflocallyboundedvariation. Then,for M →∞ and r a positive\ninteger,\n∆−r+1M r−1 M∑\nj=1\nτ rj a.s.→ τ r∗(∆) (20)\nwhere\nτj = τ ∗(jM −1∆) − τ ∗((j − 1)M −1∆)\nand\nτ r∗(t)=\n∫ t\n0\nτ r(s)ds.\n20"
+        },
+        {
+          "page": 21,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 1,
+          "start_offset": 0,
+          "end_offset": 2,
+          "text": "✷\n"
+        }
+      ]
+    },
+    {
+      "id": "n0020",
+      "label": "幂变差极限公式",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "integer,\n∆−r+1M r−1 M∑\nj=1\nτ rj a.s.→ τ r∗(∆) (20)\n",
+      "source_page": 20,
+      "source_statement": "integer,\n∆−r+1M r−1 M∑\nj=1\nτ rj a.s.→ τ r∗(∆) (20)",
+      "canonical_statement": "integer,\n∆−r+1M r−1 M∑\nj=1\nτ rj a.s.→ τ r∗(∆) (20)",
+      "mathematical_statement": "integer,\n∆−r+1M r−1 M∑\nj=1\nτ rj a.s.→ τ r∗(∆) (20)",
+      "dependencies": [
+        "n0019"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "τj为长度Δ/M的积分增量。",
+      "source_spans": [
+        {
+          "page": 27,
+          "role": "proof",
+          "start_line": 7,
+          "end_line": 22,
+          "start_offset": 125,
+          "end_offset": 469,
+          "text": "Proof of Lemma 1. By the deﬁnition ofτj, for everyj there exists a cj such that\ninf\n(j−1)M −1∆≤s≤jM −1∆ τ(s) ≤ cj ≤ sup(j−1)M −1∆≤s≤jM −1∆ τ(s)\nand\nτj = cj∆M −1. (21)\nThe local bounded variation of τ implies that τ r is locally bounded and Riemann integrable.\nConsequently\n∆−r+1M r−1 M∑\nj=1\nτ rj = M∑\nj=1\ncrj∆M −1 →\n∫ ∆\n0\nτ r(s)ds = τ r∗(∆).\n✷\n"
+        },
+        {
+          "page": 20,
+          "role": "statement",
+          "start_line": 50,
+          "end_line": 53,
+          "start_offset": 1526,
+          "end_offset": 1577,
+          "text": "integer,\n∆−r+1M r−1 M∑\nj=1\nτ rj a.s.→ τ r∗(∆) (20)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0021",
+      "label": "Lévy过程的实现平方变差矩阵",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "local leverage extension",
+      "source_text": "Lemma 2 Let tbeﬁxedandlet z(t)beaL´evyprocesswithﬁnitefourthcumulant. Thendeﬁning\n{z}(t)=\nM∑\nj=1\n{\nz(jtM −1) − z((j − 1)tM −1)}2 ,\n23",
+      "source_page": 23,
+      "source_statement": "Lemma 2 Let tbeﬁxedandlet z(t)beaL´evyprocesswithﬁnitefourthcumulant. Thendeﬁning\n{z}(t)=\nM∑\nj=1\n{\nz(jtM −1) − z((j − 1)tM −1)}2 ,\n23\nwe have that\nE\n\n\n\nz(t)\n{z}(t)\n[z](t)\n\n\n = t\n\n κ1κ2\nκ2\n\n, Cov\n\n\n\nz(t)\n{z}(t)\n[z](t)\n\n\n = t\n\n κ2 κ3 κ3κ3 κ4 +3 κ22tM −1 κ4\nκ3 κ4 κ4\n\n,\nwhere κr denotesthe r-thcumulantof z(1). Animplicationisthat {z}(t) −[z](t)haszeromean,\nwhile\nVar⟨{z}(t) − [z](t)⟩ =3 κ22t2M −1.\n✷",
+      "canonical_statement": "Lemma 2 Let tbeﬁxedandlet z(t)beaL´evyprocesswithﬁnitefourthcumulant. Thendeﬁning\n{z}(t)=\nM∑\nj=1\n{\nz(jtM −1) − z((j − 1)tM −1)}2 ,\n23\nwe have that\nE\n\n\n\nz(t)\n{z}(t)\n[z](t)\n\n\n = t\n\n κ1κ2\nκ2\n\n, Cov\n\n\n\nz(t)\n{z}(t)\n[z](t)\n\n\n = t\n\n κ2 κ3 κ3κ3 κ4 +3 κ22tM −1 κ4\nκ3 κ4 κ4\n\n,\nwhere κr denotesthe r-thcumulantof z(1). Animplicationisthat {z}(t) −[z](t)haszeromean,\nwhile\nVar⟨{z}(t) − [z](t)⟩ =3 κ22t2M −1.\n✷",
+      "mathematical_statement": "Lemma 2 Let tbeﬁxedandlet z(t)beaL´evyprocesswithﬁnitefourthcumulant. Thendeﬁning\n{z}(t)=\nM∑\nj=1\n{\nz(jtM −1) − z((j − 1)tM −1)}2 ,\n23\nwe have that\nE\n\n\n\nz(t)\n{z}(t)\n[z](t)\n\n\n = t\n\n κ1κ2\nκ2\n\n, Cov\n\n\n\nz(t)\n{z}(t)\n[z](t)\n\n\n = t\n\n κ2 κ3 κ3κ3 κ4 +3 κ22tM −1 κ4\nκ3 κ4 κ4\n\n,\nwhere κr denotesthe r-thcumulantof z(1). Animplicationisthat {z}(t) −[z](t)haszeromean,\nwhile\nVar⟨{z}(t) − [z](t)⟩ =3 κ22t2M −1.\n✷",
+      "dependencies": [
+        "n0034"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "t固定；z为具有有限四阶累积量的 Lévy 过程；实现平方变差按引理中等分区间增量平方和定义，κ_r为z(1)的第r阶累积量。",
+      "source_spans": [
+        {
+          "page": 24,
+          "role": "proof",
+          "start_line": 35,
+          "end_line": 79,
+          "start_offset": 296,
+          "end_offset": 1284,
+          "text": "Proof. Most of the results follow immediately recognising that ther-th cumulant ofz(t)is tκr.\nThisisaconsequenceoftheL´ evy-Khintchinerepresentation. Theonlypieceofthisresultwhich\nis not trivial is\nVar({z}(t)) = Mµ 4\n[\nz(tM −1)]\n= M\n{\nκ4\n[\nz(tM −1)] +3 κ2[z(tM −1)]2}\n= M\n(\ntM −1κ4 +3 t2M −2κ22\n)\n.\nHere µ4[•]and κ4[•]denotes the fourth centred moment and cumulant of• respectively. ✷\nWe achieve our desired result immediately for\nMCov\n\n\n\n{z}n − [z]n{\ny0}n − σ2n\ncn\n\n\n → ∆2\n\n 3κ22 0002 (ω2 + ξ2) 0\n00 κ2ξ\n\n,\nas M →∞ . Repeating the pattern we had before, no new issues arise when we allow for a drift\nor a risk premium for their eﬀect will be small compared to the other terms. Of course, the\ncentral limit theory we developed in Section 5 of this paper will apply to\n√\nM\n({\ny0}n − σ2n) not\nto\n√\nM ({y}n − [y]n).\nTrivially the above analysis also deals with the situation of a model which is a SV process\nplus jumps, where the volatility is not correlated with the jumps.\n"
+        },
+        {
+          "page": 23,
+          "role": "statement",
+          "start_line": 56,
+          "end_line": 62,
+          "start_offset": 1622,
+          "end_offset": 1755,
+          "text": "Lemma 2 Let tbeﬁxedandlet z(t)beaL´evyprocesswithﬁnitefourthcumulant. Thendeﬁning\n{z}(t)=\nM∑\nj=1\n{\nz(jtM −1) − z((j − 1)tM −1)}2 ,\n23"
+        },
+        {
+          "page": 24,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 34,
+          "start_offset": 0,
+          "end_offset": 296,
+          "text": "we have that\nE\n\n\n\nz(t)\n{z}(t)\n[z](t)\n\n\n = t\n\n κ1κ2\nκ2\n\n, Cov\n\n\n\nz(t)\n{z}(t)\n[z](t)\n\n\n = t\n\n κ2 κ3 κ3κ3 κ4 +3 κ22tM −1 κ4\nκ3 κ4 κ4\n\n,\nwhere κr denotesthe r-thcumulantof z(1). Animplicationisthat {z}(t) −[z](t)haszeromean,\nwhile\nVar⟨{z}(t) − [z](t)⟩ =3 κ22t2M −1.\n✷\n"
+        }
+      ]
+    },
+    {
+      "id": "n0022",
+      "label": "积分增量的平均值表示",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "inf\n(j−1)M −1∆≤s≤jM −1∆ τ(s) ≤ cj ≤ sup(j−1)M −1∆≤s≤jM −1∆ τ(s)\nand\nτj = cj∆M −1. (21)\n",
+      "source_page": 27,
+      "source_statement": "inf\n(j−1)M −1∆≤s≤jM −1∆ τ(s) ≤ cj ≤ sup(j−1)M −1∆≤s≤jM −1∆ τ(s)\nand\nτj = cj∆M −1. (21)",
+      "canonical_statement": "inf\n(j−1)M −1∆≤s≤jM −1∆ τ(s) ≤ cj ≤ sup(j−1)M −1∆≤s≤jM −1∆ τ(s)\nand\nτj = cj∆M −1. (21)",
+      "mathematical_statement": "inf\n(j−1)M −1∆≤s≤jM −1∆ τ(s) ≤ cj ≤ sup(j−1)M −1∆≤s≤jM −1∆ τ(s)\nand\nτj = cj∆M −1. (21)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "τ局部有界变差。",
+      "source_spans": [
+        {
+          "page": 27,
+          "role": "proof",
+          "start_line": 7,
+          "end_line": 12,
+          "start_offset": 125,
+          "end_offset": 385,
+          "text": "Proof of Lemma 1. By the deﬁnition ofτj, for everyj there exists a cj such that\ninf\n(j−1)M −1∆≤s≤jM −1∆ τ(s) ≤ cj ≤ sup(j−1)M −1∆≤s≤jM −1∆ τ(s)\nand\nτj = cj∆M −1. (21)\nThe local bounded variation of τ implies that τ r is locally bounded and Riemann integrable.\n"
+        },
+        {
+          "page": 27,
+          "role": "statement",
+          "start_line": 8,
+          "end_line": 11,
+          "start_offset": 205,
+          "end_offset": 292,
+          "text": "inf\n(j−1)M −1∆≤s≤jM −1∆ τ(s) ≤ cj ≤ sup(j−1)M −1∆≤s≤jM −1∆ τ(s)\nand\nτj = cj∆M −1. (21)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0023",
+      "label": "非中心卡方参数",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "C{ζ ‡ y2j |τj } = −12 log(1 − 2iτjζ)+ iνjζ(1 − 2iτjζ)−1\nwhere\nνj =( µM −1∆+ βτj)2 (22)\n",
+      "source_page": 28,
+      "source_statement": "C{ζ ‡ y2j |τj } = −12 log(1 − 2iτjζ)+ iνjζ(1 − 2iτjζ)−1\nwhere\nνj =( µM −1∆+ βτj)2 (22)",
+      "canonical_statement": "C{ζ ‡ y2j |τj } = −12 log(1 − 2iτjζ)+ iνjζ(1 − 2iτjζ)−1\nwhere\nνj =( µM −1∆+ βτj)2 (22)",
+      "mathematical_statement": "C{ζ ‡ y2j |τj } = −12 log(1 − 2iτjζ)+ iνjζ(1 − 2iτjζ)−1\nwhere\nνj =( µM −1∆+ βτj)2 (22)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "条件于 \\(\\tau_1,\\ldots,\\tau_M\\)，增量相互独立且 \\(y_j\\sim N(\\mu M^{-1}\\Delta+\\beta\\tau_j,\\tau_j)\\)。",
+      "source_spans": [
+        {
+          "page": 28,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 5,
+          "start_offset": 0,
+          "end_offset": 254,
+          "text": "Conditionally on τ1,...,τ M, the increments y1,...,y M are independent, and yj L= N(µM −1∆+\nβτj,τ j). Thus, conditionally, y2j is noncentral χ2 with cumulant function\nC{ζ ‡ y2j |τj } = −12 log(1 − 2iτjζ)+ iνjζ(1 − 2iτjζ)−1\nwhere\nνj =( µM −1∆+ βτj)2 (22)\n"
+        },
+        {
+          "page": 29,
+          "role": "proof",
+          "start_line": 77,
+          "end_line": 106,
+          "start_offset": 412,
+          "end_offset": 641,
+          "text": "We have\n√\nM\nM∑\nj=1\nνj = M −1/2\n\n∆2µ2 +2 µ∆β\nM∑\nj=1\nτj + β2M\nM∑\nj=1\nτ 2j\n\n,\nwhich tends to zero on account of (20). Furthermore, also by (20) we ﬁnd\nM\nM∑\nj=1\nνjτj = M −1µ2∆2\nM∑\nj=1\nτj +2 µ∆β\nM∑\nj=1\nτ 2j + β2M\nM∑\nj=1\nτ 3j → 0.\n"
+        },
+        {
+          "page": 28,
+          "role": "statement",
+          "start_line": 3,
+          "end_line": 5,
+          "start_offset": 167,
+          "end_offset": 254,
+          "text": "C{ζ ‡ y2j |τj } = −12 log(1 − 2iτjζ)+ iνjζ(1 − 2iτjζ)−1\nwhere\nνj =( µM −1∆+ βτj)2 (22)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0024",
+      "label": "条件误差累积量展开",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "C{ζ ‡ u|τ1,...,τ M } = iζ\nM∑\nj=1\nνj − ζ2\nM∑\nj=1\n{\nτ 2j Q0j(ζ)+2 νjτjQ1j(ζ)}. (23)\n",
+      "source_page": 28,
+      "source_statement": "C{ζ ‡ u|τ1,...,τ M } = iζ\nM∑\nj=1\nνj − ζ2\nM∑\nj=1\n{\nτ 2j Q0j(ζ)+2 νjτjQ1j(ζ)}. (23)",
+      "canonical_statement": "C{ζ ‡ u|τ1,...,τ M } = iζ\nM∑\nj=1\nνj − ζ2\nM∑\nj=1\n{\nτ 2j Q0j(ζ)+2 νjτjQ1j(ζ)}. (23)",
+      "mathematical_statement": "C{ζ ‡ u|τ1,...,τ M } = iζ\nM∑\nj=1\nνj − ζ2\nM∑\nj=1\n{\nτ 2j Q0j(ζ)+2 νjτjQ1j(ζ)}. (23)",
+      "dependencies": [
+        "n0023",
+        "n0001"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "继承source_5ed5cc64209548d4d2dc及局部有界变差条件。",
+      "source_spans": [
+        {
+          "page": 28,
+          "role": "proof",
+          "start_line": 13,
+          "end_line": 41,
+          "start_offset": 348,
+          "end_offset": 754,
+          "text": "By Taylor’s formula with remainder (cf., for instance, Barndorﬀ-Nielsen and Cox (1989, formula\n6.122)) we ﬁnd, provided\n2|ζ| max\n1≤j≤M\nτj < 1\nthat\n1\n2 log(1 − 2iτjζ) − iνjζ(1 − 2iτjζ)−1 + iζτj = ζ2{τ 2j Q0j(ζ)+2 νjτjQ1j(ζ)}− iνjζ,\nwhere\nQ0j(ζ)=2\n∫ 1\n0\n1 − s\n(1 − 2iτjζs)2 ds\nand\nQ1j(ζ)=2\n∫ 1\n0\n1 − s\n(1 − 2iτjζs)3 ds.\nHence\nC{ζ ‡ u|τ1,...,τ M } = iζ\nM∑\nj=1\nνj − ζ2\nM∑\nj=1\n{\nτ 2j Q0j(ζ)+2 νjτjQ1j(ζ)}. (23)\n"
+        },
+        {
+          "page": 28,
+          "role": "statement",
+          "start_line": 34,
+          "end_line": 41,
+          "start_offset": 672,
+          "end_offset": 754,
+          "text": "C{ζ ‡ u|τ1,...,τ M } = iζ\nM∑\nj=1\nνj − ζ2\nM∑\nj=1\n{\nτ 2j Q0j(ζ)+2 νjτjQ1j(ζ)}. (23)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0025",
+      "label": "Q函数余项加权趋零",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "√\nM\nM∑\nj=1\nνj → 0,M\nM∑\nj=1\nνjτj → 0,\nM\nM∑\nj=1\nτ 2j\n{\nQ0j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1\n}\n→ 0, (24)\n",
+      "source_page": 29,
+      "source_statement": "√\nM\nM∑\nj=1\nνj → 0,M\nM∑\nj=1\nνjτj → 0,\nM\nM∑\nj=1\nτ 2j\n{\nQ0j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1\n}\n→ 0, (24)",
+      "canonical_statement": "√\nM\nM∑\nj=1\nνj → 0,M\nM∑\nj=1\nνjτj → 0,\nM\nM∑\nj=1\nτ 2j\n{\nQ0j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1\n}\n→ 0, (24)",
+      "mathematical_statement": "√\nM\nM∑\nj=1\nνj → 0,M\nM∑\nj=1\nνjτj → 0,\nM\nM∑\nj=1\nτ 2j\n{\nQ0j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1\n}\n→ 0, (24)",
+      "dependencies": [
+        "n0020",
+        "n0027",
+        "n0028",
+        "n0024"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用定理1证明中的条件量\\(\\tau_j,\\nu_j\\)、函数\\(Q_{0j},Q_{1j}\\)及极限条件(20)。",
+      "source_spans": [
+        {
+          "page": 29,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 141,
+          "start_offset": 0,
+          "end_offset": 1100,
+          "text": "Thus, to verify (17) we must show that\nM∑\nj=1\nνj\n/√∑M\nj=1 τ 2j → 0,\nM∑\nj=1\nνjτj\n/∑M\nj=1 τ 2j → 0,\nM∑\nj=1\nτ 2j\n{\nQ0j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1\n}/∑M\nj=1 τ 2j → 0,\nand\nM∑\nj=1\nνjτj\n{\nQ1j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1\n}/∑M\nj=1 τ 2j → 0\nor, equivalently, by (20), that\n√\nM\nM∑\nj=1\nνj → 0,M\nM∑\nj=1\nνjτj → 0,\nM\nM∑\nj=1\nτ 2j\n{\nQ0j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1\n}\n→ 0, (24)\nand\nM\nM∑\nj=1\nνjτj\n{\nQ1j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1\n}\n→ 0. (25)\nWe have\n√\nM\nM∑\nj=1\nνj = M −1/2\n\n∆2µ2 +2 µ∆β\nM∑\nj=1\nτj + β2M\nM∑\nj=1\nτ 2j\n\n,\nwhich tends to zero on account of (20). Furthermore, also by (20) we ﬁnd\nM\nM∑\nj=1\nνjτj = M −1µ2∆2\nM∑\nj=1\nτj +2 µ∆β\nM∑\nj=1\nτ 2j + β2M\nM∑\nj=1\nτ 3j → 0.\nFinally, to show (24)-(25) we ﬁrst note that by (21), the local boundedness ofτ and (20),\nτj\n/√∑M\nj=1 τ 2j = √Mτ j/√M∑Mj=1 τ 2j = M −1/2∆cj/√M∑Mj=1 τ 2j = O(M −1/2)\nuniformly in j. Hence\nQ0j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1 → 0 (26)\nand\nQ1j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1 → 0 (27)\nuniformly in j. Moreover, again using (20), we have\nM\nM∑\nj=1\n(τ 2j + νjτj)=(1+∆ 2µ2)M\nM∑\nj=1\nτ 2j +2 ∆µβM\nM∑\nj=1\nτ 3j + β2M\nM∑\nj=1\nτ 4j = O(1)\nand (24)-(25) follows from this and (26)-(27). ✷\n"
+        },
+        {
+          "page": 29,
+          "role": "statement",
+          "start_line": 40,
+          "end_line": 61,
+          "start_offset": 257,
+          "end_offset": 351,
+          "text": "√\nM\nM∑\nj=1\nνj → 0,M\nM∑\nj=1\nνjτj → 0,\nM\nM∑\nj=1\nτ 2j\n{\nQ0j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1\n}\n→ 0, (24)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0027",
+      "label": "Q0余项趋零",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "τj\n/√∑M\nj=1 τ 2j = √Mτ j/√M∑Mj=1 τ 2j = M −1/2∆cj/√M∑Mj=1 τ 2j = O(M −1/2)\nuniformly in j. Hence\nQ0j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1 → 0 (26)\n",
+      "source_page": 29,
+      "source_statement": "τj\n/√∑M\nj=1 τ 2j = √Mτ j/√M∑Mj=1 τ 2j = M −1/2∆cj/√M∑Mj=1 τ 2j = O(M −1/2)\nuniformly in j. Hence\nQ0j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1 → 0 (26)",
+      "canonical_statement": "τj\n/√∑M\nj=1 τ 2j = √Mτ j/√M∑Mj=1 τ 2j = M −1/2∆cj/√M∑Mj=1 τ 2j = O(M −1/2)\nuniformly in j. Hence\nQ0j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1 → 0 (26)",
+      "mathematical_statement": "τj\n/√∑M\nj=1 τ 2j = √Mτ j/√M∑Mj=1 τ 2j = M −1/2∆cj/√M∑Mj=1 τ 2j = O(M −1/2)\nuniformly in j. Hence\nQ0j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1 → 0 (26)",
+      "dependencies": [
+        "n0022",
+        "n0020"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "使用source_c5ddf43041c0a1f46448及source_6d464febc7704f58c28e。",
+      "source_spans": [
+        {
+          "page": 29,
+          "role": "proof",
+          "start_line": 107,
+          "end_line": 118,
+          "start_offset": 641,
+          "end_offset": 866,
+          "text": "Finally, to show (24)-(25) we ﬁrst note that by (21), the local boundedness ofτ and (20),\nτj\n/√∑M\nj=1 τ 2j = √Mτ j/√M∑Mj=1 τ 2j = M −1/2∆cj/√M∑Mj=1 τ 2j = O(M −1/2)\nuniformly in j. Hence\nQ0j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1 → 0 (26)\n"
+        },
+        {
+          "page": 29,
+          "role": "statement",
+          "start_line": 108,
+          "end_line": 118,
+          "start_offset": 731,
+          "end_offset": 866,
+          "text": "τj\n/√∑M\nj=1 τ 2j = √Mτ j/√M∑Mj=1 τ 2j = M −1/2∆cj/√M∑Mj=1 τ 2j = O(M −1/2)\nuniformly in j. Hence\nQ0j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1 → 0 (26)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0028",
+      "label": "Q1余项趋零",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "and\nQ1j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1 → 0 (27)\n",
+      "source_page": 29,
+      "source_statement": "and\nQ1j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1 → 0 (27)",
+      "canonical_statement": "and\nQ1j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1 → 0 (27)",
+      "mathematical_statement": "and\nQ1j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1 → 0 (27)",
+      "dependencies": [
+        "n0022",
+        "n0020"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "使用source_c5ddf43041c0a1f46448及source_6d464febc7704f58c28e。",
+      "source_spans": [
+        {
+          "page": 29,
+          "role": "statement",
+          "start_line": 119,
+          "end_line": 126,
+          "start_offset": 866,
+          "end_offset": 908,
+          "text": "and\nQ1j\n(\nζ/\n√\n2∑Mj=1 τ 2j\n)\n− 1 → 0 (27)\n"
+        }
+      ]
+    },
+    {
+      "id": "n0034",
+      "label": "杠杆扩展中的 Lévy 过程实现平方变差矩阵",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "local leverage extension",
+      "source_text": "Proof. Most of the results follow immediately recognising that ther-th cumulant ofz(t)is tκr.\nThisisaconsequenceoftheL´ evy-Khintchinerepresentation. Theonlypieceofthisresultwhich\n",
+      "source_page": 24,
+      "source_statement": "Proof. Most of the results follow immediately recognising that ther-th cumulant ofz(t)is tκr.\nThisisaconsequenceoftheL´ evy-Khintchinerepresentation. Theonlypieceofthisresultwhich",
+      "canonical_statement": "Proof. Most of the results follow immediately recognising that ther-th cumulant ofz(t)is tκr.\nThisisaconsequenceoftheL´ evy-Khintchinerepresentation. Theonlypieceofthisresultwhich",
+      "mathematical_statement": "Proof. Most of the results follow immediately recognising that ther-th cumulant ofz(t)is tκr.\nThisisaconsequenceoftheL´ evy-Khintchinerepresentation. Theonlypieceofthisresultwhich",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "t 固定，z 为具有有限四阶累积量的 Lévy 过程；κ_r 表示 z(1) 的第 r 阶累积量，{z}(t) 为 M 个等长增量平方之和。",
+      "source_spans": [
+        {
+          "page": 24,
+          "role": "proof",
+          "start_line": 35,
+          "end_line": 51,
+          "start_offset": 296,
+          "end_offset": 681,
+          "text": "Proof. Most of the results follow immediately recognising that ther-th cumulant ofz(t)is tκr.\nThisisaconsequenceoftheL´ evy-Khintchinerepresentation. Theonlypieceofthisresultwhich\nis not trivial is\nVar({z}(t)) = Mµ 4\n[\nz(tM −1)]\n= M\n{\nκ4\n[\nz(tM −1)] +3 κ2[z(tM −1)]2}\n= M\n(\ntM −1κ4 +3 t2M −2κ22\n)\n.\nHere µ4[•]and κ4[•]denotes the fourth centred moment and cumulant of• respectively. ✷\n"
+        },
+        {
+          "page": 24,
+          "role": "statement",
+          "start_line": 35,
+          "end_line": 36,
+          "start_offset": 296,
+          "end_offset": 476,
+          "text": "Proof. Most of the results follow immediately recognising that ther-th cumulant ofz(t)is tκr.\nThisisaconsequenceoftheL´ evy-Khintchinerepresentation. Theonlypieceofthisresultwhich\n"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_n0001",
+      "inputs": [],
+      "outputs": [
+        "n0001"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 2
+    },
+    {
+      "id": "e_n0002",
+      "inputs": [],
+      "outputs": [
+        "n0002"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 2
+    },
+    {
+      "id": "e_n0004",
+      "inputs": [],
+      "outputs": [
+        "n0004"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 2
+    },
+    {
+      "id": "e_n0005",
+      "inputs": [],
+      "outputs": [
+        "n0005"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0006",
+      "inputs": [
+        "n0001",
+        "n0005"
+      ],
+      "outputs": [
+        "n0006"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0007",
+      "inputs": [
+        "n0006",
+        "n0001"
+      ],
+      "outputs": [
+        "n0007"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0008",
+      "inputs": [
+        "n0002",
+        "n0004"
+      ],
+      "outputs": [
+        "n0008"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0009",
+      "inputs": [
+        "n0002",
+        "n0004"
+      ],
+      "outputs": [
+        "n0009"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0010",
+      "inputs": [],
+      "outputs": [
+        "n0010"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 8
+    },
+    {
+      "id": "e_n0014",
+      "inputs": [
+        "n0006",
+        "n0007",
+        "n0008",
+        "n0010"
+      ],
+      "outputs": [
+        "n0014"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 12
+    },
+    {
+      "id": "e_n0015",
+      "inputs": [
+        "n0001",
+        "n0019",
+        "n0023",
+        "n0024",
+        "n0025"
+      ],
+      "outputs": [
+        "n0015"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 19
+    },
+    {
+      "id": "e_n0019",
+      "inputs": [
+        "n0022"
+      ],
+      "outputs": [
+        "n0019"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 20
+    },
+    {
+      "id": "e_n0020",
+      "inputs": [
+        "n0019"
+      ],
+      "outputs": [
+        "n0020"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 20
+    },
+    {
+      "id": "e_n0021",
+      "inputs": [
+        "n0034"
+      ],
+      "outputs": [
+        "n0021"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 23
+    },
+    {
+      "id": "e_n0022",
+      "inputs": [],
+      "outputs": [
+        "n0022"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 27
+    },
+    {
+      "id": "e_n0023",
+      "inputs": [],
+      "outputs": [
+        "n0023"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 28
+    },
+    {
+      "id": "e_n0024",
+      "inputs": [
+        "n0023",
+        "n0001"
+      ],
+      "outputs": [
+        "n0024"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 28
+    },
+    {
+      "id": "e_n0025",
+      "inputs": [
+        "n0020",
+        "n0027",
+        "n0028",
+        "n0024"
+      ],
+      "outputs": [
+        "n0025"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 29
+    },
+    {
+      "id": "e_n0027",
+      "inputs": [
+        "n0022",
+        "n0020"
+      ],
+      "outputs": [
+        "n0027"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 29
+    },
+    {
+      "id": "e_n0028",
+      "inputs": [
+        "n0022",
+        "n0020"
+      ],
+      "outputs": [
+        "n0028"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 29
+    },
+    {
+      "id": "e_n0034",
+      "inputs": [],
+      "outputs": [
+        "n0034"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 24
+    }
+  ]
+}

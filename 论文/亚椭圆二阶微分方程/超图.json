@@ -1,0 +1,1788 @@
+{
+  "title": "亚椭圆二阶微分方程",
+  "nodes": [
+    {
+      "id": "n0003",
+      "label": "括号生成满秩条件推出亚椭圆性",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "局部开集",
+      "source_text": "Theorem 1.1 is the same that we needed to construct a smooth fundamental solution \nby the method of Kolmogorov [8]. \nAs mentioned above we shall discuss necessary conditions for hypoellipticity in \nsection 2. It, is proved in section 3 that Theorem 1.1 is a consequence of certain a \npriori estimates and we make some preliminary steps toward proving these. However, \nthey are proved completely only at the end of section 5 after a preliminary study of \nfractional differentiability of functions along a set of non-commuting vector fields has \nbeen made in section 4. \nFinally we wish to mention that there is an extensive recent literature concerning \nglobal regularity of solutions of boundary problems for second order equations with \nsemi-definite principal part. (See Kohn-Nirenberg [6, 7], Olejnik [10] and the references \nin these papers.) I am very much indebted to Professor Olejnik who first called my \nattention to the problem studied here and to Professor W. Feller who explained to \nme the probabilistic meaning of equations such as (1.1)and pointed out the existence \nof Kolmogorov's paper [8]. \n",
+      "source_page": 4,
+      "source_statement": "Theorem 1.1 is the same that we needed to construct a smooth fundamental solution \nby the method of Kolmogorov [8]. \nAs mentioned above we shall discuss necessary conditions for hypoellipticity in \nsection 2. It, is proved in section 3 that Theorem 1.1 is a consequence of certain a \npriori estimates and we make some preliminary steps toward proving these. However, \nthey are proved completely only at the end of section 5 after a preliminary study of \nfractional differentiability of functions along a set of non-commuting vector fields has \nbeen made in section 4. \nFinally we wish to mention that there is an extensive recent literature concerning \nglobal regularity of solutions of boundary problems for second order equations with \nsemi-definite principal part. (See Kohn-Nirenberg [6, 7], Olejnik [10] and the references \nin these papers.) I am very much indebted to Professor Olejnik who first called my \nattention to the problem studied here and to Professor W. Feller who explained to \nme the probabilistic meaning of equations such as (1.1)and pointed out the existence \nof Kolmogorov's paper [8].",
+      "canonical_statement": "Theorem 1.1 is the same that we needed to construct a smooth fundamental solution \nby the method of Kolmogorov [8]. \nAs mentioned above we shall discuss necessary conditions for hypoellipticity in \nsection 2. It, is proved in section 3 that Theorem 1.1 is a consequence of certain a \npriori estimates and we make some preliminary steps toward proving these. However, \nthey are proved completely only at the end of section 5 after a preliminary study of \nfractional differentiability of functions along a set of non-commuting vector fields has \nbeen made in section 4. \nFinally we wish to mention that there is an extensive recent literature concerning \nglobal regularity of solutions of boundary problems for second order equations with \nsemi-definite principal part. (See Kohn-Nirenberg [6, 7], Olejnik [10] and the references \nin these papers.) I am very much indebted to Professor Olejnik who first called my \nattention to the problem studied here and to Professor W. Feller who explained to \nme the probabilistic meaning of equations such as (1.1)and pointed out the existence \nof Kolmogorov's paper [8].",
+      "mathematical_statement": "Theorem 1.1 is the same that we needed to construct a smooth fundamental solution \nby the method of Kolmogorov [8]. \nAs mentioned above we shall discuss necessary conditions for hypoellipticity in \nsection 2. It, is proved in section 3 that Theorem 1.1 is a consequence of certain a \npriori estimates and we make some preliminary steps toward proving these. However, \nthey are proved completely only at the end of section 5 after a preliminary study of \nfractional differentiability of functions along a set of non-commuting vector fields has \nbeen made in section 4. \nFinally we wish to mention that there is an extensive recent literature concerning \nglobal regularity of solutions of boundary problems for second order equations with \nsemi-definite principal part. (See Kohn-Nirenberg [6, 7], Olejnik [10] and the references \nin these papers.) I am very much indebted to Professor Olejnik who first called my \nattention to the problem studied here and to Professor W. Feller who explained to \nme the probabilistic meaning of equations such as (1.1)and pointed out the existence \nof Kolmogorov's paper [8].",
+      "dependencies": [
+        "n0036",
+        "n0008"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "局部开集中，P=Σ_{j=1}^r X_j^2+X_0+c；X_j为实系数光滑齐次一阶微分算子，c为复值光滑函数。括号条件逐点成立。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "proof",
+          "start_line": 31,
+          "end_line": 33,
+          "start_offset": 2036,
+          "end_offset": 2250,
+          "text": "valued function ~ in a neighborhood of 0 such that grad~(0)= ~ and p(x, grad ~0)=0. \nWe can replace ~ by such a neighborhood of 0, and shall then determine a /ormal \nsolution of the equation P(x, D)u=0 by setting \n"
+        },
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 5,
+          "end_line": 12,
+          "start_offset": 220,
+          "end_offset": 769,
+          "text": "The main point of this paper is the proof given in sections 4 and 5 that for some s > 0 \nlivH(~) <~ C(H]vll I + H]X0vlll'), vE Ca(K), (3.4) \nwhen the hypotheses of Theorem 1.1 are fulfilled. Combining this with (3.3) we obtain \n1] v H(~) ~< C(I] v ]] + 1[] Po ill'), v E ca (K). (3.5) \nWe shall now prove that it follows from (3.5) that P is hypoelliptic. The main step \nis the proof of the following proposition. \nPROPOSITIO~ 3.1. Assume that (3.5) is valid /or compact subsets K o[ t-l. Every \nve/2(gl) N s such that HIPvll['< ~ is then in H(~). \n"
+        },
+        {
+          "page": 9,
+          "role": "proof",
+          "start_line": 21,
+          "end_line": 31,
+          "start_offset": 1041,
+          "end_offset": 1861,
+          "text": "PROPOSXTION 3.2. Assume that (3.5) is valid /or compact subsets K o/ ~. I[ \nueO'(~) and Pu=~\"r41~162 it /oUows that uq ~oo H(s+~)(~). The same is true /or open ! ~\" ~'~ (s) \nsubsets o/ ~, so in particular P is hypoelliptic. \nH~~ ~ for some t. Pro@ Since the statement is local we may assume that u fi <t) t , \nIt suffices to show that t can be replaced by t+e if t<.s. Let E be a compactly \nsupported pseudo-differential operator in ~ with symbol e(~) = (1 +]~]~)t/~ (cf. [2]), and \nset v=ZEu where Z qC~(~). If we can show that v qH<~) for every Z we will have \nEueH(~),~~176 hence ue,=<t+~)~J~~ since E is elliptic. It is clear that v~L~(~)n ~'(g2), so in \nview of Proposition 3.1 it only remains to show that [[[Pv]]['< oo. To do so we note \nthat ZE/~L ~ since t <s, and form the difference \nPv - XE[ = (PZE - ZEP) u."
+        },
+        {
+          "page": 10,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 7,
+          "start_offset": 0,
+          "end_offset": 402,
+          "text": "156 LARS HSRMAI~'D ER \nAs in the proof of Proposition 3.1 we have [X~, XE] = 2Xj[Xj, ZE] + [[Xr i~E], X s] so \nit follows that \nPY, E - ZEP = ~ Xj Qj + Qo, 1 \nwhere Qj=2[Xj, XE] for ?'= 1, ...,r and all Qj are compactly supported pseudo-dif- \nferential operators of order ~< t. Since Qr 2 and has compact support, it follows \nthat IIIPXE~-ZEPuIII'< ~, that is, IllPvlll'< ~. This completes the proof. \n"
+        },
+        {
+          "page": 21,
+          "role": "proof",
+          "start_line": 13,
+          "end_line": 18,
+          "start_offset": 618,
+          "end_offset": 949,
+          "text": "THEOREM 5.1. Let X o .... ,Xr satis/y the hypotheses o/ Theorem 4.3 and set \nso = \u000189 81=... = s, = 1. Then we have \nluk~<c(x) (lll~lll + lllXoulll'), ueC~(K), X eT'(~), (5.9) \nwhere III III and IH II1' are de/ined in section 3. \nClearly Theorem 5.1 completes the proof of Theorem 1.1, so all that remains now \nis to prove (5.6). \n"
+        },
+        {
+          "page": 24,
+          "role": "proof",
+          "start_line": 29,
+          "end_line": 30,
+          "start_offset": 1699,
+          "end_offset": 1810,
+          "text": "and this implies (5.16). Thus we have completed the proof of (5.6) and so we have \nproved Theorems 5.1 and 1.1."
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 3,
+          "end_line": 17,
+          "start_offset": 99,
+          "end_offset": 1209,
+          "text": "Theorem 1.1 is the same that we needed to construct a smooth fundamental solution \nby the method of Kolmogorov [8]. \nAs mentioned above we shall discuss necessary conditions for hypoellipticity in \nsection 2. It, is proved in section 3 that Theorem 1.1 is a consequence of certain a \npriori estimates and we make some preliminary steps toward proving these. However, \nthey are proved completely only at the end of section 5 after a preliminary study of \nfractional differentiability of functions along a set of non-commuting vector fields has \nbeen made in section 4. \nFinally we wish to mention that there is an extensive recent literature concerning \nglobal regularity of solutions of boundary problems for second order equations with \nsemi-definite principal part. (See Kohn-Nirenberg [6, 7], Olejnik [10] and the references \nin these papers.) I am very much indebted to Professor Olejnik who first called my \nattention to the problem studied here and to Professor W. Feller who explained to \nme the probabilistic meaning of equations such as (1.1)and pointed out the existence \nof Kolmogorov's paper [8]. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0004",
+      "label": "主部半定性必要条件",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "局部开集",
+      "source_text": "COROLLARY 2.2. For a second order hypoelliptic operator with real principal Tart, \nthe principal Tart must be a semi-de/inite quadratic /orm. \n",
+      "source_page": 5,
+      "source_statement": "COROLLARY 2.2. For a second order hypoelliptic operator with real principal Tart, \nthe principal Tart must be a semi-de/inite quadratic /orm.",
+      "canonical_statement": "COROLLARY 2.2. For a second order hypoelliptic operator with real principal Tart, \nthe principal Tart must be a semi-de/inite quadratic /orm.",
+      "mathematical_statement": "COROLLARY 2.2. For a second order hypoelliptic operator with real principal Tart, \nthe principal Tart must be a semi-de/inite quadratic /orm.",
+      "dependencies": [
+        "n0037"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "实主部的二阶微分算子。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "proof",
+          "start_line": 19,
+          "end_line": 35,
+          "start_offset": 1255,
+          "end_offset": 2272,
+          "text": "A hypoelliptic differential equation with constant coefficients must have multiple \ncharacteristics if it is not elliptic (see [3, Theorem 4.17]). It is easy to extend this \nresult to operators with variable coefficients, and this may have been done before. \nHowever, a proof will be given here since we do not know of any reference. \nT~EO~M 2.1. Let P(x, D) be a di//erential operator in ~ c R n with C ~r coe//icients, \nand let the principal symbol p(x, ~) be real. I/ /or some x E ~ one can lind a real ~ 0 \nsuch that \np(z,~)=O, but ~p(z,~) 4 =0 /or some i, \nit /ollows that P is not hypoeUiptic. \n(2.1) \nProo]. We may assume that the point x in (2.1) is 0. The classical integration \ntheory for the characteristic equation (cf. [3, section 1.8] shows that there exists a real \nvalued function ~ in a neighborhood of 0 such that grad~(0)= ~ and p(x, grad ~0)=0. \nWe can replace ~ by such a neighborhood of 0, and shall then determine a /ormal \nsolution of the equation P(x, D)u=0 by setting \nu = ~ ujt -j e ~t~, \n0"
+        },
+        {
+          "page": 5,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 24,
+          "start_offset": 55,
+          "end_offset": 1305,
+          "text": "where ujEC~~ and t is a parameter. Now we have \nm \np(vd ~) = d~ ~ cjt ~, 0 \nwhere cm = vp(x, grad ~o) = 0 and c~-1 = ~ AjDjv + By with Aj = p(J)(x, grad ~o). Hence \nwe obtain \nPu = t m ~. ajt -j e its, \n0 \nwhere ao=O, al=~AjDj%§ a~=~A~Djuk_l+Buk-l+L~, 1 1 \nwhere Lk is a linear combination of u 0 .... , uk-~ and their derivatives. Since Aj are \nreal and not all 0 we can if t-I is conveniently chosen successively find solutions \nu0, ul .... of these equations with u0(0)= 1. \nIf the equation Pu = 0 were hypoelliptic we would have an a priori estimate \n]gradu(0)] ~< C{sup ]u I + ~ sup ID~Pu]}, ue C~r (2.2) I~K<N \nwhere ~ = (~1 ..... ~,) is a multiorder, [~I = ~t +... + ~,, and D ~ = ( - iS/Sxl)~... ( - iS/dx,,) ~. \nIndeed, the set of all continuous and bounded functions in ~ with D~Pu continuous \nand bounded in ~ for every ~ is then contained in C ~ so (2.2) follows from the closed \ngraph theorem. However, ff we apply (2.2) to \nk-I \nujt-~ e i~, 0 \nwhere N+m~<]c+1, it follows that the right-hand side of (2.2) is bounded when \nt-* + oo whereas the left-hand side is not. This proves the theorem. \nCOROLLARY 2.2. For a second order hypoelliptic operator with real principal Tart, \nthe principal Tart must be a semi-de/inite quadratic /orm. \n"
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 24,
+          "start_offset": 1162,
+          "end_offset": 1305,
+          "text": "COROLLARY 2.2. For a second order hypoelliptic operator with real principal Tart, \nthe principal Tart must be a semi-de/inite quadratic /orm. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0005",
+      "label": "分部积分先验估计",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "紧支集局部",
+      "source_text": "d = \u000189 ~ (Xja~ - a~) - ~ ao - Re c. \nHence ~1 IIX~vlI2 + IlvlP<CIIvlP-Refv~vax, vec~(g), (3.1) \n",
+      "source_page": 6,
+      "source_statement": "d = \u000189 ~ (Xja~ - a~) - ~ ao - Re c. \nHence ~1 IIX~vlI2 + IlvlP<CIIvlP-Refv~vax, vec~(g), (3.1)",
+      "canonical_statement": "d = \u000189 ~ (Xja~ - a~) - ~ ao - Re c. \nHence ~1 IIX~vlI2 + IlvlP<CIIvlP-Refv~vax, vec~(g), (3.1)",
+      "mathematical_statement": "d = \u000189 ~ (Xja~ - a~) - ~ ao - Re c. \nHence ~1 IIX~vlI2 + IlvlP<CIIvlP-Refv~vax, vec~(g), (3.1)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "P=ΣX_j²+X_0+c，支集包含于紧集 K。",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "proof",
+          "start_line": 4,
+          "end_line": 23,
+          "start_offset": 184,
+          "end_offset": 1129,
+          "text": "Nirenberg [6, 7], Olejnik [10] and others. After noting that the adjoint of X~ is -Xj + at, \nwhere ajEC~176 It), the inequality is obtained by taking v E C~(~)and integrating by \nparts as follows: \n=ReYf(X,v-ay)X, vdz-~fXolvpd~-fRe~lvpd~ \nwhere we have written \nd = \u000189 ~ (Xja~ - a~) - ~ ao - Re c. \nHence ~1 IIX~vlI2 + IlvlP<CIIvlP-Refv~vax, vec~(g), (3.1) \nif K is a compact subset of g2 and O'S(K) denotes the set of elements in C~(~2) with \nsupport in K. Here we have used the notation II II for the L z norm. \nFor the left-hand side of (3.1) we introduce the notation \nr \nIIIvllP = ~ IIX, vlP + IIvlP \nTo have a precise estimate for the right-hand side of (3.1) we also need the dual norm \nIIIllll'=~pl f /vdx /lllvlll, v~Cr(a) \nThen we have \nf __ -Re vPvdx~ IIIvlll IIIPvlll' < ~(lllvllP § IIIPvlll'h, \nso with a new constant C we obtain from (3.1) \nIIIvllP ~< cllvlP§ IIIpvlll% \nNoting that IIIx/lll'~<olltll, /eCr(K), \nv E C~(K). (3.2) \n"
+        },
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 9,
+          "end_line": 10,
+          "start_offset": 446,
+          "end_offset": 543,
+          "text": "d = \u000189 ~ (Xja~ - a~) - ~ ao - Re c. \nHence ~1 IIX~vlI2 + IlvlP<CIIvlP-Refv~vax, vec~(g), (3.1) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0006",
+      "label": "对 P 的先验控制",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "紧支集局部",
+      "source_text": "Ill viii 2 + Ill xovllP < c (llvll2+ IIIPvlll% v e C~(K). (3.3)",
+      "source_page": 6,
+      "source_statement": "Ill viii 2 + Ill xovllP < c (llvll2+ IIIPvlll% v e C~(K). (3.3)",
+      "canonical_statement": "Ill viii 2 + Ill xovllP < c (llvll2+ IIIPvlll% v e C~(K). (3.3)",
+      "mathematical_statement": "Ill viii 2 + Ill xovllP < c (llvll2+ IIIPvlll% v e C~(K). (3.3)",
+      "dependencies": [
+        "n0005"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "v 为支集在 K 内的光滑函数；三重范数由 X_1,…,X_r 和 L² 范数组成。",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "proof",
+          "start_line": 16,
+          "end_line": 26,
+          "start_offset": 791,
+          "end_offset": 1302,
+          "text": "To have a precise estimate for the right-hand side of (3.1) we also need the dual norm \nIIIllll'=~pl f /vdx /lllvlll, v~Cr(a) \nThen we have \nf __ -Re vPvdx~ IIIvlll IIIPvlll' < ~(lllvllP § IIIPvlll'h, \nso with a new constant C we obtain from (3.1) \nIIIvllP ~< cllvlP§ IIIpvlll% \nNoting that IIIx/lll'~<olltll, /eCr(K), \nv E C~(K). (3.2) \nj=l .... ,r, \nwe conclude that ]IIX~v]H'< C IIX~vH <~ C [HUH], j = 1,..., r. Thus it follows from (3.2) that \nIll viii 2 + Ill xovllP < c (llvll2+ IIIPvlll% v e C~(K). (3.3)"
+        },
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 26,
+          "end_line": 26,
+          "start_offset": 1239,
+          "end_offset": 1302,
+          "text": "Ill viii 2 + Ill xovllP < c (llvll2+ IIIPvlll% v e C~(K). (3.3)"
+        }
+      ]
+    },
+    {
+      "id": "n0007",
+      "label": "局部正阶 Sobolev 先验估计",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "每个紧集局部",
+      "source_text": "livH(~) <~ C(H]vll I + H]X0vlll'), vE Ca(K), (3.4) \n",
+      "source_page": 7,
+      "source_statement": "livH(~) <~ C(H]vll I + H]X0vlll'), vE Ca(K), (3.4)",
+      "canonical_statement": "livH(~) <~ C(H]vll I + H]X0vlll'), vE Ca(K), (3.4)",
+      "mathematical_statement": "livH(~) <~ C(H]vll I + H]X0vlll'), vE Ca(K), (3.4)",
+      "dependencies": [
+        "n0025",
+        "n0012"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用定理1.1中的向量场、算子及其假设；K为所在开集中的紧集，v为K内光滑紧支函数，范数依正文第3节定义。",
+      "source_spans": [
+        {
+          "page": 20,
+          "role": "proof",
+          "start_line": 13,
+          "end_line": 29,
+          "start_offset": 603,
+          "end_offset": 1673,
+          "text": "Instead of (5.3) and (5.4) we shall use Friedriehs's lemma ([3, Theorem 2.4.3])which \ngives for every YE T(~) \nII(Yr H 4CHu]], ueC~(K), (5.5) \nwhere C is uniformly bounded for small e if Y lies in a bounded set in T(~). \nAs in section 4 the notation I will stand for a multi-index and Xz for the cor- \nresponding commutator. We set so = \u000189 sl =... = sr = 1 and define s(I) and m(I) = 1/s(I) \nas in Theorem 4.3 and Lemma 4.6. Thus re(I) is the sum of the length Ill of I \nand the number of indices in I which are equal to 0. \nLet a be a positive number chosen so small that with the notations of Theorem \n4.3 we have Ts(~)=T(~) for some a>(r. As in section 4 we shall allow lul~ to \noccur in the right-hand side of our estimates and use it to take care of various \nremainder terms in Taylor expansions. Let Y denote the set of all I with am(I)~ 1 \nand IIl<m(I)<21II; the latter condition means that I shall contain indices equal to \n0 as well as indices 4: 0. Set \nM(u) = Illulll + IlIXoulll' + ~ lulx,.s<,)+ lull. \nOur aim is to show that \nluIx,.\u000189 4OM(u), ueO~r (5.6)"
+        },
+        {
+          "page": 21,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 18,
+          "start_offset": 0,
+          "end_offset": 949,
+          "text": "HYPOELLIPTIC SECOND ORDER DIFFERENTIAl, EQUATIONS 167 \nBy (4.12)' we can estimate [ulxl.~(z) by a small constant times lUlx0,\u000189 and a large \nconstant times Illulll +l~lo when IeJ. Hence (5.6) implies \nr \n~o lulx,,~,+ Ilull ~<c' (lllulll+lllxo~lll' +lulo), ufiCr(K). (5.7) \nLet s > a but T~(~)= T(~). Then it follows from (5.7) and Theorem 4.3 that \nlul,~c'(lllulll~-IIIxo~lll' +l~lo), u~C~(K), \nand since lulo~<~l%§ for any ~>0, we obtain with another constant C \nlul, ~c(lllulll + l[l/o~lll'), uEC~C(K), \nr \nhence z~x: I~lx,,, -< c (111 u III + Ill x0 ~111'), u ~ c~ (K). (58) 0 \nIn view of Theorem 4.3 we conclude \nTHEOREM 5.1. Let X o .... ,Xr satis/y the hypotheses o/ Theorem 4.3 and set \nso = \u000189 81=... = s, = 1. Then we have \nluk~<c(x) (lll~lll + lllXoulll'), ueC~(K), X eT'(~), (5.9) \nwhere III III and IH II1' are de/ined in section 3. \nClearly Theorem 5.1 completes the proof of Theorem 1.1, so all that remains now \nis to prove (5.6). \n"
+        },
+        {
+          "page": 22,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 27,
+          "start_offset": 0,
+          "end_offset": 1832,
+          "text": "168 LXRS HORMANDER \ne t, Xo u - u = e t' x, (u - St u) + e t\" Xo St u - S tu + S t u - u \nand that the norm of e t' x~ as an operator in L 2 is uniformly bounded, we conclude that \nII e\" ~'u - u II < CtM(u) + II ~\" ~*8,u - S, ull. (5.11) \nThe advantage of this is that the regularity built into Stu will make it possible to \nestimate the last term by applying the argument outlined at the beginning of the \nsection but which was then merely heuristic. We need the following lemma which \nshows how differentiability is successively introduced by the regularizations in S t. \n(Note that ~t=St \"r when J is the smallest element in :7.) \nLEMMA 5.2. For every J E ~' we have /or small t > 0 \n[I tl/aDt St yu H <~ CtM(u), (5.12) 1 \n5 Iltm\")X,S/ull <.CtM(u), (5.13) .1<~ IcY \nII [~x~, ~/] ull <~CtM(u). (5.14) 0 \nProof. For J= ~ the estimate (5.12) follows from (5.1)'. As a superposition of \ncompositions with C ~r maps, each factor in the operators S/ is uniformly bounded in \nthe H(s) norm for every s, so (5.12) is valid for all JEY'. For J= ~ the statement \n(5.13) is void and (5.14) is very much weaker than (5.5). When proving the lemma \nwe may therefore assume that it has already been proved for larger J and arbitrary \n~EC~(-1, 1). In the proof of (5.13) we must then distinguish, between two different \ncases: \n1 ~ I > J. Let J' be the smallest element in :~' larger than J; then I ~>J'. We \nshall use (5.3) with Y replaced by tmr and X replaced tm(~)X~. This allows us to \nlet X~ pass through the first regularizer and we obtain \n\f9 { } tm(z~ XzS/u = e~t'~J) xJ , ~<N (ad - \"t'tm(1) X1)\" t m(1) Y.,,,z,-,t'~l\" \"t~ ~/v ~ /\" .V . tNm(1)+m(1) yt. ~ S~'ut qJ('r) d~, \nwhere Yt.~ belongs to a bounded set when t-~O. If Nm(J)+m(I)>~l/a if follows \nfrom (5.12) that we have the desired estimate for the term involving the remainder \n"
+        },
+        {
+          "page": 23,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 25,
+          "start_offset": 0,
+          "end_offset": 1392,
+          "text": "HYPOELLIPTIC SECOND ORDER DIFFERENTIAL EQUATIONS 169 \n2% I=J. With J' defined as above we have in view of (5.1) \n~Ttm(J)xj ,~y\" .. ctJ\" I Iltm(')x,s/ull ~c sup II- ~, ~-o, u \nThe proof of (5.10) applies without change to prove that the right-hand side can be \nbounded by CtM(u). \nIt remains to prove (5.14). We can write \nBy the inductive hypothesis concerning (5.14) it suffices to consider the second term. \nNow (5.3) gives \n[tm~Xt, q)t'~,J)xj]V= fe*t~(J)Xj( ~ (ad-~m(\")Xj)'tm, Xtv/v, +tNM(~+mJYt.,V ) q)('r)d'r d \\O<~<N \nwith Y~,~ as above in 1 ~ When ~40 we have (ad-Xj) ~X~=Xr for some I'E~' \nwith l'>~J' or else am(1)>~l, so we obtain (5.14) from the inductive hypotheses con- \ncerning (5.12) and (5.13). \nProo] o] (5,6). Our aim is to estimate the right-hand side of (5.11) so we in- \ntroduce for 0 ~< v ~<t ~ the function \nI(~) = II r - s,~ II. \nDifferentiation of /2 gives \nl('O t' ('0 = (e'X'XoStU, e'X\"S~u - Stu) \n= (dx'[Xo, St] u, e'zoS~u - u) + (dXoStXo u, e'X'Stu - Stu). \nUsing the Cauchy-Schwarz inequality and (5.14), we obtain \n/ (T) 1' (~) < Ot-~M (u) 1 (~) + (Xou, (dx'St) * (e'X*St u - Stu) ). (5.15) \nWe shall prove that the last expression can be estimated by CM(u) ~. Admitting this \nestimate for a moment, we obtain the integral inequality \n11' <- o + M M when 0 < T < t~; 1(0)= O. \nIf g=///Mt, this reduces to gg'<<.C(g+l)t -2, so \nf~g dg//(g+l)<~GN-2<~C when ~<t ~."
+        },
+        {
+          "page": 24,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 30,
+          "start_offset": 0,
+          "end_offset": 1810,
+          "text": "170 LARS HORMANDER \nThis implies that g ~C' when T~<t 2, hence /(t 2) <~C'M(u)t, and (5.6)follows in view of \n(5.11). \nWhat remains is therefore to show that \nIII Stu)III < (5.16) \n=i Write Nt(v) IIX, vll + 2 Ilt' <')-lX,vll +tl/a-1 ~ liD, vii + IIvll. 1 le:1 1 \nThen we have Nt(Stu) <~CM(u). (5.17) \nThis follows immediately from Lemma 5.2 if we note that XjStu=S, Xsu+ [Xj, St] u \nand recall again that St has uniformly bounded norm in L ~. The norm N t is quite \nwell behaved under translations; indeed, we shall prove that \nN t (e ~XJ v) < CN t (v), 0 < ~ < t re(J), (5.18) \nprovided that the multi-index J contains 0. \nTo prove (5118) we let Y=Xj, j=l ..... r, or Y=Xz where IEY, and note that \nY d xd S t U = e vxd (e- ad ~rXJ y) St U. \nNow II (ad zX,)~Yv l[ ~< II (ad tm(J'X,)krv II \nwhen 0 ~<z ~t re(J), so we obtain the desired bound for each term in the Taylor ex- \npansion of e-ad ~xj. The error term can be estimated by using the last sum in the de- \nfinition of hrt, so (5.18) follows. \nIn particular, we obtain from (5.17) and (5.18) \nIVt (e~X~ - Stu) ~ CM(u) when 0 ~< ~ ~< t 2. (5.19) \nNow the adjoint of a translation e r is equal to Jre -r where for Y in a suitable \nneighborhood of 0 the Jacobian Jr has a uniform bound together with as many \nderivatives as we wish. In view of (5.18) it follows that the adjoint of e ~x* for \n0 ~<r ~<t 2 and of e ~Xz for 0 ~<T ~<t ~(z),IE Y, are uniformly bounded with respect to the \nnorms /Vt, as is the adjoint of the operator qbtl/~. Since (e~X~ * for 0~<~<t 2 is a \nsuperposition with finite total mass of operators which have uniformly bounded norm \nwith respect to Nt, it follows from (5.19) that \nNt((dx'St) * (d'r*Stu - Stu)) < CM(u), \nand this implies (5.16). Thus we have completed the proof of (5.6) and so we have \nproved Theorems 5.1 and 1.1."
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 6,
+          "end_line": 6,
+          "start_offset": 309,
+          "end_offset": 361,
+          "text": "livH(~) <~ C(H]vll I + H]X0vlll'), vE Ca(K), (3.4) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0008",
+      "label": "组合先验估计",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "每个紧集局部",
+      "source_text": "1] v H(~) ~< C(I] v ]] + 1[] Po ill'), v E ca (K). (3.5) \n",
+      "source_page": 7,
+      "source_statement": "1] v H(~) ~< C(I] v ]] + 1[] Po ill'), v E ca (K). (3.5)",
+      "canonical_statement": "1] v H(~) ~< C(I] v ]] + 1[] Po ill'), v E ca (K). (3.5)",
+      "mathematical_statement": "1] v H(~) ~< C(I] v ]] + 1[] Po ill'), v E ca (K). (3.5)",
+      "dependencies": [
+        "n0006",
+        "n0007"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "P 的形式为 (1.6)，每个紧集上估计成立。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 5,
+          "end_line": 9,
+          "start_offset": 220,
+          "end_offset": 591,
+          "text": "The main point of this paper is the proof given in sections 4 and 5 that for some s > 0 \nlivH(~) <~ C(H]vll I + H]X0vlll'), vE Ca(K), (3.4) \nwhen the hypotheses of Theorem 1.1 are fulfilled. Combining this with (3.3) we obtain \n1] v H(~) ~< C(I] v ]] + 1[] Po ill'), v E ca (K). (3.5) \nWe shall now prove that it follows from (3.5) that P is hypoelliptic. The main step \n"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 8,
+          "end_line": 8,
+          "start_offset": 448,
+          "end_offset": 506,
+          "text": "1] v H(~) ~< C(I] v ]] + 1[] Po ill'), v E ca (K). (3.5) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0009",
+      "label": "高阶微分算子的正则化估计",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "lows that \nII(1-o~)-lO'Qull <cll~l[, ueL ~. (3.6) \n",
+      "source_page": 8,
+      "source_statement": "lows that \nII(1-o~)-lO'Qull <cll~l[, ueL ~. (3.6)",
+      "canonical_statement": "lows that \nII(1-o~)-lO'Qull <cll~l[, ueL ~. (3.6)",
+      "mathematical_statement": "lows that \nII(1-o~)-lO'Qull <cll~l[, ueL ~. (3.6)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "算子 Q 的系数光滑，且阶数不超过二；u 属于正文所示的测试函数类。",
+      "source_spans": [
+        {
+          "page": 8,
+          "role": "proof",
+          "start_line": 10,
+          "end_line": 14,
+          "start_offset": 482,
+          "end_offset": 769,
+          "text": "2 ~ If Q is a differential operator of order ] 42 with coefficients in C~ ~ it fol- \nlows that \nII(1-o~)-lO'Qull <cll~l[, ueL ~. (3.6) \nIndeed, the estimate I[ Q*(~J(1 - (~2A)-~u [[ ~< C II ~ II, u ecr, for the adjoint operator is \ntrivial since ~J(1 +l~l) j (1 + ~1~[~) -, is bounded. \n"
+        },
+        {
+          "page": 8,
+          "role": "statement",
+          "start_line": 11,
+          "end_line": 12,
+          "start_offset": 567,
+          "end_offset": 618,
+          "text": "lows that \nII(1-o~)-lO'Qull <cll~l[, ueL ~. (3.6) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0010",
+      "label": "正则化算子与一阶微分算子的交换子估计",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "II Q(1 - (~2A)-I U -- (1 -- ~2A)-1 Qu II < c II ~ II, u e c~. (3.7) \n",
+      "source_page": 8,
+      "source_statement": "II Q(1 - (~2A)-I U -- (1 -- ~2A)-1 Qu II < c II ~ II, u e c~. (3.7)",
+      "canonical_statement": "II Q(1 - (~2A)-I U -- (1 -- ~2A)-1 Qu II < c II ~ II, u e c~. (3.7)",
+      "mathematical_statement": "II Q(1 - (~2A)-I U -- (1 -- ~2A)-1 Qu II < c II ~ II, u e c~. (3.7)",
+      "dependencies": [
+        "n0009"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "在全空间或局部紧支集设置下，A 为前文定义的二阶椭圆正算子，\\epsilon 趋于 0，u 为光滑紧支集函数，Q 的系数属于 C^\\infty。",
+      "source_spans": [
+        {
+          "page": 8,
+          "role": "proof",
+          "start_line": 17,
+          "end_line": 21,
+          "start_offset": 919,
+          "end_offset": 1222,
+          "text": "For writing W:(1--(~2A)-lu, we have u=(1-(~2A)w and \nQu = (1 - (l~A) Qw + (~2Rw, \nwhere R= [A, Q] is of second order. Multiplication by (1-(~2A)-1 gives \n(1 - ~A) -1 Qu - Q(1 - ~2A)-I u = (1 - (~2A)- 1 ~2Rw, \nand in view of 2 ~ the L 2 norm of the right-hand side can be estimated by H w[[ ~< [[ u ll. \n"
+        },
+        {
+          "page": 8,
+          "role": "statement",
+          "start_line": 16,
+          "end_line": 16,
+          "start_offset": 850,
+          "end_offset": 919,
+          "text": "II Q(1 - (~2A)-I U -- (1 -- ~2A)-1 Qu II < c II ~ II, u e c~. (3.7) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0012",
+      "label": "非交换向量场的分数阶差分估计",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "每个紧集局部",
+      "source_text": "THEOREM 4.3. Given XjET(~) and sjE(0,1], j=0,...,r, we denote by T~(~) the \nC~(s It) submodule o/ T(s generated by all X z with s(I)>~s, where \n1 kl \n;,, \nAssume that T~(~) = T(~) /or some s > O. Then we have/or every compact set K c ~ with \nC depending on X and K but not on u \n) lui~,,<c ulx.+llull, ueC~C(K), XeT~(n). (4.7) \nIn particular, \nlul.< c( lul .+liull , uEc (K), il (4.8) \\o /",
+      "source_page": 13,
+      "source_statement": "THEOREM 4.3. Given XjET(~) and sjE(0,1], j=0,...,r, we denote by T~(~) the \nC~(s It) submodule o/ T(s generated by all X z with s(I)>~s, where \n1 kl \n;,, \nAssume that T~(~) = T(~) /or some s > O. Then we have/or every compact set K c ~ with \nC depending on X and K but not on u \n) lui~,,<c ulx.+llull, ueC~C(K), XeT~(n). (4.7) \nIn particular, \nlul.< c( lul .+liull , uEc (K), il (4.8) \\o /",
+      "canonical_statement": "THEOREM 4.3. Given XjET(~) and sjE(0,1], j=0,...,r, we denote by T~(~) the \nC~(s It) submodule o/ T(s generated by all X z with s(I)>~s, where \n1 kl \n;,, \nAssume that T~(~) = T(~) /or some s > O. Then we have/or every compact set K c ~ with \nC depending on X and K but not on u \n) lui~,,<c ulx.+llull, ueC~C(K), XeT~(n). (4.7) \nIn particular, \nlul.< c( lul .+liull , uEc (K), il (4.8) \\o /",
+      "mathematical_statement": "THEOREM 4.3. Given XjET(~) and sjE(0,1], j=0,...,r, we denote by T~(~) the \nC~(s It) submodule o/ T(s generated by all X z with s(I)>~s, where \n1 kl \n;,, \nAssume that T~(~) = T(~) /or some s > O. Then we have/or every compact set K c ~ with \nC depending on X and K but not on u \n) lui~,,<c ulx.+llull, ueC~C(K), XeT~(n). (4.7) \nIn particular, \nlul.< c( lul .+liull , uEc (K), il (4.8) \\o /",
+      "dependencies": [
+        "n0015",
+        "n0016"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "开集内 X_j∈T(Ω)，0<s_j≤1；T^s 由权重至少为 s 的迭代对易子生成，且 T^s=T(Ω)。",
+      "source_spans": [
+        {
+          "page": 14,
+          "role": "proof",
+          "start_line": 4,
+          "end_line": 14,
+          "start_offset": 185,
+          "end_offset": 941,
+          "text": "The proof of (4.7) will be made by induction for increasing s starting from a point \nwhere we expect (4.8) to be valid. We begin with a simple lemma justifying that we \nhave not considered more complicated commutators in Theorems 1.1 and 4.3. \nLMMA 4.4. I/ 1/tl+ 1/t2<~l/t3, we have \n[T t,, Ttq a T ~3. \nProo]. Let I 1 and 13 be multi-indices with s(Ij)>~ tj and let ~j6 C~(~). Then we have \n[~, X~,, ~v2 X,.] = ~,(X,,~2 ) X~, - ~dX,2~q) X~, + ~01~02 [X,,, X12]. \nSince t s ~<tj for j= 1, 2, the first two terms on the right-hand side are in T t', and so \nis the third since the Jacobi identity ad [X, Y] = [adX, ad Y] gives that [X**, X,~] = \n(adX),,X,, which written explicitly is a linear combination of elements Xa where \n1/s(J) = l/s(/,) + 1/s(I2). \n"
+        },
+        {
+          "page": 15,
+          "role": "proof",
+          "start_line": 10,
+          "end_line": 31,
+          "start_offset": 449,
+          "end_offset": 1777,
+          "text": "LEMMX 4.5. Let X, Y E T(~) and denote by Zj the linear combination o/commutators \no/ j /actors X and Y obtained by replacing x and y by X and Y above. Let 0 < a <~ 1, and \nlet IV be an integer >~2. Then we have/or small t and uEC~C(K) \nN-1 \nIle~<x+Y)u-ull<,c(lle~Xu-ull+lle~u-ull+ y Ile~r176 (4.ao) 2 \nProo[. The operator \nH~v = exp ( - t N-1 ZN-1)... exp ( -- t 2 Z2) exp ( - tY) exp ( - tX) exp t(X + Y) \nis induced by a mapping in ~ since every factor is. Hence there exists a C ~r func- \ntion hN(x,t) from a neighborhood of K  0 to ~ such that H~v(x)=V(hN(X,t)). From \n(4.9) and (4.2) it follows that Htgv--v = O(t N) if v E C ~. Taking for v a coordinate \nfunction we conclude that \nh~ (x, t) - x = O(tN), \nso Lemma 4.2 gives IIH~v-vll <~ltl~ \nNow we have for any bounded operators SD..., S~ in L ~ \nk k \nIIs~ ... 8~u-ull = II Y $1 ... s~_~(S,u-u)II-<< ~ IIs~ll ... IIS,-lll IIS, u-ull. (4.11) i=1 t~1 \nSince exp t(X + Y)= exp (tX) exp (tY) exp (t ~ Z2)... exp (t N-1ZN.1) H t \nand the norm of each factor is bounded uniformly in t the inequality (4.10) follows. \nLemmas 4.1 and 4.5 together will allow us to prove (4.7)for arbitrary X E T~(~) \nafter the estimate has been established for a set of generators. We shall therefore \nstudy next' some identities which give control of the commutators of the given \noperators Xr"
+        },
+        {
+          "page": 16,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 32,
+          "start_offset": 0,
+          "end_offset": 2052,
+          "text": "162 ~s aSR~t~rD~R \nLet x I .... ,x k be k non-commuting indeterminates. By the Campbell-Hausdorff \nformula we have \neXtz-1 eX~ e-Xk-1 e-Xk ~ eZ~- i \nwhere z~-i = [xk-l,x~] + .... the dots indicating a formal series all terms of which are \ncommutators of at least three factors equal to x~ or Xk-x; obviously both x~ and xk-1 \nmust occur at least once in every one of them. We now form successive formal power \nseries zk-1, zk-2 ..... Zl by setting \ne~Je ~j+~ e-~Je -~j+~ = e% j = 1 .... , k - 2. \nThen e z' is a product of nk factors e ~i, where n2=4 and nk+l=2+2nk, that is, \nnk=3\"2k-1--2, and z~=c+.., where e=ad xx adxz.., ad x~_~xk, the dots denoting a \nseries with terms of higher order, each of which is a commutator containing each xj \nat least once. As in the discussion preceding Lemma 4.5 we can use the Campbell- \nHausdorff formula again to show that for any N we can write \ne~ = e~ eC, e ~, ... e~ d, \nwhere each ej is a commutator formed from x I .... ,z/r which contains each xj at least \nonce and some xj twice, and r is a formal sum of commutators of at least IV factors \nxj. If we recall the definition of e z' we have thus found an approximate representa- \ntion of e c by products of e ~j and e ~j where c s are commutators of higher order than \nc. This allows us to prove the final lemma needed for the proof of Theorem 4.3. \nLP~M~A 4.6. Given Xj and sj, ?'=0,...,r, as in Theorem4.3, we setmj=l/sjand \nre(I) = 1/s(I) when I is a multi-index. Let a >0. Then we have /or small t > 0 and an \narbitrary multi-index I \nr \n[[exp (tm'l' Z,)u--Ull <C~t ~. lUlXj.sj +C2tlul,, ueC~(K), (4.12) \n0 \nwhere Cx and C2 are constants and Cx only depends on r and a, not on X o ..... Xr, so,..., s,. \nProof. Since mj>~l, we have m(I)>~lI I, so (4.12) follows from Lemma 4.2 with \nC1=0 if aIIl>~l. If N is an integer with Na~>l, we may thus prove (4.12) by in- \nduction for decreasing III, starting when I zl =N. \nl~eplacing the indeterminates zj in the discussion preceding Lemma 4,.6 by t ~*~ X~j. \nwe obtain as in the proof of Lemma 4.5 an identity"
+        },
+        {
+          "page": 17,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 30,
+          "start_offset": 0,
+          "end_offset": 1706,
+          "text": "HYPOELLIPTIC SECOND ORDER DII~FERElgTIAL EQUATIONS 163 \nexp (tm(z)X1)=1-[ exp (q-tm1xi) exp (tree~ X1,)... exp (t'~(zPXg)H~N, (4.13) \nwhere the product contains 3.2t't-l-2 factors as described above, the multi-indices \n11 .... , Iv have greater length than I and \nHi v(x) = v(hN(x, t)) \nwith a C a function hN(x, t) of x, depending continuously on t, such that hN(x, t)-x \n=0(tN), t-+ 0. From Lemma 4.2 we obtain \nllu%u-ull <ct~~ uEC~(K). \nIn view of (4.11) if follows that for small t \nIlexp (t'~(')X,)u-ull <2 '''+1 ~ Ilexp (t='Xj)u-ull 0 \ny \n+2 E Ilexp (e(\")X,)u-ull +ct~ 1 \nfor the norm of each factor in (4.13) is close to 1 for small t. We can apply the \ninductive hypothesis to the terms in the second sum; and since aN~> 1, the estimate \n(4.12) follows. \nRemark. Since C1 does not depend on the choice of X 0 .... , Xr, it follows that \nfor multi-indices I containing some index ~> 1, we have for every s > 0 \nr \n[[exp (t~'x,),,-ull<~tlul,,.,o+v.t(21ulx,.,,+lulo), uEC;(K). (4.12') 1 \nIn fact, Xz does not change if we replace X o by eX o provided that at the same time \nwe replace X s by e-'Xj for a suitable y>0 when ]~>1. \nProo/ o/ Theorem 4.3. Choose a>0 so that T ~(~)=T(f2) for some v>o'. We \nwish to prove that \nr \nluf~.~ <v~ (5 lull;.,, + lug ~e v~(g), xe T~(~). (4.14) 0 \nThis estimate is trivial if s ~<a and it follows from Lemma 4.6 if X is any one of \nthe commutators Xz which generate T'(f~). In view of Lemma 4.1 the estimate (4.14) \nremains valid for X=~XI if ~EC~(f2). By definition every XET s is therefore a \nfinite sum of vector fields for. which (4.14) is valid. If X, Y E TS(~)are vector fields \nfor which (4.14) is valid, we apply Lemma 4,5 with aN>s noting that if follows \n"
+        },
+        {
+          "page": 18,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 12,
+          "start_offset": 0,
+          "end_offset": 600,
+          "text": "164 LAas HORMANDER \nfrom Lemma 4.4 that ZjET s/j. Assuming as we may that (4.14) has already been \nproved when s is replaced by a number <~s/2, we conclude that (4.14)is valid when \nX is replaced by X+ Y. Hence (4.14) follows. \nNow recall that T~(~)=T(~) for some v>a. Thus we obtain from (4.14) the \nestimate r \nI~1~ < c(Eo I~1~,.,, + I~1o), ~e Cr(K), (4.15) \nif we take (4.5) into account. Since ~>a we have for any &>0 \nlul~ ~<~ I~1, + c, II ~11. \nIf we combine (4.15) and (4.16) taking ~C< \u000189 we conclude that \n(4.16) \nUsing this estimate in the right-hand side of (4.14) we have proved (4.7). \n"
+        },
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 21,
+          "end_line": 29,
+          "start_offset": 1303,
+          "end_offset": 1692,
+          "text": "THEOREM 4.3. Given XjET(~) and sjE(0,1], j=0,...,r, we denote by T~(~) the \nC~(s It) submodule o/ T(s generated by all X z with s(I)>~s, where \n1 kl \n;,, \nAssume that T~(~) = T(~) /or some s > O. Then we have/or every compact set K c ~ with \nC depending on X and K but not on u \n) lui~,,<c ulx.+llull, ueC~C(K), XeT~(n). (4.7) \nIn particular, \nlul.< c( lul .+liull , uEc (K), il (4.8) \\o /"
+        }
+      ]
+    },
+    {
+      "id": "n0015",
+      "label": "向量场流半范数控制引理",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "局部紧集",
+      "source_text": "LEPTA 4.1. If ~EC~(~,R), it follows that \nlU[~x.~<C[u]x.s, ueC~(g). (4.4) \n",
+      "source_page": 11,
+      "source_statement": "LEPTA 4.1. If ~EC~(~,R), it follows that \nlU[~x.~<C[u]x.s, ueC~(g). (4.4)",
+      "canonical_statement": "LEPTA 4.1. If ~EC~(~,R), it follows that \nlU[~x.~<C[u]x.s, ueC~(g). (4.4)",
+      "mathematical_statement": "LEPTA 4.1. If ~EC~(~,R), it follows that \nlU[~x.~<C[u]x.s, ueC~(g). (4.4)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "开集 \\(\\Omega\\subset\\mathbb{R}^n\\)、紧集 \\(K\\Subset\\Omega\\)、局部流 \\(f(x,t)\\) 及其作用 \\((e^{tX}u)(x)=u(f(x,t))\\) 如第4节所定义；半范数按式(4.3)定义，结论对紧支集光滑函数成立。",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 27,
+          "start_offset": 901,
+          "end_offset": 1581,
+          "text": "Proof. We keep the notation /(x,t) used above so that (etXu)(x)=u(/(x,t)). Let \nT(x, t) be the solution of the initial value problem \ndT \ndt-=qg(f(x'~))' T=0 when t=0. \nFrom the differential equation (4.1) we then obtain \nd/(x, 7:) \ndt - (q~X) (/(x, 7:)), \nHence et~Xu(x)=u(/(x,~)), so that \nIle' x u - nil s = fl ,))) - .)i dx. \nSince T depends on x we cannot compare this directly with (4.3), so we first note \nthat for any a \nI u(l(x, ,)) - u(x)I s < 21 ~(t(x, T)) - u(t(x, ~))I ~ + 21 u(/(~, ~)) - u(~)I s. \nIntegrating with respect to x and averaging over a for I(~]< It[, we obtain \nIlet~Xu -- U]]2 ~< Itl-1 f fal<ltlJJI I U(/(X' ~)) -- U(/(X, a))[~ dx da + 2 lU]~x,s It] ~."
+        },
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 12,
+          "start_offset": 0,
+          "end_offset": 627,
+          "text": "158 LA.RS HORMANDER \nIn the integral we introduce new variables by setting \ny=/(x,a), /(y, w)= /(x, v), that is, w+a=T. \nFor fixed t and for a = 0 we obtain \ndy = dx + X da, dw = dr - d~. \nWhen t= 0 we have ~= 0, hence d~=O, so for t= o= 0 the Jacobian D(y, w)/D(x, a) \nis equal to - 1. Hence it is arbitrarily close to - 1 for sufficiently small a and t. Since \nT=O(t) we have lwl ~AIt I for some constant A when lal ~<ltl. Thus we conclude that \nfor sufficiently small t \nI tl-iff~al <lti ] U(f(X, T)) -- U(/(, 0\"))[2 dx aft \n<2ltplff I lu(/(y,w))-u(y)l'dydw<~4A(Altl)~81ul~z.s. wl<A]~[ \nThis completes the proof of (4.4). \n"
+        },
+        {
+          "page": 16,
+          "role": "proof",
+          "start_line": 28,
+          "end_line": 32,
+          "start_offset": 1703,
+          "end_offset": 2052,
+          "text": "Proof. Since mj>~l, we have m(I)>~lI I, so (4.12) follows from Lemma 4.2 with \nC1=0 if aIIl>~l. If N is an integer with Na~>l, we may thus prove (4.12) by in- \nduction for decreasing III, starting when I zl =N. \nl~eplacing the indeterminates zj in the discussion preceding Lemma 4,.6 by t ~*~ X~j. \nwe obtain as in the proof of Lemma 4.5 an identity"
+        },
+        {
+          "page": 17,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 31,
+          "start_offset": 0,
+          "end_offset": 1766,
+          "text": "HYPOELLIPTIC SECOND ORDER DII~FERElgTIAL EQUATIONS 163 \nexp (tm(z)X1)=1-[ exp (q-tm1xi) exp (tree~ X1,)... exp (t'~(zPXg)H~N, (4.13) \nwhere the product contains 3.2t't-l-2 factors as described above, the multi-indices \n11 .... , Iv have greater length than I and \nHi v(x) = v(hN(x, t)) \nwith a C a function hN(x, t) of x, depending continuously on t, such that hN(x, t)-x \n=0(tN), t-+ 0. From Lemma 4.2 we obtain \nllu%u-ull <ct~~ uEC~(K). \nIn view of (4.11) if follows that for small t \nIlexp (t'~(')X,)u-ull <2 '''+1 ~ Ilexp (t='Xj)u-ull 0 \ny \n+2 E Ilexp (e(\")X,)u-ull +ct~ 1 \nfor the norm of each factor in (4.13) is close to 1 for small t. We can apply the \ninductive hypothesis to the terms in the second sum; and since aN~> 1, the estimate \n(4.12) follows. \nRemark. Since C1 does not depend on the choice of X 0 .... , Xr, it follows that \nfor multi-indices I containing some index ~> 1, we have for every s > 0 \nr \n[[exp (t~'x,),,-ull<~tlul,,.,o+v.t(21ulx,.,,+lulo), uEC;(K). (4.12') 1 \nIn fact, Xz does not change if we replace X o by eX o provided that at the same time \nwe replace X s by e-'Xj for a suitable y>0 when ]~>1. \nProo/ o/ Theorem 4.3. Choose a>0 so that T ~(~)=T(f2) for some v>o'. We \nwish to prove that \nr \nluf~.~ <v~ (5 lull;.,, + lug ~e v~(g), xe T~(~). (4.14) 0 \nThis estimate is trivial if s ~<a and it follows from Lemma 4.6 if X is any one of \nthe commutators Xz which generate T'(f~). In view of Lemma 4.1 the estimate (4.14) \nremains valid for X=~XI if ~EC~(f2). By definition every XET s is therefore a \nfinite sum of vector fields for. which (4.14) is valid. If X, Y E TS(~)are vector fields \nfor which (4.14) is valid, we apply Lemma 4,5 with aN>s noting that if follows \n11 --672909 Acta mathematica 119. Imprim6 le 7 f6vrier 1968."
+        },
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 12,
+          "end_line": 13,
+          "start_offset": 826,
+          "end_offset": 901,
+          "text": "LEPTA 4.1. If ~EC~(~,R), it follows that \nlU[~x.~<C[u]x.s, ueC~(g). (4.4) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0016",
+      "label": "加权对易子流估计",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "紧集局部",
+      "source_text": "arbitrary multi-index I \nr \n[[exp (tm'l' Z,)u--Ull <C~t ~. lUlXj.sj +C2tlul,, ueC~(K), (4.12) \n",
+      "source_page": 16,
+      "source_statement": "arbitrary multi-index I \nr \n[[exp (tm'l' Z,)u--Ull <C~t ~. lUlXj.sj +C2tlul,, ueC~(K), (4.12)",
+      "canonical_statement": "arbitrary multi-index I \nr \n[[exp (tm'l' Z,)u--Ull <C~t ~. lUlXj.sj +C2tlul,, ueC~(K), (4.12)",
+      "mathematical_statement": "arbitrary multi-index I \nr \n[[exp (tm'l' Z,)u--Ull <C~t ~. lUlXj.sj +C2tlul,, ueC~(K), (4.12)",
+      "dependencies": [
+        "n0015"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "定理4.3的向量场权重与任意多指标 I；a>0。",
+      "source_spans": [
+        {
+          "page": 14,
+          "role": "proof",
+          "start_line": 15,
+          "end_line": 31,
+          "start_offset": 941,
+          "end_offset": 2167,
+          "text": "We shall have to make repeated use of the Campbell-Hausdorff formula which \ncan be stated as follows (ef. Hochschild [1], Chap. X): If x and y are two non-com- \nmuting indeterminates, we have in the sense of formal power series in x and y that \ne x e ~ = e ~ where \nz=~(- 1)n+*n -1 ~ (adx)~'(ady) ~' ... (adx):'.(ady)t~'~-ly/c~.~, \" \nwhere e~.~ = ~! fi! [~ + fl]. (When ft. =0 the term should be modified so that the last \nfactor is (adx)~-lx.) The important facts for us are that the terms of order 1 are \nx+y, that those of order two are \u000189 and that all terms of higher order are \n(repeated) commutators of x and y. \nWe shall use the Campbell-Hausdorff formula to derive a product decomposition \nof e x+~. With the notations used above we have \ne-Y e-X eX+y =e-Z eZ+y =er, \nwhere r 2 = - z + x + y + \u000189 - z, x + y] +... = - \u000189 [x, y] +..., the dots indicating terms of \norder at least three which are linear combinations of commutators. Writing z 2 = - \u000189 [x, y], \nwe form e-~e TM =e ~. The Campbell-Hausdorff formula gives r3=z3+ ... where z 3 is a \nlinear combination of commutators of x and of y of degree three, and the dots indi- \ncate a formal series whose terms are commutators of degree at least four. Proceeding"
+        },
+        {
+          "page": 15,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 27,
+          "start_offset": 0,
+          "end_offset": 1519,
+          "text": "HYPOELLIPTIC SECOND ORDER DIFFERENTIAL EQUATIONS 161 \nin this way, we choose for every integer k ~> 2 a linear combination zk of commutators \nof x and y of order k such that \ne-Zk erk ~ erk+l \nwhere r k is a formal series whose terms are commutators of x and y of order at least k. \nThus we have \ne-Z~ e-Zk- i... e-~ e- ~ e -x e x + y = erk+ 1, (4.9) \nso that e ~+y is to a high degree of accuracy approximated by the product \ne xe ye z2 ... e zk. \nLEMMX 4.5. Let X, Y E T(~) and denote by Zj the linear combination o/commutators \no/ j /actors X and Y obtained by replacing x and y by X and Y above. Let 0 < a <~ 1, and \nlet IV be an integer >~2. Then we have/or small t and uEC~C(K) \nN-1 \nIle~<x+Y)u-ull<,c(lle~Xu-ull+lle~u-ull+ y Ile~r176 (4.ao) 2 \nProo[. The operator \nH~v = exp ( - t N-1 ZN-1)... exp ( -- t 2 Z2) exp ( - tY) exp ( - tX) exp t(X + Y) \nis induced by a mapping in ~ since every factor is. Hence there exists a C ~r func- \ntion hN(x,t) from a neighborhood of K  0 to ~ such that H~v(x)=V(hN(X,t)). From \n(4.9) and (4.2) it follows that Htgv--v = O(t N) if v E C ~. Taking for v a coordinate \nfunction we conclude that \nh~ (x, t) - x = O(tN), \nso Lemma 4.2 gives IIH~v-vll <~ltl~ \nNow we have for any bounded operators SD..., S~ in L ~ \nk k \nIIs~ ... 8~u-ull = II Y $1 ... s~_~(S,u-u)II-<< ~ IIs~ll ... IIS,-lll IIS, u-ull. (4.11) i=1 t~1 \nSince exp t(X + Y)= exp (tX) exp (tY) exp (t ~ Z2)... exp (t N-1ZN.1) H t \nand the norm of each factor is bounded uniformly in t the inequality (4.10) follows. \n"
+        },
+        {
+          "page": 16,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 32,
+          "start_offset": 19,
+          "end_offset": 2052,
+          "text": "Let x I .... ,x k be k non-commuting indeterminates. By the Campbell-Hausdorff \nformula we have \neXtz-1 eX~ e-Xk-1 e-Xk ~ eZ~- i \nwhere z~-i = [xk-l,x~] + .... the dots indicating a formal series all terms of which are \ncommutators of at least three factors equal to x~ or Xk-x; obviously both x~ and xk-1 \nmust occur at least once in every one of them. We now form successive formal power \nseries zk-1, zk-2 ..... Zl by setting \ne~Je ~j+~ e-~Je -~j+~ = e% j = 1 .... , k - 2. \nThen e z' is a product of nk factors e ~i, where n2=4 and nk+l=2+2nk, that is, \nnk=3\"2k-1--2, and z~=c+.., where e=ad xx adxz.., ad x~_~xk, the dots denoting a \nseries with terms of higher order, each of which is a commutator containing each xj \nat least once. As in the discussion preceding Lemma 4.5 we can use the Campbell- \nHausdorff formula again to show that for any N we can write \ne~ = e~ eC, e ~, ... e~ d, \nwhere each ej is a commutator formed from x I .... ,z/r which contains each xj at least \nonce and some xj twice, and r is a formal sum of commutators of at least IV factors \nxj. If we recall the definition of e z' we have thus found an approximate representa- \ntion of e c by products of e ~j and e ~j where c s are commutators of higher order than \nc. This allows us to prove the final lemma needed for the proof of Theorem 4.3. \nLP~M~A 4.6. Given Xj and sj, ?'=0,...,r, as in Theorem4.3, we setmj=l/sjand \nre(I) = 1/s(I) when I is a multi-index. Let a >0. Then we have /or small t > 0 and an \narbitrary multi-index I \nr \n[[exp (tm'l' Z,)u--Ull <C~t ~. lUlXj.sj +C2tlul,, ueC~(K), (4.12) \n0 \nwhere Cx and C2 are constants and Cx only depends on r and a, not on X o ..... Xr, so,..., s,. \nProof. Since mj>~l, we have m(I)>~lI I, so (4.12) follows from Lemma 4.2 with \nC1=0 if aIIl>~l. If N is an integer with Na~>l, we may thus prove (4.12) by in- \nduction for decreasing III, starting when I zl =N. \nl~eplacing the indeterminates zj in the discussion preceding Lemma 4,.6 by t ~*~ X~j. \nwe obtain as in the proof of Lemma 4.5 an identity"
+        },
+        {
+          "page": 17,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 21,
+          "start_offset": 0,
+          "end_offset": 1134,
+          "text": "HYPOELLIPTIC SECOND ORDER DII~FERElgTIAL EQUATIONS 163 \nexp (tm(z)X1)=1-[ exp (q-tm1xi) exp (tree~ X1,)... exp (t'~(zPXg)H~N, (4.13) \nwhere the product contains 3.2t't-l-2 factors as described above, the multi-indices \n11 .... , Iv have greater length than I and \nHi v(x) = v(hN(x, t)) \nwith a C a function hN(x, t) of x, depending continuously on t, such that hN(x, t)-x \n=0(tN), t-+ 0. From Lemma 4.2 we obtain \nllu%u-ull <ct~~ uEC~(K). \nIn view of (4.11) if follows that for small t \nIlexp (t'~(')X,)u-ull <2 '''+1 ~ Ilexp (t='Xj)u-ull 0 \ny \n+2 E Ilexp (e(\")X,)u-ull +ct~ 1 \nfor the norm of each factor in (4.13) is close to 1 for small t. We can apply the \ninductive hypothesis to the terms in the second sum; and since aN~> 1, the estimate \n(4.12) follows. \nRemark. Since C1 does not depend on the choice of X 0 .... , Xr, it follows that \nfor multi-indices I containing some index ~> 1, we have for every s > 0 \nr \n[[exp (t~'x,),,-ull<~tlul,,.,o+v.t(21ulx,.,,+lulo), uEC;(K). (4.12') 1 \nIn fact, Xz does not change if we replace X o by eX o provided that at the same time \nwe replace X s by e-'Xj for a suitable y>0 when ]~>1. \n"
+        },
+        {
+          "page": 16,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 25,
+          "start_offset": 1509,
+          "end_offset": 1604,
+          "text": "arbitrary multi-index I \nr \n[[exp (tm'l' Z,)u--Ull <C~t ~. lUlXj.sj +C2tlul,, ueC~(K), (4.12) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0020",
+      "label": "沿括号生成向量场的正则性",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "每个紧集局部",
+      "source_text": "supll  %- ll if and Irl<l \n(5.1) \n",
+      "source_page": 19,
+      "source_statement": "supll  %- ll if and Irl<l \n(5.1)",
+      "canonical_statement": "supll  %- ll if and Irl<l \n(5.1)",
+      "mathematical_statement": "supll  %- ll if and Irl<l \n(5.1)",
+      "dependencies": [
+        "n0038",
+        "n0034"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "紧集K局部；X_0,...,X_r满足定理4.3的假设，s_0=1/2且s_1=...=s_r=1；范数III·III与III·III'按第3节定义。",
+      "source_spans": [
+        {
+          "page": 19,
+          "role": "proof",
+          "start_line": 19,
+          "end_line": 30,
+          "start_offset": 1306,
+          "end_offset": 1807,
+          "text": "The first step is to study regularization along a vector field X ET(~). Let, \nuEC~(K), Kc~, and assume that e ~x maps C~(K) into C~(~) for ]r]~<l. With \n~oEC~~ we set \n= I'e~Xuq~(r) dr. qJx u J \nThis operator is smoothing in the direction X, for \nf d ev X , f X~xu= ~ uq~(~)dr=-q~xU= (u-e~Xu)qY(v)dr. \nIt follows that II xvx. II < fl II - - -II, \nsupll  %- ll if and Irl<l \n(5.1) \n~ dx = 1. (5.2) \nWe shall later have to consider the commutator of qx with operators YET(E2), so \nwe note the formulas \n"
+        },
+        {
+          "page": 20,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 29,
+          "start_offset": 0,
+          "end_offset": 1673,
+          "text": "166 LARS HSRM~DER \n xYu = f ad x y) (5.4) \nEach term in the Taylor expansion of e ~aa x will thus give an analogous expression \nwith a smoothing operator defined by some other function and acting on the other \nside of another differential operator. \nBesides the quite specific smoothing along certain vector fields using the operators \n~x we shall also employ the usual smoothing in all variables. Thus let (I)E C~ r (B), \nwhere B is the unit ball in R n, and set \nThen we obtain \nr = f u(x - ~h) ~9(h) dh. \ne 11 D,r u II < f[ Djr dx ,,,~ <~sup Ilu(~ - eh) - u(~)II, (5.1)' \nIIr if r and fCdx= . (52), \nInstead of (5.3) and (5.4) we shall use Friedriehs's lemma ([3, Theorem 2.4.3])which \ngives for every YE T(~) \nII(Yr H 4CHu]], ueC~(K), (5.5) \nwhere C is uniformly bounded for small e if Y lies in a bounded set in T(~). \nAs in section 4 the notation I will stand for a multi-index and Xz for the cor- \nresponding commutator. We set so = \u000189 sl =... = sr = 1 and define s(I) and m(I) = 1/s(I) \nas in Theorem 4.3 and Lemma 4.6. Thus re(I) is the sum of the length Ill of I \nand the number of indices in I which are equal to 0. \nLet a be a positive number chosen so small that with the notations of Theorem \n4.3 we have Ts(~)=T(~) for some a>(r. As in section 4 we shall allow lul~ to \noccur in the right-hand side of our estimates and use it to take care of various \nremainder terms in Taylor expansions. Let Y denote the set of all I with am(I)~ 1 \nand IIl<m(I)<21II; the latter condition means that I shall contain indices equal to \n0 as well as indices 4: 0. Set \nM(u) = Illulll + IlIXoulll' + ~ lulx,.s<,)+ lull. \nOur aim is to show that \nluIx,.\u000189 4OM(u), ueO~r (5.6)"
+        },
+        {
+          "page": 21,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 18,
+          "start_offset": 55,
+          "end_offset": 949,
+          "text": "By (4.12)' we can estimate [ulxl.~(z) by a small constant times lUlx0,\u000189 and a large \nconstant times Illulll +l~lo when IeJ. Hence (5.6) implies \nr \n~o lulx,,~,+ Ilull ~<c' (lllulll+lllxo~lll' +lulo), ufiCr(K). (5.7) \nLet s > a but T~(~)= T(~). Then it follows from (5.7) and Theorem 4.3 that \nlul,~c'(lllulll~-IIIxo~lll' +l~lo), u~C~(K), \nand since lulo~<~l%§ for any ~>0, we obtain with another constant C \nlul, ~c(lllulll + l[l/o~lll'), uEC~C(K), \nr \nhence z~x: I~lx,,, -< c (111 u III + Ill x0 ~111'), u ~ c~ (K). (58) 0 \nIn view of Theorem 4.3 we conclude \nTHEOREM 5.1. Let X o .... ,Xr satis/y the hypotheses o/ Theorem 4.3 and set \nso = \u000189 81=... = s, = 1. Then we have \nluk~<c(x) (lll~lll + lllXoulll'), ueC~(K), X eT'(~), (5.9) \nwhere III III and IH II1' are de/ined in section 3. \nClearly Theorem 5.1 completes the proof of Theorem 1.1, so all that remains now \nis to prove (5.6). \n"
+        },
+        {
+          "page": 22,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 30,
+          "start_offset": 20,
+          "end_offset": 2051,
+          "text": "e t, Xo u - u = e t' x, (u - St u) + e t\" Xo St u - S tu + S t u - u \nand that the norm of e t' x~ as an operator in L 2 is uniformly bounded, we conclude that \nII e\" ~'u - u II < CtM(u) + II ~\" ~*8,u - S, ull. (5.11) \nThe advantage of this is that the regularity built into Stu will make it possible to \nestimate the last term by applying the argument outlined at the beginning of the \nsection but which was then merely heuristic. We need the following lemma which \nshows how differentiability is successively introduced by the regularizations in S t. \n(Note that ~t=St \"r when J is the smallest element in :7.) \nLEMMA 5.2. For every J E ~' we have /or small t > 0 \n[I tl/aDt St yu H <~ CtM(u), (5.12) 1 \n5 Iltm\")X,S/ull <.CtM(u), (5.13) .1<~ IcY \nII [~x~, ~/] ull <~CtM(u). (5.14) 0 \nProof. For J= ~ the estimate (5.12) follows from (5.1)'. As a superposition of \ncompositions with C ~r maps, each factor in the operators S/ is uniformly bounded in \nthe H(s) norm for every s, so (5.12) is valid for all JEY'. For J= ~ the statement \n(5.13) is void and (5.14) is very much weaker than (5.5). When proving the lemma \nwe may therefore assume that it has already been proved for larger J and arbitrary \n~EC~(-1, 1). In the proof of (5.13) we must then distinguish, between two different \ncases: \n1 ~ I > J. Let J' be the smallest element in :~' larger than J; then I ~>J'. We \nshall use (5.3) with Y replaced by tmr and X replaced tm(~)X~. This allows us to \nlet X~ pass through the first regularizer and we obtain \n\f9 { } tm(z~ XzS/u = e~t'~J) xJ , ~<N (ad - \"t'tm(1) X1)\" t m(1) Y.,,,z,-,t'~l\" \"t~ ~/v ~ /\" .V . tNm(1)+m(1) yt. ~ S~'ut qJ('r) d~, \nwhere Yt.~ belongs to a bounded set when t-~O. If Nm(J)+m(I)>~l/a if follows \nfrom (5.12) that we have the desired estimate for the term involving the remainder \nterm Yt.~. Since (ad X~)~Xz=Xr for some I' with I'>~I>J we have I'>~J', so the \ninductive hypothesis concerning (5.13) allows us to estimate the terms in the sum to \nthe extent that they are not taken care of by (5.12)."
+        },
+        {
+          "page": 23,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 25,
+          "start_offset": 54,
+          "end_offset": 1392,
+          "text": "2% I=J. With J' defined as above we have in view of (5.1) \n~Ttm(J)xj ,~y\" .. ctJ\" I Iltm(')x,s/ull ~c sup II- ~, ~-o, u \nThe proof of (5.10) applies without change to prove that the right-hand side can be \nbounded by CtM(u). \nIt remains to prove (5.14). We can write \nBy the inductive hypothesis concerning (5.14) it suffices to consider the second term. \nNow (5.3) gives \n[tm~Xt, q)t'~,J)xj]V= fe*t~(J)Xj( ~ (ad-~m(\")Xj)'tm, Xtv/v, +tNM(~+mJYt.,V ) q)('r)d'r d \\O<~<N \nwith Y~,~ as above in 1 ~ When ~40 we have (ad-Xj) ~X~=Xr for some I'E~' \nwith l'>~J' or else am(1)>~l, so we obtain (5.14) from the inductive hypotheses con- \ncerning (5.12) and (5.13). \nProo] o] (5,6). Our aim is to estimate the right-hand side of (5.11) so we in- \ntroduce for 0 ~< v ~<t ~ the function \nI(~) = II r - s,~ II. \nDifferentiation of /2 gives \nl('O t' ('0 = (e'X'XoStU, e'X\"S~u - Stu) \n= (dx'[Xo, St] u, e'zoS~u - u) + (dXoStXo u, e'X'Stu - Stu). \nUsing the Cauchy-Schwarz inequality and (5.14), we obtain \n/ (T) 1' (~) < Ot-~M (u) 1 (~) + (Xou, (dx'St) * (e'X*St u - Stu) ). (5.15) \nWe shall prove that the last expression can be estimated by CM(u) ~. Admitting this \nestimate for a moment, we obtain the integral inequality \n11' <- o + M M when 0 < T < t~; 1(0)= O. \nIf g=///Mt, this reduces to gg'<<.C(g+l)t -2, so \nf~g dg//(g+l)<~GN-2<~C when ~<t ~."
+        },
+        {
+          "page": 24,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 30,
+          "start_offset": 20,
+          "end_offset": 1810,
+          "text": "This implies that g ~C' when T~<t 2, hence /(t 2) <~C'M(u)t, and (5.6)follows in view of \n(5.11). \nWhat remains is therefore to show that \nIII Stu)III < (5.16) \n=i Write Nt(v) IIX, vll + 2 Ilt' <')-lX,vll +tl/a-1 ~ liD, vii + IIvll. 1 le:1 1 \nThen we have Nt(Stu) <~CM(u). (5.17) \nThis follows immediately from Lemma 5.2 if we note that XjStu=S, Xsu+ [Xj, St] u \nand recall again that St has uniformly bounded norm in L ~. The norm N t is quite \nwell behaved under translations; indeed, we shall prove that \nN t (e ~XJ v) < CN t (v), 0 < ~ < t re(J), (5.18) \nprovided that the multi-index J contains 0. \nTo prove (5118) we let Y=Xj, j=l ..... r, or Y=Xz where IEY, and note that \nY d xd S t U = e vxd (e- ad ~rXJ y) St U. \nNow II (ad zX,)~Yv l[ ~< II (ad tm(J'X,)krv II \nwhen 0 ~<z ~t re(J), so we obtain the desired bound for each term in the Taylor ex- \npansion of e-ad ~xj. The error term can be estimated by using the last sum in the de- \nfinition of hrt, so (5.18) follows. \nIn particular, we obtain from (5.17) and (5.18) \nIVt (e~X~ - Stu) ~ CM(u) when 0 ~< ~ ~< t 2. (5.19) \nNow the adjoint of a translation e r is equal to Jre -r where for Y in a suitable \nneighborhood of 0 the Jacobian Jr has a uniform bound together with as many \nderivatives as we wish. In view of (5.18) it follows that the adjoint of e ~x* for \n0 ~<r ~<t 2 and of e ~Xz for 0 ~<T ~<t ~(z),IE Y, are uniformly bounded with respect to the \nnorms /Vt, as is the adjoint of the operator qbtl/~. Since (e~X~ * for 0~<~<t 2 is a \nsuperposition with finite total mass of operators which have uniformly bounded norm \nwith respect to Nt, it follows from (5.19) that \nNt((dx'St) * (d'r*Stu - Stu)) < CM(u), \nand this implies (5.16). Thus we have completed the proof of (5.6) and so we have \nproved Theorems 5.1 and 1.1."
+        },
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 26,
+          "end_line": 27,
+          "start_offset": 1653,
+          "end_offset": 1687,
+          "text": "supll  %- ll if and Irl<l \n(5.1) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0023",
+      "label": "Friedrichs 正则化引理",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "紧集局部",
+      "source_text": "gives for every YE T(~) \nII(Yr H 4CHu]], ueC~(K), (5.5) \n",
+      "source_page": 20,
+      "source_statement": "gives for every YE T(~) \nII(Yr H 4CHu]], ueC~(K), (5.5)",
+      "canonical_statement": "gives for every YE T(~) \nII(Yr H 4CHu]], ueC~(K), (5.5)",
+      "mathematical_statement": "gives for every YE T(~) \nII(Yr H 4CHu]], ueC~(K), (5.5)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第 5 节的正则化算子 r；Y 属于 T(Ω)，u 属于 C∞_0(K)，K 为紧集。",
+      "source_spans": [
+        {
+          "page": 20,
+          "role": "statement",
+          "start_line": 14,
+          "end_line": 15,
+          "start_offset": 689,
+          "end_offset": 746,
+          "text": "gives for every YE T(~) \nII(Yr H 4CHu]], ueC~(K), (5.5) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0025",
+      "label": "沿括号生成向量场的正则性",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "每个紧集局部",
+      "source_text": "THEOREM 5.1. Let X o .... ,Xr satis/y the hypotheses o/ Theorem 4.3 and set \nso = \u000189 81=... = s, = 1. Then we have \nluk~<c(x) (lll~lll + lllXoulll'), ueC~(K), X eT'(~), (5.9) \nwhere III III and IH II1' are de/ined in section 3. \n",
+      "source_page": 21,
+      "source_statement": "THEOREM 5.1. Let X o .... ,Xr satis/y the hypotheses o/ Theorem 4.3 and set \nso = \u000189 81=... = s, = 1. Then we have \nluk~<c(x) (lll~lll + lllXoulll'), ueC~(K), X eT'(~), (5.9) \nwhere III III and IH II1' are de/ined in section 3.",
+      "canonical_statement": "THEOREM 5.1. Let X o .... ,Xr satis/y the hypotheses o/ Theorem 4.3 and set \nso = \u000189 81=... = s, = 1. Then we have \nluk~<c(x) (lll~lll + lllXoulll'), ueC~(K), X eT'(~), (5.9) \nwhere III III and IH II1' are de/ined in section 3.",
+      "mathematical_statement": "THEOREM 5.1. Let X o .... ,Xr satis/y the hypotheses o/ Theorem 4.3 and set \nso = \u000189 81=... = s, = 1. Then we have \nluk~<c(x) (lll~lll + lllXoulll'), ueC~(K), X eT'(~), (5.9) \nwhere III III and IH II1' are de/ined in section 3.",
+      "dependencies": [
+        "n0012",
+        "n0028"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X₀,…,Xᵣ 满足定理4.3假设，紧集 K；三重范数与对偶范数如第3节。",
+      "source_spans": [
+        {
+          "page": 21,
+          "role": "statement",
+          "start_line": 13,
+          "end_line": 16,
+          "start_offset": 618,
+          "end_offset": 848,
+          "text": "THEOREM 5.1. Let X o .... ,Xr satis/y the hypotheses o/ Theorem 4.3 and set \nso = \u000189 81=... = s, = 1. Then we have \nluk~<c(x) (lll~lll + lllXoulll'), ueC~(K), X eT'(~), (5.9) \nwhere III III and IH II1' are de/ined in section 3. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0027",
+      "label": "正则化逐级引入可微性",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "紧支集局部",
+      "source_text": "II e\" ~'u - u II < CtM(u) + II ~\" ~*8,u - S, ull. (5.11) \n",
+      "source_page": 22,
+      "source_statement": "II e\" ~'u - u II < CtM(u) + II ~\" ~*8,u - S, ull. (5.11)",
+      "canonical_statement": "II e\" ~'u - u II < CtM(u) + II ~\" ~*8,u - S, ull. (5.11)",
+      "mathematical_statement": "II e\" ~'u - u II < CtM(u) + II ~\" ~*8,u - S, ull. (5.11)",
+      "dependencies": [
+        "n0034"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第5节的正则化算子 S_t^J、向量场 X_i、控制量 M(u) 及其所在 Sobolev 范数，均沿用该节设定。",
+      "source_spans": [
+        {
+          "page": 22,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 30,
+          "start_offset": 806,
+          "end_offset": 2051,
+          "text": "Proof. For J= ~ the estimate (5.12) follows from (5.1)'. As a superposition of \ncompositions with C ~r maps, each factor in the operators S/ is uniformly bounded in \nthe H(s) norm for every s, so (5.12) is valid for all JEY'. For J= ~ the statement \n(5.13) is void and (5.14) is very much weaker than (5.5). When proving the lemma \nwe may therefore assume that it has already been proved for larger J and arbitrary \n~EC~(-1, 1). In the proof of (5.13) we must then distinguish, between two different \ncases: \n1 ~ I > J. Let J' be the smallest element in :~' larger than J; then I ~>J'. We \nshall use (5.3) with Y replaced by tmr and X replaced tm(~)X~. This allows us to \nlet X~ pass through the first regularizer and we obtain \n\f9 { } tm(z~ XzS/u = e~t'~J) xJ , ~<N (ad - \"t'tm(1) X1)\" t m(1) Y.,,,z,-,t'~l\" \"t~ ~/v ~ /\" .V . tNm(1)+m(1) yt. ~ S~'ut qJ('r) d~, \nwhere Yt.~ belongs to a bounded set when t-~O. If Nm(J)+m(I)>~l/a if follows \nfrom (5.12) that we have the desired estimate for the term involving the remainder \nterm Yt.~. Since (ad X~)~Xz=Xr for some I' with I'>~I>J we have I'>~J', so the \ninductive hypothesis concerning (5.13) allows us to estimate the terms in the sum to \nthe extent that they are not taken care of by (5.12)."
+        },
+        {
+          "page": 22,
+          "role": "statement",
+          "start_line": 4,
+          "end_line": 4,
+          "start_offset": 181,
+          "end_offset": 239,
+          "text": "II e\" ~'u - u II < CtM(u) + II ~\" ~*8,u - S, ull. (5.11) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0028",
+      "label": "正则化逐级引入可微性",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "紧集局部",
+      "source_text": "LEMMA 5.2. For every J E ~' we have /or small t > 0 \n[I tl/aDt St yu H <~ CtM(u), (5.12) 1 \n5 Iltm\")X,S/ull <.CtM(u), (5.13) .1<~ IcY \nII [~x~, ~/] ull <~CtM(u). (5.14) 0 \n",
+      "source_page": 22,
+      "source_statement": "LEMMA 5.2. For every J E ~' we have /or small t > 0 \n[I tl/aDt St yu H <~ CtM(u), (5.12) 1 \n5 Iltm\")X,S/ull <.CtM(u), (5.13) .1<~ IcY \nII [~x~, ~/] ull <~CtM(u). (5.14) 0",
+      "canonical_statement": "LEMMA 5.2. For every J E ~' we have /or small t > 0 \n[I tl/aDt St yu H <~ CtM(u), (5.12) 1 \n5 Iltm\")X,S/ull <.CtM(u), (5.13) .1<~ IcY \nII [~x~, ~/] ull <~CtM(u). (5.14) 0",
+      "mathematical_statement": "LEMMA 5.2. For every J E ~' we have /or small t > 0 \n[I tl/aDt St yu H <~ CtM(u), (5.12) 1 \n5 Iltm\")X,S/ull <.CtM(u), (5.13) .1<~ IcY \nII [~x~, ~/] ull <~CtM(u). (5.14) 0",
+      "dependencies": [
+        "n0020",
+        "n0023",
+        "n0034"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用第5节的 𝒴、S_J、M(u) 及向量场记号；u∈C_c^∞(K)，t 充分小。",
+      "source_spans": [
+        {
+          "page": 22,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 30,
+          "start_offset": 806,
+          "end_offset": 2051,
+          "text": "Proof. For J= ~ the estimate (5.12) follows from (5.1)'. As a superposition of \ncompositions with C ~r maps, each factor in the operators S/ is uniformly bounded in \nthe H(s) norm for every s, so (5.12) is valid for all JEY'. For J= ~ the statement \n(5.13) is void and (5.14) is very much weaker than (5.5). When proving the lemma \nwe may therefore assume that it has already been proved for larger J and arbitrary \n~EC~(-1, 1). In the proof of (5.13) we must then distinguish, between two different \ncases: \n1 ~ I > J. Let J' be the smallest element in :~' larger than J; then I ~>J'. We \nshall use (5.3) with Y replaced by tmr and X replaced tm(~)X~. This allows us to \nlet X~ pass through the first regularizer and we obtain \n\f9 { } tm(z~ XzS/u = e~t'~J) xJ , ~<N (ad - \"t'tm(1) X1)\" t m(1) Y.,,,z,-,t'~l\" \"t~ ~/v ~ /\" .V . tNm(1)+m(1) yt. ~ S~'ut qJ('r) d~, \nwhere Yt.~ belongs to a bounded set when t-~O. If Nm(J)+m(I)>~l/a if follows \nfrom (5.12) that we have the desired estimate for the term involving the remainder \nterm Yt.~. Since (ad X~)~Xz=Xr for some I' with I'>~I>J we have I'>~J', so the \ninductive hypothesis concerning (5.13) allows us to estimate the terms in the sum to \nthe extent that they are not taken care of by (5.12)."
+        },
+        {
+          "page": 23,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 25,
+          "start_offset": 0,
+          "end_offset": 1392,
+          "text": "HYPOELLIPTIC SECOND ORDER DIFFERENTIAL EQUATIONS 169 \n2% I=J. With J' defined as above we have in view of (5.1) \n~Ttm(J)xj ,~y\" .. ctJ\" I Iltm(')x,s/ull ~c sup II- ~, ~-o, u \nThe proof of (5.10) applies without change to prove that the right-hand side can be \nbounded by CtM(u). \nIt remains to prove (5.14). We can write \nBy the inductive hypothesis concerning (5.14) it suffices to consider the second term. \nNow (5.3) gives \n[tm~Xt, q)t'~,J)xj]V= fe*t~(J)Xj( ~ (ad-~m(\")Xj)'tm, Xtv/v, +tNM(~+mJYt.,V ) q)('r)d'r d \\O<~<N \nwith Y~,~ as above in 1 ~ When ~40 we have (ad-Xj) ~X~=Xr for some I'E~' \nwith l'>~J' or else am(1)>~l, so we obtain (5.14) from the inductive hypotheses con- \ncerning (5.12) and (5.13). \nProo] o] (5,6). Our aim is to estimate the right-hand side of (5.11) so we in- \ntroduce for 0 ~< v ~<t ~ the function \nI(~) = II r - s,~ II. \nDifferentiation of /2 gives \nl('O t' ('0 = (e'X'XoStU, e'X\"S~u - Stu) \n= (dx'[Xo, St] u, e'zoS~u - u) + (dXoStXo u, e'X'Stu - Stu). \nUsing the Cauchy-Schwarz inequality and (5.14), we obtain \n/ (T) 1' (~) < Ot-~M (u) 1 (~) + (Xou, (dx'St) * (e'X*St u - Stu) ). (5.15) \nWe shall prove that the last expression can be estimated by CM(u) ~. Admitting this \nestimate for a moment, we obtain the integral inequality \n11' <- o + M M when 0 < T < t~; 1(0)= O. \nIf g=///Mt, this reduces to gg'<<.C(g+l)t -2, so \nf~g dg//(g+l)<~GN-2<~C when ~<t ~."
+        },
+        {
+          "page": 22,
+          "role": "statement",
+          "start_line": 10,
+          "end_line": 13,
+          "start_offset": 634,
+          "end_offset": 806,
+          "text": "LEMMA 5.2. For every J E ~' we have /or small t > 0 \n[I tl/aDt St yu H <~ CtM(u), (5.12) 1 \n5 Iltm\")X,S/ull <.CtM(u), (5.13) .1<~ IcY \nII [~x~, ~/] ull <~CtM(u). (5.14) 0 \n"
+        }
+      ]
+    },
+    {
+      "id": "n0031",
+      "label": "正则化后的范数估计",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Then we have Nt(Stu) <~CM(u). (5.17) \n",
+      "source_page": 24,
+      "source_statement": "Then we have Nt(Stu) <~CM(u). (5.17)",
+      "canonical_statement": "Then we have Nt(Stu) <~CM(u). (5.17)",
+      "mathematical_statement": "Then we have Nt(Stu) <~CM(u). (5.17)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第5节的正则化算子 \\(S_t\\) 及范数 \\(N_t,M\\)；结论对文中所考虑的 \\(u,t\\) 成立。",
+      "source_spans": [
+        {
+          "page": 24,
+          "role": "proof",
+          "start_line": 8,
+          "end_line": 9,
+          "start_offset": 301,
+          "end_offset": 466,
+          "text": "This follows immediately from Lemma 5.2 if we note that XjStu=S, Xsu+ [Xj, St] u \nand recall again that St has uniformly bounded norm in L ~. The norm N t is quite \n"
+        },
+        {
+          "page": 24,
+          "role": "statement",
+          "start_line": 7,
+          "end_line": 7,
+          "start_offset": 263,
+          "end_offset": 301,
+          "text": "Then we have Nt(Stu) <~CM(u). (5.17) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0032",
+      "label": "平移下的范数控制",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "N t (e ~XJ v) < CN t (v), 0 < ~ < t re(J), (5.18) \n",
+      "source_page": 24,
+      "source_statement": "N t (e ~XJ v) < CN t (v), 0 < ~ < t re(J), (5.18)",
+      "canonical_statement": "N t (e ~XJ v) < CN t (v), 0 < ~ < t re(J), (5.18)",
+      "mathematical_statement": "N t (e ~XJ v) < CN t (v), 0 < ~ < t re(J), (5.18)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用第5节的正则化、范数 \\(N_t\\)、多重指标与向量场流记号；条件为多重指标 \\(J\\) 含有 \\(0\\)。",
+      "source_spans": [
+        {
+          "page": 24,
+          "role": "proof",
+          "start_line": 13,
+          "end_line": 18,
+          "start_offset": 624,
+          "end_offset": 1000,
+          "text": "To prove (5118) we let Y=Xj, j=l ..... r, or Y=Xz where IEY, and note that \nY d xd S t U = e vxd (e- ad ~rXJ y) St U. \nNow II (ad zX,)~Yv l[ ~< II (ad tm(J'X,)krv II \nwhen 0 ~<z ~t re(J), so we obtain the desired bound for each term in the Taylor ex- \npansion of e-ad ~xj. The error term can be estimated by using the last sum in the de- \nfinition of hrt, so (5.18) follows. \n"
+        },
+        {
+          "page": 24,
+          "role": "statement",
+          "start_line": 11,
+          "end_line": 11,
+          "start_offset": 528,
+          "end_offset": 579,
+          "text": "N t (e ~XJ v) < CN t (v), 0 < ~ < t re(J), (5.18) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0033",
+      "label": "正则化函数的差分控制",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "IVt (e~X~ - Stu) ~ CM(u) when 0 ~< ~ ~< t 2. (5.19) \n",
+      "source_page": 24,
+      "source_statement": "IVt (e~X~ - Stu) ~ CM(u) when 0 ~< ~ ~< t 2. (5.19)",
+      "canonical_statement": "IVt (e~X~ - Stu) ~ CM(u) when 0 ~< ~ ~< t 2. (5.19)",
+      "mathematical_statement": "IVt (e~X~ - Stu) ~ CM(u) when 0 ~< ~ ~< t 2. (5.19)",
+      "dependencies": [
+        "n0031",
+        "n0032"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用第5节的正则化函数 \\(S_tu\\)、范数 \\(N_t\\) 及向量场平移记号。",
+      "source_spans": [
+        {
+          "page": 24,
+          "role": "proof",
+          "start_line": 19,
+          "end_line": 20,
+          "start_offset": 1000,
+          "end_offset": 1102,
+          "text": "In particular, we obtain from (5.17) and (5.18) \nIVt (e~X~ - Stu) ~ CM(u) when 0 ~< ~ ~< t 2. (5.19) \n"
+        },
+        {
+          "page": 24,
+          "role": "statement",
+          "start_line": 20,
+          "end_line": 20,
+          "start_offset": 1049,
+          "end_offset": 1102,
+          "text": "IVt (e~X~ - Stu) ~ CM(u) when 0 ~< ~ ~< t 2. (5.19) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0035",
+      "label": "由先验估计推出局部 Sobolev 正则性",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "局部开集",
+      "source_text": "PROPOSITIO~ 3.1. Assume that (3.5) is valid /or compact subsets K o[ t-l. Every \nve/2(gl) N s such that HIPvll['< ~ is then in H(~). \nWe recall that H(~) is the completion of Ca in the norm II II<~) but refer to [3, sec- \ntion 2.6] for further discussion of this space. \n",
+      "source_page": 7,
+      "source_statement": "PROPOSITIO~ 3.1. Assume that (3.5) is valid /or compact subsets K o[ t-l. Every \nve/2(gl) N s such that HIPvll['< ~ is then in H(~). \nWe recall that H(~) is the completion of Ca in the norm II II<~) but refer to [3, sec- \ntion 2.6] for further discussion of this space.",
+      "canonical_statement": "PROPOSITIO~ 3.1. Assume that (3.5) is valid /or compact subsets K o[ t-l. Every \nve/2(gl) N s such that HIPvll['< ~ is then in H(~). \nWe recall that H(~) is the completion of Ca in the norm II II<~) but refer to [3, sec- \ntion 2.6] for further discussion of this space.",
+      "mathematical_statement": "PROPOSITIO~ 3.1. Assume that (3.5) is valid /or compact subsets K o[ t-l. Every \nve/2(gl) N s such that HIPvll['< ~ is then in H(~). \nWe recall that H(~) is the completion of Ca in the norm II II<~) but refer to [3, sec- \ntion 2.6] for further discussion of this space.",
+      "dependencies": [
+        "n0008",
+        "n0009",
+        "n0010"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "在开集内考虑紧支集分布；H^(s) 按正文所述为以相应 Sobolev 范数完成得到的空间。命题假设为 (3.5) 对所考虑开集的紧子集成立，且分布的 P-像满足正文给定的 L² 对偶范数条件。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 18,
+          "end_line": 25,
+          "start_offset": 1138,
+          "end_offset": 1605,
+          "text": "First note that (3.5) is valid for all v E H(~) with compact support in gl. Indeed, \nwe can find a sequence vjeC~(K), where K is a compact neighborhood of supp v, \nsuch that D~vj-D%--~O, j-+~, when j<2. Hence HPvj-Pvll~O, which implies that \n[llPvj- PvH[' ~0. In particular, \nlim [11PvJlH' <<-I]1Pv [11', \nso it follows from (3.5) applied to vj that \nlim Ilvjil(,) <~ C(HviI + ][[Pvil[' ). \nHence (3.5) remains valid when v E H(2) and suppv is in the interior of K. \n"
+        },
+        {
+          "page": 8,
+          "role": "proof",
+          "start_line": 26,
+          "end_line": 28,
+          "start_offset": 1460,
+          "end_offset": 1641,
+          "text": "in view of 3 ~ . \nProo] o] Proposition 3.1. We recall that with the notations introduced above we \nhave to show that [][Pv~l[J' is bounded when ~-~0. In the neighborhood co of snppv"
+        },
+        {
+          "page": 9,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 20,
+          "start_offset": 55,
+          "end_offset": 1041,
+          "text": "we have (1 - (~eA) v~ = v. If we apply the operator P noting that [X~, A] = Xj[Xj, A S + \n[Xj, A] Xj = 2Xj[Xj, A] + [[Xj, A], Xj], it follows that in co \n(1 - (~2A) Pv~ = Pv + ~ Xj~Bjv~ + ~2Bov~, 1 \nwhere B0, ...,Br are second order operators with compact support. In view of 1 ~ it \nfollows that we have everywhere \nr \n(1 - ~A) Pv~ = Pv + ~ Xj~2Bjv~ + ~2Bov~ + h~, 1 \nwhere h~ vanishes in co~ supph~csuppZ and ]]h~]]~0 when (~0. Hence \nr \nPv~ = zl {(1 - ~5)-lPv + 5 (1 - ~A) -1xjo~Bjv~ + (1 - ~A) -1 ~Bovo + (1 - ~5) -l h~}, \n1 \nwhere Z1 is a function in C~(~) which is equal to 1 in suppX. Since v=)Cv, it fol- \nlows from 4 ~ that \n1[I g~ (1 - ~2A)-~Pv]][' < C mPv[]]'. \nThe last two terms are bounded in L ~ norm in view of 2 ~ and since \n(1 - ~2A)-1 Xj~2Bjvo = Xj (1 - ~A) -1 d~Bjva + [(1 - ~A) -1, Xs] ~B~ve, \nwe obtain using 3 ~ \nIll z~(1 - ~)-~ x,d~B, voll[ ' < c(l[ (1 - ~'A)-~:B, voi[ + II O~B,v~ 1[) < C' II ~:B,v~l[ < e\" Ilv[I. \nThis completes the proof of Proposition 3.1. \n"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 11,
+          "end_line": 14,
+          "start_offset": 635,
+          "end_offset": 906,
+          "text": "PROPOSITIO~ 3.1. Assume that (3.5) is valid /or compact subsets K o[ t-l. Every \nve/2(gl) N s such that HIPvll['< ~ is then in H(~). \nWe recall that H(~) is the completion of Ca in the norm II II<~) but refer to [3, sec- \ntion 2.6] for further discussion of this space. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0036",
+      "label": "由组合先验估计逐级提升局部正则性",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "局部开集",
+      "source_text": "PROPOSXTION 3.2. Assume that (3.5) is valid /or compact subsets K o/ ~. I[ \nueO'(~) and Pu=~\"r41~162 it /oUows that uq ~oo H(s+~)(~). The same is true /or open ! ~\" ~'~ (s) \nsubsets o/ ~, so in particular P is hypoelliptic. \nH~~ ~ for some t. Pro@ Since the statement is local we may assume that u fi <t) t , \n",
+      "source_page": 9,
+      "source_statement": "PROPOSXTION 3.2. Assume that (3.5) is valid /or compact subsets K o/ ~. I[ \nueO'(~) and Pu=~\"r41~162 it /oUows that uq ~oo H(s+~)(~). The same is true /or open ! ~\" ~'~ (s) \nsubsets o/ ~, so in particular P is hypoelliptic. \nH~~ ~ for some t. Pro@ Since the statement is local we may assume that u fi <t) t ,",
+      "canonical_statement": "PROPOSXTION 3.2. Assume that (3.5) is valid /or compact subsets K o/ ~. I[ \nueO'(~) and Pu=~\"r41~162 it /oUows that uq ~oo H(s+~)(~). The same is true /or open ! ~\" ~'~ (s) \nsubsets o/ ~, so in particular P is hypoelliptic. \nH~~ ~ for some t. Pro@ Since the statement is local we may assume that u fi <t) t ,",
+      "mathematical_statement": "PROPOSXTION 3.2. Assume that (3.5) is valid /or compact subsets K o/ ~. I[ \nueO'(~) and Pu=~\"r41~162 it /oUows that uq ~oo H(s+~)(~). The same is true /or open ! ~\" ~'~ (s) \nsubsets o/ ~, so in particular P is hypoelliptic. \nH~~ ~ for some t. Pro@ Since the statement is local we may assume that u fi <t) t ,",
+      "dependencies": [
+        "n0035",
+        "n0008"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "在正文的局部开集中，P 为所研究的微分算子，s 为 (3.5) 中的正则性阶数；结论为局部正则性。",
+      "source_spans": [
+        {
+          "page": 9,
+          "role": "proof",
+          "start_line": 24,
+          "end_line": 31,
+          "start_offset": 1266,
+          "end_offset": 1861,
+          "text": "H~~ ~ for some t. Pro@ Since the statement is local we may assume that u fi <t) t , \nIt suffices to show that t can be replaced by t+e if t<.s. Let E be a compactly \nsupported pseudo-differential operator in ~ with symbol e(~) = (1 +]~]~)t/~ (cf. [2]), and \nset v=ZEu where Z qC~(~). If we can show that v qH<~) for every Z we will have \nEueH(~),~~176 hence ue,=<t+~)~J~~ since E is elliptic. It is clear that v~L~(~)n ~'(g2), so in \nview of Proposition 3.1 it only remains to show that [[[Pv]]['< oo. To do so we note \nthat ZE/~L ~ since t <s, and form the difference \nPv - XE[ = (PZE - ZEP) u."
+        },
+        {
+          "page": 10,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 7,
+          "start_offset": 23,
+          "end_offset": 402,
+          "text": "As in the proof of Proposition 3.1 we have [X~, XE] = 2Xj[Xj, ZE] + [[Xr i~E], X s] so \nit follows that \nPY, E - ZEP = ~ Xj Qj + Qo, 1 \nwhere Qj=2[Xj, XE] for ?'= 1, ...,r and all Qj are compactly supported pseudo-dif- \nferential operators of order ~< t. Since Qr 2 and has compact support, it follows \nthat IIIPXE~-ZEPuIII'< ~, that is, IllPvlll'< ~. This completes the proof. \n"
+        },
+        {
+          "page": 9,
+          "role": "statement",
+          "start_line": 21,
+          "end_line": 24,
+          "start_offset": 1041,
+          "end_offset": 1351,
+          "text": "PROPOSXTION 3.2. Assume that (3.5) is valid /or compact subsets K o/ ~. I[ \nueO'(~) and Pu=~\"r41~162 it /oUows that uq ~oo H(s+~)(~). The same is true /or open ! ~\" ~'~ (s) \nsubsets o/ ~, so in particular P is hypoelliptic. \nH~~ ~ for some t. Pro@ Since the statement is local we may assume that u fi <t) t , \n"
+        }
+      ]
+    },
+    {
+      "id": "n0037",
+      "label": "特征点处主符号梯度非零排除亚椭圆性",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "局部开集",
+      "source_text": "T~EO~M 2.1. Let P(x, D) be a di//erential operator in ~ c R n with C ~r coe//icients, \nand let the principal symbol p(x, ~) be real. I/ /or some x E ~ one can lind a real ~ 0 \nsuch that \np(z,~)=O, but ~p(z,~) 4 =0 /or some i, \nit /ollows that P is not hypoeUiptic. \n(2.1) \n",
+      "source_page": 4,
+      "source_statement": "T~EO~M 2.1. Let P(x, D) be a di//erential operator in ~ c R n with C ~r coe//icients, \nand let the principal symbol p(x, ~) be real. I/ /or some x E ~ one can lind a real ~ 0 \nsuch that \np(z,~)=O, but ~p(z,~) 4 =0 /or some i, \nit /ollows that P is not hypoeUiptic. \n(2.1)",
+      "canonical_statement": "T~EO~M 2.1. Let P(x, D) be a di//erential operator in ~ c R n with C ~r coe//icients, \nand let the principal symbol p(x, ~) be real. I/ /or some x E ~ one can lind a real ~ 0 \nsuch that \np(z,~)=O, but ~p(z,~) 4 =0 /or some i, \nit /ollows that P is not hypoeUiptic. \n(2.1)",
+      "mathematical_statement": "T~EO~M 2.1. Let P(x, D) be a di//erential operator in ~ c R n with C ~r coe//icients, \nand let the principal symbol p(x, ~) be real. I/ /or some x E ~ one can lind a real ~ 0 \nsuch that \np(z,~)=O, but ~p(z,~) 4 =0 /or some i, \nit /ollows that P is not hypoeUiptic. \n(2.1)",
+      "dependencies": [
+        "n0041",
+        "n0042"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "算子在开集内具有 C^∞ 系数，主符号为实；结论针对正文所述开集上的 hypoellipticity。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "proof",
+          "start_line": 29,
+          "end_line": 35,
+          "start_offset": 1863,
+          "end_offset": 2272,
+          "text": "Proo]. We may assume that the point x in (2.1) is 0. The classical integration \ntheory for the characteristic equation (cf. [3, section 1.8] shows that there exists a real \nvalued function ~ in a neighborhood of 0 such that grad~(0)= ~ and p(x, grad ~0)=0. \nWe can replace ~ by such a neighborhood of 0, and shall then determine a /ormal \nsolution of the equation P(x, D)u=0 by setting \nu = ~ ujt -j e ~t~, \n0"
+        },
+        {
+          "page": 5,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 22,
+          "start_offset": 55,
+          "end_offset": 1162,
+          "text": "where ujEC~~ and t is a parameter. Now we have \nm \np(vd ~) = d~ ~ cjt ~, 0 \nwhere cm = vp(x, grad ~o) = 0 and c~-1 = ~ AjDjv + By with Aj = p(J)(x, grad ~o). Hence \nwe obtain \nPu = t m ~. ajt -j e its, \n0 \nwhere ao=O, al=~AjDj%§ a~=~A~Djuk_l+Buk-l+L~, 1 1 \nwhere Lk is a linear combination of u 0 .... , uk-~ and their derivatives. Since Aj are \nreal and not all 0 we can if t-I is conveniently chosen successively find solutions \nu0, ul .... of these equations with u0(0)= 1. \nIf the equation Pu = 0 were hypoelliptic we would have an a priori estimate \n]gradu(0)] ~< C{sup ]u I + ~ sup ID~Pu]}, ue C~r (2.2) I~K<N \nwhere ~ = (~1 ..... ~,) is a multiorder, [~I = ~t +... + ~,, and D ~ = ( - iS/Sxl)~... ( - iS/dx,,) ~. \nIndeed, the set of all continuous and bounded functions in ~ with D~Pu continuous \nand bounded in ~ for every ~ is then contained in C ~ so (2.2) follows from the closed \ngraph theorem. However, ff we apply (2.2) to \nk-I \nujt-~ e i~, 0 \nwhere N+m~<]c+1, it follows that the right-hand side of (2.2) is bounded when \nt-* + oo whereas the left-hand side is not. This proves the theorem. \n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 28,
+          "start_offset": 1590,
+          "end_offset": 1863,
+          "text": "T~EO~M 2.1. Let P(x, D) be a di//erential operator in ~ c R n with C ~r coe//icients, \nand let the principal symbol p(x, ~) be real. I/ /or some x E ~ one can lind a real ~ 0 \nsuch that \np(z,~)=O, but ~p(z,~) 4 =0 /or some i, \nit /ollows that P is not hypoeUiptic. \n(2.1) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0038",
+      "label": "正则化差分估计",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "紧集局部",
+      "source_text": "M(u) = Illulll + IlIXoulll' + ~ lulx,.s<,)+ lull. \nOur aim is to show that \nluIx,.\u000189 4OM(u), ueO~r (5.6)",
+      "source_page": 20,
+      "source_statement": "M(u) = Illulll + IlIXoulll' + ~ lulx,.s<,)+ lull. \nOur aim is to show that \nluIx,.\u000189 4OM(u), ueO~r (5.6)",
+      "canonical_statement": "M(u) = Illulll + IlIXoulll' + ~ lulx,.s<,)+ lull. \nOur aim is to show that \nluIx,.\u000189 4OM(u), ueO~r (5.6)",
+      "mathematical_statement": "M(u) = Illulll + IlIXoulll' + ~ lulx,.s<,)+ lull. \nOur aim is to show that \nluIx,.\u000189 4OM(u), ueO~r (5.6)",
+      "dependencies": [
+        "n0034",
+        "n0023",
+        "n0039",
+        "n0027"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用第5节的向量场、正则化算子、集合 \\(\\mathcal Y\\) 及量 \\(M(u)\\)；紧集局部估计。",
+      "source_spans": [
+        {
+          "page": 21,
+          "role": "proof",
+          "start_line": 17,
+          "end_line": 18,
+          "start_offset": 848,
+          "end_offset": 949,
+          "text": "Clearly Theorem 5.1 completes the proof of Theorem 1.1, so all that remains now \nis to prove (5.6). \n"
+        },
+        {
+          "page": 22,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 8,
+          "start_offset": 20,
+          "end_offset": 574,
+          "text": "e t, Xo u - u = e t' x, (u - St u) + e t\" Xo St u - S tu + S t u - u \nand that the norm of e t' x~ as an operator in L 2 is uniformly bounded, we conclude that \nII e\" ~'u - u II < CtM(u) + II ~\" ~*8,u - S, ull. (5.11) \nThe advantage of this is that the regularity built into Stu will make it possible to \nestimate the last term by applying the argument outlined at the beginning of the \nsection but which was then merely heuristic. We need the following lemma which \nshows how differentiability is successively introduced by the regularizations in S t. \n"
+        },
+        {
+          "page": 22,
+          "role": "proof",
+          "start_line": 10,
+          "end_line": 30,
+          "start_offset": 634,
+          "end_offset": 2051,
+          "text": "LEMMA 5.2. For every J E ~' we have /or small t > 0 \n[I tl/aDt St yu H <~ CtM(u), (5.12) 1 \n5 Iltm\")X,S/ull <.CtM(u), (5.13) .1<~ IcY \nII [~x~, ~/] ull <~CtM(u). (5.14) 0 \nProof. For J= ~ the estimate (5.12) follows from (5.1)'. As a superposition of \ncompositions with C ~r maps, each factor in the operators S/ is uniformly bounded in \nthe H(s) norm for every s, so (5.12) is valid for all JEY'. For J= ~ the statement \n(5.13) is void and (5.14) is very much weaker than (5.5). When proving the lemma \nwe may therefore assume that it has already been proved for larger J and arbitrary \n~EC~(-1, 1). In the proof of (5.13) we must then distinguish, between two different \ncases: \n1 ~ I > J. Let J' be the smallest element in :~' larger than J; then I ~>J'. We \nshall use (5.3) with Y replaced by tmr and X replaced tm(~)X~. This allows us to \nlet X~ pass through the first regularizer and we obtain \n\f9 { } tm(z~ XzS/u = e~t'~J) xJ , ~<N (ad - \"t'tm(1) X1)\" t m(1) Y.,,,z,-,t'~l\" \"t~ ~/v ~ /\" .V . tNm(1)+m(1) yt. ~ S~'ut qJ('r) d~, \nwhere Yt.~ belongs to a bounded set when t-~O. If Nm(J)+m(I)>~l/a if follows \nfrom (5.12) that we have the desired estimate for the term involving the remainder \nterm Yt.~. Since (ad X~)~Xz=Xr for some I' with I'>~I>J we have I'>~J', so the \ninductive hypothesis concerning (5.13) allows us to estimate the terms in the sum to \nthe extent that they are not taken care of by (5.12)."
+        },
+        {
+          "page": 23,
+          "role": "proof",
+          "start_line": 6,
+          "end_line": 25,
+          "start_offset": 280,
+          "end_offset": 1392,
+          "text": "It remains to prove (5.14). We can write \nBy the inductive hypothesis concerning (5.14) it suffices to consider the second term. \nNow (5.3) gives \n[tm~Xt, q)t'~,J)xj]V= fe*t~(J)Xj( ~ (ad-~m(\")Xj)'tm, Xtv/v, +tNM(~+mJYt.,V ) q)('r)d'r d \\O<~<N \nwith Y~,~ as above in 1 ~ When ~40 we have (ad-Xj) ~X~=Xr for some I'E~' \nwith l'>~J' or else am(1)>~l, so we obtain (5.14) from the inductive hypotheses con- \ncerning (5.12) and (5.13). \nProo] o] (5,6). Our aim is to estimate the right-hand side of (5.11) so we in- \ntroduce for 0 ~< v ~<t ~ the function \nI(~) = II r - s,~ II. \nDifferentiation of /2 gives \nl('O t' ('0 = (e'X'XoStU, e'X\"S~u - Stu) \n= (dx'[Xo, St] u, e'zoS~u - u) + (dXoStXo u, e'X'Stu - Stu). \nUsing the Cauchy-Schwarz inequality and (5.14), we obtain \n/ (T) 1' (~) < Ot-~M (u) 1 (~) + (Xou, (dx'St) * (e'X*St u - Stu) ). (5.15) \nWe shall prove that the last expression can be estimated by CM(u) ~. Admitting this \nestimate for a moment, we obtain the integral inequality \n11' <- o + M M when 0 < T < t~; 1(0)= O. \nIf g=///Mt, this reduces to gg'<<.C(g+l)t -2, so \nf~g dg//(g+l)<~GN-2<~C when ~<t ~."
+        },
+        {
+          "page": 24,
+          "role": "proof",
+          "start_line": 4,
+          "end_line": 29,
+          "start_offset": 119,
+          "end_offset": 1782,
+          "text": "What remains is therefore to show that \nIII Stu)III < (5.16) \n=i Write Nt(v) IIX, vll + 2 Ilt' <')-lX,vll +tl/a-1 ~ liD, vii + IIvll. 1 le:1 1 \nThen we have Nt(Stu) <~CM(u). (5.17) \nThis follows immediately from Lemma 5.2 if we note that XjStu=S, Xsu+ [Xj, St] u \nand recall again that St has uniformly bounded norm in L ~. The norm N t is quite \nwell behaved under translations; indeed, we shall prove that \nN t (e ~XJ v) < CN t (v), 0 < ~ < t re(J), (5.18) \nprovided that the multi-index J contains 0. \nTo prove (5118) we let Y=Xj, j=l ..... r, or Y=Xz where IEY, and note that \nY d xd S t U = e vxd (e- ad ~rXJ y) St U. \nNow II (ad zX,)~Yv l[ ~< II (ad tm(J'X,)krv II \nwhen 0 ~<z ~t re(J), so we obtain the desired bound for each term in the Taylor ex- \npansion of e-ad ~xj. The error term can be estimated by using the last sum in the de- \nfinition of hrt, so (5.18) follows. \nIn particular, we obtain from (5.17) and (5.18) \nIVt (e~X~ - Stu) ~ CM(u) when 0 ~< ~ ~< t 2. (5.19) \nNow the adjoint of a translation e r is equal to Jre -r where for Y in a suitable \nneighborhood of 0 the Jacobian Jr has a uniform bound together with as many \nderivatives as we wish. In view of (5.18) it follows that the adjoint of e ~x* for \n0 ~<r ~<t 2 and of e ~Xz for 0 ~<T ~<t ~(z),IE Y, are uniformly bounded with respect to the \nnorms /Vt, as is the adjoint of the operator qbtl/~. Since (e~X~ * for 0~<~<t 2 is a \nsuperposition with finite total mass of operators which have uniformly bounded norm \nwith respect to Nt, it follows from (5.19) that \nNt((dx'St) * (d'r*Stu - Stu)) < CM(u), \nand this implies (5.16). Thus we have completed the proof of (5.6) and so we have \n"
+        },
+        {
+          "page": 20,
+          "role": "statement",
+          "start_line": 27,
+          "end_line": 29,
+          "start_offset": 1568,
+          "end_offset": 1673,
+          "text": "M(u) = Illulll + IlIXoulll' + ~ lulx,.s<,)+ lull. \nOur aim is to show that \nluIx,.\u000189 4OM(u), ueO~r (5.6)"
+        }
+      ]
+    },
+    {
+      "id": "n0034",
+      "label": "正则化与向量场的交换子公式",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "正则化局部计算",
+      "source_text": "We shall later have to consider the commutator of qx with operators YET(E2), so \nwe note the formulas \nYq~xU = [ d x (e -~ ad x y) u~(r) dr, (5.3) d",
+      "source_page": 19,
+      "source_statement": "We shall later have to consider the commutator of qx with operators YET(E2), so \nwe note the formulas \nYq~xU = [ d x (e -~ ad x y) u~(r) dr, (5.3) d\n166 LARS HSRM~DER \n xYu = f ad x y) (5.4) \nEach term in the Taylor expansion of e ~aa x will thus give an analogous expression \nwith a smoothing operator defined by some other function and acting on the other \nside of another differential operator.",
+      "canonical_statement": "We shall later have to consider the commutator of qx with operators YET(E2), so \nwe note the formulas \nYq~xU = [ d x (e -~ ad x y) u~(r) dr, (5.3) d\n166 LARS HSRM~DER \n xYu = f ad x y) (5.4) \nEach term in the Taylor expansion of e ~aa x will thus give an analogous expression \nwith a smoothing operator defined by some other function and acting on the other \nside of another differential operator.",
+      "mathematical_statement": "We shall later have to consider the commutator of qx with operators YET(E2), so \nwe note the formulas \nYq~xU = [ d x (e -~ ad x y) u~(r) dr, (5.3) d\n166 LARS HSRM~DER \n xYu = f ad x y) (5.4) \nEach term in the Taylor expansion of e ~aa x will thus give an analogous expression \nwith a smoothing operator defined by some other function and acting on the other \nside of another differential operator.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿向量场 X 的正则化算子 q_X；Y 为微分向量场，流与参数取正文所述范围。",
+      "source_spans": [
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 29,
+          "end_line": 31,
+          "start_offset": 1704,
+          "end_offset": 1852,
+          "text": "We shall later have to consider the commutator of qx with operators YET(E2), so \nwe note the formulas \nYq~xU = [ d x (e -~ ad x y) u~(r) dr, (5.3) d"
+        },
+        {
+          "page": 20,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 5,
+          "start_offset": 0,
+          "end_offset": 250,
+          "text": "166 LARS HSRM~DER \n xYu = f ad x y) (5.4) \nEach term in the Taylor expansion of e ~aa x will thus give an analogous expression \nwith a smoothing operator defined by some other function and acting on the other \nside of another differential operator. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0039",
+      "label": "正则化函数的差分控制",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "紧集局部",
+      "source_text": "What remains is therefore to show that \nIII Stu)III < (5.16) \n=i Write Nt(v) IIX, vll + 2 Ilt' <')-lX,vll +tl/a-1 ~ liD, vii + IIvll. 1 le:1 1 \n",
+      "source_page": 24,
+      "source_statement": "What remains is therefore to show that \nIII Stu)III < (5.16) \n=i Write Nt(v) IIX, vll + 2 Ilt' <')-lX,vll +tl/a-1 ~ liD, vii + IIvll. 1 le:1 1",
+      "canonical_statement": "What remains is therefore to show that \nIII Stu)III < (5.16) \n=i Write Nt(v) IIX, vll + 2 Ilt' <')-lX,vll +tl/a-1 ~ liD, vii + IIvll. 1 le:1 1",
+      "mathematical_statement": "What remains is therefore to show that \nIII Stu)III < (5.16) \n=i Write Nt(v) IIX, vll + 2 Ilt' <')-lX,vll +tl/a-1 ~ liD, vii + IIvll. 1 le:1 1",
+      "dependencies": [
+        "n0033",
+        "n0040"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用第5节的 St、Nt、M(u) 记号及紧集局部设定。",
+      "source_spans": [
+        {
+          "page": 24,
+          "role": "proof",
+          "start_line": 7,
+          "end_line": 29,
+          "start_offset": 263,
+          "end_offset": 1782,
+          "text": "Then we have Nt(Stu) <~CM(u). (5.17) \nThis follows immediately from Lemma 5.2 if we note that XjStu=S, Xsu+ [Xj, St] u \nand recall again that St has uniformly bounded norm in L ~. The norm N t is quite \nwell behaved under translations; indeed, we shall prove that \nN t (e ~XJ v) < CN t (v), 0 < ~ < t re(J), (5.18) \nprovided that the multi-index J contains 0. \nTo prove (5118) we let Y=Xj, j=l ..... r, or Y=Xz where IEY, and note that \nY d xd S t U = e vxd (e- ad ~rXJ y) St U. \nNow II (ad zX,)~Yv l[ ~< II (ad tm(J'X,)krv II \nwhen 0 ~<z ~t re(J), so we obtain the desired bound for each term in the Taylor ex- \npansion of e-ad ~xj. The error term can be estimated by using the last sum in the de- \nfinition of hrt, so (5.18) follows. \nIn particular, we obtain from (5.17) and (5.18) \nIVt (e~X~ - Stu) ~ CM(u) when 0 ~< ~ ~< t 2. (5.19) \nNow the adjoint of a translation e r is equal to Jre -r where for Y in a suitable \nneighborhood of 0 the Jacobian Jr has a uniform bound together with as many \nderivatives as we wish. In view of (5.18) it follows that the adjoint of e ~x* for \n0 ~<r ~<t 2 and of e ~Xz for 0 ~<T ~<t ~(z),IE Y, are uniformly bounded with respect to the \nnorms /Vt, as is the adjoint of the operator qbtl/~. Since (e~X~ * for 0~<~<t 2 is a \nsuperposition with finite total mass of operators which have uniformly bounded norm \nwith respect to Nt, it follows from (5.19) that \nNt((dx'St) * (d'r*Stu - Stu)) < CM(u), \nand this implies (5.16). Thus we have completed the proof of (5.6) and so we have \n"
+        },
+        {
+          "page": 24,
+          "role": "statement",
+          "start_line": 4,
+          "end_line": 6,
+          "start_offset": 119,
+          "end_offset": 263,
+          "text": "What remains is therefore to show that \nIII Stu)III < (5.16) \n=i Write Nt(v) IIX, vll + 2 Ilt' <')-lX,vll +tl/a-1 ~ liD, vii + IIvll. 1 le:1 1 \n"
+        }
+      ]
+    },
+    {
+      "id": "n0040",
+      "label": "平移对正则化范数的控制",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "well behaved under translations; indeed, we shall prove that \nN t (e ~XJ v) < CN t (v), 0 < ~ < t re(J), (5.18) \nprovided that the multi-index J contains 0. \nTo prove (5118) we let Y=Xj, j=l ..... r, or Y=Xz where IEY, and note that \nY d xd S t U = e vxd (e- ad ~rXJ y) St U. \nNow II (ad zX,)~Yv l[ ~< II (ad tm(J'X,)krv II \nwhen 0 ~<z ~t re(J), so we obtain the desired bound for each term in the Taylor ex- \npansion of e-ad ~xj. The error term can be estimated by using the last sum in the de- \nfinition of hrt, so (5.18) follows. \n",
+      "source_page": 24,
+      "source_statement": "well behaved under translations; indeed, we shall prove that \nN t (e ~XJ v) < CN t (v), 0 < ~ < t re(J), (5.18) \nprovided that the multi-index J contains 0. \nTo prove (5118) we let Y=Xj, j=l ..... r, or Y=Xz where IEY, and note that \nY d xd S t U = e vxd (e- ad ~rXJ y) St U. \nNow II (ad zX,)~Yv l[ ~< II (ad tm(J'X,)krv II \nwhen 0 ~<z ~t re(J), so we obtain the desired bound for each term in the Taylor ex- \npansion of e-ad ~xj. The error term can be estimated by using the last sum in the de- \nfinition of hrt, so (5.18) follows.",
+      "canonical_statement": "well behaved under translations; indeed, we shall prove that \nN t (e ~XJ v) < CN t (v), 0 < ~ < t re(J), (5.18) \nprovided that the multi-index J contains 0. \nTo prove (5118) we let Y=Xj, j=l ..... r, or Y=Xz where IEY, and note that \nY d xd S t U = e vxd (e- ad ~rXJ y) St U. \nNow II (ad zX,)~Yv l[ ~< II (ad tm(J'X,)krv II \nwhen 0 ~<z ~t re(J), so we obtain the desired bound for each term in the Taylor ex- \npansion of e-ad ~xj. The error term can be estimated by using the last sum in the de- \nfinition of hrt, so (5.18) follows.",
+      "mathematical_statement": "well behaved under translations; indeed, we shall prove that \nN t (e ~XJ v) < CN t (v), 0 < ~ < t re(J), (5.18) \nprovided that the multi-index J contains 0. \nTo prove (5118) we let Y=Xj, j=l ..... r, or Y=Xz where IEY, and note that \nY d xd S t U = e vxd (e- ad ~rXJ y) St U. \nNow II (ad zX,)~Yv l[ ~< II (ad tm(J'X,)krv II \nwhen 0 ~<z ~t re(J), so we obtain the desired bound for each term in the Taylor ex- \npansion of e-ad ~xj. The error term can be estimated by using the last sum in the de- \nfinition of hrt, so (5.18) follows.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用第5节的向量场、平移算子及正则化范数 N_t；多重指标 J 含 0，ε 的范围如式(5.18)。",
+      "source_spans": [
+        {
+          "page": 24,
+          "role": "proof",
+          "start_line": 13,
+          "end_line": 18,
+          "start_offset": 624,
+          "end_offset": 1000,
+          "text": "To prove (5118) we let Y=Xj, j=l ..... r, or Y=Xz where IEY, and note that \nY d xd S t U = e vxd (e- ad ~rXJ y) St U. \nNow II (ad zX,)~Yv l[ ~< II (ad tm(J'X,)krv II \nwhen 0 ~<z ~t re(J), so we obtain the desired bound for each term in the Taylor ex- \npansion of e-ad ~xj. The error term can be estimated by using the last sum in the de- \nfinition of hrt, so (5.18) follows. \n"
+        },
+        {
+          "page": 24,
+          "role": "statement",
+          "start_line": 10,
+          "end_line": 18,
+          "start_offset": 466,
+          "end_offset": 1000,
+          "text": "well behaved under translations; indeed, we shall prove that \nN t (e ~XJ v) < CN t (v), 0 < ~ < t re(J), (5.18) \nprovided that the multi-index J contains 0. \nTo prove (5118) we let Y=Xj, j=l ..... r, or Y=Xz where IEY, and note that \nY d xd S t U = e vxd (e- ad ~rXJ y) St U. \nNow II (ad zX,)~Yv l[ ~< II (ad tm(J'X,)krv II \nwhen 0 ~<z ~t re(J), so we obtain the desired bound for each term in the Taylor ex- \npansion of e-ad ~xj. The error term can be estimated by using the last sum in the de- \nfinition of hrt, so (5.18) follows. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0041",
+      "label": "实特征相位上的形式解构造",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理2.1简单特征点的局部邻域",
+      "source_text": "where ujEC~~ and t is a parameter. Now we have \nm \np(vd ~) = d~ ~ cjt ~, 0 \nwhere cm = vp(x, grad ~o) = 0 and c~-1 = ~ AjDjv + By with Aj = p(J)(x, grad ~o). Hence \nwe obtain \nPu = t m ~. ajt -j e its, \n0 \nwhere ao=O, al=~AjDj%§ a~=~A~Djuk_l+Buk-l+L~, 1 1 \nwhere Lk is a linear combination of u 0 .... , uk-~ and their derivatives. Since Aj are \nreal and not all 0 we can if t-I is conveniently chosen successively find solutions \nu0, ul .... of these equations with u0(0)= 1. \n",
+      "source_page": 5,
+      "source_statement": "T~EO~M 2.1. Let P(x, D) be a di//erential operator in ~ c R n with C ~r coe//icients, \nand let the principal symbol p(x, ~) be real. I/ /or some x E ~ one can lind a real ~ 0 \nsuch that \np(z,~)=O, but ~p(z,~) 4 =0 /or some i, \nit /ollows that P is not hypoeUiptic. \n(2.1) \nProo]. We may assume that the point x in (2.1) is 0. The classical integration \ntheory for the characteristic equation (cf. [3, section 1.8] shows that there exists a real \nvalued function ~ in a neighborhood of 0 such that grad~(0)= ~ and p(x, grad ~0)=0. \nWe can replace ~ by such a neighborhood of 0, and shall then determine a /ormal \nsolution of the equation P(x, D)u=0 by setting \nu = ~ ujt -j e ~t~, \n0\nwhere ujEC~~ and t is a parameter. Now we have \nm \np(vd ~) = d~ ~ cjt ~, 0 \nwhere cm = vp(x, grad ~o) = 0 and c~-1 = ~ AjDjv + By with Aj = p(J)(x, grad ~o). Hence \nwe obtain \nPu = t m ~. ajt -j e its, \n0 \nwhere ao=O, al=~AjDj%§ a~=~A~Djuk_l+Buk-l+L~, 1 1 \nwhere Lk is a linear combination of u 0 .... , uk-~ and their derivatives. Since Aj are \nreal and not all 0 we can if t-I is conveniently chosen successively find solutions \nu0, ul .... of these equations with u0(0)= 1.",
+      "canonical_statement": "T~EO~M 2.1. Let P(x, D) be a di//erential operator in ~ c R n with C ~r coe//icients, \nand let the principal symbol p(x, ~) be real. I/ /or some x E ~ one can lind a real ~ 0 \nsuch that \np(z,~)=O, but ~p(z,~) 4 =0 /or some i, \nit /ollows that P is not hypoeUiptic. \n(2.1) \nProo]. We may assume that the point x in (2.1) is 0. The classical integration \ntheory for the characteristic equation (cf. [3, section 1.8] shows that there exists a real \nvalued function ~ in a neighborhood of 0 such that grad~(0)= ~ and p(x, grad ~0)=0. \nWe can replace ~ by such a neighborhood of 0, and shall then determine a /ormal \nsolution of the equation P(x, D)u=0 by setting \nu = ~ ujt -j e ~t~, \n0\nwhere ujEC~~ and t is a parameter. Now we have \nm \np(vd ~) = d~ ~ cjt ~, 0 \nwhere cm = vp(x, grad ~o) = 0 and c~-1 = ~ AjDjv + By with Aj = p(J)(x, grad ~o). Hence \nwe obtain \nPu = t m ~. ajt -j e its, \n0 \nwhere ao=O, al=~AjDj%§ a~=~A~Djuk_l+Buk-l+L~, 1 1 \nwhere Lk is a linear combination of u 0 .... , uk-~ and their derivatives. Since Aj are \nreal and not all 0 we can if t-I is conveniently chosen successively find solutions \nu0, ul .... of these equations with u0(0)= 1.",
+      "mathematical_statement": "T~EO~M 2.1. Let P(x, D) be a di//erential operator in ~ c R n with C ~r coe//icients, \nand let the principal symbol p(x, ~) be real. I/ /or some x E ~ one can lind a real ~ 0 \nsuch that \np(z,~)=O, but ~p(z,~) 4 =0 /or some i, \nit /ollows that P is not hypoeUiptic. \n(2.1) \nProo]. We may assume that the point x in (2.1) is 0. The classical integration \ntheory for the characteristic equation (cf. [3, section 1.8] shows that there exists a real \nvalued function ~ in a neighborhood of 0 such that grad~(0)= ~ and p(x, grad ~0)=0. \nWe can replace ~ by such a neighborhood of 0, and shall then determine a /ormal \nsolution of the equation P(x, D)u=0 by setting \nu = ~ ujt -j e ~t~, \n0\nwhere ujEC~~ and t is a parameter. Now we have \nm \np(vd ~) = d~ ~ cjt ~, 0 \nwhere cm = vp(x, grad ~o) = 0 and c~-1 = ~ AjDjv + By with Aj = p(J)(x, grad ~o). Hence \nwe obtain \nPu = t m ~. ajt -j e its, \n0 \nwhere ao=O, al=~AjDj%§ a~=~A~Djuk_l+Buk-l+L~, 1 1 \nwhere Lk is a linear combination of u 0 .... , uk-~ and their derivatives. Since Aj are \nreal and not all 0 we can if t-I is conveniently chosen successively find solutions \nu0, ul .... of these equations with u0(0)= 1.",
+      "dependencies": [
+        "n0043"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用定理2.1的光滑系数算子、实主符号及非零简单特征协向量；将特征点移到原点并缩小邻域。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "proof",
+          "start_line": 29,
+          "end_line": 35,
+          "start_offset": 1863,
+          "end_offset": 2272,
+          "text": "Proo]. We may assume that the point x in (2.1) is 0. The classical integration \ntheory for the characteristic equation (cf. [3, section 1.8] shows that there exists a real \nvalued function ~ in a neighborhood of 0 such that grad~(0)= ~ and p(x, grad ~0)=0. \nWe can replace ~ by such a neighborhood of 0, and shall then determine a /ormal \nsolution of the equation P(x, D)u=0 by setting \nu = ~ ujt -j e ~t~, \n0"
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 12,
+          "start_offset": 55,
+          "end_offset": 533,
+          "text": "where ujEC~~ and t is a parameter. Now we have \nm \np(vd ~) = d~ ~ cjt ~, 0 \nwhere cm = vp(x, grad ~o) = 0 and c~-1 = ~ AjDjv + By with Aj = p(J)(x, grad ~o). Hence \nwe obtain \nPu = t m ~. ajt -j e its, \n0 \nwhere ao=O, al=~AjDj%§ a~=~A~Djuk_l+Buk-l+L~, 1 1 \nwhere Lk is a linear combination of u 0 .... , uk-~ and their derivatives. Since Aj are \nreal and not all 0 we can if t-I is conveniently chosen successively find solutions \nu0, ul .... of these equations with u0(0)= 1. \n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 35,
+          "start_offset": 1590,
+          "end_offset": 2272,
+          "text": "T~EO~M 2.1. Let P(x, D) be a di//erential operator in ~ c R n with C ~r coe//icients, \nand let the principal symbol p(x, ~) be real. I/ /or some x E ~ one can lind a real ~ 0 \nsuch that \np(z,~)=O, but ~p(z,~) 4 =0 /or some i, \nit /ollows that P is not hypoeUiptic. \n(2.1) \nProo]. We may assume that the point x in (2.1) is 0. The classical integration \ntheory for the characteristic equation (cf. [3, section 1.8] shows that there exists a real \nvalued function ~ in a neighborhood of 0 such that grad~(0)= ~ and p(x, grad ~0)=0. \nWe can replace ~ by such a neighborhood of 0, and shall then determine a /ormal \nsolution of the equation P(x, D)u=0 by setting \nu = ~ ujt -j e ~t~, \n0"
+        }
+      ]
+    },
+    {
+      "id": "n0042",
+      "label": "特征相位上的形式解递推",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "局部开集",
+      "source_text": "If the equation Pu = 0 were hypoelliptic we would have an a priori estimate \n]gradu(0)] ~< C{sup ]u I + ~ sup ID~Pu]}, ue C~r (2.2) I~K<N \nwhere ~ = (~1 ..... ~,) is a multiorder, [~I = ~t +... + ~,, and D ~ = ( - iS/Sxl)~... ( - iS/dx,,) ~. \nIndeed, the set of all continuous and bounded functions in ~ with D~Pu continuous \nand bounded in ~ for every ~ is then contained in C ~ so (2.2) follows from the closed \n",
+      "source_page": 5,
+      "source_statement": "If the equation Pu = 0 were hypoelliptic we would have an a priori estimate \n]gradu(0)] ~< C{sup ]u I + ~ sup ID~Pu]}, ue C~r (2.2) I~K<N \nwhere ~ = (~1 ..... ~,) is a multiorder, [~I = ~t +... + ~,, and D ~ = ( - iS/Sxl)~... ( - iS/dx,,) ~. \nIndeed, the set of all continuous and bounded functions in ~ with D~Pu continuous \nand bounded in ~ for every ~ is then contained in C ~ so (2.2) follows from the closed",
+      "canonical_statement": "If the equation Pu = 0 were hypoelliptic we would have an a priori estimate \n]gradu(0)] ~< C{sup ]u I + ~ sup ID~Pu]}, ue C~r (2.2) I~K<N \nwhere ~ = (~1 ..... ~,) is a multiorder, [~I = ~t +... + ~,, and D ~ = ( - iS/Sxl)~... ( - iS/dx,,) ~. \nIndeed, the set of all continuous and bounded functions in ~ with D~Pu continuous \nand bounded in ~ for every ~ is then contained in C ~ so (2.2) follows from the closed",
+      "mathematical_statement": "If the equation Pu = 0 were hypoelliptic we would have an a priori estimate \n]gradu(0)] ~< C{sup ]u I + ~ sup ID~Pu]}, ue C~r (2.2) I~K<N \nwhere ~ = (~1 ..... ~,) is a multiorder, [~I = ~t +... + ~,, and D ~ = ( - iS/Sxl)~... ( - iS/dx,,) ~. \nIndeed, the set of all continuous and bounded functions in ~ with D~Pu continuous \nand bounded in ~ for every ~ is then contained in C ~ so (2.2) follows from the closed",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "在特征点平移到原点后，取实相位满足 \\(p(x,\\nabla\\phi)=0\\)，并令 \\(u=\\sum_j u_jt^{-j}e^{it\\phi}\\)。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 13,
+          "end_line": 17,
+          "start_offset": 533,
+          "end_offset": 947,
+          "text": "If the equation Pu = 0 were hypoelliptic we would have an a priori estimate \n]gradu(0)] ~< C{sup ]u I + ~ sup ID~Pu]}, ue C~r (2.2) I~K<N \nwhere ~ = (~1 ..... ~,) is a multiorder, [~I = ~t +... + ~,, and D ~ = ( - iS/Sxl)~... ( - iS/dx,,) ~. \nIndeed, the set of all continuous and bounded functions in ~ with D~Pu continuous \nand bounded in ~ for every ~ is then contained in C ~ so (2.2) follows from the closed \n"
+        }
+      ]
+    },
+    {
+      "id": "n0043",
+      "label": "特征方程的局部积分理论",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "global",
+      "source_text": "Proo]. We may assume that the point x in (2.1) is 0. The classical integration \ntheory for the characteristic equation (cf. [3, section 1.8] shows that there exists a real \nvalued function ~ in a neighborhood of 0 such that grad~(0)= ~ and p(x, grad ~0)=0. \n",
+      "source_page": 4,
+      "source_statement": "Proo]. We may assume that the point x in (2.1) is 0. The classical integration \ntheory for the characteristic equation (cf. [3, section 1.8] shows that there exists a real \nvalued function ~ in a neighborhood of 0 such that grad~(0)= ~ and p(x, grad ~0)=0.",
+      "canonical_statement": "Proo]. We may assume that the point x in (2.1) is 0. The classical integration \ntheory for the characteristic equation (cf. [3, section 1.8] shows that there exists a real \nvalued function ~ in a neighborhood of 0 such that grad~(0)= ~ and p(x, grad ~0)=0.",
+      "mathematical_statement": "Proo]. We may assume that the point x in (2.1) is 0. The classical integration \ntheory for the characteristic equation (cf. [3, section 1.8] shows that there exists a real \nvalued function ~ in a neighborhood of 0 such that grad~(0)= ~ and p(x, grad ~0)=0.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 29,
+          "end_line": 31,
+          "start_offset": 1863,
+          "end_offset": 2121,
+          "text": "Proo]. We may assume that the point x in (2.1) is 0. The classical integration \ntheory for the characteristic equation (cf. [3, section 1.8] shows that there exists a real \nvalued function ~ in a neighborhood of 0 such that grad~(0)= ~ and p(x, grad ~0)=0. \n"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_n0003",
+      "inputs": [
+        "n0036",
+        "n0008"
+      ],
+      "outputs": [
+        "n0003"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0004",
+      "inputs": [
+        "n0037"
+      ],
+      "outputs": [
+        "n0004"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0005",
+      "inputs": [],
+      "outputs": [
+        "n0005"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0006",
+      "inputs": [
+        "n0005"
+      ],
+      "outputs": [
+        "n0006"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0007",
+      "inputs": [
+        "n0025",
+        "n0012"
+      ],
+      "outputs": [
+        "n0007"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0008",
+      "inputs": [
+        "n0006",
+        "n0007"
+      ],
+      "outputs": [
+        "n0008"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0009",
+      "inputs": [],
+      "outputs": [
+        "n0009"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 8
+    },
+    {
+      "id": "e_n0010",
+      "inputs": [
+        "n0009"
+      ],
+      "outputs": [
+        "n0010"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 8
+    },
+    {
+      "id": "e_n0012",
+      "inputs": [
+        "n0015",
+        "n0016"
+      ],
+      "outputs": [
+        "n0012"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 13
+    },
+    {
+      "id": "e_n0015",
+      "inputs": [],
+      "outputs": [
+        "n0015"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 11
+    },
+    {
+      "id": "e_n0016",
+      "inputs": [
+        "n0015"
+      ],
+      "outputs": [
+        "n0016"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 16
+    },
+    {
+      "id": "e_n0020",
+      "inputs": [
+        "n0038",
+        "n0034"
+      ],
+      "outputs": [
+        "n0020"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 19
+    },
+    {
+      "id": "e_n0023",
+      "inputs": [],
+      "outputs": [
+        "n0023"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 20
+    },
+    {
+      "id": "e_n0025",
+      "inputs": [
+        "n0012",
+        "n0028"
+      ],
+      "outputs": [
+        "n0025"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 21
+    },
+    {
+      "id": "e_n0027",
+      "inputs": [
+        "n0034"
+      ],
+      "outputs": [
+        "n0027"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 22
+    },
+    {
+      "id": "e_n0028",
+      "inputs": [
+        "n0020",
+        "n0023",
+        "n0034"
+      ],
+      "outputs": [
+        "n0028"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 22
+    },
+    {
+      "id": "e_n0031",
+      "inputs": [],
+      "outputs": [
+        "n0031"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 24
+    },
+    {
+      "id": "e_n0032",
+      "inputs": [],
+      "outputs": [
+        "n0032"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 24
+    },
+    {
+      "id": "e_n0033",
+      "inputs": [
+        "n0031",
+        "n0032"
+      ],
+      "outputs": [
+        "n0033"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 24
+    },
+    {
+      "id": "e_n0035",
+      "inputs": [
+        "n0008",
+        "n0009",
+        "n0010"
+      ],
+      "outputs": [
+        "n0035"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0036",
+      "inputs": [
+        "n0035",
+        "n0008"
+      ],
+      "outputs": [
+        "n0036"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 9
+    },
+    {
+      "id": "e_n0037",
+      "inputs": [
+        "n0041",
+        "n0042"
+      ],
+      "outputs": [
+        "n0037"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0038",
+      "inputs": [
+        "n0034",
+        "n0023",
+        "n0039",
+        "n0027"
+      ],
+      "outputs": [
+        "n0038"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 20
+    },
+    {
+      "id": "e_n0034",
+      "inputs": [],
+      "outputs": [
+        "n0034"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 19
+    },
+    {
+      "id": "e_n0039",
+      "inputs": [
+        "n0033",
+        "n0040"
+      ],
+      "outputs": [
+        "n0039"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 24
+    },
+    {
+      "id": "e_n0040",
+      "inputs": [],
+      "outputs": [
+        "n0040"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 24
+    },
+    {
+      "id": "e_n0041",
+      "inputs": [
+        "n0043"
+      ],
+      "outputs": [
+        "n0041"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0042",
+      "inputs": [],
+      "outputs": [
+        "n0042"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0043",
+      "inputs": [],
+      "outputs": [
+        "n0043"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 4
+    }
+  ]
+}

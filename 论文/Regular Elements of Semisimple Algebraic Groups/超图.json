@@ -1,0 +1,1997 @@
+{
+  "title": "Regular Elements of Semisimple Algebraic Groups",
+  "nodes": [
+    {
+      "id": "n0001",
+      "label": "固定点李代数维数估计",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局（§4设定）",
+      "source_text": "4.3. Lemma. — Let G be simply connected, otherwise as above. Let g be the Lie algebra of G.\nLet i be the subalgebra corresponding to T, and 3 the subalgebra of elements of t which vanish at all\nroots on T. Let w be as in 4. i. Let x be an element of the double coset Bcr^B, and let g^ denote the\nalgebra of fixed points of x acting on Q via the adjoint representation. Then dim g^ dim 3 + r.\n",
+      "source_page": 11,
+      "source_statement": "4.3. Lemma. — Let G be simply connected, otherwise as above. Let g be the Lie algebra of G.\nLet i be the subalgebra corresponding to T, and 3 the subalgebra of elements of t which vanish at all\nroots on T. Let w be as in 4. i. Let x be an element of the double coset Bcr^B, and let g^ denote the\nalgebra of fixed points of x acting on Q via the adjoint representation. Then dim g^ dim 3 + r.",
+      "canonical_statement": "4.3. Lemma. — Let G be simply connected, otherwise as above. Let g be the Lie algebra of G.\nLet i be the subalgebra corresponding to T, and 3 the subalgebra of elements of t which vanish at all\nroots on T. Let w be as in 4. i. Let x be an element of the double coset Bcr^B, and let g^ denote the\nalgebra of fixed points of x acting on Q via the adjoint representation. Then dim g^ dim 3 + r.",
+      "mathematical_statement": "4.3. Lemma. — Let G be simply connected, otherwise as above. Let g be the Lie algebra of G.\nLet i be the subalgebra corresponding to T, and 3 the subalgebra of elements of t which vanish at all\nroots on T. Let w be as in 4. i. Let x be an element of the double coset Bcr^B, and let g^ denote the\nalgebra of fixed points of x acting on Q via the adjoint representation. Then dim g^ dim 3 + r.",
+      "dependencies": [
+        "n0034",
+        "n0053"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用4.1的Weyl群元素、Borel子群和根排序；G假设单连通，g为李代数，t为极大环面对应子代数，z为根在T上全消失的t中元素组成的子代数。",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 27,
+          "end_line": 42,
+          "start_offset": 1911,
+          "end_offset": 3008,
+          "text": "We identify g with the tangent space to G at i. Then by 2.3 we have a direct sum\ndecomposition g == t + SKx^ in which Kx^ may be identified with the tangent space ofX^.a\nWe order the weights of the adjoint representation, that is, o and the roots, as in 4.1.\nBy replacing A: by a conjugate, we may assume x=ba^ (&eB).\n1) If D in g is a weight vector, then (i — x) x) == D — ca^ X) + terms (corresponding to weights)\nhigher than (that of) <^x) (^eK*). This follows from 7.15 d) below, which holds for any\nrational representation of G.\n2) If the root a is not maximal in its cycle under w, then (i —x)Q contains a vector of the\nform ^Xa+ higher terms (^eK*). If wa>a we apply i) with D=Xa, while if ^a<a\nwe use D^cr^'1^ instead.\n3) There exist r—dim 3 independent elements t,: oft such that for every i the space (i—x)Q\ncontains a vector of the form t^+ higher terms. Because of i), in which c= i if t) is in t,\nthis follows from:\n4) The kernel of i —a^ on t is 3. Because the adjoint action of cs^ on t stems from\nthe action of w on T by conjugation, we may write w in place of c^, on t. Assume\n290"
+        },
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 7,
+          "start_offset": 0,
+          "end_offset": 513,
+          "text": "REGULAR ELEMENTS OF SEMISIMPLE ALGEBRAIC GROUPS 59\n(i—w)to==o with to in t. Then (i—^)to==(i—w^...Wy) to. If we evaluate the\nleft side at the functions cog, . . ., <o^ of 2.6 or the right side at coi then by 2.6 we always\nget o, whence both sides are o. By an obvious induction we get that (i—w^)tQ=o\nfor all i, and on evaluation at c^, that to(<^)=to((i—^)c^)=o. Thus to is in 3.\nOne may reverse the steps to show that 3 is contained in the kernel of i —<y^,, whence 4).\nLemma 4.3 is a consequence of 2) and 3).\n"
+        },
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 26,
+          "start_offset": 1519,
+          "end_offset": 1911,
+          "text": "4.3. Lemma. — Let G be simply connected, otherwise as above. Let g be the Lie algebra of G.\nLet i be the subalgebra corresponding to T, and 3 the subalgebra of elements of t which vanish at all\nroots on T. Let w be as in 4. i. Let x be an element of the double coset Bcr^B, and let g^ denote the\nalgebra of fixed points of x acting on Q via the adjoint representation. Then dim g^ dim 3 + r.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0002",
+      "label": "正则类函数的生成定理",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局（§6）",
+      "source_text": "6.1. Theorem. — Let C[G] denote the algebra {over K) of regular class functions on G.\na) C[G] is freely generated as a vector space over K by the irreducible characters of G.\nb) If G is simply connected, G [G] is freely generated as a commutative algebra over K by\nthe fundamental characters /^ (i < i: _< r) of G.\n",
+      "source_page": 15,
+      "source_statement": "6.1. Theorem. — Let C[G] denote the algebra {over K) of regular class functions on G.\na) C[G] is freely generated as a vector space over K by the irreducible characters of G.\nb) If G is simply connected, G [G] is freely generated as a commutative algebra over K by\nthe fundamental characters /^ (i < i: _< r) of G.",
+      "canonical_statement": "6.1. Theorem. — Let C[G] denote the algebra {over K) of regular class functions on G.\na) C[G] is freely generated as a vector space over K by the irreducible characters of G.\nb) If G is simply connected, G [G] is freely generated as a commutative algebra over K by\nthe fundamental characters /^ (i < i: _< r) of G.",
+      "mathematical_statement": "6.1. Theorem. — Let C[G] denote the algebra {over K) of regular class functions on G.\na) C[G] is freely generated as a vector space over K by the irreducible characters of G.\nb) If G is simply connected, G [G] is freely generated as a commutative algebra over K by\nthe fundamental characters /^ (i < i: _< r) of G.",
+      "dependencies": [
+        "n0007",
+        "n0008"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "K上的半单代数群G；C[G]为G上的正则类函数代数。第二部分另假设G单连通。",
+      "source_spans": [
+        {
+          "page": 15,
+          "role": "proof",
+          "start_line": 23,
+          "end_line": 40,
+          "start_offset": 1599,
+          "end_offset": 2992,
+          "text": "Let C[T/W] denote the algebra of regular functions on T invariant under W.\nSince two elements of T are conjugate in G if and only if they are conjugate under W\n(this follows easily from 2.4), there is a natural map p from C[G] to C[T/W].\n6.2. Lemma. — The map (B is injective.\nFor iff in C [G] is such that (B/= o, then f= o on the set of semisimple elements,\na dense set in G by 2.14, e.g., whence f=o.\n6.3. Lemma. — If in 6.1 we replace G[G] by C[T/W] and the irreducible characters\nby their restrictions to T, the resulting statements are true.\nLet X, the character group of T, be endowed with a positive definite inner product\ninvariant under W, and let D consist of the elements 8 of X such that (8, o^) >_ o for all i.\nWe wish to be able to add characters as functions on T. Thus we switch to a multi-\nplicative notation for the group X. For each 8 in D we write sym 8 for the sum of the\ndistinct images of 8 under W. We write 8^< 83 if 8j-182 is a product of positive roots.\nNow the elements of X freely generate the vector space of regular functions on T [8,\np. 4-05, Th. 2], and each element of X is conjugate under W to a unique element\nofD [8, p. 14-11, Prop. 6]. Thus the functions sym8(8eD) freely generate C[T/WJ.\nNow there is a i — i correspondence between the elements of D and the irreducible\ncharacters of G, say 8<->/§, such that one has ^l^syn^+S^^syir^' (8'<8, ^(8')eK)8'\n"
+        },
+        {
+          "page": 16,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 10,
+          "start_offset": 51,
+          "end_offset": 681,
+          "text": "(see 7.15). Thus a) holds. Now ifG is simply connected, the characters c«^of2.6 form\na basis for D as a free commutative semigroup, and the corresponding irreducible\ncharacters on G are the 7,. If 8==^c^^^(^) is arbitrary in D, then on T we havei\n)C§= n^^+S^ (S')^ (S'O), whence by induction, the ^[rp generate the algebrai 8'\nC[T/W], Using the above order one sees that the only polynomial in the ^[rp which is o\nis o. Thus b) holds.\n6.4. Corollary. — The map (B is surjective. Hence it is an isomorphism.\nThe first statement follows from 6.3 a), the second from 6.2.\nTheorem 6. i is now an immediate consequence of 6.3 and 6.4.\n"
+        },
+        {
+          "page": 15,
+          "role": "statement",
+          "start_line": 19,
+          "end_line": 22,
+          "start_offset": 1284,
+          "end_offset": 1599,
+          "text": "6.1. Theorem. — Let C[G] denote the algebra {over K) of regular class functions on G.\na) C[G] is freely generated as a vector space over K by the irreducible characters of G.\nb) If G is simply connected, G [G] is freely generated as a commutative algebra over K by\nthe fundamental characters /^ (i < i: _< r) of G.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0019",
+      "label": "有理点半单共轭类代表定理",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局（§9）",
+      "source_text": "9.8. Theorem. — If G (with or without components of type A^ (n even)) is over k and\ncontains a Borel subgroup over k, the natural map from the set of semisimple elements over k to the\nset of semisimple classes over k is surjective. •\nObserve that this is Theorem i. 7 of the introduction. As is easily seen, we may\nassume either that no components of G are of type A^ (n even) or that all are. In the\nfirst case we replace N by J(N) and i .4 by 7.16 c) in the proof of 9.5, while in the second\ncase we use ^(N') and 9.7 d) instead.\n",
+      "source_page": 26,
+      "source_statement": "9.8. Theorem. — If G (with or without components of type A^ (n even)) is over k and\ncontains a Borel subgroup over k, the natural map from the set of semisimple elements over k to the\nset of semisimple classes over k is surjective. •\nObserve that this is Theorem i. 7 of the introduction. As is easily seen, we may\nassume either that no components of G are of type A^ (n even) or that all are. In the\nfirst case we replace N by J(N) and i .4 by 7.16 c) in the proof of 9.5, while in the second\ncase we use ^(N') and 9.7 d) instead.",
+      "canonical_statement": "9.8. Theorem. — If G (with or without components of type A^ (n even)) is over k and\ncontains a Borel subgroup over k, the natural map from the set of semisimple elements over k to the\nset of semisimple classes over k is surjective. •\nObserve that this is Theorem i. 7 of the introduction. As is easily seen, we may\nassume either that no components of G are of type A^ (n even) or that all are. In the\nfirst case we replace N by J(N) and i .4 by 7.16 c) in the proof of 9.5, while in the second\ncase we use ^(N') and 9.7 d) instead.",
+      "mathematical_statement": "9.8. Theorem. — If G (with or without components of type A^ (n even)) is over k and\ncontains a Borel subgroup over k, the natural map from the set of semisimple elements over k to the\nset of semisimple classes over k is surjective. •\nObserve that this is Theorem i. 7 of the introduction. As is easily seen, we may\nassume either that no components of G are of type A^ (n even) or that all are. In the\nfirst case we replace N by J(N) and i .4 by 7.16 c) in the proof of 9.5, while in the second\ncase we use ^(N') and 9.7 d) instead.",
+      "dependencies": [
+        "n0054"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "k为完美子域，K为其代数闭包；G为单连通半单群且定义在k上。",
+      "source_spans": [
+        {
+          "page": 26,
+          "role": "proof",
+          "start_line": 17,
+          "end_line": 25,
+          "start_offset": 1114,
+          "end_offset": 1704,
+          "text": "9. 7. Theorem. — Assume that G is over k, and contains a Borel subgroup over k. Assume\nthat every simple component of G is of type A^ (n even). Then there exists in G a set N' with\nthe following properties.\na) N' is a disjoint union of a finite number of closed irreducible subsets of G.\nb) N' is a cross-section of the fibres of p in 6.10.\nc) p maps each component of N' isomorphically onto a subvariety of V, and one component\nconsisting of regular elements onto a dense open subvariety of V.\nd) ^(N') is a cross-section of the semisimple classes of G.\ne) Each component of N' is over k.\n"
+        },
+        {
+          "page": 26,
+          "role": "proof",
+          "start_line": 31,
+          "end_line": 34,
+          "start_offset": 2043,
+          "end_offset": 2341,
+          "text": "Observe that this is Theorem i. 7 of the introduction. As is easily seen, we may\nassume either that no components of G are of type A^ (n even) or that all are. In the\nfirst case we replace N by J(N) and i .4 by 7.16 c) in the proof of 9.5, while in the second\ncase we use ^(N') and 9.7 d) instead.\n"
+        },
+        {
+          "page": 30,
+          "role": "proof",
+          "start_line": 34,
+          "end_line": 42,
+          "start_offset": 2048,
+          "end_offset": 2705,
+          "text": "Now we can prove 9.7 and 9.11. By 9.13 we have a), and by 9.19 we have b)\nand c), thus by b) also d). The argument using k^ and I\\ in the proof of 9.4 may be\nused to reduce the proof of e) to the case in which G consists of a single component.\nProceeding as in the proof of 9.4 we are reduced to proving that the part ofN\" and N\"'\ncorresponding to the indices m, m+i, and a can be constructed over k. Since a\nis over k, so are T^ and X^, and we can form X^ over k by 9.3. Finally, by\nHilbert's theorem [n, p. 159] and the A:i, I\\ reduction referred to above, we can\nchoose u^ and u^^.^ in 9. n so that the class of z^A+i in X^X^_^XJX^ is over k,\nwhence e).\n"
+        },
+        {
+          "page": 26,
+          "role": "statement",
+          "start_line": 28,
+          "end_line": 34,
+          "start_offset": 1809,
+          "end_offset": 2341,
+          "text": "9.8. Theorem. — If G (with or without components of type A^ (n even)) is over k and\ncontains a Borel subgroup over k, the natural map from the set of semisimple elements over k to the\nset of semisimple classes over k is surjective. •\nObserve that this is Theorem i. 7 of the introduction. As is easily seen, we may\nassume either that no components of G are of type A^ (n even) or that all are. In the\nfirst case we replace N by J(N) and i .4 by 7.16 c) in the proof of 9.5, while in the second\ncase we use ^(N') and 9.7 d) instead.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0034",
+      "label": "根的循环排序引理",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "§4设定",
+      "source_text": "4.1. Lemma. — Let the simple roots o^ be so labelled that the first q are mutually orthogonal\nas are the last r—q. Let w==w-^w^.. . Wy.\na) The roots are permuted by w in r cycles.\nThe space V can be reordered so that\nb) roots originally positive remain positive,\nand\nc) each cycle of roots under w contains exactly one relative maximum and one relative minimum.\n",
+      "source_page": 10,
+      "source_statement": "4.1. Lemma. — Let the simple roots o^ be so labelled that the first q are mutually orthogonal\nas are the last r—q. Let w==w-^w^.. . Wy.\na) The roots are permuted by w in r cycles.\nThe space V can be reordered so that\nb) roots originally positive remain positive,\nand\nc) each cycle of roots under w contains exactly one relative maximum and one relative minimum.",
+      "canonical_statement": "4.1. Lemma. — Let the simple roots o^ be so labelled that the first q are mutually orthogonal\nas are the last r—q. Let w==w-^w^.. . Wy.\na) The roots are permuted by w in r cycles.\nThe space V can be reordered so that\nb) roots originally positive remain positive,\nand\nc) each cycle of roots under w contains exactly one relative maximum and one relative minimum.",
+      "mathematical_statement": "4.1. Lemma. — Let the simple roots o^ be so labelled that the first q are mutually orthogonal\nas are the last r—q. Let w==w-^w^.. . Wy.\na) The roots are permuted by w in r cycles.\nThe space V can be reordered so that\nb) roots originally positive remain positive,\nand\nc) each cycle of roots under w contains exactly one relative maximum and one relative minimum.",
+      "dependencies": [
+        "n0040",
+        "n0032"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "半单群G、最大环面T及§2记号；V为秩r的实全序向量空间，扩张T的对偶及其给定序。简单根分为前q个两两正交、后r−q个两两正交；w为相应反射的乘积。",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 22,
+          "start_offset": 15,
+          "end_offset": 1519,
+          "text": "We observe that since the Dynkin graph has no circuits [9, p. 13-02] a labelling\nof the simple roots as above is always possible. In c) a root a is, for example, a\nmaximum in its cycle under w if a>woc and oL>w~loL for the order on V. The proof\nof 4. i depends on the following results proved in [16]. (These are not explicitly stated\nthere, but see 3.2, 3.6, the proof of 4.2, and 6.3.)\n4.2. Lemma. — In 4. i assume that S is indecomposable, that a positive definite inner\nproduct invariant under W is used in V, and that n denotes the order of w.\na) The roots of S are permuted by w in r cycles each of length n.\nIf dim 2> i, there exists a plane P in V such that\nb) P contains a vector v such that (v, oc)>o for every positive root a,\nand\nc) w fixes P and induces on P a rotation through the angle win.\nFor the proof of 4. i we may assume that S is indecomposable, and, omitting a\ntrivial case, that dim 2> i. We choose P and v as in 4.2. Let a' denote the orthogonal\nprojection on P of the root a. By 4.2 b) it is nonzero. Since by 4.2 c) the vectors\nuT'v (i <^ i<, n) form the vertices a regular polygon, it can be arranged, by a slight change\nin v, that for each a these vectors make distinct angles with a7. It is then clear that\nthere is one relative maximum and one relative minimum for the cycle of numbers\n{w~*v, a'). Since (w~'y, ^t)=(w~iv, a)==(^, w'a), we can achieve c) by reordering V\nso that vectors v' for which (v, v'}>o become positive. Then a) and b) also hold\nby 4.2 a) and 4.2 b).\n"
+        },
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 35,
+          "end_line": 41,
+          "start_offset": 2652,
+          "end_offset": 3014,
+          "text": "4.1. Lemma. — Let the simple roots o^ be so labelled that the first q are mutually orthogonal\nas are the last r—q. Let w==w-^w^.. . Wy.\na) The roots are permuted by w in r cycles.\nThe space V can be reordered so that\nb) roots originally positive remain positive,\nand\nc) each cycle of roots under w contains exactly one relative maximum and one relative minimum.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0040",
+      "label": "4.2：根系循环与不变平面",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "4.1的设定",
+      "source_text": "4.2. Lemma. — In 4. i assume that S is indecomposable, that a positive definite inner\nproduct invariant under W is used in V, and that n denotes the order of w.\na) The roots of S are permuted by w in r cycles each of length n.\nIf dim 2> i, there exists a plane P in V such that\nb) P contains a vector v such that (v, oc)>o for every positive root a,\nand\nc) w fixes P and induces on P a rotation through the angle win.\n",
+      "source_page": 11,
+      "source_statement": "4.2. Lemma. — In 4. i assume that S is indecomposable, that a positive definite inner\nproduct invariant under W is used in V, and that n denotes the order of w.\na) The roots of S are permuted by w in r cycles each of length n.\nIf dim 2> i, there exists a plane P in V such that\nb) P contains a vector v such that (v, oc)>o for every positive root a,\nand\nc) w fixes P and induces on P a rotation through the angle win.",
+      "canonical_statement": "4.2. Lemma. — In 4. i assume that S is indecomposable, that a positive definite inner\nproduct invariant under W is used in V, and that n denotes the order of w.\na) The roots of S are permuted by w in r cycles each of length n.\nIf dim 2> i, there exists a plane P in V such that\nb) P contains a vector v such that (v, oc)>o for every positive root a,\nand\nc) w fixes P and induces on P a rotation through the angle win.",
+      "mathematical_statement": "4.2. Lemma. — In 4. i assume that S is indecomposable, that a positive definite inner\nproduct invariant under W is used in V, and that n denotes the order of w.\na) The roots of S are permuted by w in r cycles each of length n.\nIf dim 2> i, there exists a plane P in V such that\nb) P contains a vector v such that (v, oc)>o for every positive root a,\nand\nc) w fixes P and induces on P a rotation through the angle win.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用4.1中的根系、W、V及w；要求根系不可约、内积W-不变且正定，n是w的阶。",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 22,
+          "start_offset": 821,
+          "end_offset": 1519,
+          "text": "For the proof of 4. i we may assume that S is indecomposable, and, omitting a\ntrivial case, that dim 2> i. We choose P and v as in 4.2. Let a' denote the orthogonal\nprojection on P of the root a. By 4.2 b) it is nonzero. Since by 4.2 c) the vectors\nuT'v (i <^ i<, n) form the vertices a regular polygon, it can be arranged, by a slight change\nin v, that for each a these vectors make distinct angles with a7. It is then clear that\nthere is one relative maximum and one relative minimum for the cycle of numbers\n{w~*v, a'). Since (w~'y, ^t)=(w~iv, a)==(^, w'a), we can achieve c) by reordering V\nso that vectors v' for which (v, v'}>o become positive. Then a) and b) also hold\nby 4.2 a) and 4.2 b).\n"
+        },
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 7,
+          "end_line": 13,
+          "start_offset": 403,
+          "end_offset": 821,
+          "text": "4.2. Lemma. — In 4. i assume that S is indecomposable, that a positive definite inner\nproduct invariant under W is used in V, and that n denotes the order of w.\na) The roots of S are permuted by w in r cycles each of length n.\nIf dim 2> i, there exists a plane P in V such that\nb) P contains a vector v such that (v, oc)>o for every positive root a,\nand\nc) w fixes P and induces on P a rotation through the angle win.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0053",
+      "label": "固定点李代数维数估计",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局（§4设定）",
+      "source_text": "2) If the root a is not maximal in its cycle under w, then (i —x)Q contains a vector of the\nform ^Xa+ higher terms (^eK*). If wa>a we apply i) with D=Xa, while if ^a<a\nwe use D^cr^'1^ instead.\n3) There exist r—dim 3 independent elements t,: oft such that for every i the space (i—x)Q\ncontains a vector of the form t^+ higher terms. Because of i), in which c= i if t) is in t,\nthis follows from:\n4) The kernel of i —a^ on t is 3. Because the adjoint action of cs^ on t stems from\nthe action of w on T by conjugation, we may write w in place of c^, on t. Assume\n290",
+      "source_page": 11,
+      "source_statement": "2) If the root a is not maximal in its cycle under w, then (i —x)Q contains a vector of the\nform ^Xa+ higher terms (^eK*). If wa>a we apply i) with D=Xa, while if ^a<a\nwe use D^cr^'1^ instead.\n3) There exist r—dim 3 independent elements t,: oft such that for every i the space (i—x)Q\ncontains a vector of the form t^+ higher terms. Because of i), in which c= i if t) is in t,\nthis follows from:\n4) The kernel of i —a^ on t is 3. Because the adjoint action of cs^ on t stems from\nthe action of w on T by conjugation, we may write w in place of c^, on t. Assume\n290\nREGULAR ELEMENTS OF SEMISIMPLE ALGEBRAIC GROUPS 59\n(i—w)to==o with to in t. Then (i—^)to==(i—w^...Wy) to. If we evaluate the\nleft side at the functions cog, . . ., <o^ of 2.6 or the right side at coi then by 2.6 we always\nget o, whence both sides are o. By an obvious induction we get that (i—w^)tQ=o\nfor all i, and on evaluation at c^, that to(<^)=to((i—^)c^)=o. Thus to is in 3.\nOne may reverse the steps to show that 3 is contained in the kernel of i —<y^,, whence 4).\nLemma 4.3 is a consequence of 2) and 3).",
+      "canonical_statement": "2) If the root a is not maximal in its cycle under w, then (i —x)Q contains a vector of the\nform ^Xa+ higher terms (^eK*). If wa>a we apply i) with D=Xa, while if ^a<a\nwe use D^cr^'1^ instead.\n3) There exist r—dim 3 independent elements t,: oft such that for every i the space (i—x)Q\ncontains a vector of the form t^+ higher terms. Because of i), in which c= i if t) is in t,\nthis follows from:\n4) The kernel of i —a^ on t is 3. Because the adjoint action of cs^ on t stems from\nthe action of w on T by conjugation, we may write w in place of c^, on t. Assume\n290\nREGULAR ELEMENTS OF SEMISIMPLE ALGEBRAIC GROUPS 59\n(i—w)to==o with to in t. Then (i—^)to==(i—w^...Wy) to. If we evaluate the\nleft side at the functions cog, . . ., <o^ of 2.6 or the right side at coi then by 2.6 we always\nget o, whence both sides are o. By an obvious induction we get that (i—w^)tQ=o\nfor all i, and on evaluation at c^, that to(<^)=to((i—^)c^)=o. Thus to is in 3.\nOne may reverse the steps to show that 3 is contained in the kernel of i —<y^,, whence 4).\nLemma 4.3 is a consequence of 2) and 3).",
+      "mathematical_statement": "2) If the root a is not maximal in its cycle under w, then (i —x)Q contains a vector of the\nform ^Xa+ higher terms (^eK*). If wa>a we apply i) with D=Xa, while if ^a<a\nwe use D^cr^'1^ instead.\n3) There exist r—dim 3 independent elements t,: oft such that for every i the space (i—x)Q\ncontains a vector of the form t^+ higher terms. Because of i), in which c= i if t) is in t,\nthis follows from:\n4) The kernel of i —a^ on t is 3. Because the adjoint action of cs^ on t stems from\nthe action of w on T by conjugation, we may write w in place of c^, on t. Assume\n290\nREGULAR ELEMENTS OF SEMISIMPLE ALGEBRAIC GROUPS 59\n(i—w)to==o with to in t. Then (i—^)to==(i—w^...Wy) to. If we evaluate the\nleft side at the functions cog, . . ., <o^ of 2.6 or the right side at coi then by 2.6 we always\nget o, whence both sides are o. By an obvious induction we get that (i—w^)tQ=o\nfor all i, and on evaluation at c^, that to(<^)=to((i—^)c^)=o. Thus to is in 3.\nOne may reverse the steps to show that 3 is contained in the kernel of i —<y^,, whence 4).\nLemma 4.3 is a consequence of 2) and 3).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 为单连通半单群，T 为极大环面，𝔱 为其对应李代数；𝔷 是 𝔱 中在 T 上所有根处取零的元素子代数，w 及根的排序取自 4.1，x∈Bσ^rB。",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 27,
+          "end_line": 42,
+          "start_offset": 1911,
+          "end_offset": 3008,
+          "text": "We identify g with the tangent space to G at i. Then by 2.3 we have a direct sum\ndecomposition g == t + SKx^ in which Kx^ may be identified with the tangent space ofX^.a\nWe order the weights of the adjoint representation, that is, o and the roots, as in 4.1.\nBy replacing A: by a conjugate, we may assume x=ba^ (&eB).\n1) If D in g is a weight vector, then (i — x) x) == D — ca^ X) + terms (corresponding to weights)\nhigher than (that of) <^x) (^eK*). This follows from 7.15 d) below, which holds for any\nrational representation of G.\n2) If the root a is not maximal in its cycle under w, then (i —x)Q contains a vector of the\nform ^Xa+ higher terms (^eK*). If wa>a we apply i) with D=Xa, while if ^a<a\nwe use D^cr^'1^ instead.\n3) There exist r—dim 3 independent elements t,: oft such that for every i the space (i—x)Q\ncontains a vector of the form t^+ higher terms. Because of i), in which c= i if t) is in t,\nthis follows from:\n4) The kernel of i —a^ on t is 3. Because the adjoint action of cs^ on t stems from\nthe action of w on T by conjugation, we may write w in place of c^, on t. Assume\n290"
+        },
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 7,
+          "start_offset": 51,
+          "end_offset": 513,
+          "text": "(i—w)to==o with to in t. Then (i—^)to==(i—w^...Wy) to. If we evaluate the\nleft side at the functions cog, . . ., <o^ of 2.6 or the right side at coi then by 2.6 we always\nget o, whence both sides are o. By an obvious induction we get that (i—w^)tQ=o\nfor all i, and on evaluation at c^, that to(<^)=to((i—^)c^)=o. Thus to is in 3.\nOne may reverse the steps to show that 3 is contained in the kernel of i —<y^,, whence 4).\nLemma 4.3 is a consequence of 2) and 3).\n"
+        },
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 34,
+          "end_line": 42,
+          "start_offset": 2445,
+          "end_offset": 3008,
+          "text": "2) If the root a is not maximal in its cycle under w, then (i —x)Q contains a vector of the\nform ^Xa+ higher terms (^eK*). If wa>a we apply i) with D=Xa, while if ^a<a\nwe use D^cr^'1^ instead.\n3) There exist r—dim 3 independent elements t,: oft such that for every i the space (i—x)Q\ncontains a vector of the form t^+ higher terms. Because of i), in which c= i if t) is in t,\nthis follows from:\n4) The kernel of i —a^ on t is 3. Because the adjoint action of cs^ on t stems from\nthe action of w on T by conjugation, we may write w in place of c^, on t. Assume\n290"
+        },
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 7,
+          "start_offset": 0,
+          "end_offset": 513,
+          "text": "REGULAR ELEMENTS OF SEMISIMPLE ALGEBRAIC GROUPS 59\n(i—w)to==o with to in t. Then (i—^)to==(i—w^...Wy) to. If we evaluate the\nleft side at the functions cog, . . ., <o^ of 2.6 or the right side at coi then by 2.6 we always\nget o, whence both sides are o. By an obvious induction we get that (i—w^)tQ=o\nfor all i, and on evaluation at c^, that to(<^)=to((i—^)c^)=o. Thus to is in 3.\nOne may reverse the steps to show that 3 is contained in the kernel of i —<y^,, whence 4).\nLemma 4.3 is a consequence of 2) and 3).\n"
+        }
+      ]
+    },
+    {
+      "id": "n0090",
+      "label": "正则幺幂元的存在性",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局（半单群 G）",
+      "source_text": "first. The following critical result is proved in § 4.\n3.1. Theorem. — There exists in G a regular unipotent element.\n",
+      "source_page": 7,
+      "source_statement": "first. The following critical result is proved in § 4.\n3.1. Theorem. — There exists in G a regular unipotent element.",
+      "canonical_statement": "first. The following critical result is proved in § 4.\n3.1. Theorem. — There exists in G a regular unipotent element.",
+      "mathematical_statement": "first. The following critical result is proved in § 4.\n3.1. Theorem. — There exists in G a regular unipotent element.",
+      "dependencies": [
+        "n0027"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第3、4节中 G 为半单代数群。",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 17,
+          "end_line": 17,
+          "start_offset": 1174,
+          "end_offset": 1223,
+          "text": "4.6. Theorem. — The element x 0/^4.5 is regular.\n"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 32,
+          "end_line": 33,
+          "start_offset": 2153,
+          "end_offset": 2271,
+          "text": "first. The following critical result is proved in § 4.\n3.1. Theorem. — There exists in G a regular unipotent element.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0027",
+      "label": "4.6：所构造的幺幂元正则",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "§4 的半单群 G",
+      "source_text": "4.6. Theorem. — The element x 0/^4.5 is regular.\n",
+      "source_page": 12,
+      "source_statement": "4.6. Theorem. — The element x 0/^4.5 is regular.",
+      "canonical_statement": "4.6. Theorem. — The element x 0/^4.5 is regular.",
+      "mathematical_statement": "4.6. Theorem. — The element x 0/^4.5 is regular.",
+      "dependencies": [
+        "n0001",
+        "n0029",
+        "n0030",
+        "n0031"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 为半单群；§4.1的根与 Weyl 群记号沿用；证明中可先取 G 单连通覆盖。x 是4.5构造的幺幂元。",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 18,
+          "end_line": 29,
+          "start_offset": 1223,
+          "end_offset": 2167,
+          "text": "By going to the simply connected covering group, we may assume that G is\nsimply connected. For any subalgebra a of 3 we write Op for the subalgebra of\nelements fixed by x. Let b and U denote the subalgebras corresponding to B and U.\nBy 4.3 and 4.5 we have dim ba;^ dim g^< dim 3 + r- An infinitesimal analogue of 2. i\nyields A:^)to=to+^to(a)Xa for all to in t and some c' in K, whence tg contains 3, and\ndim ba;>dim 3 + dim Up. Combined with the previous inequality this yields dim U^r,\nwhence dim Ug;_< r. From the form of x we see that B is the unique Borel subgroup\ncontaining x. Each element of G^ normalizes B, hence belongs to B by [8, p. 9-03,\nTh. i], or else by 2.4. Now if ut {teT, ueU) is in B^ then, working in B modulo the\ncommutator subgroup of U, and using the fact that each X^ component of x is different\nfrom i, we get a^)== i for all i, whence t is in the centre of G, a finite group. Hence\ndim Gp = dim Ua;_< r, as required.\n"
+        },
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 17,
+          "end_line": 17,
+          "start_offset": 1174,
+          "end_offset": 1223,
+          "text": "4.6. Theorem. — The element x 0/^4.5 is regular.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0054",
+      "label": "偶数指标 A 型的有理截面构造",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局（§9）",
+      "source_text": "9. 7. Theorem. — Assume that G is over k, and contains a Borel subgroup over k. Assume\nthat every simple component of G is of type A^ (n even). Then there exists in G a set N' with\nthe following properties.\na) N' is a disjoint union of a finite number of closed irreducible subsets of G.\nb) N' is a cross-section of the fibres of p in 6.10.\nc) p maps each component of N' isomorphically onto a subvariety of V, and one component\nconsisting of regular elements onto a dense open subvariety of V.\nd) ^(N') is a cross-section of the semisimple classes of G.\ne) Each component of N' is over k.\n",
+      "source_page": 26,
+      "source_statement": "9. 7. Theorem. — Assume that G is over k, and contains a Borel subgroup over k. Assume\nthat every simple component of G is of type A^ (n even). Then there exists in G a set N' with\nthe following properties.\na) N' is a disjoint union of a finite number of closed irreducible subsets of G.\nb) N' is a cross-section of the fibres of p in 6.10.\nc) p maps each component of N' isomorphically onto a subvariety of V, and one component\nconsisting of regular elements onto a dense open subvariety of V.\nd) ^(N') is a cross-section of the semisimple classes of G.\ne) Each component of N' is over k.",
+      "canonical_statement": "9. 7. Theorem. — Assume that G is over k, and contains a Borel subgroup over k. Assume\nthat every simple component of G is of type A^ (n even). Then there exists in G a set N' with\nthe following properties.\na) N' is a disjoint union of a finite number of closed irreducible subsets of G.\nb) N' is a cross-section of the fibres of p in 6.10.\nc) p maps each component of N' isomorphically onto a subvariety of V, and one component\nconsisting of regular elements onto a dense open subvariety of V.\nd) ^(N') is a cross-section of the semisimple classes of G.\ne) Each component of N' is over k.",
+      "mathematical_statement": "9. 7. Theorem. — Assume that G is over k, and contains a Borel subgroup over k. Assume\nthat every simple component of G is of type A^ (n even). Then there exists in G a set N' with\nthe following properties.\na) N' is a disjoint union of a finite number of closed irreducible subsets of G.\nb) N' is a cross-section of the fibres of p in 6.10.\nc) p maps each component of N' isomorphically onto a subvariety of V, and one component\nconsisting of regular elements onto a dense open subvariety of V.\nd) ^(N') is a cross-section of the semisimple classes of G.\ne) Each component of N' is over k.",
+      "dependencies": [
+        "n0003",
+        "n0004",
+        "n0005",
+        "n0002"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 定义在 k 上，含有定义在 k 上的 Borel 子群；每个简单分支均为偶数指标 A 型。N' 与 p、V 按 §6 和 §9 的记号。",
+      "source_spans": [
+        {
+          "page": 30,
+          "role": "proof",
+          "start_line": 34,
+          "end_line": 42,
+          "start_offset": 2048,
+          "end_offset": 2705,
+          "text": "Now we can prove 9.7 and 9.11. By 9.13 we have a), and by 9.19 we have b)\nand c), thus by b) also d). The argument using k^ and I\\ in the proof of 9.4 may be\nused to reduce the proof of e) to the case in which G consists of a single component.\nProceeding as in the proof of 9.4 we are reduced to proving that the part ofN\" and N\"'\ncorresponding to the indices m, m+i, and a can be constructed over k. Since a\nis over k, so are T^ and X^, and we can form X^ over k by 9.3. Finally, by\nHilbert's theorem [n, p. 159] and the A:i, I\\ reduction referred to above, we can\nchoose u^ and u^^.^ in 9. n so that the class of z^A+i in X^X^_^XJX^ is over k,\nwhence e).\n"
+        },
+        {
+          "page": 26,
+          "role": "statement",
+          "start_line": 17,
+          "end_line": 25,
+          "start_offset": 1114,
+          "end_offset": 1704,
+          "text": "9. 7. Theorem. — Assume that G is over k, and contains a Borel subgroup over k. Assume\nthat every simple component of G is of type A^ (n even). Then there exists in G a set N' with\nthe following properties.\na) N' is a disjoint union of a finite number of closed irreducible subsets of G.\nb) N' is a cross-section of the fibres of p in 6.10.\nc) p maps each component of N' isomorphically onto a subvariety of V, and one component\nconsisting of regular elements onto a dense open subvariety of V.\nd) ^(N') is a cross-section of the semisimple classes of G.\ne) Each component of N' is over k.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0003",
+      "label": "9.11 偶数指标 A 型截面构造定理",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局（§9，条件化的偶数指标 A 型构造）",
+      "source_text": "9.11. Theorem. — Let G be as in 9.7. IfG contains a single component, assume (in the\nabove notation) that the choices a^ and a^ are normalised to be in G, and G^ (2 4= 772, 772 + i) 3 that u^\nand u^^^ are elements of'X^ and X^i and different from i, that N\" (resp. N'7') is the product\nof X^ (resp. ^_^^X^TJ and II X^. (j=)= 772,772 + i), arid that N' is the union o/N\"\nand N\"'. If G is a product of several components, assume that N' is constructed as a product\naccordingly. Then one has a) to e) of 9.7.\n",
+      "source_page": 27,
+      "source_statement": "9.11. Theorem. — Let G be as in 9.7. IfG contains a single component, assume (in the\nabove notation) that the choices a^ and a^ are normalised to be in G, and G^ (2 4= 772, 772 + i) 3 that u^\nand u^^^ are elements of'X^ and X^i and different from i, that N\" (resp. N'7') is the product\nof X^ (resp. ^_^^X^TJ and II X^. (j=)= 772,772 + i), arid that N' is the union o/N\"\nand N\"'. If G is a product of several components, assume that N' is constructed as a product\naccordingly. Then one has a) to e) of 9.7.",
+      "canonical_statement": "9.11. Theorem. — Let G be as in 9.7. IfG contains a single component, assume (in the\nabove notation) that the choices a^ and a^ are normalised to be in G, and G^ (2 4= 772, 772 + i) 3 that u^\nand u^^^ are elements of'X^ and X^i and different from i, that N\" (resp. N'7') is the product\nof X^ (resp. ^_^^X^TJ and II X^. (j=)= 772,772 + i), arid that N' is the union o/N\"\nand N\"'. If G is a product of several components, assume that N' is constructed as a product\naccordingly. Then one has a) to e) of 9.7.",
+      "mathematical_statement": "9.11. Theorem. — Let G be as in 9.7. IfG contains a single component, assume (in the\nabove notation) that the choices a^ and a^ are normalised to be in G, and G^ (2 4= 772, 772 + i) 3 that u^\nand u^^^ are elements of'X^ and X^i and different from i, that N\" (resp. N'7') is the product\nof X^ (resp. ^_^^X^TJ and II X^. (j=)= 772,772 + i), arid that N' is the union o/N\"\nand N\"'. If G is a product of several components, assume that N' is constructed as a product\naccordingly. Then one has a) to e) of 9.7.",
+      "dependencies": [
+        "n0004",
+        "n0005"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 满足 9.7 的条件；单分支时还须满足定理所列的根、元素与 N''、N''' 构造条件，多分支时按分支作乘积。",
+      "source_spans": [
+        {
+          "page": 27,
+          "role": "proof",
+          "start_line": 27,
+          "end_line": 35,
+          "start_offset": 1864,
+          "end_offset": 2528,
+          "text": "It remains to construct the set N' of 9.7. If G is a group of type A^ [n even)\nin which T, etc. are given, the following notation is used. The simple roots are labelled\n04, ocg, ..., oc^ from one end of the Dynkin graph to the other (see [8, p. 19-03]). We\nwrite 72=2772, set a=a^+a^i, a root, let G^ denote the group of rank i generated\nby X^ and X_^, write T^ for TnG^, and a^ for an element normalizing T according\nto the reflection relative to a. The group of automorphisms of the system of\nsimple roots pairs a, with a^^i_^, which is orthogonal to a, unless 2=772. Hence\n(see the proof of 9.4) only the part of N corresponding to a^ and a^i need be\nmodified.\n"
+        },
+        {
+          "page": 28,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 20,
+          "start_offset": 51,
+          "end_offset": 1199,
+          "text": "We proceed to study N\" and N'\" as we did N in § 7. The following observation\nwill be useful.\n9.12. Lemma. — a) The sequence of roots S =={04, . . ., a^. ^ a, 0^25 • • -> ^m} y61^\na simple system of type A^_^.\nb) If G' is the corresponding semisimple subgroup of G, then N\" as constructed in G'\nfulfills the rules of construction of N in G.\nThe verification of a) is easy, while b) is obvious.\n9.13. Lemma. — The sets N\" and N\"' are closed and irreducible in G. The natural maps\nfrom the Cartesian products X^xIlX, and X^xT^xIIX, to N\" and N'\", respectively, are\ni j\nisomorphisms of varieties. In particular each element of'N\" or N\"' uniquely determines its components.\nThe assertions about N\" follow from 7.1 and 9.12. Those concerning N'\" are\nproved similarly.\n9.14. Lemma. — If u^ and u^^^ in 9.11 are replaced by alternates u^ and ^i,\nthen N'\" is replaced by a conjugate, under T.\nWe can find t in T to transform u^ and u^_^^ into u^ and <+i, and, because only\nthe values a^(f) and a^^) are relevant (see 2. i), so that also a^) == i if j4= w, m + i;\nwe are using the independence of the simple roots here. By conjugating N'\" by t,\nwe get 9.14.\n"
+        },
+        {
+          "page": 30,
+          "role": "proof",
+          "start_line": 34,
+          "end_line": 42,
+          "start_offset": 2048,
+          "end_offset": 2705,
+          "text": "Now we can prove 9.7 and 9.11. By 9.13 we have a), and by 9.19 we have b)\nand c), thus by b) also d). The argument using k^ and I\\ in the proof of 9.4 may be\nused to reduce the proof of e) to the case in which G consists of a single component.\nProceeding as in the proof of 9.4 we are reduced to proving that the part ofN\" and N\"'\ncorresponding to the indices m, m+i, and a can be constructed over k. Since a\nis over k, so are T^ and X^, and we can form X^ over k by 9.3. Finally, by\nHilbert's theorem [n, p. 159] and the A:i, I\\ reduction referred to above, we can\nchoose u^ and u^^.^ in 9. n so that the class of z^A+i in X^X^_^XJX^ is over k,\nwhence e).\n"
+        },
+        {
+          "page": 27,
+          "role": "statement",
+          "start_line": 36,
+          "end_line": 41,
+          "start_offset": 2528,
+          "end_offset": 3034,
+          "text": "9.11. Theorem. — Let G be as in 9.7. IfG contains a single component, assume (in the\nabove notation) that the choices a^ and a^ are normalised to be in G, and G^ (2 4= 772, 772 + i) 3 that u^\nand u^^^ are elements of'X^ and X^i and different from i, that N\" (resp. N'7') is the product\nof X^ (resp. ^_^^X^TJ and II X^. (j=)= 772,772 + i), arid that N' is the union o/N\"\nand N\"'. If G is a product of several components, assume that N' is constructed as a product\naccordingly. Then one has a) to e) of 9.7.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0004",
+      "label": "9.13 闭性、不可约性与分量唯一性",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局（§9 的构造）",
+      "source_text": "9.13. Lemma. — The sets N\" and N\"' are closed and irreducible in G. The natural maps\nfrom the Cartesian products X^xIlX, and X^xT^xIIX, to N\" and N'\", respectively, are\ni j\nisomorphisms of varieties. In particular each element of'N\" or N\"' uniquely determines its components.\n",
+      "source_page": 28,
+      "source_statement": "9.13. Lemma. — The sets N\" and N\"' are closed and irreducible in G. The natural maps\nfrom the Cartesian products X^xIlX, and X^xT^xIIX, to N\" and N'\", respectively, are\ni j\nisomorphisms of varieties. In particular each element of'N\" or N\"' uniquely determines its components.",
+      "canonical_statement": "9.13. Lemma. — The sets N\" and N\"' are closed and irreducible in G. The natural maps\nfrom the Cartesian products X^xIlX, and X^xT^xIIX, to N\" and N'\", respectively, are\ni j\nisomorphisms of varieties. In particular each element of'N\" or N\"' uniquely determines its components.",
+      "mathematical_statement": "9.13. Lemma. — The sets N\" and N\"' are closed and irreducible in G. The natural maps\nfrom the Cartesian products X^xIlX, and X^xT^xIIX, to N\" and N'\", respectively, are\ni j\nisomorphisms of varieties. In particular each element of'N\" or N\"' uniquely determines its components.",
+      "dependencies": [
+        "n0009",
+        "n0010"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "§9 中按 9.11 构造的 N''、N'''；其中 N'' 对应 9.12 所述子群 G' 中的构造。",
+      "source_spans": [
+        {
+          "page": 28,
+          "role": "proof",
+          "start_line": 13,
+          "end_line": 14,
+          "start_offset": 720,
+          "end_offset": 813,
+          "text": "The assertions about N\" follow from 7.1 and 9.12. Those concerning N'\" are\nproved similarly.\n"
+        },
+        {
+          "page": 28,
+          "role": "statement",
+          "start_line": 9,
+          "end_line": 12,
+          "start_offset": 444,
+          "end_offset": 720,
+          "text": "9.13. Lemma. — The sets N\" and N\"' are closed and irreducible in G. The natural maps\nfrom the Cartesian products X^xIlX, and X^xT^xIIX, to N\" and N'\", respectively, are\ni j\nisomorphisms of varieties. In particular each element of'N\" or N\"' uniquely determines its components.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0005",
+      "label": "9.19 截面子簇的同构与正则性",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局（§9 的构造）",
+      "source_text": "because ^ is not orthogonal to the i^ term of S.\nNow let x=yyY{y^=y^y be an element of N'\" with y^ in ^+i^X^<7^T^ andjy\n?\nin X^-(j=t=^, m+i).\n2) ^O^TO = ^co^a^o I! (TT^.TTj = ^^^ . TT^^^ .\nJ\n",
+      "source_page": 29,
+      "source_statement": "because ^ is not orthogonal to the i^ term of S.\nNow let x=yyY{y^=y^y be an element of N'\" with y^ in ^+i^X^<7^T^ andjy\n?\nin X^-(j=t=^, m+i).\n2) ^O^TO = ^co^a^o I! (TT^.TTj = ^^^ . TT^^^ .\nJ",
+      "canonical_statement": "because ^ is not orthogonal to the i^ term of S.\nNow let x=yyY{y^=y^y be an element of N'\" with y^ in ^+i^X^<7^T^ andjy\n?\nin X^-(j=t=^, m+i).\n2) ^O^TO = ^co^a^o I! (TT^.TTj = ^^^ . TT^^^ .\nJ",
+      "mathematical_statement": "because ^ is not orthogonal to the i^ term of S.\nNow let x=yyY{y^=y^y be an element of N'\" with y^ in ^+i^X^<7^T^ andjy\n?\nin X^-(j=t=^, m+i).\n2) ^O^TO = ^co^a^o I! (TT^.TTj = ^^^ . TT^^^ .\nJ",
+      "dependencies": [
+        "n0002"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用 6.10 中的 p、V 及相应子簇记号，并采用 9.12、7.1、9.15、9.16 所给的构造与坐标。",
+      "source_spans": [
+        {
+          "page": 30,
+          "role": "proof",
+          "start_line": 22,
+          "end_line": 30,
+          "start_offset": 1254,
+          "end_offset": 1947,
+          "text": "The functions ^ (^=1= m, m-\\-1) and ^ may be used as coordinates on N\" by 9.12\nand 7.1. So may the functions ^ (z=(= m), in terms of which the first set may be expressed\nby the recursive solution of a), b) and d) of 9.15. The latter functions are the images\nunder p of the canonical coordinates of V excluding the w^, which may be taken as\ncoordinates on V\". Thus p maps N\" isomorphically onto V\". The proof for N'\"\nand V\" is similar: first we normalize u^ and ^ +1 as in 9.16, which is permissible by 9.4,\nand then in 9.16 we solve in turn for 9^ (see 9.18),^ and y^a. The second isomorphism\nin a) implies that the differentials d^ are independent at all points ofN'\", whence 1.5\nimplies b).\n"
+        },
+        {
+          "page": 29,
+          "role": "statement",
+          "start_line": 16,
+          "end_line": 21,
+          "start_offset": 961,
+          "end_offset": 1152,
+          "text": "because ^ is not orthogonal to the i^ term of S.\nNow let x=yyY{y^=y^y be an element of N'\" with y^ in ^+i^X^<7^T^ andjy\n?\nin X^-(j=t=^, m+i).\n2) ^O^TO = ^co^a^o I! (TT^.TTj = ^^^ . TT^^^ .\nJ\n"
+        }
+      ]
+    },
+    {
+      "id": "n0006",
+      "label": "限制映射的单射性",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局（§6）",
+      "source_text": "6.2. Lemma. — The map (B is injective.\n",
+      "source_page": 15,
+      "source_statement": "6.2. Lemma. — The map (B is injective.",
+      "canonical_statement": "6.2. Lemma. — The map (B is injective.",
+      "mathematical_statement": "6.2. Lemma. — The map (B is injective.",
+      "dependencies": [
+        "n0016"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用6.1的正则类函数代数 C[G]、环面 T 及 Weyl 群 W；映射将类函数限制到 T/W。",
+      "source_spans": [
+        {
+          "page": 15,
+          "role": "proof",
+          "start_line": 26,
+          "end_line": 28,
+          "start_offset": 1837,
+          "end_offset": 2003,
+          "text": "6.2. Lemma. — The map (B is injective.\nFor iff in C [G] is such that (B/= o, then f= o on the set of semisimple elements,\na dense set in G by 2.14, e.g., whence f=o.\n"
+        },
+        {
+          "page": 15,
+          "role": "statement",
+          "start_line": 26,
+          "end_line": 26,
+          "start_offset": 1837,
+          "end_offset": 1876,
+          "text": "6.2. Lemma. — The map (B is injective.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0007",
+      "label": "限制到环面不变函数代数的对应结论",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局（§6）",
+      "source_text": "6.3. Lemma. — If in 6.1 we replace G[G] by C[T/W] and the irreducible characters\nby their restrictions to T, the resulting statements are true.\n",
+      "source_page": 15,
+      "source_statement": "6.3. Lemma. — If in 6.1 we replace G[G] by C[T/W] and the irreducible characters\nby their restrictions to T, the resulting statements are true.",
+      "canonical_statement": "6.3. Lemma. — If in 6.1 we replace G[G] by C[T/W] and the irreducible characters\nby their restrictions to T, the resulting statements are true.",
+      "mathematical_statement": "6.3. Lemma. — If in 6.1 we replace G[G] by C[T/W] and the irreducible characters\nby their restrictions to T, the resulting statements are true.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用 6.1 中的群、环面及特征；令 X 为 T 的特征群，D 为与所有简单根内积非负的元素，W 为 Weyl 群。",
+      "source_spans": [
+        {
+          "page": 15,
+          "role": "proof",
+          "start_line": 31,
+          "end_line": 40,
+          "start_offset": 2147,
+          "end_offset": 2992,
+          "text": "Let X, the character group of T, be endowed with a positive definite inner product\ninvariant under W, and let D consist of the elements 8 of X such that (8, o^) >_ o for all i.\nWe wish to be able to add characters as functions on T. Thus we switch to a multi-\nplicative notation for the group X. For each 8 in D we write sym 8 for the sum of the\ndistinct images of 8 under W. We write 8^< 83 if 8j-182 is a product of positive roots.\nNow the elements of X freely generate the vector space of regular functions on T [8,\np. 4-05, Th. 2], and each element of X is conjugate under W to a unique element\nofD [8, p. 14-11, Prop. 6]. Thus the functions sym8(8eD) freely generate C[T/WJ.\nNow there is a i — i correspondence between the elements of D and the irreducible\ncharacters of G, say 8<->/§, such that one has ^l^syn^+S^^syir^' (8'<8, ^(8')eK)8'\n"
+        },
+        {
+          "page": 16,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 10,
+          "start_offset": 51,
+          "end_offset": 681,
+          "text": "(see 7.15). Thus a) holds. Now ifG is simply connected, the characters c«^of2.6 form\na basis for D as a free commutative semigroup, and the corresponding irreducible\ncharacters on G are the 7,. If 8==^c^^^(^) is arbitrary in D, then on T we havei\n)C§= n^^+S^ (S')^ (S'O), whence by induction, the ^[rp generate the algebrai 8'\nC[T/W], Using the above order one sees that the only polynomial in the ^[rp which is o\nis o. Thus b) holds.\n6.4. Corollary. — The map (B is surjective. Hence it is an isomorphism.\nThe first statement follows from 6.3 a), the second from 6.2.\nTheorem 6. i is now an immediate consequence of 6.3 and 6.4.\n"
+        },
+        {
+          "page": 15,
+          "role": "statement",
+          "start_line": 29,
+          "end_line": 30,
+          "start_offset": 2003,
+          "end_offset": 2147,
+          "text": "6.3. Lemma. — If in 6.1 we replace G[G] by C[T/W] and the irreducible characters\nby their restrictions to T, the resulting statements are true.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0008",
+      "label": "不变函数限制映射的同构",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局（§6）",
+      "source_text": "6.4. Corollary. — The map (B is surjective. Hence it is an isomorphism.\n",
+      "source_page": 16,
+      "source_statement": "6.4. Corollary. — The map (B is surjective. Hence it is an isomorphism.",
+      "canonical_statement": "6.4. Corollary. — The map (B is surjective. Hence it is an isomorphism.",
+      "mathematical_statement": "6.4. Corollary. — The map (B is surjective. Hence it is an isomorphism.",
+      "dependencies": [
+        "n0007",
+        "n0006"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用§6中的半单群 \\(G\\)、环面 \\(T\\)、Weyl 群 \\(W\\)，以及正则类函数代数 \\(C[G]\\) 和 \\(C[T/W]\\)。",
+      "source_spans": [
+        {
+          "page": 16,
+          "role": "proof",
+          "start_line": 8,
+          "end_line": 10,
+          "start_offset": 486,
+          "end_offset": 681,
+          "text": "6.4. Corollary. — The map (B is surjective. Hence it is an isomorphism.\nThe first statement follows from 6.3 a), the second from 6.2.\nTheorem 6. i is now an immediate consequence of 6.3 and 6.4.\n"
+        },
+        {
+          "page": 16,
+          "role": "statement",
+          "start_line": 8,
+          "end_line": 8,
+          "start_offset": 486,
+          "end_offset": 558,
+          "text": "6.4. Corollary. — The map (B is surjective. Hence it is an isomorphism.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0009",
+      "label": "7.1：集合 N 的仿射空间结构",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局（§7）",
+      "source_text": "7.1. Theorem. — The set N of 1.4 is closed and irreducible in G. It is isomorphic\nas a variety to affine r-space V under the map (^) —Tl (^-(^)^). In particular, an element o/N\nuniquely determines its components in the product that defines N.\n",
+      "source_page": 19,
+      "source_statement": "7.1. Theorem. — The set N of 1.4 is closed and irreducible in G. It is isomorphic\nas a variety to affine r-space V under the map (^) —Tl (^-(^)^). In particular, an element o/N\nuniquely determines its components in the product that defines N.\nConsider now 7.1. By 2.2 b) the set X^<y^ is closed, irreducible, and isomorphic\nto V via the map {Ci)->Tlx^.{Ci)a^= II (^(^i^)^-) (^ fixed element ofK*), whence 7. i\nfollows.",
+      "canonical_statement": "7.1. Theorem. — The set N of 1.4 is closed and irreducible in G. It is isomorphic\nas a variety to affine r-space V under the map (^) —Tl (^-(^)^). In particular, an element o/N\nuniquely determines its components in the product that defines N.\nConsider now 7.1. By 2.2 b) the set X^<y^ is closed, irreducible, and isomorphic\nto V via the map {Ci)->Tlx^.{Ci)a^= II (^(^i^)^-) (^ fixed element ofK*), whence 7. i\nfollows.",
+      "mathematical_statement": "7.1. Theorem. — The set N of 1.4 is closed and irreducible in G. It is isomorphic\nas a variety to affine r-space V under the map (^) —Tl (^-(^)^). In particular, an element o/N\nuniquely determines its components in the product that defines N.\nConsider now 7.1. By 2.2 b) the set X^<y^ is closed, irreducible, and isomorphic\nto V via the map {Ci)->Tlx^.{Ci)a^= II (^(^i^)^-) (^ fixed element ofK*), whence 7. i\nfollows.",
+      "dependencies": [
+        "n0013",
+        "n0014"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "§7 的 G、N 等沿用 1.4 的设定；V 为仿射 r 维空间，映射为正文所述乘积映射。",
+      "source_spans": [
+        {
+          "page": 20,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 6,
+          "start_offset": 51,
+          "end_offset": 339,
+          "text": "The first part follows from a) and c) of 7.2, and the second from the equation\nX3^=cri. • •^•-iX^\".1!. • • °T1-\nConsider now 7.1. By 2.2 b) the set X^<y^ is closed, irreducible, and isomorphic\nto V via the map {Ci)->Tlx^.{Ci)a^= II (^(^i^)^-) (^ fixed element ofK*), whence 7. i\nfollows.\n"
+        },
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 26,
+          "end_line": 28,
+          "start_offset": 1797,
+          "end_offset": 2040,
+          "text": "7.1. Theorem. — The set N of 1.4 is closed and irreducible in G. It is isomorphic\nas a variety to affine r-space V under the map (^) —Tl (^-(^)^). In particular, an element o/N\nuniquely determines its components in the product that defines N.\n"
+        },
+        {
+          "page": 20,
+          "role": "statement",
+          "start_line": 4,
+          "end_line": 6,
+          "start_offset": 163,
+          "end_offset": 339,
+          "text": "Consider now 7.1. By 2.2 b) the set X^<y^ is closed, irreducible, and isomorphic\nto V via the map {Ci)->Tlx^.{Ci)a^= II (^(^i^)^-) (^ fixed element ofK*), whence 7. i\nfollows.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0010",
+      "label": "根系与构造的相容性",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局（§9 的构造）",
+      "source_text": "9.12. Lemma. — a) The sequence of roots S =={04, . . ., a^. ^ a, 0^25 • • -> ^m} y61^\na simple system of type A^_^.\nb) If G' is the corresponding semisimple subgroup of G, then N\" as constructed in G'\nfulfills the rules of construction of N in G.\nThe verification of a) is easy, while b) is obvious.\n",
+      "source_page": 28,
+      "source_statement": "9.12. Lemma. — a) The sequence of roots S =={04, . . ., a^. ^ a, 0^25 • • -> ^m} y61^\na simple system of type A^_^.\nb) If G' is the corresponding semisimple subgroup of G, then N\" as constructed in G'\nfulfills the rules of construction of N in G.\nThe verification of a) is easy, while b) is obvious.",
+      "canonical_statement": "9.12. Lemma. — a) The sequence of roots S =={04, . . ., a^. ^ a, 0^25 • • -> ^m} y61^\na simple system of type A^_^.\nb) If G' is the corresponding semisimple subgroup of G, then N\" as constructed in G'\nfulfills the rules of construction of N in G.\nThe verification of a) is easy, while b) is obvious.",
+      "mathematical_statement": "9.12. Lemma. — a) The sequence of roots S =={04, . . ., a^. ^ a, 0^25 • • -> ^m} y61^\na simple system of type A^_^.\nb) If G' is the corresponding semisimple subgroup of G, then N\" as constructed in G'\nfulfills the rules of construction of N in G.\nThe verification of a) is easy, while b) is obvious.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用 §9 对根、简单根系、对应半单子群 G' 及集合 N'' 的构造记号。",
+      "source_spans": [
+        {
+          "page": 28,
+          "role": "statement",
+          "start_line": 4,
+          "end_line": 8,
+          "start_offset": 144,
+          "end_offset": 444,
+          "text": "9.12. Lemma. — a) The sequence of roots S =={04, . . ., a^. ^ a, 0^25 • • -> ^m} y61^\na simple system of type A^_^.\nb) If G' is the corresponding semisimple subgroup of G, then N\" as constructed in G'\nfulfills the rules of construction of N in G.\nThe verification of a) is easy, while b) is obvious.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0012",
+      "label": "正根序列的性质",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局（§7）",
+      "source_text": "7.2. Lemma.—Let ^=w^w^. . . w^_^ {i^i^r) and w=w-^w^...w^\na) The roots (^. are positive, distinct and independent.\nb) They form the set of positive roots which become negative under w~1.\nc) The sum of two ^s is never a root.\n",
+      "source_page": 19,
+      "source_statement": "7.2. Lemma.—Let ^=w^w^. . . w^_^ {i^i^r) and w=w-^w^...w^\na) The roots (^. are positive, distinct and independent.\nb) They form the set of positive roots which become negative under w~1.\nc) The sum of two ^s is never a root.",
+      "canonical_statement": "7.2. Lemma.—Let ^=w^w^. . . w^_^ {i^i^r) and w=w-^w^...w^\na) The roots (^. are positive, distinct and independent.\nb) They form the set of positive roots which become negative under w~1.\nc) The sum of two ^s is never a root.",
+      "mathematical_statement": "7.2. Lemma.—Let ^=w^w^. . . w^_^ {i^i^r) and w=w-^w^...w^\na) The roots (^. are positive, distinct and independent.\nb) They form the set of positive roots which become negative under w~1.\nc) The sum of two ^s is never a root.",
+      "dependencies": [
+        "n0015"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "§7 中，根系及其正根、简单根和对应反射按正文既定记号给定；β_i 与 w 如 7.2 的陈述所定义。",
+      "source_spans": [
+        {
+          "page": 19,
+          "role": "proof",
+          "start_line": 33,
+          "end_line": 38,
+          "start_offset": 2265,
+          "end_offset": 2710,
+          "text": "Since [3, is a, increased by a combination of roots oLj(j<i), we have a). The\nroots w'1^^—w^Wy_^. . . ^4.1^ are all negative by a) applied with a^, . . ., a^ in\nplace of o^, . . ., a^. Since w~~1 is a product of r reflections corresponding to simple\nroots, no more than r positive roots can change sign under w -1 by [8, p. 14-04, Cor. 3],\nwhence b). If the sum of two (B's were a root, this root would be a (B by b), which is\nimpossible by a).\n"
+        },
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 29,
+          "end_line": 32,
+          "start_offset": 2040,
+          "end_offset": 2265,
+          "text": "7.2. Lemma.—Let ^=w^w^. . . w^_^ {i^i^r) and w=w-^w^...w^\na) The roots (^. are positive, distinct and independent.\nb) They form the set of positive roots which become negative under w~1.\nc) The sum of two ^s is never a root.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0013",
+      "label": "7.3 根子群乘积与集合 N 的分解",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "7.3. Lemma. — If (B^ and w are as in 7.2 the product IIXp. in U is direct, and if X^\ndenotes this product and ^u,= o-i^g . . . o-y., then N = X^CT^.\n",
+      "source_page": 19,
+      "source_statement": "7.3. Lemma. — If (B^ and w are as in 7.2 the product IIXp. in U is direct, and if X^\ndenotes this product and ^u,= o-i^g . . . o-y., then N = X^CT^.",
+      "canonical_statement": "7.3. Lemma. — If (B^ and w are as in 7.2 the product IIXp. in U is direct, and if X^\ndenotes this product and ^u,= o-i^g . . . o-y., then N = X^CT^.",
+      "mathematical_statement": "7.3. Lemma. — If (B^ and w are as in 7.2 the product IIXp. in U is direct, and if X^\ndenotes this product and ^u,= o-i^g . . . o-y., then N = X^CT^.",
+      "dependencies": [
+        "n0012"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用 7.2 的根序列、反射乘积 w、相应根子群 X_{βᵢ}，以及前文定义的 U、N 与 σᵢ。",
+      "source_spans": [
+        {
+          "page": 20,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 3,
+          "start_offset": 51,
+          "end_offset": 163,
+          "text": "The first part follows from a) and c) of 7.2, and the second from the equation\nX3^=cri. • •^•-iX^\".1!. • • °T1-\n"
+        },
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 39,
+          "end_line": 40,
+          "start_offset": 2710,
+          "end_offset": 2859,
+          "text": "7.3. Lemma. — If (B^ and w are as in 7.2 the product IIXp. in U is direct, and if X^\ndenotes this product and ^u,= o-i^g . . . o-y., then N = X^CT^.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0014",
+      "label": "乘积到幺幂群与 Borel 子群的自然同构",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "b) The natural maps from the Cartesian product FI X^ (fixed but arbitrary order of the\na>o\nfactors) to U and from T X U to B are isomorphisms of varieties.\nIn b) the X^ component of an element of U may change with the order, but not\nif a is simple.\n",
+      "source_page": 5,
+      "source_statement": "b) The natural maps from the Cartesian product FI X^ (fixed but arbitrary order of the\na>o\nfactors) to U and from T X U to B are isomorphisms of varieties.\nIn b) the X^ component of an element of U may change with the order, but not\nif a is simple.",
+      "canonical_statement": "b) The natural maps from the Cartesian product FI X^ (fixed but arbitrary order of the\na>o\nfactors) to U and from T X U to B are isomorphisms of varieties.\nIn b) the X^ component of an element of U may change with the order, but not\nif a is simple.",
+      "mathematical_statement": "b) The natural maps from the Cartesian product FI X^ (fixed but arbitrary order of the\na>o\nfactors) to U and from T X U to B are isomorphisms of varieties.\nIn b) the X^ component of an element of U may change with the order, but not\nif a is simple.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "\\(G\\) 为文中所设群，\\(T\\) 为极大环面，\\(U\\) 为相应最大幺幂子群，\\(B\\) 为由 \\(T\\) 与 \\(U\\) 生成的 Borel 子群；\\(X_\\alpha\\) 是正根方向的因子。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 29,
+          "end_line": 33,
+          "start_offset": 1950,
+          "end_offset": 2199,
+          "text": "b) The natural maps from the Cartesian product FI X^ (fixed but arbitrary order of the\na>o\nfactors) to U and from T X U to B are isomorphisms of varieties.\nIn b) the X^ component of an element of U may change with the order, but not\nif a is simple.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0015",
+      "label": "反射乘积改变符号的正根数界",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "global",
+      "source_text": "place of o^, . . ., a^. Since w~~1 is a product of r reflections corresponding to simple\nroots, no more than r positive roots can change sign under w -1 by [8, p. 14-04, Cor. 3],\n",
+      "source_page": 19,
+      "source_statement": "place of o^, . . ., a^. Since w~~1 is a product of r reflections corresponding to simple\nroots, no more than r positive roots can change sign under w -1 by [8, p. 14-04, Cor. 3],",
+      "canonical_statement": "place of o^, . . ., a^. Since w~~1 is a product of r reflections corresponding to simple\nroots, no more than r positive roots can change sign under w -1 by [8, p. 14-04, Cor. 3],",
+      "mathematical_statement": "place of o^, . . ., a^. Since w~~1 is a product of r reflections corresponding to simple\nroots, no more than r positive roots can change sign under w -1 by [8, p. 14-04, Cor. 3],",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "根系及由 r 个简单反射组成的 w^{-1}。",
+      "source_spans": [
+        {
+          "page": 19,
+          "role": "proof",
+          "start_line": 35,
+          "end_line": 38,
+          "start_offset": 2426,
+          "end_offset": 2710,
+          "text": "place of o^, . . ., a^. Since w~~1 is a product of r reflections corresponding to simple\nroots, no more than r positive roots can change sign under w -1 by [8, p. 14-04, Cor. 3],\nwhence b). If the sum of two (B's were a root, this root would be a (B by b), which is\nimpossible by a).\n"
+        },
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 35,
+          "end_line": 36,
+          "start_offset": 2426,
+          "end_offset": 2605,
+          "text": "place of o^, . . ., a^. Since w~~1 is a product of r reflections corresponding to simple\nroots, no more than r positive roots can change sign under w -1 by [8, p. 14-04, Cor. 3],\n"
+        }
+      ]
+    },
+    {
+      "id": "n0016",
+      "label": "正则半单元的稠密开性",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局（半单代数群 G）",
+      "source_text": "2.14. The regular semisimple elements form a dense open set S in G.\nBy 2.12, 2.13 and 2.11 (see a) and e)), SnB is dense and open in B. Since the\nconjugates ofB cover G by [8, p. 6-13, Th. 5], S is dense in G. Let A be the complement\n",
+      "source_page": 7,
+      "source_statement": "2.14. The regular semisimple elements form a dense open set S in G.\nBy 2.12, 2.13 and 2.11 (see a) and e)), SnB is dense and open in B. Since the\nconjugates ofB cover G by [8, p. 6-13, Th. 5], S is dense in G. Let A be the complement",
+      "canonical_statement": "2.14. The regular semisimple elements form a dense open set S in G.\nBy 2.12, 2.13 and 2.11 (see a) and e)), SnB is dense and open in B. Since the\nconjugates ofB cover G by [8, p. 6-13, Th. 5], S is dense in G. Let A be the complement",
+      "mathematical_statement": "2.14. The regular semisimple elements form a dense open set S in G.\nBy 2.12, 2.13 and 2.11 (see a) and e)), SnB is dense and open in B. Since the\nconjugates ofB cover G by [8, p. 6-13, Th. 5], S is dense in G. Let A be the complement",
+      "dependencies": [
+        "n0017",
+        "n0018",
+        "n0020",
+        "n0021",
+        "n0022"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 为半单代数群；正则半单元集合记为 S。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 17,
+          "end_line": 22,
+          "start_offset": 1043,
+          "end_offset": 1526,
+          "text": "By 2.12, 2.13 and 2.11 (see a) and e)), SnB is dense and open in B. Since the\nconjugates ofB cover G by [8, p. 6-13, Th. 5], S is dense in G. Let A be the complement\nof SnB in B, and let C be the closed set in G/B x G consisting of all pairs (x,y) (here ~x\ndenotes the coset .dB) such that x'^xeA. The first factor, G/B, is complete by [8,\np. 6-09, Th. 4]. By a characteristic property of completeness, the projection on the\nsecond factor is closed. The complement, S, is thus open.\n"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 16,
+          "end_line": 18,
+          "start_offset": 975,
+          "end_offset": 1209,
+          "text": "2.14. The regular semisimple elements form a dense open set S in G.\nBy 2.12, 2.13 and 2.11 (see a) and e)), SnB is dense and open in B. Since the\nconjugates ofB cover G by [8, p. 6-13, Th. 5], S is dense in G. Let A be the complement\n"
+        }
+      ]
+    },
+    {
+      "id": "n0017",
+      "label": "正则半单元的等价刻画",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global（半单代数群G）",
+      "source_text": "G^Q contains every torus which contains x. Thus a) and b) are equivalent and b)\nimplies c). If c) holds, G^ normalizes T, whence GJT is finite and G^==T, which\nis 6J. By 2.7 b), b) implies d), which in turn, by 2. i, implies e). Finally e) implies,\nby 2.8, that GJT is finite, whence b).\n",
+      "source_page": 7,
+      "source_statement": "2.11. Let G and x be as in 2.7. The following conditions are equivalent:\na) x is regular,\nb) G^o is a maximal torus in G.\nc) x is contained in a unique maximal torus T in G.\nd) Gy consists of semisimple elements.\ne) IfT is a maximal torus containing x then a(^) 4= i for every root a relative to T.\nG^Q contains every torus which contains x. Thus a) and b) are equivalent and b)\nimplies c). If c) holds, G^ normalizes T, whence GJT is finite and G^==T, which\nis 6J. By 2.7 b), b) implies d), which in turn, by 2. i, implies e). Finally e) implies,\nby 2.8, that GJT is finite, whence b).",
+      "canonical_statement": "2.11. Let G and x be as in 2.7. The following conditions are equivalent:\na) x is regular,\nb) G^o is a maximal torus in G.\nc) x is contained in a unique maximal torus T in G.\nd) Gy consists of semisimple elements.\ne) IfT is a maximal torus containing x then a(^) 4= i for every root a relative to T.\nG^Q contains every torus which contains x. Thus a) and b) are equivalent and b)\nimplies c). If c) holds, G^ normalizes T, whence GJT is finite and G^==T, which\nis 6J. By 2.7 b), b) implies d), which in turn, by 2. i, implies e). Finally e) implies,\nby 2.8, that GJT is finite, whence b).",
+      "mathematical_statement": "2.11. Let G and x be as in 2.7. The following conditions are equivalent:\na) x is regular,\nb) G^o is a maximal torus in G.\nc) x is contained in a unique maximal torus T in G.\nd) Gy consists of semisimple elements.\ne) IfT is a maximal torus containing x then a(^) 4= i for every root a relative to T.\nG^Q contains every torus which contains x. Thus a) and b) are equivalent and b)\nimplies c). If c) holds, G^ normalizes T, whence GJT is finite and G^==T, which\nis 6J. By 2.7 b), b) implies d), which in turn, by 2. i, implies e). Finally e) implies,\nby 2.8, that GJT is finite, whence b).",
+      "dependencies": [
+        "n0025",
+        "n0024",
+        "n0026"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G为半单代数群，x为G中的半单元；G^o表示中心化子G_x的单位连通分支。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 5,
+          "start_offset": 15,
+          "end_offset": 303,
+          "text": "G^Q contains every torus which contains x. Thus a) and b) are equivalent and b)\nimplies c). If c) holds, G^ normalizes T, whence GJT is finite and G^==T, which\nis 6J. By 2.7 b), b) implies d), which in turn, by 2. i, implies e). Finally e) implies,\nby 2.8, that GJT is finite, whence b).\n"
+        },
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 37,
+          "end_line": 42,
+          "start_offset": 2804,
+          "end_offset": 3103,
+          "text": "2.11. Let G and x be as in 2.7. The following conditions are equivalent:\na) x is regular,\nb) G^o is a maximal torus in G.\nc) x is contained in a unique maximal torus T in G.\nd) Gy consists of semisimple elements.\ne) IfT is a maximal torus containing x then a(^) 4= i for every root a relative to T.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0018",
+      "label": "Borel 子群中乘积的共轭化",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "2.12. Lemma. — Let B'^T'U' with B' a connected solvable group, T' a maximal\ntorus, and U' the maximal unipotent subgroup. Ift and u are elements of T' and U', there exists u'\nin U' such that tu' is conjugate to tu via an element ofV, and u' commutes with t.\n",
+      "source_page": 7,
+      "source_statement": "2.12. Lemma. — Let B'^T'U' with B' a connected solvable group, T' a maximal\ntorus, and U' the maximal unipotent subgroup. Ift and u are elements of T' and U', there exists u'\nin U' such that tu' is conjugate to tu via an element ofV, and u' commutes with t.",
+      "canonical_statement": "2.12. Lemma. — Let B'^T'U' with B' a connected solvable group, T' a maximal\ntorus, and U' the maximal unipotent subgroup. Ift and u are elements of T' and U', there exists u'\nin U' such that tu' is conjugate to tu via an element ofV, and u' commutes with t.",
+      "mathematical_statement": "2.12. Lemma. — Let B'^T'U' with B' a connected solvable group, T' a maximal\ntorus, and U' the maximal unipotent subgroup. Ift and u are elements of T' and U', there exists u'\nin U' such that tu' is conjugate to tu via an element ofV, and u' commutes with t.",
+      "dependencies": [
+        "n0023"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "B' 为连通可解群，T' 为极大环面，U' 为极大幺幂子群；t∈T'、u∈U'。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 9,
+          "end_line": 10,
+          "start_offset": 561,
+          "end_offset": 714,
+          "text": "For the semisimple part of tu is conjugate, under U', to an element of T'\nby [8, p. 6-07], an element which must be t itself because U' is normal in B'.\n"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 6,
+          "end_line": 8,
+          "start_offset": 303,
+          "end_offset": 561,
+          "text": "2.12. Lemma. — Let B'^T'U' with B' a connected solvable group, T' a maximal\ntorus, and U' the maximal unipotent subgroup. Ift and u are elements of T' and U', there exists u'\nin U' such that tu' is conjugate to tu via an element ofV, and u' commutes with t.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0020",
+      "label": "正则环面元与单幂群乘积的共轭",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局（§2，半单群 G）",
+      "source_text": "2.13. Corollary. — In the semisimple group G assume that t is a regular element\nof T and u an arbitrary element of U. Then tu is a regular element, in fact is conjugate\nto t.\n",
+      "source_page": 7,
+      "source_statement": "2.13. Corollary. — In the semisimple group G assume that t is a regular element\nof T and u an arbitrary element of U. Then tu is a regular element, in fact is conjugate\nto t.",
+      "canonical_statement": "2.13. Corollary. — In the semisimple group G assume that t is a regular element\nof T and u an arbitrary element of U. Then tu is a regular element, in fact is conjugate\nto t.",
+      "mathematical_statement": "2.13. Corollary. — In the semisimple group G assume that t is a regular element\nof T and u an arbitrary element of U. Then tu is a regular element, in fact is conjugate\nto t.",
+      "dependencies": [
+        "n0018",
+        "n0017",
+        "n0024",
+        "n0014"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 为半单群，T 为极大环面，U 为对应正根生成的单幂群；t∈T 正则，u∈U。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 15,
+          "start_offset": 889,
+          "end_offset": 975,
+          "text": "By 2.12 we may assume that u commutes with t, in which case u = i by 2. i\nand 2.2 b).\n"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 11,
+          "end_line": 13,
+          "start_offset": 714,
+          "end_offset": 889,
+          "text": "2.13. Corollary. — In the semisimple group G assume that t is a regular element\nof T and u an arbitrary element of U. Then tu is a regular element, in fact is conjugate\nto t.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0021",
+      "label": "Borel 子群的共轭覆盖",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "global",
+      "source_text": "conjugates ofB cover G by [8, p. 6-13, Th. 5], S is dense in G. Let A be the complement\n",
+      "source_page": 7,
+      "source_statement": "conjugates ofB cover G by [8, p. 6-13, Th. 5], S is dense in G. Let A be the complement",
+      "canonical_statement": "conjugates ofB cover G by [8, p. 6-13, Th. 5], S is dense in G. Let A be the complement",
+      "mathematical_statement": "conjugates ofB cover G by [8, p. 6-13, Th. 5], S is dense in G. Let A be the complement",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 为文中半单代数群，B 为 Borel 子群。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 17,
+          "end_line": 18,
+          "start_offset": 1043,
+          "end_offset": 1209,
+          "text": "By 2.12, 2.13 and 2.11 (see a) and e)), SnB is dense and open in B. Since the\nconjugates ofB cover G by [8, p. 6-13, Th. 5], S is dense in G. Let A be the complement\n"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 18,
+          "end_line": 18,
+          "start_offset": 1121,
+          "end_offset": 1209,
+          "text": "conjugates ofB cover G by [8, p. 6-13, Th. 5], S is dense in G. Let A be the complement\n"
+        }
+      ]
+    },
+    {
+      "id": "n0022",
+      "label": "完备簇到基底的投影是闭映射",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "外部一般结果",
+      "source_text": "of SnB in B, and let C be the closed set in G/B x G consisting of all pairs (x,y) (here ~x\ndenotes the coset .dB) such that x'^xeA. The first factor, G/B, is complete by [8,\np. 6-09, Th. 4]. By a characteristic property of completeness, the projection on the\n",
+      "source_page": 7,
+      "source_statement": "of SnB in B, and let C be the closed set in G/B x G consisting of all pairs (x,y) (here ~x\ndenotes the coset .dB) such that x'^xeA. The first factor, G/B, is complete by [8,\np. 6-09, Th. 4]. By a characteristic property of completeness, the projection on the",
+      "canonical_statement": "of SnB in B, and let C be the closed set in G/B x G consisting of all pairs (x,y) (here ~x\ndenotes the coset .dB) such that x'^xeA. The first factor, G/B, is complete by [8,\np. 6-09, Th. 4]. By a characteristic property of completeness, the projection on the",
+      "mathematical_statement": "of SnB in B, and let C be the closed set in G/B x G consisting of all pairs (x,y) (here ~x\ndenotes the coset .dB) such that x'^xeA. The first factor, G/B, is complete by [8,\np. 6-09, Th. 4]. By a characteristic property of completeness, the projection on the",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G/B 为完备簇；投影的目标是 G。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 19,
+          "end_line": 22,
+          "start_offset": 1209,
+          "end_offset": 1526,
+          "text": "of SnB in B, and let C be the closed set in G/B x G consisting of all pairs (x,y) (here ~x\ndenotes the coset .dB) such that x'^xeA. The first factor, G/B, is complete by [8,\np. 6-09, Th. 4]. By a characteristic property of completeness, the projection on the\nsecond factor is closed. The complement, S, is thus open.\n"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 19,
+          "end_line": 21,
+          "start_offset": 1209,
+          "end_offset": 1468,
+          "text": "of SnB in B, and let C be the closed set in G/B x G consisting of all pairs (x,y) (here ~x\ndenotes the coset .dB) such that x'^xeA. The first factor, G/B, is complete by [8,\np. 6-09, Th. 4]. By a characteristic property of completeness, the projection on the\n"
+        }
+      ]
+    },
+    {
+      "id": "n0023",
+      "label": "Borel 子群中乘积的共轭化",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "global",
+      "source_text": "For the semisimple part of tu is conjugate, under U', to an element of T'\nby [8, p. 6-07], an element which must be t itself because U' is normal in B'.\n",
+      "source_page": 7,
+      "source_statement": "For the semisimple part of tu is conjugate, under U', to an element of T'\nby [8, p. 6-07], an element which must be t itself because U' is normal in B'.",
+      "canonical_statement": "For the semisimple part of tu is conjugate, under U', to an element of T'\nby [8, p. 6-07], an element which must be t itself because U' is normal in B'.",
+      "mathematical_statement": "For the semisimple part of tu is conjugate, under U', to an element of T'\nby [8, p. 6-07], an element which must be t itself because U' is normal in B'.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "B'=T'U'，B' 连通可解，T' 为极大环面，U' 为极大幺幂子群；V 为引理所述的共轭作用所在群。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 9,
+          "end_line": 10,
+          "start_offset": 561,
+          "end_offset": 714,
+          "text": "For the semisimple part of tu is conjugate, under U', to an element of T'\nby [8, p. 6-07], an element which must be t itself because U' is normal in B'.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0024",
+      "label": "根子群的加法群结构与环面共轭作用",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局（§2 的根子群记号）",
+      "source_text": "2.1. X^ is unipotent and isomorphic (as an algebraic group) to the additive group {ofK).\nIf x^ is an isomorphism from K to X^, then tXy_{c)t~l=x^(t)c) for all a and c.\n",
+      "source_page": 5,
+      "source_statement": "2.1. X^ is unipotent and isomorphic (as an algebraic group) to the additive group {ofK).\nIf x^ is an isomorphism from K to X^, then tXy_{c)t~l=x^(t)c) for all a and c.",
+      "canonical_statement": "2.1. X^ is unipotent and isomorphic (as an algebraic group) to the additive group {ofK).\nIf x^ is an isomorphism from K to X^, then tXy_{c)t~l=x^(t)c) for all a and c.",
+      "mathematical_statement": "2.1. X^ is unipotent and isomorphic (as an algebraic group) to the additive group {ofK).\nIf x^ is an isomorphism from K to X^, then tXy_{c)t~l=x^(t)c) for all a and c.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "半单群 \\(G\\)、极大环面 \\(T\\)、相对于 \\(T\\) 的根系；\\(X_\\alpha\\) 为根 \\(\\alpha\\) 对应的子群，\\(x_\\alpha:K\\to X_\\alpha\\) 为同构。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "proof",
+          "start_line": 23,
+          "end_line": 24,
+          "start_offset": 1587,
+          "end_offset": 1704,
+          "text": "For the proof of 2. i to 2.6 as well as the other standard facts about linear groups,\nthe reader is referred to [8].\n"
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 21,
+          "end_line": 22,
+          "start_offset": 1419,
+          "end_offset": 1587,
+          "text": "2.1. X^ is unipotent and isomorphic (as an algebraic group) to the additive group {ofK).\nIf x^ is an isomorphism from K to X^, then tXy_{c)t~l=x^(t)c) for all a and c.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0025",
+      "label": "半单元中心化子的单位分解",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局（半单纯群 G）",
+      "source_text": "2.7. Let G be a semisimple group of rank r and x a semisimple element of G.\na) G^o is a connected reductive group ofrank r. In other words, G^^G'T' with G'a semi-\nsimple group, T' a central torus in Gy^, the intersection G7 n T' finite, and rank G' + rank T' = r.\nFurther G' and T' are uniquely determined as the commutator subgroup and the identity component\nof the centre of G^.\nb) The unipotent elements of Gy^ are all in G'.\n",
+      "source_page": 6,
+      "source_statement": "2.7. Let G be a semisimple group of rank r and x a semisimple element of G.\na) G^o is a connected reductive group ofrank r. In other words, G^^G'T' with G'a semi-\nsimple group, T' a central torus in Gy^, the intersection G7 n T' finite, and rank G' + rank T' = r.\nFurther G' and T' are uniquely determined as the commutator subgroup and the identity component\nof the centre of G^.\nb) The unipotent elements of Gy^ are all in G'.",
+      "canonical_statement": "2.7. Let G be a semisimple group of rank r and x a semisimple element of G.\na) G^o is a connected reductive group ofrank r. In other words, G^^G'T' with G'a semi-\nsimple group, T' a central torus in Gy^, the intersection G7 n T' finite, and rank G' + rank T' = r.\nFurther G' and T' are uniquely determined as the commutator subgroup and the identity component\nof the centre of G^.\nb) The unipotent elements of Gy^ are all in G'.",
+      "mathematical_statement": "2.7. Let G be a semisimple group of rank r and x a semisimple element of G.\na) G^o is a connected reductive group ofrank r. In other words, G^^G'T' with G'a semi-\nsimple group, T' a central torus in Gy^, the intersection G7 n T' finite, and rank G' + rank T' = r.\nFurther G' and T' are uniquely determined as the commutator subgroup and the identity component\nof the centre of G^.\nb) The unipotent elements of Gy^ are all in G'.",
+      "dependencies": [
+        "n0026",
+        "n0024",
+        "n0014",
+        "n0028"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 为秩 r 的半单纯群，x 为 G 的半单元；G_x 表示中心化子，G_x^o 表示其单位分量。\n原文沿用的对象：n0024",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "proof",
+          "start_line": 19,
+          "end_line": 28,
+          "start_offset": 1365,
+          "end_offset": 2153,
+          "text": "Part b) follows from a) because G^ contains the unipotent elements of Gp\nby [8, p. 6-15, Cor. 2]. For the proof of a) we may imbed x in a maximal torus T\nand use the above notation. Ifjy in G^ is written y == ua^b as in 2.4 then the uniqueness\nin 2.4 implies that u, a^ and b are in Gp. By 2. i and 2.2 we get:\n2.8. G^ is generated by T, those ^i^for which a(A:)= i, and those G^for which wx==x.\nThen G^ is generated by T and the X^ alone because the group so generated\nis connected and of finite index in Gj^ (see [8, p. 3-01, Th. i]). Let G' be the group\ngenerated by the X^ alone, and let T' be the identity component of the intersection\nof the kernels of the roots a such that a(;c)= i. Then G' is semisimple by [8, p. 17-02,\nTh. i], and the other assertions of a) are soon verified.\n"
+        },
+        {
+          "page": 6,
+          "role": "context",
+          "start_line": 20,
+          "end_line": 28,
+          "start_offset": 1438,
+          "end_offset": 2153,
+          "text": "by [8, p. 6-15, Cor. 2]. For the proof of a) we may imbed x in a maximal torus T\nand use the above notation. Ifjy in G^ is written y == ua^b as in 2.4 then the uniqueness\nin 2.4 implies that u, a^ and b are in Gp. By 2. i and 2.2 we get:\n2.8. G^ is generated by T, those ^i^for which a(A:)= i, and those G^for which wx==x.\nThen G^ is generated by T and the X^ alone because the group so generated\nis connected and of finite index in Gj^ (see [8, p. 3-01, Th. i]). Let G' be the group\ngenerated by the X^ alone, and let T' be the identity component of the intersection\nof the kernels of the roots a such that a(;c)= i. Then G' is semisimple by [8, p. 17-02,\nTh. i], and the other assertions of a) are soon verified.\n"
+        },
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 13,
+          "end_line": 18,
+          "start_offset": 936,
+          "end_offset": 1365,
+          "text": "2.7. Let G be a semisimple group of rank r and x a semisimple element of G.\na) G^o is a connected reductive group ofrank r. In other words, G^^G'T' with G'a semi-\nsimple group, T' a central torus in Gy^, the intersection G7 n T' finite, and rank G' + rank T' = r.\nFurther G' and T' are uniquely determined as the commutator subgroup and the identity component\nof the centre of G^.\nb) The unipotent elements of Gy^ are all in G'.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0024",
+          "quote": "by [8, p. 6-15, Cor. 2]. For the proof of a) we may imbed x in a maximal torus T\nand use the above notation. Ifjy in G^ is written y == ua^b as in 2.4 then the uniqueness\nin 2.4 implies that u, a^ and b are in Gp. By 2. i and 2.2 we get:\n2.8. G^ is generated by T, those ^i^for which a(A:)= i, and those G^for which wx==x.\nThen G^ is generated by T and the X^ alone because the group so generated\nis connected and of finite index in Gj^ (see [8, p. 3-01, Th. i]). Let G' be the group\ngenerated by the X^ alone, and let T' be the identity component of the intersection\nof the kernels of the roots a such that a(;c)= i. Then G' is semisimple by [8, p. 17-02,\nTh. i], and the other assertions of a) are soon verified.",
+          "evidence": {
+            "page": 6,
+            "start_line": 20,
+            "end_line": 28
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0026",
+      "label": "中心化子的生成描述",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局（§2，半单群 G）",
+      "source_text": "2.8. G^ is generated by T, those ^i^for which a(A:)= i, and those G^for which wx==x.\nThen G^ is generated by T and the X^ alone because the group so generated\nis connected and of finite index in Gj^ (see [8, p. 3-01, Th. i]). Let G' be the group\ngenerated by the X^ alone, and let T' be the identity component of the intersection\nof the kernels of the roots a such that a(;c)= i. Then G' is semisimple by [8, p. 17-02,\nTh. i], and the other assertions of a) are soon verified.\n",
+      "source_page": 6,
+      "source_statement": "2.8. G^ is generated by T, those ^i^for which a(A:)= i, and those G^for which wx==x.\nThen G^ is generated by T and the X^ alone because the group so generated\nis connected and of finite index in Gj^ (see [8, p. 3-01, Th. i]). Let G' be the group\ngenerated by the X^ alone, and let T' be the identity component of the intersection\nof the kernels of the roots a such that a(;c)= i. Then G' is semisimple by [8, p. 17-02,\nTh. i], and the other assertions of a) are soon verified.",
+      "canonical_statement": "2.8. G^ is generated by T, those ^i^for which a(A:)= i, and those G^for which wx==x.\nThen G^ is generated by T and the X^ alone because the group so generated\nis connected and of finite index in Gj^ (see [8, p. 3-01, Th. i]). Let G' be the group\ngenerated by the X^ alone, and let T' be the identity component of the intersection\nof the kernels of the roots a such that a(;c)= i. Then G' is semisimple by [8, p. 17-02,\nTh. i], and the other assertions of a) are soon verified.",
+      "mathematical_statement": "2.8. G^ is generated by T, those ^i^for which a(A:)= i, and those G^for which wx==x.\nThen G^ is generated by T and the X^ alone because the group so generated\nis connected and of finite index in Gj^ (see [8, p. 3-01, Th. i]). Let G' be the group\ngenerated by the X^ alone, and let T' be the identity component of the intersection\nof the kernels of the roots a such that a(;c)= i. Then G' is semisimple by [8, p. 17-02,\nTh. i], and the other assertions of a) are soon verified.",
+      "dependencies": [
+        "n0024",
+        "n0014"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "半单群 G，半单元 x；选取包含 x 的极大环面 T，并沿用 §2 的根子群、Weyl 群代表记号。",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "proof",
+          "start_line": 20,
+          "end_line": 28,
+          "start_offset": 1438,
+          "end_offset": 2153,
+          "text": "by [8, p. 6-15, Cor. 2]. For the proof of a) we may imbed x in a maximal torus T\nand use the above notation. Ifjy in G^ is written y == ua^b as in 2.4 then the uniqueness\nin 2.4 implies that u, a^ and b are in Gp. By 2. i and 2.2 we get:\n2.8. G^ is generated by T, those ^i^for which a(A:)= i, and those G^for which wx==x.\nThen G^ is generated by T and the X^ alone because the group so generated\nis connected and of finite index in Gj^ (see [8, p. 3-01, Th. i]). Let G' be the group\ngenerated by the X^ alone, and let T' be the identity component of the intersection\nof the kernels of the roots a such that a(;c)= i. Then G' is semisimple by [8, p. 17-02,\nTh. i], and the other assertions of a) are soon verified.\n"
+        },
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 28,
+          "start_offset": 1676,
+          "end_offset": 2153,
+          "text": "2.8. G^ is generated by T, those ^i^for which a(A:)= i, and those G^for which wx==x.\nThen G^ is generated by T and the X^ alone because the group so generated\nis connected and of finite index in Gj^ (see [8, p. 3-01, Th. i]). Let G' be the group\ngenerated by the X^ alone, and let T' be the identity component of the intersection\nof the kernels of the roots a such that a(;c)= i. Then G' is semisimple by [8, p. 17-02,\nTh. i], and the other assertions of a) are soon verified.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0028",
+      "label": "Bruhat 双陪集中的唯一分解",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "global",
+      "source_text": "2.4. a) The elements a^ (weW) form a system of representatives of the double cosets\nof G relative to B.\nb) Each element o/^Bor^B can be written uniquely uc^b with u in Un or^U\" a\"1 and b in B.\n284",
+      "source_page": 5,
+      "source_statement": "2.4. a) The elements a^ (weW) form a system of representatives of the double cosets\nof G relative to B.\nb) Each element o/^Bor^B can be written uniquely uc^b with u in Un or^U\" a\"1 and b in B.\n284",
+      "canonical_statement": "2.4. a) The elements a^ (weW) form a system of representatives of the double cosets\nof G relative to B.\nb) Each element o/^Bor^B can be written uniquely uc^b with u in Un or^U\" a\"1 and b in B.\n284",
+      "mathematical_statement": "2.4. a) The elements a^ (weW) form a system of representatives of the double cosets\nof G relative to B.\nb) Each element o/^Bor^B can be written uniquely uc^b with u in Un or^U\" a\"1 and b in B.\n284",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 为半单群，B 为所选 Borel 子群，U 与 U^- 为正、负根子群生成的幺幂子群；a^ 为 Weyl 群代表元。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "proof",
+          "start_line": 23,
+          "end_line": 24,
+          "start_offset": 1587,
+          "end_offset": 1704,
+          "text": "For the proof of 2. i to 2.6 as well as the other standard facts about linear groups,\nthe reader is referred to [8].\n"
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 39,
+          "end_line": 42,
+          "start_offset": 2536,
+          "end_offset": 2732,
+          "text": "2.4. a) The elements a^ (weW) form a system of representatives of the double cosets\nof G relative to B.\nb) Each element o/^Bor^B can be written uniquely uc^b with u in Un or^U\" a\"1 and b in B.\n284"
+        }
+      ]
+    },
+    {
+      "id": "n0029",
+      "label": "幺幂元的Bruhat双陪集构造",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "§4 的半单群 G",
+      "source_text": "4.5. Lemma. — Let the notation be as in 4. i. Let WQ be the element of W which maps\neach positive root onto a negative one, and n the permutation defined by —WQOL^=(X.^ (i.^^^).\nLet GQ be an element of the normalwr of T which represents WQ . For each i let u^ be an element\no/'X^ different from i and let x==u^. . . Uy. Then ^oX^o'1 is in B(T^,B.\n",
+      "source_page": 12,
+      "source_statement": "4.5. Lemma. — Let the notation be as in 4. i. Let WQ be the element of W which maps\neach positive root onto a negative one, and n the permutation defined by —WQOL^=(X.^ (i.^^^).\nLet GQ be an element of the normalwr of T which represents WQ . For each i let u^ be an element\no/'X^ different from i and let x==u^. . . Uy. Then ^oX^o'1 is in B(T^,B.",
+      "canonical_statement": "4.5. Lemma. — Let the notation be as in 4. i. Let WQ be the element of W which maps\neach positive root onto a negative one, and n the permutation defined by —WQOL^=(X.^ (i.^^^).\nLet GQ be an element of the normalwr of T which represents WQ . For each i let u^ be an element\no/'X^ different from i and let x==u^. . . Uy. Then ^oX^o'1 is in B(T^,B.",
+      "mathematical_statement": "4.5. Lemma. — Let the notation be as in 4. i. Let WQ be the element of W which maps\neach positive root onto a negative one, and n the permutation defined by —WQOL^=(X.^ (i.^^^).\nLet GQ be an element of the normalwr of T which represents WQ . For each i let u^ be an element\no/'X^ different from i and let x==u^. . . Uy. Then ^oX^o'1 is in B(T^,B.",
+      "dependencies": [
+        "n0001",
+        "n0012",
+        "n0033"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 为半单群；根按4.1排序，W_0 将正根映为负根，G_0代表W_0；u_i属于相应根子群且u_i≠1，x为这些u_i的乘积。",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 13,
+          "end_line": 16,
+          "start_offset": 922,
+          "end_offset": 1174,
+          "text": "We have a'o^o\"1 in G^—B, hence in BCT^B by 2.5. Since\nB(?i... (7,_iB(7,B == Bdi... <7,._iX^B == BcTi... G,B,\nbecause w^ permutes the positive roots other than o^ by [8, p. 14-04, Cor. 3], and each\nroot w^w^... Wi_^ is positive (cf. 7.2 a)) we get 4.5.\n"
+        },
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 9,
+          "end_line": 12,
+          "start_offset": 575,
+          "end_offset": 922,
+          "text": "4.5. Lemma. — Let the notation be as in 4. i. Let WQ be the element of W which maps\neach positive root onto a negative one, and n the permutation defined by —WQOL^=(X.^ (i.^^^).\nLet GQ be an element of the normalwr of T which represents WQ . For each i let u^ be an element\no/'X^ different from i and let x==u^. . . Uy. Then ^oX^o'1 is in B(T^,B.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0030",
+      "label": "中心化子幺幂部分维数界",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "§4 的半单群 G",
+      "source_text": "By 4.3 and 4.5 we have dim ba;^ dim g^< dim 3 + r- An infinitesimal analogue of 2. i\nyields A:^)to=to+^to(a)Xa for all to in t and some c' in K, whence tg contains 3, and\ndim ba;>dim 3 + dim Up. Combined with the previous inequality this yields dim U^r,\nwhence dim Ug;_< r. From the form of x we see that B is the unique Borel subgroup\n",
+      "source_page": 12,
+      "source_statement": "By 4.3 and 4.5 we have dim ba;^ dim g^< dim 3 + r- An infinitesimal analogue of 2. i\nyields A:^)to=to+^to(a)Xa for all to in t and some c' in K, whence tg contains 3, and\ndim ba;>dim 3 + dim Up. Combined with the previous inequality this yields dim U^r,\nwhence dim Ug;_< r. From the form of x we see that B is the unique Borel subgroup",
+      "canonical_statement": "By 4.3 and 4.5 we have dim ba;^ dim g^< dim 3 + r- An infinitesimal analogue of 2. i\nyields A:^)to=to+^to(a)Xa for all to in t and some c' in K, whence tg contains 3, and\ndim ba;>dim 3 + dim Up. Combined with the previous inequality this yields dim U^r,\nwhence dim Ug;_< r. From the form of x we see that B is the unique Borel subgroup",
+      "mathematical_statement": "By 4.3 and 4.5 we have dim ba;^ dim g^< dim 3 + r- An infinitesimal analogue of 2. i\nyields A:^)to=to+^to(a)Xa for all to in t and some c' in K, whence tg contains 3, and\ndim ba;>dim 3 + dim Up. Combined with the previous inequality this yields dim U^r,\nwhence dim Ug;_< r. From the form of x we see that B is the unique Borel subgroup",
+      "dependencies": [
+        "n0001",
+        "n0029"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用§4中的半单群 \\(G\\)、Borel子群 \\(B\\)、其幺幂根子群 \\(U\\)、环面 \\(T\\)、构造元 \\(x\\) 及秩 \\(r\\) 的记号。",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 21,
+          "end_line": 24,
+          "start_offset": 1456,
+          "end_offset": 1792,
+          "text": "By 4.3 and 4.5 we have dim ba;^ dim g^< dim 3 + r- An infinitesimal analogue of 2. i\nyields A:^)to=to+^to(a)Xa for all to in t and some c' in K, whence tg contains 3, and\ndim ba;>dim 3 + dim Up. Combined with the previous inequality this yields dim U^r,\nwhence dim Ug;_< r. From the form of x we see that B is the unique Borel subgroup\n"
+        }
+      ]
+    },
+    {
+      "id": "n0031",
+      "label": "中心化子幺幂部分维数界",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "§4 的半单群 G",
+      "source_text": "whence dim Ug;_< r. From the form of x we see that B is the unique Borel subgroup\ncontaining x. Each element of G^ normalizes B, hence belongs to B by [8, p. 9-03,\nTh. i], or else by 2.4. Now if ut {teT, ueU) is in B^ then, working in B modulo the\ncommutator subgroup of U, and using the fact that each X^ component of x is different\nfrom i, we get a^)== i for all i, whence t is in the centre of G, a finite group. Hence\ndim Gp = dim Ua;_< r, as required.\n",
+      "source_page": 12,
+      "source_statement": "whence dim Ug;_< r. From the form of x we see that B is the unique Borel subgroup\ncontaining x. Each element of G^ normalizes B, hence belongs to B by [8, p. 9-03,\nTh. i], or else by 2.4. Now if ut {teT, ueU) is in B^ then, working in B modulo the\ncommutator subgroup of U, and using the fact that each X^ component of x is different\nfrom i, we get a^)== i for all i, whence t is in the centre of G, a finite group. Hence\ndim Gp = dim Ua;_< r, as required.",
+      "canonical_statement": "whence dim Ug;_< r. From the form of x we see that B is the unique Borel subgroup\ncontaining x. Each element of G^ normalizes B, hence belongs to B by [8, p. 9-03,\nTh. i], or else by 2.4. Now if ut {teT, ueU) is in B^ then, working in B modulo the\ncommutator subgroup of U, and using the fact that each X^ component of x is different\nfrom i, we get a^)== i for all i, whence t is in the centre of G, a finite group. Hence\ndim Gp = dim Ua;_< r, as required.",
+      "mathematical_statement": "whence dim Ug;_< r. From the form of x we see that B is the unique Borel subgroup\ncontaining x. Each element of G^ normalizes B, hence belongs to B by [8, p. 9-03,\nTh. i], or else by 2.4. Now if ut {teT, ueU) is in B^ then, working in B modulo the\ncommutator subgroup of U, and using the fact that each X^ component of x is different\nfrom i, we get a^)== i for all i, whence t is in the centre of G, a finite group. Hence\ndim Gp = dim Ua;_< r, as required.",
+      "dependencies": [
+        "n0001",
+        "n0029",
+        "n0024"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "§4的半单群 \\(G\\)；记 \\(\\mathfrak b,\\mathfrak u\\) 为 \\(B,U\\) 对应的李代数，\\(\\mathfrak b_x,\\mathfrak u_x\\) 为被 \\(x\\) 固定的子代数，\\(r\\) 为秩。",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 21,
+          "end_line": 29,
+          "start_offset": 1456,
+          "end_offset": 2167,
+          "text": "By 4.3 and 4.5 we have dim ba;^ dim g^< dim 3 + r- An infinitesimal analogue of 2. i\nyields A:^)to=to+^to(a)Xa for all to in t and some c' in K, whence tg contains 3, and\ndim ba;>dim 3 + dim Up. Combined with the previous inequality this yields dim U^r,\nwhence dim Ug;_< r. From the form of x we see that B is the unique Borel subgroup\ncontaining x. Each element of G^ normalizes B, hence belongs to B by [8, p. 9-03,\nTh. i], or else by 2.4. Now if ut {teT, ueU) is in B^ then, working in B modulo the\ncommutator subgroup of U, and using the fact that each X^ component of x is different\nfrom i, we get a^)== i for all i, whence t is in the centre of G, a finite group. Hence\ndim Gp = dim Ua;_< r, as required.\n"
+        },
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 24,
+          "end_line": 29,
+          "start_offset": 1710,
+          "end_offset": 2167,
+          "text": "whence dim Ug;_< r. From the form of x we see that B is the unique Borel subgroup\ncontaining x. Each element of G^ normalizes B, hence belongs to B by [8, p. 9-03,\nTh. i], or else by 2.4. Now if ut {teT, ueU) is in B^ then, working in B modulo the\ncommutator subgroup of U, and using the fact that each X^ component of x is different\nfrom i, we get a^)== i for all i, whence t is in the centre of G, a finite group. Hence\ndim Gp = dim Ua;_< r, as required.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0032",
+      "label": "Dynkin 图无回路",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "global",
+      "source_text": "We observe that since the Dynkin graph has no circuits [9, p. 13-02] a labelling\nof the simple roots as above is always possible. In c) a root a is, for example, a\nmaximum in its cycle under w if a>woc and oL>w~loL for the order on V. The proof\n",
+      "source_page": 11,
+      "source_statement": "We observe that since the Dynkin graph has no circuits [9, p. 13-02] a labelling\nof the simple roots as above is always possible. In c) a root a is, for example, a\nmaximum in its cycle under w if a>woc and oL>w~loL for the order on V. The proof",
+      "canonical_statement": "We observe that since the Dynkin graph has no circuits [9, p. 13-02] a labelling\nof the simple roots as above is always possible. In c) a root a is, for example, a\nmaximum in its cycle under w if a>woc and oL>w~loL for the order on V. The proof",
+      "mathematical_statement": "We observe that since the Dynkin graph has no circuits [9, p. 13-02] a labelling\nof the simple roots as above is always possible. In c) a root a is, for example, a\nmaximum in its cycle under w if a>woc and oL>w~loL for the order on V. The proof",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第4节的根系与简单根标记设定。",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 4,
+          "start_offset": 15,
+          "end_offset": 260,
+          "text": "We observe that since the Dynkin graph has no circuits [9, p. 13-02] a labelling\nof the simple roots as above is always possible. In c) a root a is, for example, a\nmaximum in its cycle under w if a>woc and oL>w~loL for the order on V. The proof\n"
+        }
+      ]
+    },
+    {
+      "id": "n0033",
+      "label": "Bruhat 双陪集分解",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "全局",
+      "source_text": "We have a'o^o\"1 in G^—B, hence in BCT^B by 2.5. Since\nB(?i... (7,_iB(7,B == Bdi... <7,._iX^B == BcTi... G,B,\nbecause w^ permutes the positive roots other than o^ by [8, p. 14-04, Cor. 3], and each\nroot w^w^... Wi_^ is positive (cf. 7.2 a)) we get 4.5.\n",
+      "source_page": 12,
+      "source_statement": "We have a'o^o\"1 in G^—B, hence in BCT^B by 2.5. Since\nB(?i... (7,_iB(7,B == Bdi... <7,._iX^B == BcTi... G,B,\nbecause w^ permutes the positive roots other than o^ by [8, p. 14-04, Cor. 3], and each\nroot w^w^... Wi_^ is positive (cf. 7.2 a)) we get 4.5.",
+      "canonical_statement": "We have a'o^o\"1 in G^—B, hence in BCT^B by 2.5. Since\nB(?i... (7,_iB(7,B == Bdi... <7,._iX^B == BcTi... G,B,\nbecause w^ permutes the positive roots other than o^ by [8, p. 14-04, Cor. 3], and each\nroot w^w^... Wi_^ is positive (cf. 7.2 a)) we get 4.5.",
+      "mathematical_statement": "We have a'o^o\"1 in G^—B, hence in BCT^B by 2.5. Since\nB(?i... (7,_iB(7,B == Bdi... <7,._iX^B == BcTi... G,B,\nbecause w^ permutes the positive roots other than o^ by [8, p. 14-04, Cor. 3], and each\nroot w^w^... Wi_^ is positive (cf. 7.2 a)) we get 4.5.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用引理4.1的半单群、环面与 Borel 子群记号。",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 13,
+          "end_line": 16,
+          "start_offset": 922,
+          "end_offset": 1174,
+          "text": "We have a'o^o\"1 in G^—B, hence in BCT^B by 2.5. Since\nB(?i... (7,_iB(7,B == Bdi... <7,._iX^B == BcTi... G,B,\nbecause w^ permutes the positive roots other than o^ by [8, p. 14-04, Cor. 3], and each\nroot w^w^... Wi_^ is positive (cf. 7.2 a)) we get 4.5.\n"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_n0001",
+      "inputs": [
+        "n0034",
+        "n0053"
+      ],
+      "outputs": [
+        "n0001"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 11
+    },
+    {
+      "id": "e_n0002",
+      "inputs": [
+        "n0007",
+        "n0008"
+      ],
+      "outputs": [
+        "n0002"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 15
+    },
+    {
+      "id": "e_n0019",
+      "inputs": [
+        "n0054"
+      ],
+      "outputs": [
+        "n0019"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 26
+    },
+    {
+      "id": "e_n0034",
+      "inputs": [
+        "n0040",
+        "n0032"
+      ],
+      "outputs": [
+        "n0034"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0040",
+      "inputs": [],
+      "outputs": [
+        "n0040"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 11
+    },
+    {
+      "id": "e_n0053",
+      "inputs": [],
+      "outputs": [
+        "n0053"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 11
+    },
+    {
+      "id": "e_n0090",
+      "inputs": [
+        "n0027"
+      ],
+      "outputs": [
+        "n0090"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0027",
+      "inputs": [
+        "n0001",
+        "n0029",
+        "n0030",
+        "n0031"
+      ],
+      "outputs": [
+        "n0027"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 12
+    },
+    {
+      "id": "e_n0054",
+      "inputs": [
+        "n0003",
+        "n0004",
+        "n0005",
+        "n0002"
+      ],
+      "outputs": [
+        "n0054"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 26
+    },
+    {
+      "id": "e_n0003",
+      "inputs": [
+        "n0004",
+        "n0005"
+      ],
+      "outputs": [
+        "n0003"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 27
+    },
+    {
+      "id": "e_n0004",
+      "inputs": [
+        "n0009",
+        "n0010"
+      ],
+      "outputs": [
+        "n0004"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 28
+    },
+    {
+      "id": "e_n0005",
+      "inputs": [
+        "n0002"
+      ],
+      "outputs": [
+        "n0005"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 29
+    },
+    {
+      "id": "e_n0006",
+      "inputs": [
+        "n0016"
+      ],
+      "outputs": [
+        "n0006"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 15
+    },
+    {
+      "id": "e_n0007",
+      "inputs": [],
+      "outputs": [
+        "n0007"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 15
+    },
+    {
+      "id": "e_n0008",
+      "inputs": [
+        "n0007",
+        "n0006"
+      ],
+      "outputs": [
+        "n0008"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 16
+    },
+    {
+      "id": "e_n0009",
+      "inputs": [
+        "n0013",
+        "n0014"
+      ],
+      "outputs": [
+        "n0009"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 19
+    },
+    {
+      "id": "e_n0010",
+      "inputs": [],
+      "outputs": [
+        "n0010"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 28
+    },
+    {
+      "id": "e_n0012",
+      "inputs": [
+        "n0015"
+      ],
+      "outputs": [
+        "n0012"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 19
+    },
+    {
+      "id": "e_n0013",
+      "inputs": [
+        "n0012"
+      ],
+      "outputs": [
+        "n0013"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 19
+    },
+    {
+      "id": "e_n0014",
+      "inputs": [],
+      "outputs": [
+        "n0014"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0015",
+      "inputs": [],
+      "outputs": [
+        "n0015"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 19
+    },
+    {
+      "id": "e_n0016",
+      "inputs": [
+        "n0017",
+        "n0018",
+        "n0020",
+        "n0021",
+        "n0022"
+      ],
+      "outputs": [
+        "n0016"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0017",
+      "inputs": [
+        "n0025",
+        "n0024",
+        "n0026"
+      ],
+      "outputs": [
+        "n0017"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0018",
+      "inputs": [
+        "n0023"
+      ],
+      "outputs": [
+        "n0018"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0020",
+      "inputs": [
+        "n0018",
+        "n0017",
+        "n0024",
+        "n0014"
+      ],
+      "outputs": [
+        "n0020"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0021",
+      "inputs": [],
+      "outputs": [
+        "n0021"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0022",
+      "inputs": [],
+      "outputs": [
+        "n0022"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0023",
+      "inputs": [],
+      "outputs": [
+        "n0023"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0024",
+      "inputs": [],
+      "outputs": [
+        "n0024"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0025",
+      "inputs": [
+        "n0026",
+        "n0024",
+        "n0014",
+        "n0028"
+      ],
+      "outputs": [
+        "n0025"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0026",
+      "inputs": [
+        "n0024",
+        "n0014"
+      ],
+      "outputs": [
+        "n0026"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0028",
+      "inputs": [],
+      "outputs": [
+        "n0028"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0029",
+      "inputs": [
+        "n0001",
+        "n0012",
+        "n0033"
+      ],
+      "outputs": [
+        "n0029"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 12
+    },
+    {
+      "id": "e_n0030",
+      "inputs": [
+        "n0001",
+        "n0029"
+      ],
+      "outputs": [
+        "n0030"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 12
+    },
+    {
+      "id": "e_n0031",
+      "inputs": [
+        "n0001",
+        "n0029",
+        "n0024"
+      ],
+      "outputs": [
+        "n0031"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 12
+    },
+    {
+      "id": "e_n0032",
+      "inputs": [],
+      "outputs": [
+        "n0032"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 11
+    },
+    {
+      "id": "e_n0033",
+      "inputs": [],
+      "outputs": [
+        "n0033"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 12
+    }
+  ]
+}

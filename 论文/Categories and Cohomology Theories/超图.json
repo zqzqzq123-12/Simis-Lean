@@ -1,0 +1,1223 @@
+{
+  "title": "Categories and Cohomology Theories",
+  "nodes": [
+    {
+      "id": "n0001",
+      "label": "Γ范畴",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Definition 1.1. r is the category whose objects are all finite sets, and whose morphisms \nfrom S to T are the maps 0: S + P(T) such that O(a) and e(p) are disjoint when a # /I. \nThe composite of 8: S -+ 9(T) and 4: T + 9(U) is II/: S + 9(V), where $(a) =B v ) 4(B). \nE LI \n",
+      "source_page": 3,
+      "source_statement": "Definition 1.1. r is the category whose objects are all finite sets, and whose morphisms \nfrom S to T are the maps 0: S + P(T) such that O(a) and e(p) are disjoint when a # /I. \nThe composite of 8: S -+ 9(T) and 4: T + 9(U) is II/: S + 9(V), where $(a) =B v ) 4(B). \nE LI",
+      "canonical_statement": "Definition 1.1. r is the category whose objects are all finite sets, and whose morphisms \nfrom S to T are the maps 0: S + P(T) such that O(a) and e(p) are disjoint when a # /I. \nThe composite of 8: S -+ 9(T) and 4: T + 9(U) is II/: S + 9(V), where $(a) =B v ) 4(B). \nE LI",
+      "mathematical_statement": "Definition 1.1. r is the category whose objects are all finite sets, and whose morphisms \nfrom S to T are the maps 0: S + P(T) such that O(a) and e(p) are disjoint when a # /I. \nThe composite of 8: S -+ 9(T) and 4: T + 9(U) is II/: S + 9(V), where $(a) =B v ) 4(B). \nE LI",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "有限集范畴。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 4,
+          "end_line": 7,
+          "start_offset": 181,
+          "end_offset": 454,
+          "text": "Definition 1.1. r is the category whose objects are all finite sets, and whose morphisms \nfrom S to T are the maps 0: S + P(T) such that O(a) and e(p) are disjoint when a # /I. \nThe composite of 8: S -+ 9(T) and 4: T + 9(U) is II/: S + 9(V), where $(a) =B v ) 4(B). \nE LI \n"
+        }
+      ]
+    },
+    {
+      "id": "n0002",
+      "label": "Γ-空间",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Definition 1.2. A I-space is a contravariant functor A from I to topological spaces \nsuch that \n(i) A(0) is contractible, and \n(ii) for any n the map pn: A(n) --f A(1) x . . . x A(1) induced by the maps ik: 1 + n in I?, \n+n- \nwhere i,(l) = {k} c n, is a homotopy-equivalence. \nOne should think of a I-space A as a kind of structure with A(1) as “underlying space”. \nBefore defining the classifying-space of a r-space I must make two remarks. The first \nis that a I-space is a simplicial space with additional structure. Recall [ 161 that a simplicial \nspace is a contravariant functor A: A + (spaces), where A is the category whose objects are \nthe finite ordered sets [m] = (0, 1, . . . , m}, and whose morphisms are all non-decreasing \nmaps. There is a covariant functor A --f T which takes [m] to m and f: [m] -, [n] to B(i) =. \n{jEn: f(i - 1) <j 5 f(i)}. Using this functor one can regard T-spaces as simplicial spaces. \nSecondly, recall ([12], [ 161) that a simplicial space A has a realization 1 A 1 as a topo- \nlogical space. (The realization I shall use here is not quite the usual one: it is discussed in \n",
+      "source_page": 3,
+      "source_statement": "Definition 1.2. A I-space is a contravariant functor A from I to topological spaces \nsuch that \n(i) A(0) is contractible, and \n(ii) for any n the map pn: A(n) --f A(1) x . . . x A(1) induced by the maps ik: 1 + n in I?, \n+n- \nwhere i,(l) = {k} c n, is a homotopy-equivalence. \nOne should think of a I-space A as a kind of structure with A(1) as “underlying space”. \nBefore defining the classifying-space of a r-space I must make two remarks. The first \nis that a I-space is a simplicial space with additional structure. Recall [ 161 that a simplicial \nspace is a contravariant functor A: A + (spaces), where A is the category whose objects are \nthe finite ordered sets [m] = (0, 1, . . . , m}, and whose morphisms are all non-decreasing \nmaps. There is a covariant functor A --f T which takes [m] to m and f: [m] -, [n] to B(i) =. \n{jEn: f(i - 1) <j 5 f(i)}. Using this functor one can regard T-spaces as simplicial spaces. \nSecondly, recall ([12], [ 161) that a simplicial space A has a realization 1 A 1 as a topo- \nlogical space. (The realization I shall use here is not quite the usual one: it is discussed in",
+      "canonical_statement": "Definition 1.2. A I-space is a contravariant functor A from I to topological spaces \nsuch that \n(i) A(0) is contractible, and \n(ii) for any n the map pn: A(n) --f A(1) x . . . x A(1) induced by the maps ik: 1 + n in I?, \n+n- \nwhere i,(l) = {k} c n, is a homotopy-equivalence. \nOne should think of a I-space A as a kind of structure with A(1) as “underlying space”. \nBefore defining the classifying-space of a r-space I must make two remarks. The first \nis that a I-space is a simplicial space with additional structure. Recall [ 161 that a simplicial \nspace is a contravariant functor A: A + (spaces), where A is the category whose objects are \nthe finite ordered sets [m] = (0, 1, . . . , m}, and whose morphisms are all non-decreasing \nmaps. There is a covariant functor A --f T which takes [m] to m and f: [m] -, [n] to B(i) =. \n{jEn: f(i - 1) <j 5 f(i)}. Using this functor one can regard T-spaces as simplicial spaces. \nSecondly, recall ([12], [ 161) that a simplicial space A has a realization 1 A 1 as a topo- \nlogical space. (The realization I shall use here is not quite the usual one: it is discussed in",
+      "mathematical_statement": "Definition 1.2. A I-space is a contravariant functor A from I to topological spaces \nsuch that \n(i) A(0) is contractible, and \n(ii) for any n the map pn: A(n) --f A(1) x . . . x A(1) induced by the maps ik: 1 + n in I?, \n+n- \nwhere i,(l) = {k} c n, is a homotopy-equivalence. \nOne should think of a I-space A as a kind of structure with A(1) as “underlying space”. \nBefore defining the classifying-space of a r-space I must make two remarks. The first \nis that a I-space is a simplicial space with additional structure. Recall [ 161 that a simplicial \nspace is a contravariant functor A: A + (spaces), where A is the category whose objects are \nthe finite ordered sets [m] = (0, 1, . . . , m}, and whose morphisms are all non-decreasing \nmaps. There is a covariant functor A --f T which takes [m] to m and f: [m] -, [n] to B(i) =. \n{jEn: f(i - 1) <j 5 f(i)}. Using this functor one can regard T-spaces as simplicial spaces. \nSecondly, recall ([12], [ 161) that a simplicial space A has a realization 1 A 1 as a topo- \nlogical space. (The realization I shall use here is not quite the usual one: it is discussed in",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "空间取紧生成空间；分解映射由单点包含诱导。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 8,
+          "end_line": 22,
+          "start_offset": 454,
+          "end_offset": 1569,
+          "text": "Definition 1.2. A I-space is a contravariant functor A from I to topological spaces \nsuch that \n(i) A(0) is contractible, and \n(ii) for any n the map pn: A(n) --f A(1) x . . . x A(1) induced by the maps ik: 1 + n in I?, \n+n- \nwhere i,(l) = {k} c n, is a homotopy-equivalence. \nOne should think of a I-space A as a kind of structure with A(1) as “underlying space”. \nBefore defining the classifying-space of a r-space I must make two remarks. The first \nis that a I-space is a simplicial space with additional structure. Recall [ 161 that a simplicial \nspace is a contravariant functor A: A + (spaces), where A is the category whose objects are \nthe finite ordered sets [m] = (0, 1, . . . , m}, and whose morphisms are all non-decreasing \nmaps. There is a covariant functor A --f T which takes [m] to m and f: [m] -, [n] to B(i) =. \n{jEn: f(i - 1) <j 5 f(i)}. Using this functor one can regard T-spaces as simplicial spaces. \nSecondly, recall ([12], [ 161) that a simplicial space A has a realization 1 A 1 as a topo- \nlogical space. (The realization I shall use here is not quite the usual one: it is discussed in \n"
+        }
+      ]
+    },
+    {
+      "id": "n0003",
+      "label": "Γ-空间的分类空间",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Definition 1.3. If A is a T-space, its classifying-space is the r-space BA such that, \nfor any finite set S, BA(S) is the realization of the r-space T H A(S x T). \nTo validate this definition one must check that (S, T) I-+ S x T is a functor from r x I- \nto r, and also that BA satisfies the conditions of Definition 1.2. The latter follows from the \nequivalence A(n x m) -+ A(m)“, using (A.2) (ii) and (iii) of the Appendix. \nIf A is a T-space the spaces A(l), BA(l), B’A(l), . . . form a spectrum, denoted by BA. \nFor the realization of A contains a subspace, its “ l-skeleton”, naturally homotopy- \nequivalent to the suspension of A(l), giving up to homotopy a map SA(1) + 1 Al = BA(l). \nTo say when A(1) is the loop-space of BA(l) one needs to observe that the r-structure \nof A (in fact even its simplicial structure) defines a composition-law on A(1) up to homotopy. \nThis law is the composite A(1) x A(1) 2 A(2) 5 A(l), where p;’ is an arbitrary \nhomotopy-inverse to the equivalence pz mentioned in the definition of a r-space, and mZ \nis induced by the morphism m2: 1 -+ 2 in I- taking 1 to { 1, 2). The composition-law makes \nA(1) into an H-space. \n",
+      "source_page": 3,
+      "source_statement": "Definition 1.3. If A is a T-space, its classifying-space is the r-space BA such that, \nfor any finite set S, BA(S) is the realization of the r-space T H A(S x T). \nTo validate this definition one must check that (S, T) I-+ S x T is a functor from r x I- \nto r, and also that BA satisfies the conditions of Definition 1.2. The latter follows from the \nequivalence A(n x m) -+ A(m)“, using (A.2) (ii) and (iii) of the Appendix. \nIf A is a T-space the spaces A(l), BA(l), B’A(l), . . . form a spectrum, denoted by BA. \nFor the realization of A contains a subspace, its “ l-skeleton”, naturally homotopy- \nequivalent to the suspension of A(l), giving up to homotopy a map SA(1) + 1 Al = BA(l). \nTo say when A(1) is the loop-space of BA(l) one needs to observe that the r-structure \nof A (in fact even its simplicial structure) defines a composition-law on A(1) up to homotopy. \nThis law is the composite A(1) x A(1) 2 A(2) 5 A(l), where p;’ is an arbitrary \nhomotopy-inverse to the equivalence pz mentioned in the definition of a r-space, and mZ \nis induced by the morphism m2: 1 -+ 2 in I- taking 1 to { 1, 2). The composition-law makes \nA(1) into an H-space.",
+      "canonical_statement": "Definition 1.3. If A is a T-space, its classifying-space is the r-space BA such that, \nfor any finite set S, BA(S) is the realization of the r-space T H A(S x T). \nTo validate this definition one must check that (S, T) I-+ S x T is a functor from r x I- \nto r, and also that BA satisfies the conditions of Definition 1.2. The latter follows from the \nequivalence A(n x m) -+ A(m)“, using (A.2) (ii) and (iii) of the Appendix. \nIf A is a T-space the spaces A(l), BA(l), B’A(l), . . . form a spectrum, denoted by BA. \nFor the realization of A contains a subspace, its “ l-skeleton”, naturally homotopy- \nequivalent to the suspension of A(l), giving up to homotopy a map SA(1) + 1 Al = BA(l). \nTo say when A(1) is the loop-space of BA(l) one needs to observe that the r-structure \nof A (in fact even its simplicial structure) defines a composition-law on A(1) up to homotopy. \nThis law is the composite A(1) x A(1) 2 A(2) 5 A(l), where p;’ is an arbitrary \nhomotopy-inverse to the equivalence pz mentioned in the definition of a r-space, and mZ \nis induced by the morphism m2: 1 -+ 2 in I- taking 1 to { 1, 2). The composition-law makes \nA(1) into an H-space.",
+      "mathematical_statement": "Definition 1.3. If A is a T-space, its classifying-space is the r-space BA such that, \nfor any finite set S, BA(S) is the realization of the r-space T H A(S x T). \nTo validate this definition one must check that (S, T) I-+ S x T is a functor from r x I- \nto r, and also that BA satisfies the conditions of Definition 1.2. The latter follows from the \nequivalence A(n x m) -+ A(m)“, using (A.2) (ii) and (iii) of the Appendix. \nIf A is a T-space the spaces A(l), BA(l), B’A(l), . . . form a spectrum, denoted by BA. \nFor the realization of A contains a subspace, its “ l-skeleton”, naturally homotopy- \nequivalent to the suspension of A(l), giving up to homotopy a map SA(1) + 1 Al = BA(l). \nTo say when A(1) is the loop-space of BA(l) one needs to observe that the r-structure \nof A (in fact even its simplicial structure) defines a composition-law on A(1) up to homotopy. \nThis law is the composite A(1) x A(1) 2 A(2) 5 A(l), where p;’ is an arbitrary \nhomotopy-inverse to the equivalence pz mentioned in the definition of a r-space, and mZ \nis induced by the morphism m2: 1 -+ 2 in I- taking 1 to { 1, 2). The composition-law makes \nA(1) into an H-space.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "A 为 Γ-空间；实现采用附录中的修正实现。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "proof",
+          "start_line": 27,
+          "end_line": 32,
+          "start_offset": 1898,
+          "end_offset": 2425,
+          "text": "To validate this definition one must check that (S, T) I-+ S x T is a functor from r x I- \nto r, and also that BA satisfies the conditions of Definition 1.2. The latter follows from the \nequivalence A(n x m) -+ A(m)“, using (A.2) (ii) and (iii) of the Appendix. \nIf A is a T-space the spaces A(l), BA(l), B’A(l), . . . form a spectrum, denoted by BA. \nFor the realization of A contains a subspace, its “ l-skeleton”, naturally homotopy- \nequivalent to the suspension of A(l), giving up to homotopy a map SA(1) + 1 Al = BA(l). \n"
+        },
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 25,
+          "end_line": 38,
+          "start_offset": 1734,
+          "end_offset": 2892,
+          "text": "Definition 1.3. If A is a T-space, its classifying-space is the r-space BA such that, \nfor any finite set S, BA(S) is the realization of the r-space T H A(S x T). \nTo validate this definition one must check that (S, T) I-+ S x T is a functor from r x I- \nto r, and also that BA satisfies the conditions of Definition 1.2. The latter follows from the \nequivalence A(n x m) -+ A(m)“, using (A.2) (ii) and (iii) of the Appendix. \nIf A is a T-space the spaces A(l), BA(l), B’A(l), . . . form a spectrum, denoted by BA. \nFor the realization of A contains a subspace, its “ l-skeleton”, naturally homotopy- \nequivalent to the suspension of A(l), giving up to homotopy a map SA(1) + 1 Al = BA(l). \nTo say when A(1) is the loop-space of BA(l) one needs to observe that the r-structure \nof A (in fact even its simplicial structure) defines a composition-law on A(1) up to homotopy. \nThis law is the composite A(1) x A(1) 2 A(2) 5 A(l), where p;’ is an arbitrary \nhomotopy-inverse to the equivalence pz mentioned in the definition of a r-space, and mZ \nis induced by the morphism m2: 1 -+ 2 in I- taking 1 to { 1, 2). The composition-law makes \nA(1) into an H-space. \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0002",
+          "quote": "to r, and also that BA satisfies the conditions of Definition 1.2. The latter follows from the",
+          "evidence": {
+            "page": 3,
+            "start_line": 28,
+            "end_line": 28
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0004",
+      "label": "Γ-空间的连通性与环空间判据",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "PROPOSITION 1.4. If A is a r-space and A(1) is k-connected, then BA(l) is (k + I)- \nconnected. Furthermore A(1) is the loop-space of BA(l) fund only if the H-space A(1) has u \nhomotopy inverse.",
+      "source_page": 3,
+      "source_statement": "PROPOSITION 1.4. If A is a r-space and A(1) is k-connected, then BA(l) is (k + I)- \nconnected. Furthermore A(1) is the loop-space of BA(l) fund only if the H-space A(1) has u \nhomotopy inverse.",
+      "canonical_statement": "PROPOSITION 1.4. If A is a r-space and A(1) is k-connected, then BA(l) is (k + I)- \nconnected. Furthermore A(1) is the loop-space of BA(l) fund only if the H-space A(1) has u \nhomotopy inverse.",
+      "mathematical_statement": "PROPOSITION 1.4. If A is a r-space and A(1) is k-connected, then BA(l) is (k + I)- \nconnected. Furthermore A(1) is the loop-space of BA(l) fund only if the H-space A(1) has u \nhomotopy inverse.",
+      "dependencies": [
+        "n0005"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "A 为 Γ-空间；H-空间乘法由分解等价的同伦逆及 Γ-态射诱导。\n原文沿用的对象：n0002、n0003",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "context",
+          "start_line": 7,
+          "end_line": 16,
+          "start_offset": 444,
+          "end_offset": 965,
+          "text": "(I .4) is really a statement about simplicial spaces, so I shall state it in its proper general- \nity : \nPROPOSITION 1 S. Let [n] i--t A, be a simplicial space such that \n(i) A,, is contractible, and \nn \n(ii) pn = fi ik*: A, -+ A, x . . . x A, is a homotopy-equivalence, where i, : [I] -* [n] is \nk=l \ndefined by ik(0) = k - 1, ik(l) = k. \nThen (a) if A, is k-connected 1 A 1 is (k + 1)-connected, and(b) the map A, -+ Q 1 A 1 aa’joint \nto SA, + 1 A 1 is a homotopy-equivalence if and only if A, has a homotopy inverse. \n"
+        },
+        {
+          "page": 3,
+          "role": "context",
+          "start_line": 30,
+          "end_line": 41,
+          "start_offset": 2161,
+          "end_offset": 3085,
+          "text": "If A is a T-space the spaces A(l), BA(l), B’A(l), . . . form a spectrum, denoted by BA. \nFor the realization of A contains a subspace, its “ l-skeleton”, naturally homotopy- \nequivalent to the suspension of A(l), giving up to homotopy a map SA(1) + 1 Al = BA(l). \nTo say when A(1) is the loop-space of BA(l) one needs to observe that the r-structure \nof A (in fact even its simplicial structure) defines a composition-law on A(1) up to homotopy. \nThis law is the composite A(1) x A(1) 2 A(2) 5 A(l), where p;’ is an arbitrary \nhomotopy-inverse to the equivalence pz mentioned in the definition of a r-space, and mZ \nis induced by the morphism m2: 1 -+ 2 in I- taking 1 to { 1, 2). The composition-law makes \nA(1) into an H-space. \nPROPOSITION 1.4. If A is a r-space and A(1) is k-connected, then BA(l) is (k + I)- \nconnected. Furthermore A(1) is the loop-space of BA(l) fund only if the H-space A(1) has u \nhomotopy inverse."
+        },
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 39,
+          "end_line": 41,
+          "start_offset": 2892,
+          "end_offset": 3085,
+          "text": "PROPOSITION 1.4. If A is a r-space and A(1) is k-connected, then BA(l) is (k + I)- \nconnected. Furthermore A(1) is the loop-space of BA(l) fund only if the H-space A(1) has u \nhomotopy inverse."
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0002",
+          "quote": "If A is a T-space the spaces A(l), BA(l), B’A(l), . . . form a spectrum, denoted by BA. \nFor the realization of A contains a subspace, its “ l-skeleton”, naturally homotopy- \nequivalent to the suspension of A(l), giving up to homotopy a map SA(1) + 1 Al = BA(l). \nTo say when A(1) is the loop-space of BA(l) one needs to observe that the r-structure \nof A (in fact even its simplicial structure) defines a composition-law on A(1) up to homotopy. \nThis law is the composite A(1) x A(1) 2 A(2) 5 A(l), where p;’ is an arbitrary \nhomotopy-inverse to the equivalence pz mentioned in the definition of a r-space, and mZ \nis induced by the morphism m2: 1 -+ 2 in I- taking 1 to { 1, 2). The composition-law makes \nA(1) into an H-space. \nPROPOSITION 1.4. If A is a r-space and A(1) is k-connected, then BA(l) is (k + I)- \nconnected. Furthermore A(1) is the loop-space of BA(l) fund only if the H-space A(1) has u \nhomotopy inverse.",
+          "evidence": {
+            "page": 3,
+            "start_line": 30,
+            "end_line": 41
+          }
+        },
+        {
+          "id": "n0003",
+          "quote": "If A is a T-space the spaces A(l), BA(l), B’A(l), . . . form a spectrum, denoted by BA. \nFor the realization of A contains a subspace, its “ l-skeleton”, naturally homotopy- \nequivalent to the suspension of A(l), giving up to homotopy a map SA(1) + 1 Al = BA(l). \nTo say when A(1) is the loop-space of BA(l) one needs to observe that the r-structure \nof A (in fact even its simplicial structure) defines a composition-law on A(1) up to homotopy. \nThis law is the composite A(1) x A(1) 2 A(2) 5 A(l), where p;’ is an arbitrary \nhomotopy-inverse to the equivalence pz mentioned in the definition of a r-space, and mZ \nis induced by the morphism m2: 1 -+ 2 in I- taking 1 to { 1, 2). The composition-law makes \nA(1) into an H-space. \nPROPOSITION 1.4. If A is a r-space and A(1) is k-connected, then BA(l) is (k + I)- \nconnected. Furthermore A(1) is the loop-space of BA(l) fund only if the H-space A(1) has u \nhomotopy inverse.",
+          "evidence": {
+            "page": 3,
+            "start_line": 30,
+            "end_line": 41
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0005",
+      "label": "单纯空间的连通性及环空间判据",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "PROPOSITION 1 S. Let [n] i--t A, be a simplicial space such that \n(i) A,, is contractible, and \nn \n(ii) pn = fi ik*: A, -+ A, x . . . x A, is a homotopy-equivalence, where i, : [I] -* [n] is \nk=l \ndefined by ik(0) = k - 1, ik(l) = k. \nThen (a) if A, is k-connected 1 A 1 is (k + 1)-connected, and(b) the map A, -+ Q 1 A 1 aa’joint \nto SA, + 1 A 1 is a homotopy-equivalence if and only if A, has a homotopy inverse. \n",
+      "source_page": 4,
+      "source_statement": "PROPOSITION 1 S. Let [n] i--t A, be a simplicial space such that \n(i) A,, is contractible, and \nn \n(ii) pn = fi ik*: A, -+ A, x . . . x A, is a homotopy-equivalence, where i, : [I] -* [n] is \nk=l \ndefined by ik(0) = k - 1, ik(l) = k. \nThen (a) if A, is k-connected 1 A 1 is (k + 1)-connected, and(b) the map A, -+ Q 1 A 1 aa’joint \nto SA, + 1 A 1 is a homotopy-equivalence if and only if A, has a homotopy inverse.",
+      "canonical_statement": "PROPOSITION 1 S. Let [n] i--t A, be a simplicial space such that \n(i) A,, is contractible, and \nn \n(ii) pn = fi ik*: A, -+ A, x . . . x A, is a homotopy-equivalence, where i, : [I] -* [n] is \nk=l \ndefined by ik(0) = k - 1, ik(l) = k. \nThen (a) if A, is k-connected 1 A 1 is (k + 1)-connected, and(b) the map A, -+ Q 1 A 1 aa’joint \nto SA, + 1 A 1 is a homotopy-equivalence if and only if A, has a homotopy inverse.",
+      "mathematical_statement": "PROPOSITION 1 S. Let [n] i--t A, be a simplicial space such that \n(i) A,, is contractible, and \nn \n(ii) pn = fi ik*: A, -+ A, x . . . x A, is a homotopy-equivalence, where i, : [I] -* [n] is \nk=l \ndefined by ik(0) = k - 1, ik(l) = k. \nThen (a) if A, is k-connected 1 A 1 is (k + 1)-connected, and(b) the map A, -+ Q 1 A 1 aa’joint \nto SA, + 1 A 1 is a homotopy-equivalence if and only if A, has a homotopy inverse.",
+      "dependencies": [
+        "n0012",
+        "n0007",
+        "n0008"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "单纯空间 A；实现为正文采用的修正实现。",
+      "source_spans": [
+        {
+          "page": 4,
+          "role": "proof",
+          "start_line": 17,
+          "end_line": 34,
+          "start_offset": 965,
+          "end_offset": 2020,
+          "text": "Proof. (a) The realization 1 A 1 has a natural filtration \nA, = IAl (o)= I&,c ..’ = IAl \nsuch that IAJ~p,/~A]~p_l~ =F(A~ A ... A A,) (cf. Remark 1 at the end of Appendix A). \n-LJ- \nBut SA, is (k + I)-connected, ??(A, A A,) is (2k + I)-connected and so on. \n(b) I shall exhibit a commutative diagram \nA,+ IPA] \n1- 1 \nA,+ IAl, \nwhere IPA I is contractible, and show it is homotopy-Cartesian if A, has a homotopy \ninverse. (“ Homotopy-Cartesian” means that the induced map from A, to the homotopy- \ntheoretic fibre-product of A, and I PA I over I A I is a homotopy-equivalence.) \nPA is the usual “ simplicial path-space” of A, i.e. it is the composite A 0 P, where \nP:A.-,Atakes[n]to[n+1]and~:[m]-t[n]to~:[m+l]-t[n+1],where~(O)=Oand \n4(i) = t3(i - 1) + 1 if i > 0. The map PA --f A comes from the transformation id -+ P \ninduced by the face-operator a,: [n] + [n + 11. The contractibility of 1 PA I comes from the \nstandard simplicial null-homotopy PA x J -+ PA, where J is the simplicial unit interval. \nThat the diagram is homotopy-Cartesian follows from \n"
+        },
+        {
+          "page": 5,
+          "role": "proof",
+          "start_line": 6,
+          "end_line": 13,
+          "start_offset": 149,
+          "end_offset": 625,
+          "text": "The application of (1.6) to prove (1.5) is as follows. By assumption (PA), N A;“, \nand the diagram in the hypothesis of (1.6), in the case 0: [0] -+ [n] with .9(O) = n, is equivalent \nto \n‘dn+i mn-1 1 - Al \npr! I 4 ----+ point, \nwhere pr is projection on to the last n factors, and m,, 1 is the composition-law. This diagram \nis homotopy-Cartesian if and only if the composition-law has a homotopy-inverse. If so, \nthe cartesianness for other morphisms .9 follows trivially. \n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 9,
+          "end_line": 16,
+          "start_offset": 549,
+          "end_offset": 965,
+          "text": "PROPOSITION 1 S. Let [n] i--t A, be a simplicial space such that \n(i) A,, is contractible, and \nn \n(ii) pn = fi ik*: A, -+ A, x . . . x A, is a homotopy-equivalence, where i, : [I] -* [n] is \nk=l \ndefined by ik(0) = k - 1, ik(l) = k. \nThen (a) if A, is k-connected 1 A 1 is (k + 1)-connected, and(b) the map A, -+ Q 1 A 1 aa’joint \nto SA, + 1 A 1 is a homotopy-equivalence if and only if A, has a homotopy inverse. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0012",
+      "label": "实现保持逐层同伦笛卡尔图",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "PROPOSITION 1.6. Let f: A’ + A be a map of simplicial spaces such that for each 0: \n[mm] + [n] in A the diagram \nA,: 5 A6 \n",
+      "source_page": 4,
+      "source_statement": "PROPOSITION 1.6. Let f: A’ + A be a map of simplicial spaces such that for each 0: \n[mm] + [n] in A the diagram \nA,: 5 A6",
+      "canonical_statement": "PROPOSITION 1.6. Let f: A’ + A be a map of simplicial spaces such that for each 0: \n[mm] + [n] in A the diagram \nA,: 5 A6",
+      "mathematical_statement": "PROPOSITION 1.6. Let f: A’ + A be a map of simplicial spaces such that for each 0: \n[mm] + [n] in A the diagram \nA,: 5 A6",
+      "dependencies": [
+        "n0007",
+        "n0008"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "单纯空间映射 f:A′→A；实现按修正实现处理。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 28,
+          "start_offset": 625,
+          "end_offset": 1300,
+          "text": "Proof of 1.6. In view of the discussion in Appendix A it suffices to give the proof using \nthe realization-functor A I-+ /A 11. Let j[ A II(n) be the part of II.4 /I which is the image of \nu A” x A,. It is homeomorphic to the double mapping-cylinder of (]]A]/(,_,, c A” x A, + \nk<n \nA” x A,). One proves by induction on m that \nA” x 4, + IIA’II~,, \n1 1 \nA” x Am + Mll,,, \nis homotopy-Cartesian. If this is true when m = n - 1 then it follows from the hypothesis \nof (1.6) that the left-hand square of \nIM’ll~n-1, +i\\” x A:,+A” x A:, \n1 1 1 \nIIAllC,-lj +-i\\” x A, -+ A” x A, \nis homotopy-Cartesian (the other square being trivially so). Then the inductive step follows \nfrom \n"
+        },
+        {
+          "page": 6,
+          "role": "proof",
+          "start_line": 4,
+          "end_line": 8,
+          "start_offset": 129,
+          "end_offset": 309,
+          "text": "ToseenowthatA” x ri:,--I]A’il \n1 1 \nA.” x A, -+ 11~11 \nis homotopy-Cartesian one needs, because /IA/I is equivalent to the infinite telescope of \nWIl,o,-+ IMll(l, 4 ll4(,, +-..I, \n"
+        },
+        {
+          "page": 4,
+          "role": "statement",
+          "start_line": 35,
+          "end_line": 37,
+          "start_offset": 2020,
+          "end_offset": 2143,
+          "text": "PROPOSITION 1.6. Let f: A’ + A be a map of simplicial spaces such that for each 0: \n[mm] + [n] in A the diagram \nA,: 5 A6 \n"
+        }
+      ]
+    },
+    {
+      "id": "n0007",
+      "label": "双映射圆柱引理",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "global",
+      "source_text": "LEM4A 1.7. Let Y1 c Y, + Y, \n1 1 1 \nx, +- x0 -+ x, \nbe a commutative diagram of spaces in bchich the squares are homotopy-Cartesian. Let Y -+ X \nbe the induced map of double mapping-cylinders. Then \nYi--+ Y \n1 1 \nxi -+ x \nis homotopy-Cartesian for i = 0, 1, 2.",
+      "source_page": 5,
+      "source_statement": "LEM4A 1.7. Let Y1 c Y, + Y, \n1 1 1 \nx, +- x0 -+ x, \nbe a commutative diagram of spaces in bchich the squares are homotopy-Cartesian. Let Y -+ X \nbe the induced map of double mapping-cylinders. Then \nYi--+ Y \n1 1 \nxi -+ x \nis homotopy-Cartesian for i = 0, 1, 2.",
+      "canonical_statement": "LEM4A 1.7. Let Y1 c Y, + Y, \n1 1 1 \nx, +- x0 -+ x, \nbe a commutative diagram of spaces in bchich the squares are homotopy-Cartesian. Let Y -+ X \nbe the induced map of double mapping-cylinders. Then \nYi--+ Y \n1 1 \nxi -+ x \nis homotopy-Cartesian for i = 0, 1, 2.",
+      "mathematical_statement": "LEM4A 1.7. Let Y1 c Y, + Y, \n1 1 1 \nx, +- x0 -+ x, \nbe a commutative diagram of spaces in bchich the squares are homotopy-Cartesian. Let Y -+ X \nbe the induced map of double mapping-cylinders. Then \nYi--+ Y \n1 1 \nxi -+ x \nis homotopy-Cartesian for i = 0, 1, 2.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "图中映射圆柱为双映射圆柱。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 29,
+          "end_line": 37,
+          "start_offset": 1300,
+          "end_offset": 1560,
+          "text": "LEM4A 1.7. Let Y1 c Y, + Y, \n1 1 1 \nx, +- x0 -+ x, \nbe a commutative diagram of spaces in bchich the squares are homotopy-Cartesian. Let Y -+ X \nbe the induced map of double mapping-cylinders. Then \nYi--+ Y \n1 1 \nxi -+ x \nis homotopy-Cartesian for i = 0, 1, 2."
+        },
+        {
+          "page": 6,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 3,
+          "start_offset": 0,
+          "end_offset": 129,
+          "text": "298 GRAEWZ SEGAL \nThis lemma is well-known when all the spaces are CW-complexes. A proof in the \ngeneral case is given in [Id]. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0008",
+      "label": "望远镜的同伦笛卡尔性质",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "LEMMA 1.8. Let Y, -+ Y, -+ Y, +... \n1 1 1 \nx0 -+ x, -+ x, + . . . \nbe a commutative diagram such that each square is homotopy-Cartesian. Let Y + X be the \ninduced map or telescopes. Then \nY,- Y \n1 1 \nX” + x \nis homotopy-Cartesian for each n. \n(1.8) follows at once from (1.7) because the telescope of (X0 + X1 -+ X, -+ . ..) is the \ndouble mapping-cylinder of ( 11 Xi +- u Xi -+ n Xi), where the left-hand map takes \ni even all i i odd \nX2, to Xzi by the identity, and Xii_ 1 to ,‘fzi by the given map; and the right-hand map is \nanalogous. \n",
+      "source_page": 6,
+      "source_statement": "LEMMA 1.8. Let Y, -+ Y, -+ Y, +... \n1 1 1 \nx0 -+ x, -+ x, + . . . \nbe a commutative diagram such that each square is homotopy-Cartesian. Let Y + X be the \ninduced map or telescopes. Then \nY,- Y \n1 1 \nX” + x \nis homotopy-Cartesian for each n. \n(1.8) follows at once from (1.7) because the telescope of (X0 + X1 -+ X, -+ . ..) is the \ndouble mapping-cylinder of ( 11 Xi +- u Xi -+ n Xi), where the left-hand map takes \ni even all i i odd \nX2, to Xzi by the identity, and Xii_ 1 to ,‘fzi by the given map; and the right-hand map is \nanalogous.",
+      "canonical_statement": "LEMMA 1.8. Let Y, -+ Y, -+ Y, +... \n1 1 1 \nx0 -+ x, -+ x, + . . . \nbe a commutative diagram such that each square is homotopy-Cartesian. Let Y + X be the \ninduced map or telescopes. Then \nY,- Y \n1 1 \nX” + x \nis homotopy-Cartesian for each n. \n(1.8) follows at once from (1.7) because the telescope of (X0 + X1 -+ X, -+ . ..) is the \ndouble mapping-cylinder of ( 11 Xi +- u Xi -+ n Xi), where the left-hand map takes \ni even all i i odd \nX2, to Xzi by the identity, and Xii_ 1 to ,‘fzi by the given map; and the right-hand map is \nanalogous.",
+      "mathematical_statement": "LEMMA 1.8. Let Y, -+ Y, -+ Y, +... \n1 1 1 \nx0 -+ x, -+ x, + . . . \nbe a commutative diagram such that each square is homotopy-Cartesian. Let Y + X be the \ninduced map or telescopes. Then \nY,- Y \n1 1 \nX” + x \nis homotopy-Cartesian for each n. \n(1.8) follows at once from (1.7) because the telescope of (X0 + X1 -+ X, -+ . ..) is the \ndouble mapping-cylinder of ( 11 Xi +- u Xi -+ n Xi), where the left-hand map takes \ni even all i i odd \nX2, to Xzi by the identity, and Xii_ 1 to ,‘fzi by the given map; and the right-hand map is \nanalogous.",
+      "dependencies": [
+        "n0007"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "两条可数序列及其逐层交换图。",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "proof",
+          "start_line": 18,
+          "end_line": 22,
+          "start_offset": 552,
+          "end_offset": 851,
+          "text": "(1.8) follows at once from (1.7) because the telescope of (X0 + X1 -+ X, -+ . ..) is the \ndouble mapping-cylinder of ( 11 Xi +- u Xi -+ n Xi), where the left-hand map takes \ni even all i i odd \nX2, to Xzi by the identity, and Xii_ 1 to ,‘fzi by the given map; and the right-hand map is \nanalogous. \n"
+        },
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 9,
+          "end_line": 22,
+          "start_offset": 309,
+          "end_offset": 851,
+          "text": "LEMMA 1.8. Let Y, -+ Y, -+ Y, +... \n1 1 1 \nx0 -+ x, -+ x, + . . . \nbe a commutative diagram such that each square is homotopy-Cartesian. Let Y + X be the \ninduced map or telescopes. Then \nY,- Y \n1 1 \nX” + x \nis homotopy-Cartesian for each n. \n(1.8) follows at once from (1.7) because the telescope of (X0 + X1 -+ X, -+ . ..) is the \ndouble mapping-cylinder of ( 11 Xi +- u Xi -+ n Xi), where the left-hand map takes \ni even all i i odd \nX2, to Xzi by the identity, and Xii_ 1 to ,‘fzi by the given map; and the right-hand map is \nanalogous. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0009",
+      "label": "Γ-范畴",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Definition 2.1. A r-category is a contravariant functor % from ?F to categories such that \n(i) E(O) is equivalent to the category with one object and one morphism; \n(ii) for each n the functor p,: V(n) -+ S’(l) x ... x G!?(l) induced by the morphisms \n-“-+ \nik: 1 -+ n in I- (cf. (1.2)) is an equivalence of categories. \n",
+      "source_page": 6,
+      "source_statement": "Definition 2.1. A r-category is a contravariant functor % from ?F to categories such that \n(i) E(O) is equivalent to the category with one object and one morphism; \n(ii) for each n the functor p,: V(n) -+ S’(l) x ... x G!?(l) induced by the morphisms \n-“-+ \nik: 1 -+ n in I- (cf. (1.2)) is an equivalence of categories.",
+      "canonical_statement": "Definition 2.1. A r-category is a contravariant functor % from ?F to categories such that \n(i) E(O) is equivalent to the category with one object and one morphism; \n(ii) for each n the functor p,: V(n) -+ S’(l) x ... x G!?(l) induced by the morphisms \n-“-+ \nik: 1 -+ n in I- (cf. (1.2)) is an equivalence of categories.",
+      "mathematical_statement": "Definition 2.1. A r-category is a contravariant functor % from ?F to categories such that \n(i) E(O) is equivalent to the category with one object and one morphism; \n(ii) for each n the functor p,: V(n) -+ S’(l) x ... x G!?(l) induced by the morphisms \n-“-+ \nik: 1 -+ n in I- (cf. (1.2)) is an equivalence of categories.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "Γ 为有限集及特殊态射构成的范畴。",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 31,
+          "end_line": 35,
+          "start_offset": 1432,
+          "end_offset": 1753,
+          "text": "Definition 2.1. A r-category is a contravariant functor % from ?F to categories such that \n(i) E(O) is equivalent to the category with one object and one morphism; \n(ii) for each n the functor p,: V(n) -+ S’(l) x ... x G!?(l) induced by the morphisms \n-“-+ \nik: 1 -+ n in I- (cf. (1.2)) is an equivalence of categories. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0013",
+      "label": "Γ-范畴的神经给出Γ-空间",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "COROLLARY 2.2. If ‘3’ is a r-category, 1 G”I I is a r-space. \nHere j %‘I means the functor SH I+?(S) I. \nr-categories arise in the following way. Let V be a category in which sums exist (though \nno choices of them are given). If S is a finite set, let 9’(S) denote the category of subsets of S \nand their inclusions-this should not cause confusion with the earlier use of 9(S). Let",
+      "source_page": 6,
+      "source_statement": "COROLLARY 2.2. If ‘3’ is a r-category, 1 G”I I is a r-space. \nHere j %‘I means the functor SH I+?(S) I. \nr-categories arise in the following way. Let V be a category in which sums exist (though \nno choices of them are given). If S is a finite set, let 9’(S) denote the category of subsets of S \nand their inclusions-this should not cause confusion with the earlier use of 9(S). Let\nCATEGORIES .&SD COHOMOLOGY THEORIES 299 \ng(S) denote the category whose objects are the functors from V(S) to which take disjoint \nunions to sums, and whose morphisms are isomorphisms of functors. That means, for \nexample, that an object of V(2) is a diagram A, + A,* + A, in %’ which has the universal \nproperty for expressing A,, as a sum of A, and A,. The morphisms of r were so defined \nthat the morphisms from S to T in I- correspond precisely to functors from P(S) to 9(T) \nwhich preserve disjoint unions. Thus S-%?(S) is a contravariant functor from I- to cate- \ngories. It satisfies the .conditions of Definition 2.1 because, for example, the forgetful \nfunctor g(2) + % x %‘, which takes (A, --+ A,, +- A,) to (A,, AZ) is an equivalence of cate- \ngories. \nSimilarly, if products exist in ??‘?, one has a r-category SH@(S) associated to V with \nits product as composition: one defines e”(S) as the category of contravariant functors \nB(S) --f V which take disjoint unions to products. For a third example, if $9 is the category \nof modules over a commutative ring one can define a r-category %‘o associated to %? and \nits tensor-product: an object of E’(2) is a quadruple (Ml, M,, M,2; r,?), where IY,~: \nM, x M2 -+ M,, is a bilinear map satisfying the universal property for a tensor-product, \nand so on. \nThe “most fundamental” r-space is that arising from the category 9’ of finite sets \nunder disjoint union, Let us choose a model for Y in which there is one object II for each \nnatural number. Then 1 q5(1)1 is u BE,, where C, is the nth symmetric group. I shall call \nnt0 \nthis r-space BC. We shall not need to know anything about 1 Y(k) 1 for k > 1, but in fact \nI9Wl = U FL x EL x -=,,+.Y& x U \nRI.\">0 \nand in general \n/y(k) I = u ( fl EL~)I(Z,, x . . . x LJ, m,....,m~ ack \nwhere m,, = 1 m,. \n=Em \nThe following generalization of BC will occur later. Let F be a contravariant functor \nfrom the category of finite sets and inclusions to the category of topological spaces. Let \n,YF be the topological category whose objects are pairs (S, x), where S is a finite set and \nXEF(S), and whose morphisms from (S, x) to (r, y) are injections 6: S+ T such that \nO*y = x. Then one can form Y,(k) by analogy with Y(k), and kw I Y(k) 1 is a r-space \nproviding that for each Sand rthe map F(Su T) -+ F(S) x F(T) is a homotopy-equivalence. \nThe most important case is when F(n) = X” for some fixed space X: then I shall call the \nresulting r-space BE,. \nBC,(l) is u (EX,, x Xn)/&. \n\"20 \nThe category of finite-dimensional real vector-spaces under @ leads, as indicated \nabove, to a r-space A such that \nA(1) = u BG,, where G, = Cl,(R). \n\"20 \nIn this case \nA(2) = u (EG, x EG, x EG,+,)I(G, x GA It>0",
+      "canonical_statement": "COROLLARY 2.2. If ‘3’ is a r-category, 1 G”I I is a r-space. \nHere j %‘I means the functor SH I+?(S) I. \nr-categories arise in the following way. Let V be a category in which sums exist (though \nno choices of them are given). If S is a finite set, let 9’(S) denote the category of subsets of S \nand their inclusions-this should not cause confusion with the earlier use of 9(S). Let\nCATEGORIES .&SD COHOMOLOGY THEORIES 299 \ng(S) denote the category whose objects are the functors from V(S) to which take disjoint \nunions to sums, and whose morphisms are isomorphisms of functors. That means, for \nexample, that an object of V(2) is a diagram A, + A,* + A, in %’ which has the universal \nproperty for expressing A,, as a sum of A, and A,. The morphisms of r were so defined \nthat the morphisms from S to T in I- correspond precisely to functors from P(S) to 9(T) \nwhich preserve disjoint unions. Thus S-%?(S) is a contravariant functor from I- to cate- \ngories. It satisfies the .conditions of Definition 2.1 because, for example, the forgetful \nfunctor g(2) + % x %‘, which takes (A, --+ A,, +- A,) to (A,, AZ) is an equivalence of cate- \ngories. \nSimilarly, if products exist in ??‘?, one has a r-category SH@(S) associated to V with \nits product as composition: one defines e”(S) as the category of contravariant functors \nB(S) --f V which take disjoint unions to products. For a third example, if $9 is the category \nof modules over a commutative ring one can define a r-category %‘o associated to %? and \nits tensor-product: an object of E’(2) is a quadruple (Ml, M,, M,2; r,?), where IY,~: \nM, x M2 -+ M,, is a bilinear map satisfying the universal property for a tensor-product, \nand so on. \nThe “most fundamental” r-space is that arising from the category 9’ of finite sets \nunder disjoint union, Let us choose a model for Y in which there is one object II for each \nnatural number. Then 1 q5(1)1 is u BE,, where C, is the nth symmetric group. I shall call \nnt0 \nthis r-space BC. We shall not need to know anything about 1 Y(k) 1 for k > 1, but in fact \nI9Wl = U FL x EL x -=,,+.Y& x U \nRI.\">0 \nand in general \n/y(k) I = u ( fl EL~)I(Z,, x . . . x LJ, m,....,m~ ack \nwhere m,, = 1 m,. \n=Em \nThe following generalization of BC will occur later. Let F be a contravariant functor \nfrom the category of finite sets and inclusions to the category of topological spaces. Let \n,YF be the topological category whose objects are pairs (S, x), where S is a finite set and \nXEF(S), and whose morphisms from (S, x) to (r, y) are injections 6: S+ T such that \nO*y = x. Then one can form Y,(k) by analogy with Y(k), and kw I Y(k) 1 is a r-space \nproviding that for each Sand rthe map F(Su T) -+ F(S) x F(T) is a homotopy-equivalence. \nThe most important case is when F(n) = X” for some fixed space X: then I shall call the \nresulting r-space BE,. \nBC,(l) is u (EX,, x Xn)/&. \n\"20 \nThe category of finite-dimensional real vector-spaces under @ leads, as indicated \nabove, to a r-space A such that \nA(1) = u BG,, where G, = Cl,(R). \n\"20 \nIn this case \nA(2) = u (EG, x EG, x EG,+,)I(G, x GA It>0",
+      "mathematical_statement": "COROLLARY 2.2. If ‘3’ is a r-category, 1 G”I I is a r-space. \nHere j %‘I means the functor SH I+?(S) I. \nr-categories arise in the following way. Let V be a category in which sums exist (though \nno choices of them are given). If S is a finite set, let 9’(S) denote the category of subsets of S \nand their inclusions-this should not cause confusion with the earlier use of 9(S). Let\nCATEGORIES .&SD COHOMOLOGY THEORIES 299 \ng(S) denote the category whose objects are the functors from V(S) to which take disjoint \nunions to sums, and whose morphisms are isomorphisms of functors. That means, for \nexample, that an object of V(2) is a diagram A, + A,* + A, in %’ which has the universal \nproperty for expressing A,, as a sum of A, and A,. The morphisms of r were so defined \nthat the morphisms from S to T in I- correspond precisely to functors from P(S) to 9(T) \nwhich preserve disjoint unions. Thus S-%?(S) is a contravariant functor from I- to cate- \ngories. It satisfies the .conditions of Definition 2.1 because, for example, the forgetful \nfunctor g(2) + % x %‘, which takes (A, --+ A,, +- A,) to (A,, AZ) is an equivalence of cate- \ngories. \nSimilarly, if products exist in ??‘?, one has a r-category SH@(S) associated to V with \nits product as composition: one defines e”(S) as the category of contravariant functors \nB(S) --f V which take disjoint unions to products. For a third example, if $9 is the category \nof modules over a commutative ring one can define a r-category %‘o associated to %? and \nits tensor-product: an object of E’(2) is a quadruple (Ml, M,, M,2; r,?), where IY,~: \nM, x M2 -+ M,, is a bilinear map satisfying the universal property for a tensor-product, \nand so on. \nThe “most fundamental” r-space is that arising from the category 9’ of finite sets \nunder disjoint union, Let us choose a model for Y in which there is one object II for each \nnatural number. Then 1 q5(1)1 is u BE,, where C, is the nth symmetric group. I shall call \nnt0 \nthis r-space BC. We shall not need to know anything about 1 Y(k) 1 for k > 1, but in fact \nI9Wl = U FL x EL x -=,,+.Y& x U \nRI.\">0 \nand in general \n/y(k) I = u ( fl EL~)I(Z,, x . . . x LJ, m,....,m~ ack \nwhere m,, = 1 m,. \n=Em \nThe following generalization of BC will occur later. Let F be a contravariant functor \nfrom the category of finite sets and inclusions to the category of topological spaces. Let \n,YF be the topological category whose objects are pairs (S, x), where S is a finite set and \nXEF(S), and whose morphisms from (S, x) to (r, y) are injections 6: S+ T such that \nO*y = x. Then one can form Y,(k) by analogy with Y(k), and kw I Y(k) 1 is a r-space \nproviding that for each Sand rthe map F(Su T) -+ F(S) x F(T) is a homotopy-equivalence. \nThe most important case is when F(n) = X” for some fixed space X: then I shall call the \nresulting r-space BE,. \nBC,(l) is u (EX,, x Xn)/&. \n\"20 \nThe category of finite-dimensional real vector-spaces under @ leads, as indicated \nabove, to a r-space A such that \nA(1) = u BG,, where G, = Cl,(R). \n\"20 \nIn this case \nA(2) = u (EG, x EG, x EG,+,)I(G, x GA It>0",
+      "dependencies": [
+        "n0009"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "|E| 表示范畴的神经实现。\n原文沿用的对象：n0001",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 36,
+          "end_line": 40,
+          "start_offset": 1753,
+          "end_offset": 2134,
+          "text": "COROLLARY 2.2. If ‘3’ is a r-category, 1 G”I I is a r-space. \nHere j %‘I means the functor SH I+?(S) I. \nr-categories arise in the following way. Let V be a category in which sums exist (though \nno choices of them are given). If S is a finite set, let 9’(S) denote the category of subsets of S \nand their inclusions-this should not cause confusion with the earlier use of 9(S). Let"
+        },
+        {
+          "page": 6,
+          "role": "context",
+          "start_line": 31,
+          "end_line": 37,
+          "start_offset": 1432,
+          "end_offset": 1858,
+          "text": "Definition 2.1. A r-category is a contravariant functor % from ?F to categories such that \n(i) E(O) is equivalent to the category with one object and one morphism; \n(ii) for each n the functor p,: V(n) -+ S’(l) x ... x G!?(l) induced by the morphisms \n-“-+ \nik: 1 -+ n in I- (cf. (1.2)) is an equivalence of categories. \nCOROLLARY 2.2. If ‘3’ is a r-category, 1 G”I I is a r-space. \nHere j %‘I means the functor SH I+?(S) I. \n"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 44,
+          "start_offset": 0,
+          "end_offset": 2702,
+          "text": "CATEGORIES .&SD COHOMOLOGY THEORIES 299 \ng(S) denote the category whose objects are the functors from V(S) to which take disjoint \nunions to sums, and whose morphisms are isomorphisms of functors. That means, for \nexample, that an object of V(2) is a diagram A, + A,* + A, in %’ which has the universal \nproperty for expressing A,, as a sum of A, and A,. The morphisms of r were so defined \nthat the morphisms from S to T in I- correspond precisely to functors from P(S) to 9(T) \nwhich preserve disjoint unions. Thus S-%?(S) is a contravariant functor from I- to cate- \ngories. It satisfies the .conditions of Definition 2.1 because, for example, the forgetful \nfunctor g(2) + % x %‘, which takes (A, --+ A,, +- A,) to (A,, AZ) is an equivalence of cate- \ngories. \nSimilarly, if products exist in ??‘?, one has a r-category SH@(S) associated to V with \nits product as composition: one defines e”(S) as the category of contravariant functors \nB(S) --f V which take disjoint unions to products. For a third example, if $9 is the category \nof modules over a commutative ring one can define a r-category %‘o associated to %? and \nits tensor-product: an object of E’(2) is a quadruple (Ml, M,, M,2; r,?), where IY,~: \nM, x M2 -+ M,, is a bilinear map satisfying the universal property for a tensor-product, \nand so on. \nThe “most fundamental” r-space is that arising from the category 9’ of finite sets \nunder disjoint union, Let us choose a model for Y in which there is one object II for each \nnatural number. Then 1 q5(1)1 is u BE,, where C, is the nth symmetric group. I shall call \nnt0 \nthis r-space BC. We shall not need to know anything about 1 Y(k) 1 for k > 1, but in fact \nI9Wl = U FL x EL x -=,,+.Y& x U \nRI.\">0 \nand in general \n/y(k) I = u ( fl EL~)I(Z,, x . . . x LJ, m,....,m~ ack \nwhere m,, = 1 m,. \n=Em \nThe following generalization of BC will occur later. Let F be a contravariant functor \nfrom the category of finite sets and inclusions to the category of topological spaces. Let \n,YF be the topological category whose objects are pairs (S, x), where S is a finite set and \nXEF(S), and whose morphisms from (S, x) to (r, y) are injections 6: S+ T such that \nO*y = x. Then one can form Y,(k) by analogy with Y(k), and kw I Y(k) 1 is a r-space \nproviding that for each Sand rthe map F(Su T) -+ F(S) x F(T) is a homotopy-equivalence. \nThe most important case is when F(n) = X” for some fixed space X: then I shall call the \nresulting r-space BE,. \nBC,(l) is u (EX,, x Xn)/&. \n\"20 \nThe category of finite-dimensional real vector-spaces under @ leads, as indicated \nabove, to a r-space A such that \nA(1) = u BG,, where G, = Cl,(R). \n\"20 \nIn this case \nA(2) = u (EG, x EG, x EG,+,)I(G, x GA It>0"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0009",
+          "quote": "gories. It satisfies the .conditions of Definition 2.1 because, for example, the forgetful",
+          "evidence": {
+            "page": 7,
+            "start_line": 8,
+            "end_line": 8
+          }
+        },
+        {
+          "id": "n0001",
+          "quote": "Definition 2.1. A r-category is a contravariant functor % from ?F to categories such that \n(i) E(O) is equivalent to the category with one object and one morphism; \n(ii) for each n the functor p,: V(n) -+ S’(l) x ... x G!?(l) induced by the morphisms \n-“-+ \nik: 1 -+ n in I- (cf. (1.2)) is an equivalence of categories. \nCOROLLARY 2.2. If ‘3’ is a r-category, 1 G”I I is a r-space. \nHere j %‘I means the functor SH I+?(S) I. ",
+          "evidence": {
+            "page": 6,
+            "start_line": 31,
+            "end_line": 37
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0017",
+      "label": "谱的Γ-空间",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Definition 3.1, The r-space AX associated to a spectrum X is nw (AX)(n) = \nMor(S x ... x S; X), where S is the sphere-spectrum. \n-n- \nTo check that AX is a r-space. i.e. that (AX)(n) --t {(AX)( 1))” is a homotopy-equivalence, \nobserve that \n(AX)(n) = Mor(S x ... x S; X) r Mor(S v ... v S; X) = (.Mor(S: X)]“. \nThe pair of functors (r-spaces) ~?(spectra) that we have defined are adjoint. To see \nthis one defines the spectrum associated to a r-space in a new way. \nif ,4 is a r-space and P is a space with base-point one can define a r-space P @A such \nthat, for a finite set S, (P @‘4)(S) is the quotient of the disjoint union u P” x A’(n x S) \n“20 \nby the equivalence-relation which identifies (p, 8*a) E Pm x A’(m x S) with (B,p, a) EP” x \n,4’(n x S) for all 0: m -+ n in r. (A’ is the thickening ~,4 of .J described in Appendix A.) \n",
+      "source_page": 9,
+      "source_statement": "Definition 3.1, The r-space AX associated to a spectrum X is nw (AX)(n) = \nMor(S x ... x S; X), where S is the sphere-spectrum. \n-n- \nTo check that AX is a r-space. i.e. that (AX)(n) --t {(AX)( 1))” is a homotopy-equivalence, \nobserve that \n(AX)(n) = Mor(S x ... x S; X) r Mor(S v ... v S; X) = (.Mor(S: X)]“. \nThe pair of functors (r-spaces) ~?(spectra) that we have defined are adjoint. To see \nthis one defines the spectrum associated to a r-space in a new way. \nif ,4 is a r-space and P is a space with base-point one can define a r-space P @A such \nthat, for a finite set S, (P @‘4)(S) is the quotient of the disjoint union u P” x A’(n x S) \n“20 \nby the equivalence-relation which identifies (p, 8*a) E Pm x A’(m x S) with (B,p, a) EP” x \n,4’(n x S) for all 0: m -+ n in r. (A’ is the thickening ~,4 of .J described in Appendix A.)",
+      "canonical_statement": "Definition 3.1, The r-space AX associated to a spectrum X is nw (AX)(n) = \nMor(S x ... x S; X), where S is the sphere-spectrum. \n-n- \nTo check that AX is a r-space. i.e. that (AX)(n) --t {(AX)( 1))” is a homotopy-equivalence, \nobserve that \n(AX)(n) = Mor(S x ... x S; X) r Mor(S v ... v S; X) = (.Mor(S: X)]“. \nThe pair of functors (r-spaces) ~?(spectra) that we have defined are adjoint. To see \nthis one defines the spectrum associated to a r-space in a new way. \nif ,4 is a r-space and P is a space with base-point one can define a r-space P @A such \nthat, for a finite set S, (P @‘4)(S) is the quotient of the disjoint union u P” x A’(n x S) \n“20 \nby the equivalence-relation which identifies (p, 8*a) E Pm x A’(m x S) with (B,p, a) EP” x \n,4’(n x S) for all 0: m -+ n in r. (A’ is the thickening ~,4 of .J described in Appendix A.)",
+      "mathematical_statement": "Definition 3.1, The r-space AX associated to a spectrum X is nw (AX)(n) = \nMor(S x ... x S; X), where S is the sphere-spectrum. \n-n- \nTo check that AX is a r-space. i.e. that (AX)(n) --t {(AX)( 1))” is a homotopy-equivalence, \nobserve that \n(AX)(n) = Mor(S x ... x S; X) r Mor(S v ... v S; X) = (.Mor(S: X)]“. \nThe pair of functors (r-spaces) ~?(spectra) that we have defined are adjoint. To see \nthis one defines the spectrum associated to a r-space in a new way. \nif ,4 is a r-space and P is a space with base-point one can define a r-space P @A such \nthat, for a finite set S, (P @‘4)(S) is the quotient of the disjoint union u P” x A’(n x S) \n“20 \nby the equivalence-relation which identifies (p, 8*a) E Pm x A’(m x S) with (B,p, a) EP” x \n,4’(n x S) for all 0: m -+ n in r. (A’ is the thickening ~,4 of .J described in Appendix A.)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X 为谱，S 为球谱；Mor 为谱映射空间。",
+      "source_spans": [
+        {
+          "page": 9,
+          "role": "proof",
+          "start_line": 11,
+          "end_line": 14,
+          "start_offset": 592,
+          "end_offset": 855,
+          "text": "To check that AX is a r-space. i.e. that (AX)(n) --t {(AX)( 1))” is a homotopy-equivalence, \nobserve that \n(AX)(n) = Mor(S x ... x S; X) r Mor(S v ... v S; X) = (.Mor(S: X)]“. \nThe pair of functors (r-spaces) ~?(spectra) that we have defined are adjoint. To see \n"
+        },
+        {
+          "page": 9,
+          "role": "statement",
+          "start_line": 8,
+          "end_line": 20,
+          "start_offset": 458,
+          "end_offset": 1296,
+          "text": "Definition 3.1, The r-space AX associated to a spectrum X is nw (AX)(n) = \nMor(S x ... x S; X), where S is the sphere-spectrum. \n-n- \nTo check that AX is a r-space. i.e. that (AX)(n) --t {(AX)( 1))” is a homotopy-equivalence, \nobserve that \n(AX)(n) = Mor(S x ... x S; X) r Mor(S v ... v S; X) = (.Mor(S: X)]“. \nThe pair of functors (r-spaces) ~?(spectra) that we have defined are adjoint. To see \nthis one defines the spectrum associated to a r-space in a new way. \nif ,4 is a r-space and P is a space with base-point one can define a r-space P @A such \nthat, for a finite set S, (P @‘4)(S) is the quotient of the disjoint union u P” x A’(n x S) \n“20 \nby the equivalence-relation which identifies (p, 8*a) E Pm x A’(m x S) with (B,p, a) EP” x \n,4’(n x S) for all 0: m -+ n in r. (A’ is the thickening ~,4 of .J described in Appendix A.) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0018",
+      "label": "迭代分类空间与球面张量",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "PROPOSITION 3.2. For TV 2 0, B”,4 4 s” @ ff, rvhere S” is the n-sphere. \nI shall postpone the proof. In \\ irtue of the proposition there are maps (Sri))) x A(m) --+ \nB”A(1) for each II and nz, and thus a map of spectra (S x . x S) x A(m) + BA. This leads \n+n- to \n",
+      "source_page": 9,
+      "source_statement": "PROPOSITION 3.2. For TV 2 0, B”,4 4 s” @ ff, rvhere S” is the n-sphere. \nI shall postpone the proof. In \\ irtue of the proposition there are maps (Sri))) x A(m) --+ \nB”A(1) for each II and nz, and thus a map of spectra (S x . x S) x A(m) + BA. This leads \n+n- to",
+      "canonical_statement": "PROPOSITION 3.2. For TV 2 0, B”,4 4 s” @ ff, rvhere S” is the n-sphere. \nI shall postpone the proof. In \\ irtue of the proposition there are maps (Sri))) x A(m) --+ \nB”A(1) for each II and nz, and thus a map of spectra (S x . x S) x A(m) + BA. This leads \n+n- to",
+      "mathematical_statement": "PROPOSITION 3.2. For TV 2 0, B”,4 4 s” @ ff, rvhere S” is the n-sphere. \nI shall postpone the proof. In \\ irtue of the proposition there are maps (Sri))) x A(m) --+ \nB”A(1) for each II and nz, and thus a map of spectra (S x . x S) x A(m) + BA. This leads \n+n- to",
+      "dependencies": [
+        "n0020"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "A 为Γ-空间；张量采用正文定义的商构造及修正实现。\n原文沿用的对象：n0002",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "context",
+          "start_line": 24,
+          "end_line": 39,
+          "start_offset": 1772,
+          "end_offset": 2752,
+          "text": "I shall end this section with the proof of (3.2). For the sake of clarity I shall ignore the \nquestion of thickening; i.e. in the following discussion the realization of a simplicial space \nhas its classical meaning, and (P 0 A)(S) means a certain quotient of u P” x A(n x S). \nThen we shall see that s” @ 4 is.homeomorphic to B”A. The correct argukents proceed as \nin Appendix A, and lead to S” 0 A N B”A. \nWhen n = 1 one has to prove that \nC \nu A” x A(n x S) /A = \n“20 1 c \nu (.S')\" x A(n x L?))jr \n“20 \nin what I hope is obvious notation. A point of A” can be represented by (tl, . . , t,), where \n0 5 t, I t, I ... I t, < 1. Regarding S’ as [0, I] with its ends identified one can think of \n(tr, . . . 9 t,) as a point of (S‘)“; thus one has a map A” -+ (S’)” inducing a map between the \nforegoing spaces. It is surjective because I contains the permutations of n, so that any \npoint of (.S1)” x A(n x S) is equivalent to one with the coordinates (tl, . . . , t,) in ascending"
+        },
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 14,
+          "start_offset": 0,
+          "end_offset": 791,
+          "text": "304 GUEME SEGAL \norder. Injectivity is also easy to check, and the inverse map is obviously continuous on the \nimages of the sets A” x A(n x 5). with respect to which St @ A has the weak topology. \nThe case n > I follows now by \nLEMMA 3.7. If Xand Yaw spaces with base-points, and A is a r-space, then X @ ( Y Q A) = \n(XA Y)@A. \nProof. It is enough to show that i IJ X” x Y” x A(m x n)j:I =cqJJO (X A Y)q x \n.m, nt0 \nA(q) \n1 \n/II. Define a map from left to right by taking (,yi, . . x,: yl, . . . y,; a) to ({xi A )‘j; a) E \n(x A Y),” x A(m x n). Define a map from right to left by taking ({.K~ A yij.; a) to ({.yi); (~~1; \nO*a) E X4 x Y4 x A(q x q), where 0: q x q --t q is .S+-+Sn (diagonal). I shall omit the veri- \nfication that the two maps are well-defined and inverse to each other. \n"
+        },
+        {
+          "page": 12,
+          "role": "context",
+          "start_line": 4,
+          "end_line": 14,
+          "start_offset": 198,
+          "end_offset": 791,
+          "text": "The case n > I follows now by \nLEMMA 3.7. If Xand Yaw spaces with base-points, and A is a r-space, then X @ ( Y Q A) = \n(XA Y)@A. \nProof. It is enough to show that i IJ X” x Y” x A(m x n)j:I =cqJJO (X A Y)q x \n.m, nt0 \nA(q) \n1 \n/II. Define a map from left to right by taking (,yi, . . x,: yl, . . . y,; a) to ({xi A )‘j; a) E \n(x A Y),” x A(m x n). Define a map from right to left by taking ({.K~ A yij.; a) to ({.yi); (~~1; \nO*a) E X4 x Y4 x A(q x q), where 0: q x q --t q is .S+-+Sn (diagonal). I shall omit the veri- \nfication that the two maps are well-defined and inverse to each other. \n"
+        },
+        {
+          "page": 9,
+          "role": "statement",
+          "start_line": 21,
+          "end_line": 24,
+          "start_offset": 1296,
+          "end_offset": 1560,
+          "text": "PROPOSITION 3.2. For TV 2 0, B”,4 4 s” @ ff, rvhere S” is the n-sphere. \nI shall postpone the proof. In \\ irtue of the proposition there are maps (Sri))) x A(m) --+ \nB”A(1) for each II and nz, and thus a map of spectra (S x . x S) x A(m) + BA. This leads \n+n- to \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0002",
+          "quote": "I shall end this section with the proof of (3.2). For the sake of clarity I shall ignore the \nquestion of thickening; i.e. in the following discussion the realization of a simplicial space \nhas its classical meaning, and (P 0 A)(S) means a certain quotient of u P” x A(n x S). \nThen we shall see that s” @ 4 is.homeomorphic to B”A. The correct argukents proceed as \nin Appendix A, and lead to S” 0 A N B”A. \nWhen n = 1 one has to prove that \nC \nu A” x A(n x S) /A = \n“20 1 c \nu (.S')\" x A(n x L?))jr \n“20 \nin what I hope is obvious notation. A point of A” can be represented by (tl, . . , t,), where \n0 5 t, I t, I ... I t, < 1. Regarding S’ as [0, I] with its ends identified one can think of \n(tr, . . . 9 t,) as a point of (S‘)“; thus one has a map A” -+ (S’)” inducing a map between the \nforegoing spaces. It is surjective because I contains the permutations of n, so that any \npoint of (.S1)” x A(n x S) is equivalent to one with the coordinates (tl, . . . , t,) in ascending",
+          "evidence": {
+            "page": 11,
+            "start_line": 24,
+            "end_line": 39
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0019",
+      "label": "谱与Γ-空间的伴随",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "PROPOSITION 3.3. For every r-space A there is a natural map A + ABA of r-spaces, and \nfor an-v spectrum X a natural nlorphistn BAX + X, making the fimctors A and B adj’oint. \n",
+      "source_page": 9,
+      "source_statement": "PROPOSITION 3.3. For every r-space A there is a natural map A + ABA of r-spaces, and \nfor an-v spectrum X a natural nlorphistn BAX + X, making the fimctors A and B adj’oint.",
+      "canonical_statement": "PROPOSITION 3.3. For every r-space A there is a natural map A + ABA of r-spaces, and \nfor an-v spectrum X a natural nlorphistn BAX + X, making the fimctors A and B adj’oint.",
+      "mathematical_statement": "PROPOSITION 3.3. For every r-space A there is a natural map A + ABA of r-spaces, and \nfor an-v spectrum X a natural nlorphistn BAX + X, making the fimctors A and B adj’oint.",
+      "dependencies": [
+        "n0018"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "Γ-空间及谱取同伦类别中的弱态射；BA 为分类谱。\n原文沿用的对象：n0017、n0003",
+      "source_spans": [
+        {
+          "page": 9,
+          "role": "proof",
+          "start_line": 25,
+          "end_line": 36,
+          "start_offset": 1560,
+          "end_offset": 2489,
+          "text": "PROPOSITION 3.3. For every r-space A there is a natural map A + ABA of r-spaces, and \nfor an-v spectrum X a natural nlorphistn BAX + X, making the fimctors A and B adj’oint. \nProof. To define A --, ABA one must define for each m a map .4(m) -+ Mor(S”; BA). \nThis we have just found. \nTo define BAX -+ X one must give for each n and m compatible maps (S”)m x \nMor(S”‘: X) ---t (wX), These are provided by evaluation. \nThe adjointness of the functors is equivalent to the fact that the composites B -BAB + B \nand A + ABA -+ A are the identity, which is easy to check. \nTo make it supple enough for our purposes we need to add more morphisms to the \ncategory of r-spaces. Let us call a map A ---) A’ of r-spaces an equitdence if for each S in I- \nthe map A(S) - .4’(S) is a Hurewicz fibration with contractible fibres. We shall formally \nadjoin (cf. [S]) inverses of all equivalences to the category. To be precise, we define a weak"
+        },
+        {
+          "page": 10,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 14,
+          "start_offset": 0,
+          "end_offset": 1037,
+          "text": "30' GRAEME SEGAL \nmorphisnz of I-spaces from ,4 to .4’ as a diagram (‘4 + 2 - .4’) in CL hich A + A is an equi- \nvalence. Two such diagrams (A + .?r - .4’) and (4 + .x2 - .4’) are identified if there are - - \nequivalences A --+ A,. A -+ A2 such that \ncommutes. The composite of (‘4 t .x + A’) and (A’ +- ,;i’ -+ .4”) is (A +. B -+ A”), where \nB = 2 x A’ 2’. \nLet 271 be the category of I-spaces and homotopy-classes of weak morphisms. The \nsignificance of this category is that a map A + A’ of r-spaces such that A(1) -+ A’(1) is a \nhomotopy-equivalence is invertible in d. (In fact its inverse is (.4’ +- A x ,.PA’ -+ A), \nwhere PA’ is the I-space of unbased paths in A’.) We shall relate .D’ to the category 9”p of \nspectra and homotopy-classes of morphisms. \nIf .4 + A’ is an equivalence of I-spaces then BA + B.4’ is a homotopy-equivalence, so B \ninduces a functor B: .d + .Y,‘/. Similarly A induces A: 9’“p -+ d, and the functors d F? 9’1 \nare still adjoint. The outcome of this discussion is the following reformulation of (1.4). \n"
+        },
+        {
+          "page": 9,
+          "role": "context",
+          "start_line": 21,
+          "end_line": 32,
+          "start_offset": 1296,
+          "end_offset": 2127,
+          "text": "PROPOSITION 3.2. For TV 2 0, B”,4 4 s” @ ff, rvhere S” is the n-sphere. \nI shall postpone the proof. In \\ irtue of the proposition there are maps (Sri))) x A(m) --+ \nB”A(1) for each II and nz, and thus a map of spectra (S x . x S) x A(m) + BA. This leads \n+n- to \nPROPOSITION 3.3. For every r-space A there is a natural map A + ABA of r-spaces, and \nfor an-v spectrum X a natural nlorphistn BAX + X, making the fimctors A and B adj’oint. \nProof. To define A --, ABA one must define for each m a map .4(m) -+ Mor(S”; BA). \nThis we have just found. \nTo define BAX -+ X one must give for each n and m compatible maps (S”)m x \nMor(S”‘: X) ---t (wX), These are provided by evaluation. \nThe adjointness of the functors is equivalent to the fact that the composites B -BAB + B \nand A + ABA -+ A are the identity, which is easy to check. \n"
+        },
+        {
+          "page": 9,
+          "role": "statement",
+          "start_line": 25,
+          "end_line": 26,
+          "start_offset": 1560,
+          "end_offset": 1735,
+          "text": "PROPOSITION 3.3. For every r-space A there is a natural map A + ABA of r-spaces, and \nfor an-v spectrum X a natural nlorphistn BAX + X, making the fimctors A and B adj’oint. \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0017",
+          "quote": "PROPOSITION 3.2. For TV 2 0, B”,4 4 s” @ ff, rvhere S” is the n-sphere. \nI shall postpone the proof. In \\ irtue of the proposition there are maps (Sri))) x A(m) --+ \nB”A(1) for each II and nz, and thus a map of spectra (S x . x S) x A(m) + BA. This leads \n+n- to \nPROPOSITION 3.3. For every r-space A there is a natural map A + ABA of r-spaces, and \nfor an-v spectrum X a natural nlorphistn BAX + X, making the fimctors A and B adj’oint. \nProof. To define A --, ABA one must define for each m a map .4(m) -+ Mor(S”; BA). \nThis we have just found. \nTo define BAX -+ X one must give for each n and m compatible maps (S”)m x \nMor(S”‘: X) ---t (wX), These are provided by evaluation. \nThe adjointness of the functors is equivalent to the fact that the composites B -BAB + B \nand A + ABA -+ A are the identity, which is easy to check. ",
+          "evidence": {
+            "page": 9,
+            "start_line": 21,
+            "end_line": 32
+          }
+        },
+        {
+          "id": "n0003",
+          "quote": "PROPOSITION 3.2. For TV 2 0, B”,4 4 s” @ ff, rvhere S” is the n-sphere. \nI shall postpone the proof. In \\ irtue of the proposition there are maps (Sri))) x A(m) --+ \nB”A(1) for each II and nz, and thus a map of spectra (S x . x S) x A(m) + BA. This leads \n+n- to \nPROPOSITION 3.3. For every r-space A there is a natural map A + ABA of r-spaces, and \nfor an-v spectrum X a natural nlorphistn BAX + X, making the fimctors A and B adj’oint. \nProof. To define A --, ABA one must define for each m a map .4(m) -+ Mor(S”; BA). \nThis we have just found. \nTo define BAX -+ X one must give for each n and m compatible maps (S”)m x \nMor(S”‘: X) ---t (wX), These are provided by evaluation. \nThe adjointness of the functors is equivalent to the fact that the composites B -BAB + B \nand A + ABA -+ A are the identity, which is easy to check. ",
+          "evidence": {
+            "page": 9,
+            "start_line": 21,
+            "end_line": 32
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0014",
+      "label": "谱与Γ-空间的同伦对应判据",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "PROPOSITION 3.4. (a) There are adjoint fkctors B: _I/ -+ Y,i and A: 9’“p + d. For any \nr-space A the spectrum BA is connective, i.e. n,(BqA) = 0 for p < q; and for any spectrum \nX rhe H-space AX(l) has a homotopy inverse. \n(b) /f A is a r-space the adjunction A + ABA is an isomorphism in d IY and only if \nA(1) has a homotopy inverse. \n(c) If X is a spectrum the adjunction BAX -+ X is an isomorphism in Y/l if and only if X \nis connective. \nNow we can prove very simply the theorem of Barratt-Priddy-Quillen. \n",
+      "source_page": 10,
+      "source_statement": "PROPOSITION 3.4. (a) There are adjoint fkctors B: _I/ -+ Y,i and A: 9’“p + d. For any \nr-space A the spectrum BA is connective, i.e. n,(BqA) = 0 for p < q; and for any spectrum \nX rhe H-space AX(l) has a homotopy inverse. \n(b) /f A is a r-space the adjunction A + ABA is an isomorphism in d IY and only if \nA(1) has a homotopy inverse. \n(c) If X is a spectrum the adjunction BAX -+ X is an isomorphism in Y/l if and only if X \nis connective. \nNow we can prove very simply the theorem of Barratt-Priddy-Quillen.",
+      "canonical_statement": "PROPOSITION 3.4. (a) There are adjoint fkctors B: _I/ -+ Y,i and A: 9’“p + d. For any \nr-space A the spectrum BA is connective, i.e. n,(BqA) = 0 for p < q; and for any spectrum \nX rhe H-space AX(l) has a homotopy inverse. \n(b) /f A is a r-space the adjunction A + ABA is an isomorphism in d IY and only if \nA(1) has a homotopy inverse. \n(c) If X is a spectrum the adjunction BAX -+ X is an isomorphism in Y/l if and only if X \nis connective. \nNow we can prove very simply the theorem of Barratt-Priddy-Quillen.",
+      "mathematical_statement": "PROPOSITION 3.4. (a) There are adjoint fkctors B: _I/ -+ Y,i and A: 9’“p + d. For any \nr-space A the spectrum BA is connective, i.e. n,(BqA) = 0 for p < q; and for any spectrum \nX rhe H-space AX(l) has a homotopy inverse. \n(b) /f A is a r-space the adjunction A + ABA is an isomorphism in d IY and only if \nA(1) has a homotopy inverse. \n(c) If X is a spectrum the adjunction BAX -+ X is an isomorphism in Y/l if and only if X \nis connective. \nNow we can prove very simply the theorem of Barratt-Priddy-Quillen.",
+      "dependencies": [
+        "n0019",
+        "n0004"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "Γ-空间范畴已对等价形式化；谱取同伦类别。\n原文沿用的对象：n0002",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "context",
+          "start_line": 12,
+          "end_line": 21,
+          "start_offset": 762,
+          "end_offset": 1480,
+          "text": "If .4 + A’ is an equivalence of I-spaces then BA + B.4’ is a homotopy-equivalence, so B \ninduces a functor B: .d + .Y,‘/. Similarly A induces A: 9’“p -+ d, and the functors d F? 9’1 \nare still adjoint. The outcome of this discussion is the following reformulation of (1.4). \nPROPOSITION 3.4. (a) There are adjoint fkctors B: _I/ -+ Y,i and A: 9’“p + d. For any \nr-space A the spectrum BA is connective, i.e. n,(BqA) = 0 for p < q; and for any spectrum \nX rhe H-space AX(l) has a homotopy inverse. \n(b) /f A is a r-space the adjunction A + ABA is an isomorphism in d IY and only if \nA(1) has a homotopy inverse. \n(c) If X is a spectrum the adjunction BAX -+ X is an isomorphism in Y/l if and only if X \nis connective. \n"
+        },
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 15,
+          "end_line": 22,
+          "start_offset": 1037,
+          "end_offset": 1549,
+          "text": "PROPOSITION 3.4. (a) There are adjoint fkctors B: _I/ -+ Y,i and A: 9’“p + d. For any \nr-space A the spectrum BA is connective, i.e. n,(BqA) = 0 for p < q; and for any spectrum \nX rhe H-space AX(l) has a homotopy inverse. \n(b) /f A is a r-space the adjunction A + ABA is an isomorphism in d IY and only if \nA(1) has a homotopy inverse. \n(c) If X is a spectrum the adjunction BAX -+ X is an isomorphism in Y/l if and only if X \nis connective. \nNow we can prove very simply the theorem of Barratt-Priddy-Quillen. \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0002",
+          "quote": "If .4 + A’ is an equivalence of I-spaces then BA + B.4’ is a homotopy-equivalence, so B \ninduces a functor B: .d + .Y,‘/. Similarly A induces A: 9’“p -+ d, and the functors d F? 9’1 \nare still adjoint. The outcome of this discussion is the following reformulation of (1.4). \nPROPOSITION 3.4. (a) There are adjoint fkctors B: _I/ -+ Y,i and A: 9’“p + d. For any \nr-space A the spectrum BA is connective, i.e. n,(BqA) = 0 for p < q; and for any spectrum \nX rhe H-space AX(l) has a homotopy inverse. \n(b) /f A is a r-space the adjunction A + ABA is an isomorphism in d IY and only if \nA(1) has a homotopy inverse. \n(c) If X is a spectrum the adjunction BAX -+ X is an isomorphism in Y/l if and only if X \nis connective. ",
+          "evidence": {
+            "page": 10,
+            "start_line": 12,
+            "end_line": 21
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0015",
+      "label": "有限集范畴给出球谱",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "PROPOSITION 3.5. If BC is the r-space described in $2 arising from the category offinite \nsets, then the associated spectrum B(B.Z) is equivalent to the sphere-spectrum S. \n",
+      "source_page": 10,
+      "source_statement": "PROPOSITION 3.5. If BC is the r-space described in $2 arising from the category offinite \nsets, then the associated spectrum B(B.Z) is equivalent to the sphere-spectrum S.",
+      "canonical_statement": "PROPOSITION 3.5. If BC is the r-space described in $2 arising from the category offinite \nsets, then the associated spectrum B(B.Z) is equivalent to the sphere-spectrum S.",
+      "mathematical_statement": "PROPOSITION 3.5. If BC is the r-space described in $2 arising from the category offinite \nsets, then the associated spectrum B(B.Z) is equivalent to the sphere-spectrum S.",
+      "dependencies": [
+        "n0019",
+        "n0013"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "BC 是第 2 节由有限集范畴构造的 Γ-空间；B 将 Γ-空间送至谱，A 为其伴随函子。",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "proof",
+          "start_line": 25,
+          "end_line": 33,
+          "start_offset": 1722,
+          "end_offset": 2316,
+          "text": "Proof. It is enough to give an isomorphism of functors of X. \nHom,/(B(BC); X) z Hom,,,(S; X) = x,(X). \nBy adjointness it suffices to give Hom,(BC; AX) z q,(X); and so, because n,(X) = n,(AX(l)), \nto give an isomorphism Hom,(BE; 4) = n,(A(l)) functorial for r-spaces A. \nRecall that E(1) = u BZ.,; and let E = BZ,, a single point of BZ(1). Under any weak \n!I>0 \nmorphism BC -+ A the point 6 is associated with a definite connected component of A(l), SO \none has a transformation Hom,(BZ; A) -+ n,(A(l)). \nTo construct its inverse, suppose a is a point of A(1). Let F, be the homotopy-theoretical"
+        },
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 15,
+          "start_offset": 0,
+          "end_offset": 1253,
+          "text": "CATEGORIES ASD COHOMOLOGY THEORIES 303 \nfibre of pn; A(n) - A(1)\" at the point (a, a. . . . , a). This is a contractible space, and n+-+ F, \nis a contravariant functor on the category of finite sets and inclusions. As in $2. construct the \ncategory S“r of pairs (n, x E F,,), and the associated I-space BC,. An object of Y,(k) can be \ndescribed as a pair (8, x). where 8: k - n is a morphism in I such that Q(k) = n, and .Y E F,. \nBy the composition F, - A(n) \" - A(k) each such object determines a point of ,4(k). \nIf two objects of YF-(k) are related by a morphism they have the same image in A(k), so there \nis a map / .S“F(k) I + A(k), i.e. a morphism BE_, --+ A. But the forgetful map BZ, + B.Z is an \nisomorphism in ,d, so we have associated to a E A(1) a morphism BZ 4 A in d. To show \nthat it depends only on the component of A(1) in which n lies. let a’ be another point in the \nsame component, and let r be a path from a to a’. Form BZF. like BC,, but using a’ instead \nof a; and form BIF,, using the homotopy-theoretical fibre-product of ([0, I]“2 A(1)\" \n+----- A(n)) instead of F,. Then there is a commutative diagram \nin which the indicated maps are isomorphisms in si’. That completes the proof. \nThe same argument proves more generally. \n"
+        },
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 24,
+          "start_offset": 1549,
+          "end_offset": 1722,
+          "text": "PROPOSITION 3.5. If BC is the r-space described in $2 arising from the category offinite \nsets, then the associated spectrum B(B.Z) is equivalent to the sphere-spectrum S. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0016",
+      "label": "带标记空间给出其悬挂谱",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "PROPOSITION 3.6. If X is a space, and BE, is the r-space described in $2 lvith BE,(l) = \nu (EC, x X”)& , then B(BEx) is equicalent to SX, the suspension-spectrum of X. \n“20 \nNote. (SX), is defined as S”(X+), the n-fold reduced suspension of the union of X and \na disjoint base-point. \n",
+      "source_page": 11,
+      "source_statement": "PROPOSITION 3.6. If X is a space, and BE, is the r-space described in $2 lvith BE,(l) = \nu (EC, x X”)& , then B(BEx) is equicalent to SX, the suspension-spectrum of X. \n“20 \nNote. (SX), is defined as S”(X+), the n-fold reduced suspension of the union of X and \na disjoint base-point.",
+      "canonical_statement": "PROPOSITION 3.6. If X is a space, and BE, is the r-space described in $2 lvith BE,(l) = \nu (EC, x X”)& , then B(BEx) is equicalent to SX, the suspension-spectrum of X. \n“20 \nNote. (SX), is defined as S”(X+), the n-fold reduced suspension of the union of X and \na disjoint base-point.",
+      "mathematical_statement": "PROPOSITION 3.6. If X is a space, and BE, is the r-space described in $2 lvith BE,(l) = \nu (EC, x X”)& , then B(BEx) is equicalent to SX, the suspension-spectrum of X. \n“20 \nNote. (SX), is defined as S”(X+), the n-fold reduced suspension of the union of X and \na disjoint base-point.",
+      "dependencies": [
+        "n0010"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X 为拓扑空间；BE_X 是第 2 节构造的 Γ-空间，满足 BE_X(1)=\\u2294_{n\\u22650}(EC_n\\u00d7X^n)/C_n。\n原文沿用的对象：n0002",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 21,
+          "end_line": 39,
+          "start_offset": 1538,
+          "end_offset": 2752,
+          "text": "Proof. One modifies the foregoing argument to prove that Hom,(BE,; A) = [X; A(l)] \nfor any I-space .4. To do so, given f: X -+ A(l), define F, as the homotopy-theoretical \nfibre-product of (X” 2 A(1)\" 2 A(n)), and proceed as before. \nI shall end this section with the proof of (3.2). For the sake of clarity I shall ignore the \nquestion of thickening; i.e. in the following discussion the realization of a simplicial space \nhas its classical meaning, and (P 0 A)(S) means a certain quotient of u P” x A(n x S). \nThen we shall see that s” @ 4 is.homeomorphic to B”A. The correct argukents proceed as \nin Appendix A, and lead to S” 0 A N B”A. \nWhen n = 1 one has to prove that \nC \nu A” x A(n x S) /A = \n“20 1 c \nu (.S')\" x A(n x L?))jr \n“20 \nin what I hope is obvious notation. A point of A” can be represented by (tl, . . , t,), where \n0 5 t, I t, I ... I t, < 1. Regarding S’ as [0, I] with its ends identified one can think of \n(tr, . . . 9 t,) as a point of (S‘)“; thus one has a map A” -+ (S’)” inducing a map between the \nforegoing spaces. It is surjective because I contains the permutations of n, so that any \npoint of (.S1)” x A(n x S) is equivalent to one with the coordinates (tl, . . . , t,) in ascending"
+        },
+        {
+          "page": 11,
+          "role": "context",
+          "start_line": 21,
+          "end_line": 23,
+          "start_offset": 1538,
+          "end_offset": 1772,
+          "text": "Proof. One modifies the foregoing argument to prove that Hom,(BE,; A) = [X; A(l)] \nfor any I-space .4. To do so, given f: X -+ A(l), define F, as the homotopy-theoretical \nfibre-product of (X” 2 A(1)\" 2 A(n)), and proceed as before. \n"
+        },
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 16,
+          "end_line": 20,
+          "start_offset": 1253,
+          "end_offset": 1538,
+          "text": "PROPOSITION 3.6. If X is a space, and BE, is the r-space described in $2 lvith BE,(l) = \nu (EC, x X”)& , then B(BEx) is equicalent to SX, the suspension-spectrum of X. \n“20 \nNote. (SX), is defined as S”(X+), the n-fold reduced suspension of the union of X and \na disjoint base-point. \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0002",
+          "quote": "Proof. One modifies the foregoing argument to prove that Hom,(BE,; A) = [X; A(l)] \nfor any I-space .4. To do so, given f: X -+ A(l), define F, as the homotopy-theoretical \nfibre-product of (X” 2 A(1)\" 2 A(n)), and proceed as before. ",
+          "evidence": {
+            "page": 11,
+            "start_line": 21,
+            "end_line": 23
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0020",
+      "label": "Γ-空间与带基点空间的张量结合律",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "LEMMA 3.7. If Xand Yaw spaces with base-points, and A is a r-space, then X @ ( Y Q A) = \n(XA Y)@A. \n",
+      "source_page": 12,
+      "source_statement": "LEMMA 3.7. If Xand Yaw spaces with base-points, and A is a r-space, then X @ ( Y Q A) = \n(XA Y)@A.",
+      "canonical_statement": "LEMMA 3.7. If Xand Yaw spaces with base-points, and A is a r-space, then X @ ( Y Q A) = \n(XA Y)@A.",
+      "mathematical_statement": "LEMMA 3.7. If Xand Yaw spaces with base-points, and A is a r-space, then X @ ( Y Q A) = \n(XA Y)@A.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X、Y 为带基点空间，A 为 Γ-空间；张量记号及 A 对有限集合映射的作用依照文中定义。\n原文沿用的对象：n0002",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 7,
+          "end_line": 22,
+          "start_offset": 329,
+          "end_offset": 1408,
+          "text": "Proof. It is enough to show that i IJ X” x Y” x A(m x n)j:I =cqJJO (X A Y)q x \n.m, nt0 \nA(q) \n1 \n/II. Define a map from left to right by taking (,yi, . . x,: yl, . . . y,; a) to ({xi A )‘j; a) E \n(x A Y),” x A(m x n). Define a map from right to left by taking ({.K~ A yij.; a) to ({.yi); (~~1; \nO*a) E X4 x Y4 x A(q x q), where 0: q x q --t q is .S+-+Sn (diagonal). I shall omit the veri- \nfication that the two maps are well-defined and inverse to each other. \n$4. MAKLUC no LVTO A GROUP: THE GROTHESDIECK COFSTRUCTION LU \nHOMOTOPY THEORY? \nWe have associated to a I-space A a spectrum BA = (B,, B,, . . .I. It has the property \nthat B, + QBk+, is a homotopy-equivalence when k 2 I. because then B, is connected. \nBut B, -+ RB, is a homotopy-equivalence only if the H-space B, has a homotopy inverse, \nwhich is usually not the case. Then one needs to identify the infinite-loop-space RB,. The \nreason this is important is that in practice one begins with a category (8 with a composition- \nlaw, and ends with a cohomology theory kg represented by the spectrum (Bk), where B, = \n"
+        },
+        {
+          "page": 12,
+          "role": "context",
+          "start_line": 7,
+          "end_line": 14,
+          "start_offset": 329,
+          "end_offset": 791,
+          "text": "Proof. It is enough to show that i IJ X” x Y” x A(m x n)j:I =cqJJO (X A Y)q x \n.m, nt0 \nA(q) \n1 \n/II. Define a map from left to right by taking (,yi, . . x,: yl, . . . y,; a) to ({xi A )‘j; a) E \n(x A Y),” x A(m x n). Define a map from right to left by taking ({.K~ A yij.; a) to ({.yi); (~~1; \nO*a) E X4 x Y4 x A(q x q), where 0: q x q --t q is .S+-+Sn (diagonal). I shall omit the veri- \nfication that the two maps are well-defined and inverse to each other. \n"
+        },
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 5,
+          "end_line": 6,
+          "start_offset": 229,
+          "end_offset": 329,
+          "text": "LEMMA 3.7. If Xand Yaw spaces with base-points, and A is a r-space, then X @ ( Y Q A) = \n(XA Y)@A. \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0002",
+          "quote": "Proof. It is enough to show that i IJ X” x Y” x A(m x n)j:I =cqJJO (X A Y)q x \n.m, nt0 \nA(q) \n1 \n/II. Define a map from left to right by taking (,yi, . . x,: yl, . . . y,; a) to ({xi A )‘j; a) E \n(x A Y),” x A(m x n). Define a map from right to left by taking ({.K~ A yij.; a) to ({.yi); (~~1; \nO*a) E X4 x Y4 x A(q x q), where 0: q x q --t q is .S+-+Sn (diagonal). I shall omit the veri- \nfication that the two maps are well-defined and inverse to each other. ",
+          "evidence": {
+            "page": 12,
+            "start_line": 7,
+            "end_line": 14
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0037",
+      "label": "群完备化的泛性质",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "在命题4.1假设下",
+      "source_text": "PROPOSITION Lt. 1. Suppose that I @ / is of the homotopy-type of a C W-complex, and that \nn,( I %? j ) contains a cojnal free abelian monoid. Then the transformation [ ; IV / ] 4 k” is \nuniversal among transformations 0 : [ ; I4f: / ] --f F, where F is a representable abelian-group- \nvalued homotopy-functor on compact spaces, and 0 is a transformation of monoid-valued \nfunctors. \n",
+      "source_page": 12,
+      "source_statement": "PROPOSITION Lt. 1. Suppose that I @ / is of the homotopy-type of a C W-complex, and that \nn,( I %? j ) contains a cojnal free abelian monoid. Then the transformation [ ; IV / ] 4 k” is \nuniversal among transformations 0 : [ ; I4f: / ] --f F, where F is a representable abelian-group- \nvalued homotopy-functor on compact spaces, and 0 is a transformation of monoid-valued \nfunctors.",
+      "canonical_statement": "PROPOSITION Lt. 1. Suppose that I @ / is of the homotopy-type of a C W-complex, and that \nn,( I %? j ) contains a cojnal free abelian monoid. Then the transformation [ ; IV / ] 4 k” is \nuniversal among transformations 0 : [ ; I4f: / ] --f F, where F is a representable abelian-group- \nvalued homotopy-functor on compact spaces, and 0 is a transformation of monoid-valued \nfunctors.",
+      "mathematical_statement": "PROPOSITION Lt. 1. Suppose that I @ / is of the homotopy-type of a C W-complex, and that \nn,( I %? j ) contains a cojnal free abelian monoid. Then the transformation [ ; IV / ] 4 k” is \nuniversal among transformations 0 : [ ; I4f: / ] --f F, where F is a representable abelian-group- \nvalued homotopy-functor on compact spaces, and 0 is a transformation of monoid-valued \nfunctors.",
+      "dependencies": [
+        "n0006"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "以命题中的 I-空间、单值函子及可表阿贝尔群值同伦函子为背景；假设 |I| 具有 CW 复形的同伦型，且 π₀(|I|) 含共尾自由阿贝尔幺半群。",
+      "source_spans": [
+        {
+          "page": 14,
+          "role": "proof",
+          "start_line": 24,
+          "end_line": 37,
+          "start_offset": 1765,
+          "end_offset": 2821,
+          "text": "I conclude this section with the proof of (4.1). Again I shall assume for simplicity that \n]%‘I is a topological monoid M. By a direct limit argument one is reduced at once to the \ncase where rc = 7c, M is finitely generated, and then one can suppose that the cofinal monoid \nis N, and can lift it back to a submonoid ,U of M, generated by e E M. \nLet 0: [ ; M] + F be a transformation of the kind envisaged, where F is represented \nby an H-space B. If X is a compact space then [X; T,,,] is the direct limit of the sequence of \nsets \n[X; M] -+ [X; M] -+ [X; ‘M] -+. . . , \nwhere each map is addition of the constant map E E [A’; &I] with value e EM. But O(E) has \nan additive inverse in F(X), so 0 induces a transformation [X; T,tr,p] + F(X). By [I] (1.5) \nthis is induced by a map 0: T,,,, -+ B, unique up to weak homotopy. Byobstruction-theory, \nbecause H,(T,,,) 2 H,( j C,%, / ), this extends uniquely to 0 : / C,w j -+ B. But 1 C,,i I represents \nkg, so one has shown that transformations [ ; / %;/ ] -+ F extend uniquely to kg -+ F, \nproving (4.1). \n"
+        },
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 28,
+          "end_line": 32,
+          "start_offset": 1796,
+          "end_offset": 2179,
+          "text": "PROPOSITION Lt. 1. Suppose that I @ / is of the homotopy-type of a C W-complex, and that \nn,( I %? j ) contains a cojnal free abelian monoid. Then the transformation [ ; IV / ] 4 k” is \nuniversal among transformations 0 : [ ; I4f: / ] --f F, where F is a representable abelian-group- \nvalued homotopy-functor on compact spaces, and 0 is a transformation of monoid-valued \nfunctors. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0006",
+      "label": "望远镜空间的同调比较",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "构造 T_{M,\\mu} 的特例",
+      "source_text": "I shall construct T,, for simplicity only in the special case (which includes all the exam- \nples I know) where A(1) is a topological monoid !tf and one can find discrete submonoid \n11 of M whose image in x = ;i,,M is cofinal. Then ,-1’(l) is up to homotopy the space of the \ncategory C,%, described above, and it contains the space of the category C,vI+, whose space of \nobjects is M x g and whose morphisms from (m,, ml) to (m’,. m;) are the set {mEp: \nmlm = m;, m2 m = m;>. Define T,,,,, = / C,M,,\\. The spectral sequence for H,(T,,,,,) begins \nwith the bar-construction for Tor,Ft”l(H @ F[p], F), where H = H,(Af). By a lemma like \n(4.2) (but simpler) one has (H @ F[,u]) @FLtil F z H[LL-‘I, and Tori = 0 for i > 0. Comparing \nwith the spectral sequence for H,(I C,wI), and observing that H[p-‘1 = H[n-‘I, one finds \nthat H,(T.\\,.,)z H,(A’(l)). \n",
+      "source_page": 14,
+      "source_statement": "I shall construct T,, for simplicity only in the special case (which includes all the exam- \nples I know) where A(1) is a topological monoid !tf and one can find discrete submonoid \n11 of M whose image in x = ;i,,M is cofinal. Then ,-1’(l) is up to homotopy the space of the \ncategory C,%, described above, and it contains the space of the category C,vI+, whose space of \nobjects is M x g and whose morphisms from (m,, ml) to (m’,. m;) are the set {mEp: \nmlm = m;, m2 m = m;>. Define T,,,,, = / C,M,,\\. The spectral sequence for H,(T,,,,,) begins \nwith the bar-construction for Tor,Ft”l(H @ F[p], F), where H = H,(Af). By a lemma like \n(4.2) (but simpler) one has (H @ F[,u]) @FLtil F z H[LL-‘I, and Tori = 0 for i > 0. Comparing \nwith the spectral sequence for H,(I C,wI), and observing that H[p-‘1 = H[n-‘I, one finds \nthat H,(T.\\,.,)z H,(A’(l)).",
+      "canonical_statement": "I shall construct T,, for simplicity only in the special case (which includes all the exam- \nples I know) where A(1) is a topological monoid !tf and one can find discrete submonoid \n11 of M whose image in x = ;i,,M is cofinal. Then ,-1’(l) is up to homotopy the space of the \ncategory C,%, described above, and it contains the space of the category C,vI+, whose space of \nobjects is M x g and whose morphisms from (m,, ml) to (m’,. m;) are the set {mEp: \nmlm = m;, m2 m = m;>. Define T,,,,, = / C,M,,\\. The spectral sequence for H,(T,,,,,) begins \nwith the bar-construction for Tor,Ft”l(H @ F[p], F), where H = H,(Af). By a lemma like \n(4.2) (but simpler) one has (H @ F[,u]) @FLtil F z H[LL-‘I, and Tori = 0 for i > 0. Comparing \nwith the spectral sequence for H,(I C,wI), and observing that H[p-‘1 = H[n-‘I, one finds \nthat H,(T.\\,.,)z H,(A’(l)).",
+      "mathematical_statement": "I shall construct T,, for simplicity only in the special case (which includes all the exam- \nples I know) where A(1) is a topological monoid !tf and one can find discrete submonoid \n11 of M whose image in x = ;i,,M is cofinal. Then ,-1’(l) is up to homotopy the space of the \ncategory C,%, described above, and it contains the space of the category C,vI+, whose space of \nobjects is M x g and whose morphisms from (m,, ml) to (m’,. m;) are the set {mEp: \nmlm = m;, m2 m = m;>. Define T,,,,, = / C,M,,\\. The spectral sequence for H,(T,,,,,) begins \nwith the bar-construction for Tor,Ft”l(H @ F[p], F), where H = H,(Af). By a lemma like \n(4.2) (but simpler) one has (H @ F[,u]) @FLtil F z H[LL-‘I, and Tori = 0 for i > 0. Comparing \nwith the spectral sequence for H,(I C,wI), and observing that H[p-‘1 = H[n-‘I, one finds \nthat H,(T.\\,.,)z H,(A’(l)).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "假设第14页所述特例成立：A(1) 是拓扑幺半群 M，离散子幺半群具有共尾像；H=H_*(M)，T_{M,\\mu}=|C_{M,\\mu}|。",
+      "source_spans": [
+        {
+          "page": 14,
+          "role": "proof",
+          "start_line": 15,
+          "end_line": 19,
+          "start_offset": 1140,
+          "end_offset": 1535,
+          "text": "mlm = m;, m2 m = m;>. Define T,,,,, = / C,M,,\\. The spectral sequence for H,(T,,,,,) begins \nwith the bar-construction for Tor,Ft”l(H @ F[p], F), where H = H,(Af). By a lemma like \n(4.2) (but simpler) one has (H @ F[,u]) @FLtil F z H[LL-‘I, and Tori = 0 for i > 0. Comparing \nwith the spectral sequence for H,(I C,wI), and observing that H[p-‘1 = H[n-‘I, one finds \nthat H,(T.\\,.,)z H,(A’(l)). \n"
+        },
+        {
+          "page": 14,
+          "role": "statement",
+          "start_line": 10,
+          "end_line": 19,
+          "start_offset": 685,
+          "end_offset": 1535,
+          "text": "I shall construct T,, for simplicity only in the special case (which includes all the exam- \nples I know) where A(1) is a topological monoid !tf and one can find discrete submonoid \n11 of M whose image in x = ;i,,M is cofinal. Then ,-1’(l) is up to homotopy the space of the \ncategory C,%, described above, and it contains the space of the category C,vI+, whose space of \nobjects is M x g and whose morphisms from (m,, ml) to (m’,. m;) are the set {mEp: \nmlm = m;, m2 m = m;>. Define T,,,,, = / C,M,,\\. The spectral sequence for H,(T,,,,,) begins \nwith the bar-construction for Tor,Ft”l(H @ F[p], F), where H = H,(Af). By a lemma like \n(4.2) (but simpler) one has (H @ F[,u]) @FLtil F z H[LL-‘I, and Tori = 0 for i > 0. Comparing \nwith the spectral sequence for H,(I C,wI), and observing that H[p-‘1 = H[n-‘I, one finds \nthat H,(T.\\,.,)z H,(A’(l)). \n"
+        }
+      ]
+    },
+    {
+      "id": "n0010",
+      "label": "带标记空间映射集的纤维积计算",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "命题3.6的证明中",
+      "source_text": "Proof. One modifies the foregoing argument to prove that Hom,(BE,; A) = [X; A(l)] \nfor any I-space .4. To do so, given f: X -+ A(l), define F, as the homotopy-theoretical \nfibre-product of (X” 2 A(1)\" 2 A(n)), and proceed as before. \n",
+      "source_page": 11,
+      "source_statement": "Proof. One modifies the foregoing argument to prove that Hom,(BE,; A) = [X; A(l)] \nfor any I-space .4. To do so, given f: X -+ A(l), define F, as the homotopy-theoretical \nfibre-product of (X” 2 A(1)\" 2 A(n)), and proceed as before.",
+      "canonical_statement": "Proof. One modifies the foregoing argument to prove that Hom,(BE,; A) = [X; A(l)] \nfor any I-space .4. To do so, given f: X -+ A(l), define F, as the homotopy-theoretical \nfibre-product of (X” 2 A(1)\" 2 A(n)), and proceed as before.",
+      "mathematical_statement": "Proof. One modifies the foregoing argument to prove that Hom,(BE,; A) = [X; A(l)] \nfor any I-space .4. To do so, given f: X -+ A(l), define F, as the homotopy-theoretical \nfibre-product of (X” 2 A(1)\" 2 A(n)), and proceed as before.",
+      "dependencies": [
+        "n0015"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "X 为空间，A 为 Γ-空间，BE_X 为命题3.6所述的 Γ-空间。\n原文沿用的对象：n0002",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 21,
+          "end_line": 23,
+          "start_offset": 1538,
+          "end_offset": 1772,
+          "text": "Proof. One modifies the foregoing argument to prove that Hom,(BE,; A) = [X; A(l)] \nfor any I-space .4. To do so, given f: X -+ A(l), define F, as the homotopy-theoretical \nfibre-product of (X” 2 A(1)\" 2 A(n)), and proceed as before. \n"
+        },
+        {
+          "page": 10,
+          "role": "context",
+          "start_line": 25,
+          "end_line": 32,
+          "start_offset": 1722,
+          "end_offset": 2226,
+          "text": "Proof. It is enough to give an isomorphism of functors of X. \nHom,/(B(BC); X) z Hom,,,(S; X) = x,(X). \nBy adjointness it suffices to give Hom,(BC; AX) z q,(X); and so, because n,(X) = n,(AX(l)), \nto give an isomorphism Hom,(BE; 4) = n,(A(l)) functorial for r-spaces A. \nRecall that E(1) = u BZ.,; and let E = BZ,, a single point of BZ(1). Under any weak \n!I>0 \nmorphism BC -+ A the point 6 is associated with a definite connected component of A(l), SO \none has a transformation Hom,(BZ; A) -+ n,(A(l)). \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0002",
+          "quote": "Proof. It is enough to give an isomorphism of functors of X. \nHom,/(B(BC); X) z Hom,,,(S; X) = x,(X). \nBy adjointness it suffices to give Hom,(BC; AX) z q,(X); and so, because n,(X) = n,(AX(l)), \nto give an isomorphism Hom,(BE; 4) = n,(A(l)) functorial for r-spaces A. \nRecall that E(1) = u BZ.,; and let E = BZ,, a single point of BZ(1). Under any weak \n!I>0 \nmorphism BC -+ A the point 6 is associated with a definite connected component of A(l), SO \none has a transformation Hom,(BZ; A) -+ n,(A(l)). ",
+          "evidence": {
+            "page": 10,
+            "start_line": 25,
+            "end_line": 32
+          }
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_n0001",
+      "inputs": [],
+      "outputs": [
+        "n0001"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0002",
+      "inputs": [],
+      "outputs": [
+        "n0002"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0003",
+      "inputs": [],
+      "outputs": [
+        "n0003"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0004",
+      "inputs": [
+        "n0005"
+      ],
+      "outputs": [
+        "n0004"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0005",
+      "inputs": [
+        "n0012",
+        "n0007",
+        "n0008"
+      ],
+      "outputs": [
+        "n0005"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0012",
+      "inputs": [
+        "n0007",
+        "n0008"
+      ],
+      "outputs": [
+        "n0012"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 4
+    },
+    {
+      "id": "e_n0007",
+      "inputs": [],
+      "outputs": [
+        "n0007"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0008",
+      "inputs": [
+        "n0007"
+      ],
+      "outputs": [
+        "n0008"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0009",
+      "inputs": [],
+      "outputs": [
+        "n0009"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0013",
+      "inputs": [
+        "n0009"
+      ],
+      "outputs": [
+        "n0013"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0017",
+      "inputs": [],
+      "outputs": [
+        "n0017"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 9
+    },
+    {
+      "id": "e_n0018",
+      "inputs": [
+        "n0020"
+      ],
+      "outputs": [
+        "n0018"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 9
+    },
+    {
+      "id": "e_n0019",
+      "inputs": [
+        "n0018"
+      ],
+      "outputs": [
+        "n0019"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 9
+    },
+    {
+      "id": "e_n0014",
+      "inputs": [
+        "n0019",
+        "n0004"
+      ],
+      "outputs": [
+        "n0014"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0015",
+      "inputs": [
+        "n0019",
+        "n0013"
+      ],
+      "outputs": [
+        "n0015"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0016",
+      "inputs": [
+        "n0010"
+      ],
+      "outputs": [
+        "n0016"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 11
+    },
+    {
+      "id": "e_n0020",
+      "inputs": [],
+      "outputs": [
+        "n0020"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 12
+    },
+    {
+      "id": "e_n0037",
+      "inputs": [
+        "n0006"
+      ],
+      "outputs": [
+        "n0037"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 12
+    },
+    {
+      "id": "e_n0006",
+      "inputs": [],
+      "outputs": [
+        "n0006"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 14
+    },
+    {
+      "id": "e_n0010",
+      "inputs": [
+        "n0015"
+      ],
+      "outputs": [
+        "n0010"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 11
+    }
+  ]
+}

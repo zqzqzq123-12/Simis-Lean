@@ -1,0 +1,1776 @@
+{
+  "title": "Nonlinear Scalar Field Equations I",
+  "nodes": [
+    {
+      "id": "n0001",
+      "label": "基态存在与解的性质",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "N≥3，定理1假设",
+      "source_text": "Theorem 1. Suppose N >= 3 and that g satisfies (1.1)-(1.3). Then (*) possesses \na solution u such that \ni) u > 0 on R N. \nii) u is spherically symmetric: u(x) = u(r), where r = Ix[, and u decreases \nwith respect to r. \niii) u E C2(RN). \niv) u together with its derivatives up to order 2 have exponential decay at infinity: \nlD~u(x)[ < Ce -~!xl, x E R N, \nfor some C, (~ > 0 and for I\"l < 2. \nThis theorem will be proved in section 3 by means of a constrained minimiza- \ntion method. Let us first illustrate the result by giving a few simple examples. \nWe will also derive some necessary conditions in section 2. \nExample 1. Consider the equation \n--Au + mu = 21ul p-l u inR N, \n(1.4) \nu E HI(RN), u ~ 0, \nwhere 2 and m are positive constants and p > 1. This equation was treated by \nS. POHOZAEV [51]; he showed that 0.4) possesses a solution if and only if \nN+2 1 < p < N -- 2\" Notice that in this case the hypotheses of Theorem 1 reduce to \nN+2 \nthe same condition. The fact that for p ~ N -- 2' (1.4) does not have any solu- \ntion follows from a well known identity of POHOZAEV [51] which we recall in \nsection 2. The method of POHOZAEV consisted in maximizing \nP + I~N ]u]V+~f dx",
+      "source_page": 5,
+      "source_statement": "Theorem 1. Suppose N >= 3 and that g satisfies (1.1)-(1.3). Then (*) possesses \na solution u such that \ni) u > 0 on R N. \nii) u is spherically symmetric: u(x) = u(r), where r = Ix[, and u decreases \nwith respect to r. \niii) u E C2(RN). \niv) u together with its derivatives up to order 2 have exponential decay at infinity: \nlD~u(x)[ < Ce -~!xl, x E R N, \nfor some C, (~ > 0 and for I\"l < 2. \nThis theorem will be proved in section 3 by means of a constrained minimiza- \ntion method. Let us first illustrate the result by giving a few simple examples. \nWe will also derive some necessary conditions in section 2. \nExample 1. Consider the equation \n--Au + mu = 21ul p-l u inR N, \n(1.4) \nu E HI(RN), u ~ 0, \nwhere 2 and m are positive constants and p > 1. This equation was treated by \nS. POHOZAEV [51]; he showed that 0.4) possesses a solution if and only if \nN+2 1 < p < N -- 2\" Notice that in this case the hypotheses of Theorem 1 reduce to \nN+2 \nthe same condition. The fact that for p ~ N -- 2' (1.4) does not have any solu- \ntion follows from a well known identity of POHOZAEV [51] which we recall in \nsection 2. The method of POHOZAEV consisted in maximizing \nP + I~N ]u]V+~f dx",
+      "canonical_statement": "Theorem 1. Suppose N >= 3 and that g satisfies (1.1)-(1.3). Then (*) possesses \na solution u such that \ni) u > 0 on R N. \nii) u is spherically symmetric: u(x) = u(r), where r = Ix[, and u decreases \nwith respect to r. \niii) u E C2(RN). \niv) u together with its derivatives up to order 2 have exponential decay at infinity: \nlD~u(x)[ < Ce -~!xl, x E R N, \nfor some C, (~ > 0 and for I\"l < 2. \nThis theorem will be proved in section 3 by means of a constrained minimiza- \ntion method. Let us first illustrate the result by giving a few simple examples. \nWe will also derive some necessary conditions in section 2. \nExample 1. Consider the equation \n--Au + mu = 21ul p-l u inR N, \n(1.4) \nu E HI(RN), u ~ 0, \nwhere 2 and m are positive constants and p > 1. This equation was treated by \nS. POHOZAEV [51]; he showed that 0.4) possesses a solution if and only if \nN+2 1 < p < N -- 2\" Notice that in this case the hypotheses of Theorem 1 reduce to \nN+2 \nthe same condition. The fact that for p ~ N -- 2' (1.4) does not have any solu- \ntion follows from a well known identity of POHOZAEV [51] which we recall in \nsection 2. The method of POHOZAEV consisted in maximizing \nP + I~N ]u]V+~f dx",
+      "mathematical_statement": "Theorem 1. Suppose N >= 3 and that g satisfies (1.1)-(1.3). Then (*) possesses \na solution u such that \ni) u > 0 on R N. \nii) u is spherically symmetric: u(x) = u(r), where r = Ix[, and u decreases \nwith respect to r. \niii) u E C2(RN). \niv) u together with its derivatives up to order 2 have exponential decay at infinity: \nlD~u(x)[ < Ce -~!xl, x E R N, \nfor some C, (~ > 0 and for I\"l < 2. \nThis theorem will be proved in section 3 by means of a constrained minimiza- \ntion method. Let us first illustrate the result by giving a few simple examples. \nWe will also derive some necessary conditions in section 2. \nExample 1. Consider the equation \n--Au + mu = 21ul p-l u inR N, \n(1.4) \nu E HI(RN), u ~ 0, \nwhere 2 and m are positive constants and p > 1. This equation was treated by \nS. POHOZAEV [51]; he showed that 0.4) possesses a solution if and only if \nN+2 1 < p < N -- 2\" Notice that in this case the hypotheses of Theorem 1 reduce to \nN+2 \nthe same condition. The fact that for p ~ N -- 2' (1.4) does not have any solu- \ntion follows from a well known identity of POHOZAEV [51] which we recall in \nsection 2. The method of POHOZAEV consisted in maximizing \nP + I~N ]u]V+~f dx",
+      "dependencies": [
+        "n0005",
+        "n0006",
+        "n0007"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "N≥3；g 满足 (1.1)–(1.3)；方程 (*) 及空间条件见定理前的设定。\n原文沿用的对象：n0002",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "context",
+          "start_line": 25,
+          "end_line": 28,
+          "start_offset": 1381,
+          "end_offset": 1689,
+          "text": "Theorem 2. Under the hypotheses of Theorem 1 the minimization problem (3.1) \nhas a solution u E HI(R N) which is positive, spherically symmetric, and decreases \nwith r = l xl. Furthermore, there exists a Lagrange multiplier 0 > 0 such that \nu satisfies (3.2). Hence u~, for cr -= ~0,, is a solution of (*). \n"
+        },
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 35,
+          "end_line": 36,
+          "start_offset": 1918,
+          "end_offset": 2072,
+          "text": "Step 1. The set (wE HI(RN); V(w) ---- 1} is not empty. This is the only place \nwhere hypothesis (1.3) is used. Let r > 0 be such that G(r ~> 0. For R > 1,"
+        },
+        {
+          "page": 13,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 37,
+          "start_offset": 558,
+          "end_offset": 1945,
+          "text": "Step 2. Selection of an adequate minimizing sequence. There exists a sequence \n(un) Q H~(R N) suchthat V(u,) = 1 and lim T(un) = I:-- inf(T(w); wEH~(R N) tl---~ -]- oo \nV(w) = 1)--__ 0. Let u* denote the Schwarz spherical rearrangement of l u,[. \n(The definition and some properties of the Schwarz symmetrization are recalled \nin the Appendix A3). One has u* E Hx(RN), V(u*) ---- 1, and 1 <= T(u*) ~ T(u,). \nThis means that (u*) is also a minimizing sequence. Replacing (u,) by (u*), we \nwill assume henceforth that, for all n, u, is nonnegative, spherically symmetric \nand nonincreasing with r = ]xl. \nStep 3. Estimates for u,. We will show that Ilu.llul(~N> is bounded. For s~ 0, \ndefine gl(s) = (g(s) q- ms) + and g2(s) ---- gl(s) -- g(s). (Here a + = max (a, 0) \nis the positive part of a). Extend g~ and g2 as odd functions for s ~ 0. Then one \nhas g=gx--g2 with g~,g2~0 onR+, and \n(3.3) gl(s)=o(s) as s-+0; lim gl\"s\" () 0, where l -Nq-2 \f9 ~ s ----7- ----- N --------~' \nand \n(3.4) g:(s) >= ms, V s >= O. \n2 \nLet Gi(z) = f gi(s) ds, i = 1, 2. From (3.3) and (3.4) we see that for any \no \ne > 0, there exists Cs > 0 such that \n(3.5) GI(s) <= C~ lsl '+' + eG2(s), V s~R. \n(Indeed, one has gl(s) ~ Cs s t q- eg2(s), V s ~ 0.) Now, since T(un) ~ I, 117u. IIL2(RN~ \nis bounded, which implies by the Sobolev embedding Theorem* that I[ un IIz2.(RN) \n* -@I'2(RN)~ L2*(R N) (cf. e.g. [44])."
+        },
+        {
+          "page": 14,
+          "role": "proof",
+          "start_line": 10,
+          "end_line": 36,
+          "start_offset": 372,
+          "end_offset": 1553,
+          "text": "T f u,i dx < a2(u.) dx <= c. \nThus f[ U. IIHI(RN) is bounded. This implies by H61der's inequality that I[ U, tfLp(r~N) \n~C for anyp, 2~p~2\". \nStep 4. Passage to the limit. First, observe that u,(x)-+ 0 as Ix[-+ + cxD \nuniformly with respect to n. Indeed, since un is radial and nondecreasing and u, \nis bounded in L2(RN), it is easily seen that ]u,(x)] <= C[x[ -u12, x ER N, \nwith C independent of n (see Radial Lemma A IV in the Appendix). Now, since \nu, is bounded in Ha(RN), one can extract a subsequence of u,, again \ndenoted by u,, such that Un converges weakly in HI(R N) and almost everywhere \nin R N to a function u. Observe that u C HI(R N) is spherically symmetric and non- \nincreasing with r. \nNow, let Q(s) = s z + Is[( From (3.3) and (3.4), we derive \n(3.7) G~(s) ^ Q---~-+o as s-++~ and as s~0. \nWe also know that \n(3.8) \n(3.9) \n(3.10) \nsup f Q(u,) dx < -? oo , \nn \"~N \nGI(u,)-+ G(u) a.e. in R N, \nun(x) ~ 0 as I x] -+ + ~, uniformly in n. \nTherefore the compactness lemma of STRAUSS [55] (see Appendix, Theorem A1) \napplies. Thus, \nf G,(u~) dx--> f G,(u) dx as n-+ -q- oo. \n:~N p#V \nUsing Fatou's Lemma in (3.6) we deduce that \nf a~(u) dx >= f G2(u) dx + l, I~ N I~N"
+        },
+        {
+          "page": 15,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 26,
+          "start_offset": 0,
+          "end_offset": 1516,
+          "text": "Nonlinear Scalar Field Equations, I 327 \nthat is, V(u) ~ 1. On the other hand, we also know that \nT(u) ~ lira T(un) = I. tl---> 4- oo \nNow suppose for contradiction that V(u) > 1. Then, by the scale change \nUo(X) = u(x/a) we have V(uo) = aNV(u) = 1 for some o', 0 < tr < 1. Also, \nT(uo) = a N-2 T(u) ~= o ~v-2 L But by the very definition of L T(u~ ~ L But \nthis would imply I = 0, whence T(u) = 0, i.e. u = 0, contradicting V(u) > O. \nThis is impossible and therefore V(u) = 1 and T(u) = I> 0; u is a solution of \nthe minimization problem (3.1). \nStep 5. Conclusion. Since V and T are C 1 functionals on H~(R N) (see Appen- \ndix), there exists a Lagrange multiplier 0 such that ~- T'(u) = OV'(u). We remark \nfirst that 0 ~ O, since if 0 = 0 one would have u = 0 which is impossible. \nLet us show that 0 > O. Suppose for contradiction that 0 < O. Observe that \nV'(u) =4= 0 (V'(u) = 0 gives g(u) = O, which implies u ~ 0 since g(s) =4= 0 for \ns > 0 small, a contradiction to V(u) = 1). Consider a function w E ~(R N) \nsuch that \n(V'(u), w) = f g(u) w dx > O. \nttN \nSince V(u + ew) ~ V(u) + e(V'(u), w) and \nT(u -t- ew) ~ T(u) + 2cO (V'(u), w) for e -+ 0 and 0 > 0, \none can find e > 0 small enough so that v = u + ew satisfies V(v) > V(u) = 1 \nand T(v) < T(u) = L Again by a scale change, there exists a, 0 < ~r < 1 such \nthat V(vo) = 1 and T(vo) < L which is absurd. Hence 0 > 0. \nThus u satisfies, at least in the H 1 sense, the equation \n--Au = Og(u) in ~:~N \nand so u(./l/O \") = u~ is a solution of problem (*). \n"
+        },
+        {
+          "page": 16,
+          "role": "proof",
+          "start_line": 27,
+          "end_line": 34,
+          "start_offset": 1704,
+          "end_offset": 2108,
+          "text": "4.1. Regularity. We show that u E C2(RN), using the following more general \nlemma (also applicable for the regularity of the solutions obtained in Part II). \nLemma 1. Under conditions (1.1), (1.2 bis), if u is a spherically symmetric \nsolution of (*) then u E C2(RN). \nProof of Lemma 1. u satisfies the equation \n(4.1) --Au ~ q(x) u in R N \nwhere q(x)= g(u(x))/u(x). By (1.2 bis), one has \n-< c+ lul N-2."
+        },
+        {
+          "page": 17,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 41,
+          "start_offset": 0,
+          "end_offset": 1824,
+          "text": "Nonlinear Scalar Field Equations, I 329 \n4 N Since u C HI(RN), we also have u E L2*(RN). Noticing that 2* = --- N--2 2' \nwe see that q E LN/2(Rlv). Now, using a result of BREZIS & KATO [19], we obtain \nu E L~oc(R N) for 1 ~ p < oo. A classical bootstrap argument (on balls BR) \nlJ72,p lid N'~ then shows that uE LI~c(RN). Thus by the L v estimate [1] we know that uE ,, lo,~ J \nfor any p < + oo. Hence u E cl'~x(~:~N), 0b E (0, 1). \nSince u satisfies the equation \nN--1 \n(4.2) --ur~ -- Ur = g(u), r E (0, + oo), r \nwe already know that u~, is continuous, except possibly at 0. Let us put v(r) : \nd g(u(r)) ; v is continuous on [0, + oo). Rewriting (4.2) as -- ~rr (rN-lUr) : rN--1 v(r) \nand integrating from 0 to r yields \nrN--lUr : -- f sN--lV(S) ds. \n0 \nWith a change of variable, we have \n1 \nU r = --r f tN-lv(rt) dt \n0 \nor \nSince \n1 \nUr f tN-lv(rt)dt. \nr o \n1 . v(0) \nf tN--lv(rt) at-+ ~ as r -+ 0, \n0 \nwe deduce that u,r(0) exists and urn(0) = --v(O)/N. Furthermore, from equation \n(4.2) we then see that u,~ -+ --v(O)/N as r-+ 0. Thus, u E C2(RN). \nHence the solution of (*) obtained in Section 3 satisfies u E C2(RN). We also \nobserve that u > 0 on R N, by the maximum principle, and that u is a decreasing \nfunction of r, since by the strong maximum principle, u'(r) < 0 for any r > 0. \n4.2. Exponential decay. The decay of u, [D~u] (I or I ~ 2) at infinity is shown \nin the next lemma (this result also applies to the (non-positive) bound states ob- \ntained in Part II). \nLemma2. Under conditions (1.1), (1.2 his), if u is a spherically symmetric \nsolution of (*) then \n[O~u(x)l < Ce-~l xl, xCR N \nfor some C, ~ > 0 and for [o~[=<2. \nProof. The exponential decay of u at infinity follows from a standard argument \nof ordinary differential equations (see e.g. [55]). For the sake of completeness, \nwe repeat it here."
+        },
+        {
+          "page": 18,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 36,
+          "start_offset": 0,
+          "end_offset": 1684,
+          "text": "330 H. BERESTYCKI & P.-L. LIONS \nBy Lemma 1 u is of class C2(RN), accordingly it satisfies equation (4.2). Set \nv ~ r(N--1)/2U; then v satisfies \nwhere q(r)~---g(u(r))/u(r) \nsay r~ro, one has \nv~, = q(r) -]- v \nand b = (N -- 1) (N-- 3)/4. For r large enough, \nb m \nq(r)-k r2 = 2 \n(recall that u(r)-+ 0 as r-+ 0 by the Radial Lemma AII in the Appendix). \nHence \nN--1 \n(4.3) lu(r) I =< Cr z e \nfor certain positive constants C and r~. \nLet w = v2; then w verifies \n\"--fWrr=Vr + q(r)+ w. \nThus for r~ro one has Wrr>=mw, and w~O. \nNow let z = e -1/'7'\" (wr + l/mw). We have z, = e -r (w,, -- row) >= O; \nhence z is nondecreasing on (ro, + ~). If there exists ra > ro such that z(rl) > O, \nthen z(r) >= z(r~) > 0 for all r ~ rl. This implies that \nw~ + 1/m w >= (z(rl)) e r , \nwhence wr + l/m w is not integrable on (r~ + cx~). But v z and v v, are integrable \nnear ~ (for u E H~(RN)), so that Wr and w are also integrable, a contradiction. \nHence z(r) <= 0 for r > r~. This implies that \n(e(m--rW)r = e2~-mlr2 ~ 0 for r ~ rl. \nw(r) <= Ce -fm% and in turn \n2 for r~rl, \nTO obtain the exponential decay of ur, observe that ur satisfies \n(4.4) (rN-- lur)r ~ --rN-- l g(u) . \nHence using (1.1) and the exponential decay of u it is easily seen that for r large \nenough, say r ~ ro, one has ml lul =< Ig(u)l =< m2 lul, where m2 > ml > 0. \nHence, integrating (4.4) on (r, R), using (4.3), and letting r, R ~ -f- c~ shows \nthat r N-1 u, has a limit as r-+ co; this limit can only be zero by (4.3). Integrating \n(4.3) on (r, q- ~x~) then implies that Ur has exponential decay. Lastly, the exponential \ndecay of U,r (and thus of ] D~u(x) [ for 1or ] ~ 2) follows immediately from equation \n(4.2). \n"
+        },
+        {
+          "page": 16,
+          "role": "context",
+          "start_line": 22,
+          "end_line": 30,
+          "start_offset": 1376,
+          "end_offset": 1973,
+          "text": "Let u denote the solution to problem (*) which we have obtained in the pre- \nceding section. We shall consider the regularity and exponential decay of u, and \nthus complete the proof of Theorem 1. Lastly, we show that u has minimum \naction among all possible solutions of (*). We assume throughout this section \nthat g is odd. \n4.1. Regularity. We show that u E C2(RN), using the following more general \nlemma (also applicable for the regularity of the solutions obtained in Part II). \nLemma 1. Under conditions (1.1), (1.2 bis), if u is a spherically symmetric \nsolution of (*) then u E C2(RN). \n"
+        },
+        {
+          "page": 18,
+          "role": "context",
+          "start_line": 37,
+          "end_line": 38,
+          "start_offset": 1684,
+          "end_offset": 1838,
+          "text": "4.3. Minimum of the action among solutions of (*). By a result of COLEMAN, \nGLAZER & MARTIN [29] the solution of (*) obtained by the constrained minimiza-"
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 13,
+          "end_line": 36,
+          "start_offset": 449,
+          "end_offset": 1631,
+          "text": "Theorem 1. Suppose N >= 3 and that g satisfies (1.1)-(1.3). Then (*) possesses \na solution u such that \ni) u > 0 on R N. \nii) u is spherically symmetric: u(x) = u(r), where r = Ix[, and u decreases \nwith respect to r. \niii) u E C2(RN). \niv) u together with its derivatives up to order 2 have exponential decay at infinity: \nlD~u(x)[ < Ce -~!xl, x E R N, \nfor some C, (~ > 0 and for I\"l < 2. \nThis theorem will be proved in section 3 by means of a constrained minimiza- \ntion method. Let us first illustrate the result by giving a few simple examples. \nWe will also derive some necessary conditions in section 2. \nExample 1. Consider the equation \n--Au + mu = 21ul p-l u inR N, \n(1.4) \nu E HI(RN), u ~ 0, \nwhere 2 and m are positive constants and p > 1. This equation was treated by \nS. POHOZAEV [51]; he showed that 0.4) possesses a solution if and only if \nN+2 1 < p < N -- 2\" Notice that in this case the hypotheses of Theorem 1 reduce to \nN+2 \nthe same condition. The fact that for p ~ N -- 2' (1.4) does not have any solu- \ntion follows from a well known identity of POHOZAEV [51] which we recall in \nsection 2. The method of POHOZAEV consisted in maximizing \nP + I~N ]u]V+~f dx"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0002",
+          "quote": "Theorem 2. Under the hypotheses of Theorem 1 the minimization problem (3.1) \nhas a solution u E HI(R N) which is positive, spherically symmetric, and decreases \nwith r = l xl. Furthermore, there exists a Lagrange multiplier 0 > 0 such that \nu satisfies (3.2). Hence u~, for cr -= ~0,, is a solution of (*). ",
+          "evidence": {
+            "page": 12,
+            "start_line": 25,
+            "end_line": 28
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0002",
+      "label": "幂次方程例",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "例1方程",
+      "source_text": "--Au + mu = 21ul p-l u inR N, \n(1.4) \n",
+      "source_page": 5,
+      "source_statement": "--Au + mu = 21ul p-l u inR N, \n(1.4)",
+      "canonical_statement": "--Au + mu = 21ul p-l u inR N, \n(1.4)",
+      "mathematical_statement": "--Au + mu = 21ul p-l u inR N, \n(1.4)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "N≥3，λ,m>0，p>1。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 26,
+          "end_line": 27,
+          "start_offset": 1096,
+          "end_offset": 1134,
+          "text": "--Au + mu = 21ul p-l u inR N, \n(1.4) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0003",
+      "label": "弱解的 Pohozaev 恒等式",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "局部有界的分布解",
+      "source_text": "Proposition 1. Suppose g is a continuous function: R-+ R such that g(0) = 0, \nt \nand let G(t) = f g(s) ds. Let u satisfy 0 \n--Au = g(u) in ~'(RN). \nAssume furthermore that \noo N \nu E L~oe(R ), \nThen u satisfies \nVu ~ La(RN), G(u) ~ L'(RN). \n2N \n(2.1) ~(v Igu[2dx N-- 2 f G(u) dx\" \nRemark 2.1. The condition u E L~c(R N) can still be weakened. As for the \nconditions 7uE Lz(RN), G(u)C LI(RN), they are needed for the integrals in \n(2.1) to make sense at all. \n8U ~2U \n",
+      "source_page": 8,
+      "source_statement": "Proposition 1. Suppose g is a continuous function: R-+ R such that g(0) = 0, \nt \nand let G(t) = f g(s) ds. Let u satisfy 0 \n--Au = g(u) in ~'(RN). \nAssume furthermore that \noo N \nu E L~oe(R ), \nThen u satisfies \nVu ~ La(RN), G(u) ~ L'(RN). \n2N \n(2.1) ~(v Igu[2dx N-- 2 f G(u) dx\" \nRemark 2.1. The condition u E L~c(R N) can still be weakened. As for the \nconditions 7uE Lz(RN), G(u)C LI(RN), they are needed for the integrals in \n(2.1) to make sense at all. \n8U ~2U",
+      "canonical_statement": "Proposition 1. Suppose g is a continuous function: R-+ R such that g(0) = 0, \nt \nand let G(t) = f g(s) ds. Let u satisfy 0 \n--Au = g(u) in ~'(RN). \nAssume furthermore that \noo N \nu E L~oe(R ), \nThen u satisfies \nVu ~ La(RN), G(u) ~ L'(RN). \n2N \n(2.1) ~(v Igu[2dx N-- 2 f G(u) dx\" \nRemark 2.1. The condition u E L~c(R N) can still be weakened. As for the \nconditions 7uE Lz(RN), G(u)C LI(RN), they are needed for the integrals in \n(2.1) to make sense at all. \n8U ~2U",
+      "mathematical_statement": "Proposition 1. Suppose g is a continuous function: R-+ R such that g(0) = 0, \nt \nand let G(t) = f g(s) ds. Let u satisfy 0 \n--Au = g(u) in ~'(RN). \nAssume furthermore that \noo N \nu E L~oe(R ), \nThen u satisfies \nVu ~ La(RN), G(u) ~ L'(RN). \n2N \n(2.1) ~(v Igu[2dx N-- 2 f G(u) dx\" \nRemark 2.1. The condition u E L~c(R N) can still be weakened. As for the \nconditions 7uE Lz(RN), G(u)C LI(RN), they are needed for the integrals in \n(2.1) to make sense at all. \n8U ~2U",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "N 维；g:R→R 连续且 g(0)=0，G(t)=∫₀ᵗg(s)ds；−Δu=g(u) 于分布意义成立，u∈L∞loc(Rᴺ)。",
+      "source_spans": [
+        {
+          "page": 8,
+          "role": "proof",
+          "start_line": 21,
+          "end_line": 36,
+          "start_offset": 819,
+          "end_offset": 1617,
+          "text": "Proof of Proposition 1. In this proof we write ui = 8--~, u,.j -- bx; 8xj and \nwe adopt the summation convention on repeated indices. Observe first that \nbecause of u E Ll~c(RU), standard regularity theory (see e.g. section 4.1 below) \nshows u E Wzl;,~(R N) for any q, 1 ~ q < + oo. In the first part of the proof \nwe use the device of POHOZAEV [51 ], multiplying the equation by x~ui and integrat- \ning by parts to get the Pohozaev identity on a ball BR ---- {x E R u, I xl < R). \nWe then show the boundary term (on 8BR) to converge to 0 as R--~ + oo. \nIndeed, integration by parts yields \nf g(u) uixidx=Bf ~-~i(G(u))xidx=--N f G(u) dx + f G(u) x~n~dS. B R B R OB R \nBut --ujj = g(u) and we have \nB R B R ~B R \nThus, \n(2.2) flvul dx \nB R \n=JlVuJ dx-N jlVu? dx-T gRl nl .dS. \nu- 2[ 2 d.l~nl + fa(u)"
+        },
+        {
+          "page": 9,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 16,
+          "start_offset": 0,
+          "end_offset": 665,
+          "text": "Nonlinear Scalar Field Equations, I 321 \nWe will now show that the right hand side irt (2.2) converges to 0 for at least one \nsuitably chosen sequence Rn -+ + cx~. We have \n(2.3) f (IG(u)I +/Vu/2) dx ---- jiG(u)/ + IVul2idS dR< +~. RN 0 \nHence, there exists a sequence R,, --~ + ~ such that \nRn f {Ia(u)l +lVulZ)dS-+O as n--~q-~. \n~BR. \nIndeed, if \nthen \nlira R f {IG(u)l + IVul2)dS=c~>O, R~'~oo t~BR \nf (lG(u)l + [Vul =) dS ~BR \nwould not be in L~(0, + ~), which contradicts (2.3). Therefore, since \nf l Vu I ~ d~-+ f l Vu I ~ d~, f G(u) dx ~ f G(u) dx \nBRn  N BRn ~N \nas n-+ § co, we derive the identity (2.1) from (2.2) (with the choice R = Rn, \nand n ~ + ~). \n"
+        },
+        {
+          "page": 8,
+          "role": "statement",
+          "start_line": 6,
+          "end_line": 20,
+          "start_offset": 352,
+          "end_offset": 819,
+          "text": "Proposition 1. Suppose g is a continuous function: R-+ R such that g(0) = 0, \nt \nand let G(t) = f g(s) ds. Let u satisfy 0 \n--Au = g(u) in ~'(RN). \nAssume furthermore that \noo N \nu E L~oe(R ), \nThen u satisfies \nVu ~ La(RN), G(u) ~ L'(RN). \n2N \n(2.1) ~(v Igu[2dx N-- 2 f G(u) dx\" \nRemark 2.1. The condition u E L~c(R N) can still be weakened. As for the \nconditions 7uE Lz(RN), G(u)C LI(RN), they are needed for the integrals in \n(2.1) to make sense at all. \n8U ~2U \n"
+        }
+      ]
+    },
+    {
+      "id": "n0004",
+      "label": "方程解满足Pohozaev恒等式",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "条件(1.1)、(1.2)下的 (*) 解",
+      "source_text": "Corollary 1. Assume g satisfies (1.1) and (1.2). Then any solution of(*) satisfies \nthe Pohozaev identity (2.1). \n",
+      "source_page": 9,
+      "source_statement": "Corollary 1. Assume g satisfies (1.1) and (1.2). Then any solution of(*) satisfies \nthe Pohozaev identity (2.1).",
+      "canonical_statement": "Corollary 1. Assume g satisfies (1.1) and (1.2). Then any solution of(*) satisfies \nthe Pohozaev identity (2.1).",
+      "mathematical_statement": "Corollary 1. Assume g satisfies (1.1) and (1.2). Then any solution of(*) satisfies \nthe Pohozaev identity (2.1).",
+      "dependencies": [
+        "n0003",
+        "n0015"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "条件 (1.1)、(1.2)；对截断非线性所对应的解。",
+      "source_spans": [
+        {
+          "page": 9,
+          "role": "proof",
+          "start_line": 17,
+          "end_line": 36,
+          "start_offset": 665,
+          "end_offset": 2139,
+          "text": "Corollary 1. Assume g satisfies (1.1) and (1.2). Then any solution of(*) satisfies \nthe Pohozaev identity (2.1). \nProof, To be more precise, we mean any solution of (*) corresponding to a \ntruncated function ~ (see section 3 below), where (i) ~(s) : g(s) if g(s) > 0 for \ns~r and (ii) if 3So>r such that g(so)<=O, thert ~(s)=g(s) on [0, So] \nand g(s) : g(so) on [so, + ~) (for simplicity we take g and ~ to be odd). As \nwill be seen later, solutions of (*) corresponding to ~ are also solutions of \n(*) with g. (If li____m g(s) > 0 or lira g(s) < 0, we can actually take ~ in such a S'--)\" -t- e~ 8\"~ h- ~176 \nway that the two problems have the same solutions). The corollary follows im- \nmediately from proposition 1, for if u E HI(R N) solves (*), then by a standard \nbootstrap argument (see Section 4.1 below) u E L~(R~), while by Theorem A.VI \nin the Appendix, G(u) E LI(RN). \nRemark 2.2. In the case of radial solutions of (*), one can use the exponential \ndecay of u and Vu (see Section 3.3) to obtain a simpler proof of the identity, by \nmaking the preceeding scale-change argument rigorous (an alternative way would \nbe to multiply the ordinary differential equation satisfied by such a solution by \nr~tu'(r) and to integrate by parts). We remark that by a recent result of GIDAs, \nNI, and NmNBBRO [37], if g'(0) < 0 and if ~(s) : g(s) -- g'(O) s is an increasing \nfunction of s, then any positive solution of (*) is spherically symmetric (and de- \ncreases with r)."
+        },
+        {
+          "page": 9,
+          "role": "statement",
+          "start_line": 17,
+          "end_line": 18,
+          "start_offset": 665,
+          "end_offset": 779,
+          "text": "Corollary 1. Assume g satisfies (1.1) and (1.2). Then any solution of(*) satisfies \nthe Pohozaev identity (2.1). \n"
+        }
+      ]
+    },
+    {
+      "id": "n0005",
+      "label": "约束极小化解存在",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "N≥3，截断后的第3节问题",
+      "source_text": "Theorem 2. Under the hypotheses of Theorem 1 the minimization problem (3.1) \nhas a solution u E HI(R N) which is positive, spherically symmetric, and decreases \nwith r = l xl. Furthermore, there exists a Lagrange multiplier 0 > 0 such that \nu satisfies (3.2). Hence u~, for cr -= ~0,, is a solution of (*). \n",
+      "source_page": 12,
+      "source_statement": "Theorem 2. Under the hypotheses of Theorem 1 the minimization problem (3.1) \nhas a solution u E HI(R N) which is positive, spherically symmetric, and decreases \nwith r = l xl. Furthermore, there exists a Lagrange multiplier 0 > 0 such that \nu satisfies (3.2). Hence u~, for cr -= ~0,, is a solution of (*).",
+      "canonical_statement": "Theorem 2. Under the hypotheses of Theorem 1 the minimization problem (3.1) \nhas a solution u E HI(R N) which is positive, spherically symmetric, and decreases \nwith r = l xl. Furthermore, there exists a Lagrange multiplier 0 > 0 such that \nu satisfies (3.2). Hence u~, for cr -= ~0,, is a solution of (*).",
+      "mathematical_statement": "Theorem 2. Under the hypotheses of Theorem 1 the minimization problem (3.1) \nhas a solution u E HI(R N) which is positive, spherically symmetric, and decreases \nwith r = l xl. Furthermore, there exists a Lagrange multiplier 0 > 0 such that \nu satisfies (3.2). Hence u~, for cr -= ~0,, is a solution of (*).",
+      "dependencies": [
+        "n0015",
+        "n0016",
+        "n0020"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "N≥3，条件 (1.1)–(1.3)，按第3节截断 g；T、V 与约束 (3.1)。",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 36,
+          "start_offset": 789,
+          "end_offset": 2072,
+          "text": "Consider the following constrained minimization problem: \n(3.1) minimize (T(w); wE H~(RN), V(w)= 1}, \nintroduced by COLEMAN, GLAZER and MARTIN [29]. The problem (3.1) leads to \na solution of (*). Indeed if u solves (3.1) then, since T and V are of class C t on \nHx(RN), there exists a Lagrange multiplier 0 such that T'(u) = OV'(u); that is \n(at least in the distribution sense) \n(3.2) --Au = Og(u) in R ~r. \nWe will show below that necessarily 0 > 0. Thus, letting uo(x) ----- u(x/a), a > O, \none has \n0 --Au~ : -~-g(u~) in R N. \nTherefore, choosing ~ : I/O, one obtains a solution of (*). \nTheorem 2. Under the hypotheses of Theorem 1 the minimization problem (3.1) \nhas a solution u E HI(R N) which is positive, spherically symmetric, and decreases \nwith r = l xl. Furthermore, there exists a Lagrange multiplier 0 > 0 such that \nu satisfies (3.2). Hence u~, for cr -= ~0,, is a solution of (*). \nProof of Theorem 2. This will be divided into several steps: \n1. The set (w E HI(RN), V(w)---- 1} is not empty. \n2. Selection of an adequate minimizing sequence. \n3. A priori estimates. \n4. Passage to the limit. \n5. Conclusion. \nStep 1. The set (wE HI(RN); V(w) ---- 1} is not empty. This is the only place \nwhere hypothesis (1.3) is used. Let r > 0 be such that G(r ~> 0. For R > 1,"
+        },
+        {
+          "page": 13,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 37,
+          "start_offset": 0,
+          "end_offset": 1945,
+          "text": "Nonlinear Scalar Field Equations, I 325 \ndefine \nfor lxl :~ R \nwn(x) = ~(R + 1 -- r) for r = Ixl ~ [R, R q- 1] \n0 for IxI:>R+l. \nThus WR E H~(Rs). Letting [. ] denote Lebesgue measure, it is easily checked \nthat one has \nV(wR) >= a(o I B.I -- I B~+~ - B~I [ max [G(s)1). ~sE[o,r \nHence there exist constants C, C'> 0 such that \nV(wg) ~ CR N -- C'R N-1 . \nFor R > 0 large enough, this shows that V(wR)> O. Then, introducing a \nscale change on wg, wR,o(x) = wR(x/tr), we have V(wg,~) = c~UV(wR). Thus \nfor an appropriate choice of ~r > 0, we have V(WR,o)= 1. \nStep 2. Selection of an adequate minimizing sequence. There exists a sequence \n(un) Q H~(R N) suchthat V(u,) = 1 and lim T(un) = I:-- inf(T(w); wEH~(R N) tl---~ -]- oo \nV(w) = 1)--__ 0. Let u* denote the Schwarz spherical rearrangement of l u,[. \n(The definition and some properties of the Schwarz symmetrization are recalled \nin the Appendix A3). One has u* E Hx(RN), V(u*) ---- 1, and 1 <= T(u*) ~ T(u,). \nThis means that (u*) is also a minimizing sequence. Replacing (u,) by (u*), we \nwill assume henceforth that, for all n, u, is nonnegative, spherically symmetric \nand nonincreasing with r = ]xl. \nStep 3. Estimates for u,. We will show that Ilu.llul(~N> is bounded. For s~ 0, \ndefine gl(s) = (g(s) q- ms) + and g2(s) ---- gl(s) -- g(s). (Here a + = max (a, 0) \nis the positive part of a). Extend g~ and g2 as odd functions for s ~ 0. Then one \nhas g=gx--g2 with g~,g2~0 onR+, and \n(3.3) gl(s)=o(s) as s-+0; lim gl\"s\" () 0, where l -Nq-2 \f9 ~ s ----7- ----- N --------~' \nand \n(3.4) g:(s) >= ms, V s >= O. \n2 \nLet Gi(z) = f gi(s) ds, i = 1, 2. From (3.3) and (3.4) we see that for any \no \ne > 0, there exists Cs > 0 such that \n(3.5) GI(s) <= C~ lsl '+' + eG2(s), V s~R. \n(Indeed, one has gl(s) ~ Cs s t q- eg2(s), V s ~ 0.) Now, since T(un) ~ I, 117u. IIL2(RN~ \nis bounded, which implies by the Sobolev embedding Theorem* that I[ un IIz2.(RN) \n* -@I'2(RN)~ L2*(R N) (cf. e.g. [44])."
+        },
+        {
+          "page": 14,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 36,
+          "start_offset": 0,
+          "end_offset": 1553,
+          "text": "326 H. BERESTYCKI & P.-L. LIONS \nC, where 2* = l + 1 = 2N/(N -- 2). (Here and in the sequel C designates \nvarious positive constants independent of n). Writing V(u,) = 1 in the form \n(3.6) f G~(u,,) dx = f Gz(un) dx -]- 1 ~N ~N \nand using (3.5), we derive (with e = 1/2 in (3.5)) \n'r C + T G2(u,) dx ~ f G2(u,) dx + 1. ~N \nHence f G2(u,) dx <= C, and by (3.4), \n1~,,u \nm \nT f u,i dx < a2(u.) dx <= c. \nThus f[ U. IIHI(RN) is bounded. This implies by H61der's inequality that I[ U, tfLp(r~N) \n~C for anyp, 2~p~2\". \nStep 4. Passage to the limit. First, observe that u,(x)-+ 0 as Ix[-+ + cxD \nuniformly with respect to n. Indeed, since un is radial and nondecreasing and u, \nis bounded in L2(RN), it is easily seen that ]u,(x)] <= C[x[ -u12, x ER N, \nwith C independent of n (see Radial Lemma A IV in the Appendix). Now, since \nu, is bounded in Ha(RN), one can extract a subsequence of u,, again \ndenoted by u,, such that Un converges weakly in HI(R N) and almost everywhere \nin R N to a function u. Observe that u C HI(R N) is spherically symmetric and non- \nincreasing with r. \nNow, let Q(s) = s z + Is[( From (3.3) and (3.4), we derive \n(3.7) G~(s) ^ Q---~-+o as s-++~ and as s~0. \nWe also know that \n(3.8) \n(3.9) \n(3.10) \nsup f Q(u,) dx < -? oo , \nn \"~N \nGI(u,)-+ G(u) a.e. in R N, \nun(x) ~ 0 as I x] -+ + ~, uniformly in n. \nTherefore the compactness lemma of STRAUSS [55] (see Appendix, Theorem A1) \napplies. Thus, \nf G,(u~) dx--> f G,(u) dx as n-+ -q- oo. \n:~N p#V \nUsing Fatou's Lemma in (3.6) we deduce that \nf a~(u) dx >= f G2(u) dx + l, I~ N I~N"
+        },
+        {
+          "page": 15,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 26,
+          "start_offset": 0,
+          "end_offset": 1516,
+          "text": "Nonlinear Scalar Field Equations, I 327 \nthat is, V(u) ~ 1. On the other hand, we also know that \nT(u) ~ lira T(un) = I. tl---> 4- oo \nNow suppose for contradiction that V(u) > 1. Then, by the scale change \nUo(X) = u(x/a) we have V(uo) = aNV(u) = 1 for some o', 0 < tr < 1. Also, \nT(uo) = a N-2 T(u) ~= o ~v-2 L But by the very definition of L T(u~ ~ L But \nthis would imply I = 0, whence T(u) = 0, i.e. u = 0, contradicting V(u) > O. \nThis is impossible and therefore V(u) = 1 and T(u) = I> 0; u is a solution of \nthe minimization problem (3.1). \nStep 5. Conclusion. Since V and T are C 1 functionals on H~(R N) (see Appen- \ndix), there exists a Lagrange multiplier 0 such that ~- T'(u) = OV'(u). We remark \nfirst that 0 ~ O, since if 0 = 0 one would have u = 0 which is impossible. \nLet us show that 0 > O. Suppose for contradiction that 0 < O. Observe that \nV'(u) =4= 0 (V'(u) = 0 gives g(u) = O, which implies u ~ 0 since g(s) =4= 0 for \ns > 0 small, a contradiction to V(u) = 1). Consider a function w E ~(R N) \nsuch that \n(V'(u), w) = f g(u) w dx > O. \nttN \nSince V(u + ew) ~ V(u) + e(V'(u), w) and \nT(u -t- ew) ~ T(u) + 2cO (V'(u), w) for e -+ 0 and 0 > 0, \none can find e > 0 small enough so that v = u + ew satisfies V(v) > V(u) = 1 \nand T(v) < T(u) = L Again by a scale change, there exists a, 0 < ~r < 1 such \nthat V(vo) = 1 and T(vo) < L which is absurd. Hence 0 > 0. \nThus u satisfies, at least in the H 1 sense, the equation \n--Au = Og(u) in ~:~N \nand so u(./l/O \") = u~ is a solution of problem (*). \n"
+        },
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 25,
+          "end_line": 28,
+          "start_offset": 1381,
+          "end_offset": 1689,
+          "text": "Theorem 2. Under the hypotheses of Theorem 1 the minimization problem (3.1) \nhas a solution u E HI(R N) which is positive, spherically symmetric, and decreases \nwith r = l xl. Furthermore, there exists a Lagrange multiplier 0 > 0 such that \nu satisfies (3.2). Hence u~, for cr -= ~0,, is a solution of (*). \n"
+        }
+      ]
+    },
+    {
+      "id": "n0006",
+      "label": "径向解的二阶正则性",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "满足(1.1)、(1.2 bis)的径向解",
+      "source_text": "Lemma 1. Under conditions (1.1), (1.2 bis), if u is a spherically symmetric \nsolution of (*) then u E C2(RN). \n",
+      "source_page": 16,
+      "source_statement": "Lemma 1. Under conditions (1.1), (1.2 bis), if u is a spherically symmetric \nsolution of (*) then u E C2(RN).",
+      "canonical_statement": "Lemma 1. Under conditions (1.1), (1.2 bis), if u is a spherically symmetric \nsolution of (*) then u E C2(RN).",
+      "mathematical_statement": "Lemma 1. Under conditions (1.1), (1.2 bis), if u is a spherically symmetric \nsolution of (*) then u E C2(RN).",
+      "dependencies": [
+        "n0015"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第3节截断后的非线性，条件 (1.1)、(1.2 bis)；u 为径向解。",
+      "source_spans": [
+        {
+          "page": 16,
+          "role": "proof",
+          "start_line": 31,
+          "end_line": 34,
+          "start_offset": 1973,
+          "end_offset": 2108,
+          "text": "Proof of Lemma 1. u satisfies the equation \n(4.1) --Au ~ q(x) u in R N \nwhere q(x)= g(u(x))/u(x). By (1.2 bis), one has \n-< c+ lul N-2."
+        },
+        {
+          "page": 17,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 31,
+          "start_offset": 0,
+          "end_offset": 1295,
+          "text": "Nonlinear Scalar Field Equations, I 329 \n4 N Since u C HI(RN), we also have u E L2*(RN). Noticing that 2* = --- N--2 2' \nwe see that q E LN/2(Rlv). Now, using a result of BREZIS & KATO [19], we obtain \nu E L~oc(R N) for 1 ~ p < oo. A classical bootstrap argument (on balls BR) \nlJ72,p lid N'~ then shows that uE LI~c(RN). Thus by the L v estimate [1] we know that uE ,, lo,~ J \nfor any p < + oo. Hence u E cl'~x(~:~N), 0b E (0, 1). \nSince u satisfies the equation \nN--1 \n(4.2) --ur~ -- Ur = g(u), r E (0, + oo), r \nwe already know that u~, is continuous, except possibly at 0. Let us put v(r) : \nd g(u(r)) ; v is continuous on [0, + oo). Rewriting (4.2) as -- ~rr (rN-lUr) : rN--1 v(r) \nand integrating from 0 to r yields \nrN--lUr : -- f sN--lV(S) ds. \n0 \nWith a change of variable, we have \n1 \nU r = --r f tN-lv(rt) dt \n0 \nor \nSince \n1 \nUr f tN-lv(rt)dt. \nr o \n1 . v(0) \nf tN--lv(rt) at-+ ~ as r -+ 0, \n0 \nwe deduce that u,r(0) exists and urn(0) = --v(O)/N. Furthermore, from equation \n(4.2) we then see that u,~ -+ --v(O)/N as r-+ 0. Thus, u E C2(RN). \nHence the solution of (*) obtained in Section 3 satisfies u E C2(RN). We also \nobserve that u > 0 on R N, by the maximum principle, and that u is a decreasing \nfunction of r, since by the strong maximum principle, u'(r) < 0 for any r > 0. \n"
+        },
+        {
+          "page": 16,
+          "role": "statement",
+          "start_line": 29,
+          "end_line": 30,
+          "start_offset": 1862,
+          "end_offset": 1973,
+          "text": "Lemma 1. Under conditions (1.1), (1.2 bis), if u is a spherically symmetric \nsolution of (*) then u E C2(RN). \n"
+        }
+      ]
+    },
+    {
+      "id": "n0007",
+      "label": "径向解的指数衰减",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "满足(1.1)、(1.2 bis)的径向解",
+      "source_text": "Lemma2. Under conditions (1.1), (1.2 his), if u is a spherically symmetric \nsolution of (*) then \n[O~u(x)l < Ce-~l xl, xCR N \nfor some C, ~ > 0 and for [o~[=<2. \n",
+      "source_page": 17,
+      "source_statement": "Lemma2. Under conditions (1.1), (1.2 his), if u is a spherically symmetric \nsolution of (*) then \n[O~u(x)l < Ce-~l xl, xCR N \nfor some C, ~ > 0 and for [o~[=<2.",
+      "canonical_statement": "Lemma2. Under conditions (1.1), (1.2 his), if u is a spherically symmetric \nsolution of (*) then \n[O~u(x)l < Ce-~l xl, xCR N \nfor some C, ~ > 0 and for [o~[=<2.",
+      "mathematical_statement": "Lemma2. Under conditions (1.1), (1.2 his), if u is a spherically symmetric \nsolution of (*) then \n[O~u(x)l < Ce-~l xl, xCR N \nfor some C, ~ > 0 and for [o~[=<2.",
+      "dependencies": [
+        "n0006"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第3节截断后的非线性，条件 (1.1)、(1.2 bis)；u 为径向解。",
+      "source_spans": [
+        {
+          "page": 17,
+          "role": "proof",
+          "start_line": 39,
+          "end_line": 41,
+          "start_offset": 1643,
+          "end_offset": 1824,
+          "text": "Proof. The exponential decay of u at infinity follows from a standard argument \nof ordinary differential equations (see e.g. [55]). For the sake of completeness, \nwe repeat it here."
+        },
+        {
+          "page": 18,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 36,
+          "start_offset": 0,
+          "end_offset": 1684,
+          "text": "330 H. BERESTYCKI & P.-L. LIONS \nBy Lemma 1 u is of class C2(RN), accordingly it satisfies equation (4.2). Set \nv ~ r(N--1)/2U; then v satisfies \nwhere q(r)~---g(u(r))/u(r) \nsay r~ro, one has \nv~, = q(r) -]- v \nand b = (N -- 1) (N-- 3)/4. For r large enough, \nb m \nq(r)-k r2 = 2 \n(recall that u(r)-+ 0 as r-+ 0 by the Radial Lemma AII in the Appendix). \nHence \nN--1 \n(4.3) lu(r) I =< Cr z e \nfor certain positive constants C and r~. \nLet w = v2; then w verifies \n\"--fWrr=Vr + q(r)+ w. \nThus for r~ro one has Wrr>=mw, and w~O. \nNow let z = e -1/'7'\" (wr + l/mw). We have z, = e -r (w,, -- row) >= O; \nhence z is nondecreasing on (ro, + ~). If there exists ra > ro such that z(rl) > O, \nthen z(r) >= z(r~) > 0 for all r ~ rl. This implies that \nw~ + 1/m w >= (z(rl)) e r , \nwhence wr + l/m w is not integrable on (r~ + cx~). But v z and v v, are integrable \nnear ~ (for u E H~(RN)), so that Wr and w are also integrable, a contradiction. \nHence z(r) <= 0 for r > r~. This implies that \n(e(m--rW)r = e2~-mlr2 ~ 0 for r ~ rl. \nw(r) <= Ce -fm% and in turn \n2 for r~rl, \nTO obtain the exponential decay of ur, observe that ur satisfies \n(4.4) (rN-- lur)r ~ --rN-- l g(u) . \nHence using (1.1) and the exponential decay of u it is easily seen that for r large \nenough, say r ~ ro, one has ml lul =< Ig(u)l =< m2 lul, where m2 > ml > 0. \nHence, integrating (4.4) on (r, R), using (4.3), and letting r, R ~ -f- c~ shows \nthat r N-1 u, has a limit as r-+ co; this limit can only be zero by (4.3). Integrating \n(4.3) on (r, q- ~x~) then implies that Ur has exponential decay. Lastly, the exponential \ndecay of U,r (and thus of ] D~u(x) [ for 1or ] ~ 2) follows immediately from equation \n(4.2). \n"
+        },
+        {
+          "page": 17,
+          "role": "statement",
+          "start_line": 35,
+          "end_line": 38,
+          "start_offset": 1481,
+          "end_offset": 1643,
+          "text": "Lemma2. Under conditions (1.1), (1.2 his), if u is a spherically symmetric \nsolution of (*) then \n[O~u(x)l < Ce-~l xl, xCR N \nfor some C, ~ > 0 and for [o~[=<2. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0008",
+      "label": "构造解的最小作用量",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理2构造解与任意截断问题 (*) 解",
+      "source_text": "Theorem 3. Let u denote the solution of (*) obtained in Theorem 2. Then for \nany solution v of (*) one has \no < S(u) < s(v). \nLet us recall again that by any solution v of(*) we mean a solution correspond- \ning to the truncated g, that is ~ (see above). We follow the argument of [29]. \n",
+      "source_page": 19,
+      "source_statement": "Theorem 3. Let u denote the solution of (*) obtained in Theorem 2. Then for \nany solution v of (*) one has \no < S(u) < s(v). \nLet us recall again that by any solution v of(*) we mean a solution correspond- \ning to the truncated g, that is ~ (see above). We follow the argument of [29].",
+      "canonical_statement": "Theorem 3. Let u denote the solution of (*) obtained in Theorem 2. Then for \nany solution v of (*) one has \no < S(u) < s(v). \nLet us recall again that by any solution v of(*) we mean a solution correspond- \ning to the truncated g, that is ~ (see above). We follow the argument of [29].",
+      "mathematical_statement": "Theorem 3. Let u denote the solution of (*) obtained in Theorem 2. Then for \nany solution v of (*) one has \no < S(u) < s(v). \nLet us recall again that by any solution v of(*) we mean a solution correspond- \ning to the truncated g, that is ~ (see above). We follow the argument of [29].",
+      "dependencies": [
+        "n0005",
+        "n0004",
+        "n0014",
+        "n0021",
+        "n0003"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "文中任意解指对应于截断后的非线性项的解；构造解来自定理2的约束极小化问题。",
+      "source_spans": [
+        {
+          "page": 19,
+          "role": "proof",
+          "start_line": 12,
+          "end_line": 37,
+          "start_offset": 665,
+          "end_offset": 1626,
+          "text": "Let ff be the solution of (3.1) obtained in Theorem 2, so that \nV(~7) = 1 and T(f) ---- min(T(w); wC HI(RU), V(w) = 1}. \nThen, as we have seen, there exists 0 > 0 such that --Aft = Og(ff) in R u, and \nu is defined by u = feb-\" By (2.1), one has \n2N \n(2.1) T(u) -- U -- 2 V(u). \nThe scale change relations yield \nN--2 \nT(u) : O-T- T(u), \nHence from (2.0 we derive \n0 -- -- \nV(u) = 0 NI2 1/(5) = 0 NI2. \nN--2 \n2N T(~). \n1 By Corollary 2, the action for a solution of (*) has the expression S(u) --- -~ T(u). \nThus, \n1 (N- 2\\ (m-2)/2 \n(4.5) S(u) : --~ ~]/ [T(~)] N/2. \nNow, let v denote another solution of (*), so by (2.1) \n2N \nT(v) N -- 2 V(v). \nLet (r>O be such that V(vo): 1, that is a: V(v) -Ore), or using (2.1), \nIN- 2~ -('m) = \\--~--~-! iT(v)] -<l/N). \nLet us express S(v) in terms of T(v,~). We know (Corollary 2) that S(v) -~ T(v)/N. \nOn the other hand, T(Vo) : a N-2 T(v), so using the preceding expression of a, \n(N- 2~-(N-2)IN T(v~) = \\-T~] [T(~)]~/N\""
+        },
+        {
+          "page": 20,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 7,
+          "start_offset": 34,
+          "end_offset": 263,
+          "text": "Hence \n1 1 (N-- 2'~ (N-2)12 (4.6) S(v) = -~ T(v) = -~ \\~] [T(v~)] u12 . \nSince h solves the minimization problem (3.1) and V(v~)= 1, \nT(h). \nwe have T(v~) \nUsing this inequality together with (4.5) and (4.6) yields S(v) ~ S(u). \n"
+        },
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 7,
+          "end_line": 11,
+          "start_offset": 378,
+          "end_offset": 665,
+          "text": "Theorem 3. Let u denote the solution of (*) obtained in Theorem 2. Then for \nany solution v of (*) one has \no < S(u) < s(v). \nLet us recall again that by any solution v of(*) we mean a solution correspond- \ning to the truncated g, that is ~ (see above). We follow the argument of [29]. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0009",
+      "label": "零质量情形解存在",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "第5节零质量假设",
+      "source_text": "Theorem 4. Under hypotheses (5.1)-(5.3) there ex&ts a positive, spherically \nsymmetric, and decreasing (with r) solution u of the equation \n--Au = g(u) in R N \nsuch that u C ~I'2(RN). Furthermore, u is a classical solution (i.e. u E C2(RN)). \n",
+      "source_page": 20,
+      "source_statement": "Theorem 4. Under hypotheses (5.1)-(5.3) there ex&ts a positive, spherically \nsymmetric, and decreasing (with r) solution u of the equation \n--Au = g(u) in R N \nsuch that u C ~I'2(RN). Furthermore, u is a classical solution (i.e. u E C2(RN)).",
+      "canonical_statement": "Theorem 4. Under hypotheses (5.1)-(5.3) there ex&ts a positive, spherically \nsymmetric, and decreasing (with r) solution u of the equation \n--Au = g(u) in R N \nsuch that u C ~I'2(RN). Furthermore, u is a classical solution (i.e. u E C2(RN)).",
+      "mathematical_statement": "Theorem 4. Under hypotheses (5.1)-(5.3) there ex&ts a positive, spherically \nsymmetric, and decreasing (with r) solution u of the equation \n--Au = g(u) in R N \nsuch that u C ~I'2(RN). Furthermore, u is a classical solution (i.e. u E C2(RN)).",
+      "dependencies": [
+        "n0015",
+        "n0016"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "N≥3；g:R+→R 连续，满足 (5.1)–(5.3)，并按文中规则截断。",
+      "source_spans": [
+        {
+          "page": 20,
+          "role": "proof",
+          "start_line": 26,
+          "end_line": 35,
+          "start_offset": 1351,
+          "end_offset": 1929,
+          "text": "Proof. As in Section 3, we modify the function g by letting ~(s) ~ g(s A So) \nif there exists So > ~'o such that g(So) ~ O. We again denote by g the truncated \nfunction ~. The proof of Theorem 4 rests on the same constrained minimization \nmethod as in Section 3. Consider the problem \n(5.4) minimize (T(w); wE ~1'2(RN), ]G(w)[ E L~(RN), V(w) = I} \nwhere again \nT(w) = f I Vwl s dx, V(w) = f G(w) dx. \nt~N ~N \nFor the definition of ~1.2 the reader is referred to [44]; @I\"Z(RN) is just the Hilbert \nspace obtained by taking the completion of~(R N) for the norm J[ wl[~x,2 = I/T~."
+        },
+        {
+          "page": 21,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 37,
+          "start_offset": 0,
+          "end_offset": 1865,
+          "text": "Nonlinear Scalar Field Equations, I 333 \n(Equivalently, using Sobolev's embedding theorem, ~I'2(RN) is the space of func- \ntions in L2*(R N) such that Vu E (L2(RN))N). \nThe proof will be divided into the following steps: \n5 a. Existence of a solution to the minimization problem (5.4). \n5 b. Existence of a Lagrange muitiplier 0 ~ 0. \n5e. Regularity of the solution of (*). \n5a. Existence of a solution to the minimization problem. By taking the same WR \nas in Step 1 of the Proof of Theorem 2, we see that the set \nA : (w E ~I,2(RN); I G(w) I ~ LI(RN), V(w) = 1} \nis not empty. Let (u,) be a minimizing sequence for (5.4), i.e. u, E A and \nT(un) ~ I : inf {T(w); w E A} as n t + oo. \nWe may always assume, as in Step 2 of the Proof of Theorem 2, that u, is non- \nnegative, sperhically symmetric and nonincreasing. (Indeed if (un) is a minimizing \nsequence, then so is (u*), where u* is the Schwarz symmetrization of u, ; note that \nthere is no difficulty in defining the Schwarz symmetrization on ~l,2(]~/v) ; see \nAppendix A3). \nThus ]l U.I[41.2(RN) and hence 1[ u. []L2*(p~N ) remain bounded. \nAfter truncation of G, from (5.3) it follows that \n(5.3 bis) [g(s)l ~ C+ Is[ t , sER; \nhence for any finite R, there exists a constant C(R) such that \n(5.5) f IG(u,)] dx < C(R). \nB R \nFurthermore, [un(r)[ <= fl(r), where fl(r) is independent of n and lira fl(r) = O. \n(Indeed by the Radial Lemma A III of the Appendix, \nl u.(r)[ =< Cr-~, \nwhere 0~ > 0 depends only on N and C depends only on [IVu, J[L2(RN ), which is \nbounded). Using (5.5) and V(u,) : 1, we see that, for any R > 0 fixed, there \nexists a constant C(R) such that \n(5.6) f a(u.) dx >= --C(R). \nRN--BR \nPut g+=max(g, 0) g-=(--g)+, so that g=g+--g- and g+, g- ~ 0. Also, \nset \na,(z) = f g+(s) ds, a (z) = f g-(s) ds. 0 0 \nFrom (5.6) we deduce that \n(5.7) f G2(u,) dx < C(R) + f G,(u,) dx. \nRN--BR ~N--B R"
+        },
+        {
+          "page": 22,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 36,
+          "start_offset": 0,
+          "end_offset": 1897,
+          "text": "334 H. BERESTYCKI ~r P.-L. LIONS \nWe know that 0 <~ u,(r) ~ fi(R) for r ~ R, n E N, wherefl(R) ~ 0 as R -+ + oo. \nBy (5.1), for R large enough, there exists a constant s(R)~> 0 such that \n0 ~ al(un(r)) ~ g(R) I u.(r)I t+~, r ~ R, n E N. \nFuthermore (by (5.1)) we can suppose s(R)-+ 0 as R-+ + co. Hence \n(5.8) f Ial(un)ldx~e(g) f lUnlt+ldx~fe(R). \nRN--B R I~N--B R \nThis together with (5.5) shows that [GI(U,) I is bounded in L~(RN). \nWe can extract a subsequenee of (u,), again denoted by (u,), such that un ~ u \nweakly in ~1\"Z(RN) and u, --~- u almost everywhere in R u. Note that u is non- \nnegative, radial and nonincreasing. Now, for any R, since u, is bounded in Ha(BR) \nwe have \nf ai(u.) ,Ix-> f G,(u) ,Ix as n -+ + co, \nB R B R \nusing (5.3 bis). Since by (5.8), \nf IG,(u,)[dx-->O as R-++~x~, \n~R N-- B R \nuniformly with respect to n, we then derive that \nf a,(u.) dx -+ f Gl(U ) dx. \n~N RN \nFrom V(u,) = 1, that is \nf al(U.) dx = l + f a2(u.) dx, RN RN \nit follows (using Fatou's Lemma) that G~(u), Gz(u)E LI(R N) and \nf a,(u) dx > 1 + f o~(u) dx, R N RN \nthat is V(u) ~ 1. On the other hand, we know that T(u) <= lira T(u,)~ L ,-++~ \nThus we conclude as in the Proof of Theorem 2 that V(u) = 1, i.e. u E A and \nT(u) = I. Hence u is a solution of the minimization problem (5.4). \n5b. Existence of a Lagrange multiplier 0 ~ O. We now prove that there exists \n0 =~ 0 such that --Au ~ Og(u) in R N. Observe that uE H~(C~) on any region \nc~ =~xERN,~< Ixl < a/e} for 0<s< 1. \nDenoting by ~,z the space of radial functions in ~l,z, we remark that u is also \na solution of the minimization problem \nminimize iT(w); wE ~,z, w = u in ~U -- Ce ' V(w) = 1}, \nThis is a classical problem in the calculus of variations, as T and V are C ~ \nfunctionals on H~(C~). Therefore there exists a constant 0 such that --Au = Og(u) \nin the sense of ~'(C~), for all e > 0. That is, --Au = Og(u) in ~'(R N -- {0))."
+        },
+        {
+          "page": 23,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 22,
+          "start_offset": 0,
+          "end_offset": 1290,
+          "text": "Nonlinear Scalar Field Equations, I 335 \nTo see that this equation is also satisfied at the origin, we use a result of [21] \nabout the singularities of solutions of semi-linear elliptic problems. Indeed, if \nu E Hi(B1) satisfies \n= Og(u) in -- {0}) \nand g verifies condition (5.3 bis), then the equation also holds at the origin:: \n--Au : Og(u) is satisfied in ~'(Ru). \nThe possibility 0 = 0 is ruled out by V(u) = 1. We can eliminate the case \n0 < 0 too, by using the same argument as in Section 3. Indeed, if w E ~(Ru) , \nis such that fg(u) wdx>O, then for 0<0 and s>0 small enough the \nRN \nfunction v = u + sw would satisfy V(v) > V(u) : 1 and T(v) < T(u). \nBut as we have seen by a simple scale change argument this is impossible. Hence \nu E ~'Z(RN) A H~oc(R N) satisfies --Au = Og(u) in R N, with 0 > 0. \n5c. Regularity of the solution of (*). Using a scale change, we find that u~/b- \nwhich we again denote by u in this section, is a positive, spherically symmetric,. \nand non-increasing solution of (*). Write (*) as \n--Au = q(x) u in ~:~N \n\f9 N/2[llZ~N'~ where q(x) = g(u(x))/u(x). By (5.3 bis), q E ~loc ~ ~- Since u E H~oc(Ru),~ \nwe find from a result of BR~zIs & KATO [19] that u E L~oc(R N) for 1 ~ p < o~. \nA standard bootstrap argument then shows that u E C2(R N) as before. \n"
+        },
+        {
+          "page": 20,
+          "role": "statement",
+          "start_line": 22,
+          "end_line": 25,
+          "start_offset": 1108,
+          "end_offset": 1351,
+          "text": "Theorem 4. Under hypotheses (5.1)-(5.3) there ex&ts a positive, spherically \nsymmetric, and decreasing (with r) solution u of the equation \n--Au = g(u) in R N \nsuch that u C ~I'2(RN). Furthermore, u is a classical solution (i.e. u E C2(RN)). \n"
+        }
+      ]
+    },
+    {
+      "id": "n0010",
+      "label": "一维边值问题",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "一维问题(6.1)",
+      "source_text": "0 \n--u\" = f(u), uE C2(R), \n(6.1) \n",
+      "source_page": 23,
+      "source_statement": "0 \n--u\" = f(u), uE C2(R), \n(6.1)",
+      "canonical_statement": "0 \n--u\" = f(u), uE C2(R), \n(6.1)",
+      "mathematical_statement": "0 \n--u\" = f(u), uE C2(R), \n(6.1)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "f∈C(R,R) 局部 Lipschitz，f(0)=0，F(z)=∫₀ᶻf(s)ds。",
+      "source_spans": [
+        {
+          "page": 23,
+          "role": "statement",
+          "start_line": 33,
+          "end_line": 35,
+          "start_offset": 1816,
+          "end_offset": 1850,
+          "text": "0 \n--u\" = f(u), uE C2(R), \n(6.1) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0011",
+      "label": "一维存在唯一性判据",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "一维 C² 解，满足(6.1)",
+      "source_text": "Theorem 5. A necessary and sufficient condition for the existence of a solution\" \nu of problem (6.1) is that \n(6.2) \n~o = inf ~\" > 0; F(~) = 0} exists, \n~o>0, fCo)>0.",
+      "source_page": 23,
+      "source_statement": "Theorem 5. A necessary and sufficient condition for the existence of a solution\" \nu of problem (6.1) is that \n(6.2) \n~o = inf ~\" > 0; F(~) = 0} exists, \n~o>0, fCo)>0.",
+      "canonical_statement": "Theorem 5. A necessary and sufficient condition for the existence of a solution\" \nu of problem (6.1) is that \n(6.2) \n~o = inf ~\" > 0; F(~) = 0} exists, \n~o>0, fCo)>0.",
+      "mathematical_statement": "Theorem 5. A necessary and sufficient condition for the existence of a solution\" \nu of problem (6.1) is that \n(6.2) \n~o = inf ~\" > 0; F(~) = 0} exists, \n~o>0, fCo)>0.",
+      "dependencies": [
+        "n0012",
+        "n0013"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "问题 (6.1)，f 连续且局部 Lipschitz，f(0)=0；F(z)=∫₀ᶻf(s)ds。",
+      "source_spans": [
+        {
+          "page": 24,
+          "role": "proof",
+          "start_line": 24,
+          "end_line": 38,
+          "start_offset": 1154,
+          "end_offset": 1971,
+          "text": "Proof of Theorem 5. (a) Condition (6.2)/s sufficient. Let u denote the solution \nof (6.3). This solution exists and is unique on a certain maximal interval (--~, ~). \nMultiplying the equation by u' yields \n1 \n(6.4) 2 u'(x)2 = F(u(x)), Ix I< ~. \nNow observe that: \n(i) u(--x) = u(x), Ix I < -~. \n(ii) u(x) > O, Ix[ < ~. Indeed, if not, there exists Xo with u(xo) = 0. But \nthen by (6.4), u'(xo) : 0, and by the uniqueness of solutions of the initial value \nproblem, u ~ 0, which is impossible. \n(iii) u'(x) < 0, 0 < x < ~. Indeed, since u'(0) ~ 0 and u\"(0) = --f(~o) < 0, \nit is clear that u'(x) < 0 is negative for small x > 0. Now, suppose there exists \nXo > 0 such that u'(xo) = 0 and 0 < U(Xo) < ~o. This implies by (6.4) that \nF(u(xo)) : 0, which is impossible by the very definition of ~o. Hence u'(x) < O, \nx<~."
+        },
+        {
+          "page": 25,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 34,
+          "start_offset": 0,
+          "end_offset": 2191,
+          "text": "Nonlinear Scalar Field Equations, I 337 \nFrom (ii) and (iii) above we derive that u is bounded: 0 < u(x) < ~o for \nx > 0. Applying a standard continuation argument we the~ show that u is defined \non all of R:~=-?(x). \n(iv) lim u(x)=O. Indeed, let L= lim Su(x); thus 0~L<~'o. From x-++~ xt+e~ \n(6.4) we see that -- ~- (u'(x)) 2 ~ F(L) as x ~ + e~, which obviously implies \nF(L)=O and L=0. \n(v) The solution of(6.1) is unique up to translations. Let v be another solution. \nBy translating the point where v reaches its maximum to the origin, we can assume \nthat v'(0) = 0. By uniqueness of the initial value problem v must be symmetric \n(v(--x) = v(x)). Multiplying (6.1) by v' yields \n1 \n2 v'(x)Z = F(v(x)) -- F(v(O)), x E P~. \nThus, ~v'(x) 2~F(v(0)) as x-+ +oo, implying F(v(O)) = 0. Suppose \nv(0)>~-o. Then there exists Xo such that v(x)>~o for 0=<X<Xo, and \nV(Xo) = ;-o. Since v also satisfies (6.4) we have u'(xo) = 0. But then, v\"(Xo) = \n--f(r < 0, contradicting v(x) > ~o for x < xo. Hence, it must be the case \nthat v(0) = ~o, which means that v is a solution of (6.3). Thus v = u by unique- \nness of this problem. \n(b) Condition (6.2) is necessary. Suppose (6.2) is violated and that there exists \na solution v of (6.1) such that v(0) > 0 and v'(0) = 0 (indeed, v is even modulo \na translation). By the same argument as above, F(v(O)) = 0. Hence ~o < -}- \n(i.e. ~-o exists). Hence (6.2) can only fail to be satisfied in two ways: \n(i) Case 1. r > 0 but f(~o) ~ 0. Then v(0) ~ ~'o, and then exists xo > 0 \nsuch that V(Xo) = ~o. Then also v'(xo) = 0 and v\"(Xo) = --f(~o) ~= 0. If \nf(r = 0, then the conditions V(Xo) = ~o, v'(xo) = v\"(Xo) = 0 imply v ~ r \nwhich is impossible. On the other hand if f(~o) < 0, then since whenever V(Xo) \n= r one also has v'(xo)= 0 and v\"(Xo)> O, v can never go below ~o, \nwhich is impossible too. Hence, this case is ruled out. \n(ii) Case 2. ~o=0- Let v(0)=~l>0. Then F(~I)=0 and.f(r (if \nnot, as we have seen in Case 1, v could not go below ~'1)- There exists ~2, 0 < \nr < Cx, such that F(~2) = 0. Again, f(~2) > 0. But there exists ~ > 0 such \nthat v(J)=~z and v(x)>r for any x, 0<x<~. Then v'(~)=0 and \nv\"(Yc) = --f(~2) < 0, which is a contradiction. \n"
+        },
+        {
+          "page": 23,
+          "role": "statement",
+          "start_line": 37,
+          "end_line": 41,
+          "start_offset": 1897,
+          "end_offset": 2063,
+          "text": "Theorem 5. A necessary and sufficient condition for the existence of a solution\" \nu of problem (6.1) is that \n(6.2) \n~o = inf ~\" > 0; F(~) = 0} exists, \n~o>0, fCo)>0."
+        }
+      ]
+    },
+    {
+      "id": "n0012",
+      "label": "一维存在判据条件",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "一维判据",
+      "source_text": "u of problem (6.1) is that \n(6.2) \n",
+      "source_page": 23,
+      "source_statement": "u of problem (6.1) is that \n(6.2)",
+      "canonical_statement": "u of problem (6.1) is that \n(6.2)",
+      "mathematical_statement": "u of problem (6.1) is that \n(6.2)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "F(z)=∫₀ᶻf(s)ds，取集合 {z>0:F(z)=0}。",
+      "source_spans": [
+        {
+          "page": 23,
+          "role": "statement",
+          "start_line": 38,
+          "end_line": 39,
+          "start_offset": 1979,
+          "end_offset": 2014,
+          "text": "u of problem (6.1) is that \n(6.2) \n"
+        }
+      ]
+    },
+    {
+      "id": "n0013",
+      "label": "一维初值问题",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "一维定理5充分性证明",
+      "source_text": "-- u\" = f(u) in R, \n(6.3) \n",
+      "source_page": 24,
+      "source_statement": "-- u\" = f(u) in R, \n(6.3)",
+      "canonical_statement": "-- u\" = f(u) in R, \n(6.3)",
+      "mathematical_statement": "-- u\" = f(u) in R, \n(6.3)",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "条件 (6.2) 下的 ζ₀。\n原文沿用的对象：n0010",
+      "source_spans": [
+        {
+          "page": 24,
+          "role": "context",
+          "start_line": 8,
+          "end_line": 14,
+          "start_offset": 320,
+          "end_offset": 598,
+          "text": "Remark 6.1. Under the assumptions of Theorem 5, the solution u of (6.1) can \nbe obtained as the solution of the initial value problem \n-- u\" = f(u) in R, \n(6.3) \nu(0) = ~o, u'(0) = 0. \nThe other solutions are obtained by translations; v(x) = u(x + C), C E R being \na constant. \n"
+        },
+        {
+          "page": 24,
+          "role": "context",
+          "start_line": 24,
+          "end_line": 38,
+          "start_offset": 1154,
+          "end_offset": 1971,
+          "text": "Proof of Theorem 5. (a) Condition (6.2)/s sufficient. Let u denote the solution \nof (6.3). This solution exists and is unique on a certain maximal interval (--~, ~). \nMultiplying the equation by u' yields \n1 \n(6.4) 2 u'(x)2 = F(u(x)), Ix I< ~. \nNow observe that: \n(i) u(--x) = u(x), Ix I < -~. \n(ii) u(x) > O, Ix[ < ~. Indeed, if not, there exists Xo with u(xo) = 0. But \nthen by (6.4), u'(xo) : 0, and by the uniqueness of solutions of the initial value \nproblem, u ~ 0, which is impossible. \n(iii) u'(x) < 0, 0 < x < ~. Indeed, since u'(0) ~ 0 and u\"(0) = --f(~o) < 0, \nit is clear that u'(x) < 0 is negative for small x > 0. Now, suppose there exists \nXo > 0 such that u'(xo) = 0 and 0 < U(Xo) < ~o. This implies by (6.4) that \nF(u(xo)) : 0, which is impossible by the very definition of ~o. Hence u'(x) < O, \nx<~."
+        },
+        {
+          "page": 24,
+          "role": "statement",
+          "start_line": 10,
+          "end_line": 11,
+          "start_offset": 455,
+          "end_offset": 482,
+          "text": "-- u\" = f(u) in R, \n(6.3) \n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0010",
+          "quote": "Remark 6.1. Under the assumptions of Theorem 5, the solution u of (6.1) can \nbe obtained as the solution of the initial value problem \n-- u\" = f(u) in R, \n(6.3) \nu(0) = ~o, u'(0) = 0. \nThe other solutions are obtained by translations; v(x) = u(x + C), C E R being \na constant. ",
+          "evidence": {
+            "page": 24,
+            "start_line": 8,
+            "end_line": 14
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0014",
+      "label": "解的作用量为正",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "满足条件(1.1)、(1.2)的 (*) 解",
+      "source_text": "(d) Another consequence of Pohozaev's identity is the following \n1 Corollary 2. If u is any solution of (*), then S(u) =- -~ T(u) > O. \nProof. Just use (2.1). Then \n1 S(u) = -T T(u) -- V(u) 1 [ N--2] T(u) 1 =-~- 1 N =--~ T(u) > O. \n",
+      "source_page": 11,
+      "source_statement": "(d) Another consequence of Pohozaev's identity is the following \n1 Corollary 2. If u is any solution of (*), then S(u) =- -~ T(u) > O. \nProof. Just use (2.1). Then \n1 S(u) = -T T(u) -- V(u) 1 [ N--2] T(u) 1 =-~- 1 N =--~ T(u) > O.",
+      "canonical_statement": "(d) Another consequence of Pohozaev's identity is the following \n1 Corollary 2. If u is any solution of (*), then S(u) =- -~ T(u) > O. \nProof. Just use (2.1). Then \n1 S(u) = -T T(u) -- V(u) 1 [ N--2] T(u) 1 =-~- 1 N =--~ T(u) > O.",
+      "mathematical_statement": "(d) Another consequence of Pohozaev's identity is the following \n1 Corollary 2. If u is any solution of (*), then S(u) =- -~ T(u) > O. \nProof. Just use (2.1). Then \n1 S(u) = -T T(u) -- V(u) 1 [ N--2] T(u) 1 =-~- 1 N =--~ T(u) > O.",
+      "dependencies": [
+        "n0004"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "对满足条件 (1.1)、(1.2) 的方程 (*) 解；\\(S,T,V\\) 沿用正文定义。",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 8,
+          "end_line": 9,
+          "start_offset": 467,
+          "end_offset": 563,
+          "text": "Proof. Just use (2.1). Then \n1 S(u) = -T T(u) -- V(u) 1 [ N--2] T(u) 1 =-~- 1 N =--~ T(u) > O. \n"
+        },
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 6,
+          "end_line": 9,
+          "start_offset": 331,
+          "end_offset": 563,
+          "text": "(d) Another consequence of Pohozaev's identity is the following \n1 Corollary 2. If u is any solution of (*), then S(u) =- -~ T(u) > O. \nProof. Just use (2.1). Then \n1 S(u) = -T T(u) -- V(u) 1 [ N--2] T(u) 1 =-~- 1 N =--~ T(u) > O. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0015",
+      "label": "非线性势泛函的可微性",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "N≥3及附录假设",
+      "source_text": "Theorem A.VI. Let N ~ 3 and let g be a continuous function on R satisfying \ng(O) = O, condition (IV.I), and \n[g(s) 1 1 (IV.3) lira ~ ~. + cx~. ,-~o Isl s~-0 \nThen, the functional V(u) == f G(u(x)) dx is well-defined and of class C x on \n7~N \nthe space H~(RN). Moreover \n0v.2') < V'(u), v),_l,,~, = .f g(u(x)) v(x) dx, u, v ~ HI(RN). \n",
+      "source_page": 30,
+      "source_statement": "Theorem A.VI. Let N ~ 3 and let g be a continuous function on R satisfying \ng(O) = O, condition (IV.I), and \n[g(s) 1 1 (IV.3) lira ~ ~. + cx~. ,-~o Isl s~-0 \nThen, the functional V(u) == f G(u(x)) dx is well-defined and of class C x on \n7~N \nthe space H~(RN). Moreover \n0v.2') < V'(u), v),_l,,~, = .f g(u(x)) v(x) dx, u, v ~ HI(RN).",
+      "canonical_statement": "Theorem A.VI. Let N ~ 3 and let g be a continuous function on R satisfying \ng(O) = O, condition (IV.I), and \n[g(s) 1 1 (IV.3) lira ~ ~. + cx~. ,-~o Isl s~-0 \nThen, the functional V(u) == f G(u(x)) dx is well-defined and of class C x on \n7~N \nthe space H~(RN). Moreover \n0v.2') < V'(u), v),_l,,~, = .f g(u(x)) v(x) dx, u, v ~ HI(RN).",
+      "mathematical_statement": "Theorem A.VI. Let N ~ 3 and let g be a continuous function on R satisfying \ng(O) = O, condition (IV.I), and \n[g(s) 1 1 (IV.3) lira ~ ~. + cx~. ,-~o Isl s~-0 \nThen, the functional V(u) == f G(u(x)) dx is well-defined and of class C x on \n7~N \nthe space H~(RN). Moreover \n0v.2') < V'(u), v),_l,,~, = .f g(u(x)) v(x) dx, u, v ~ HI(RN).",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "N≥3；g连续、g(0)=0，并满足条件(IV.1)、(IV.3)。",
+      "source_spans": [
+        {
+          "page": 32,
+          "role": "proof",
+          "start_line": 14,
+          "end_line": 30,
+          "start_offset": 311,
+          "end_offset": 1172,
+          "text": "Proof of Theorem AWL We follow the proof above. \n(i) For any u, v E HI(RN), one has \n+ t[ V(u + tv) -- V(u) -- t f g(u) v dx 1,--+0 as t---~0, t>0. ~N \nWe now use the inequality \nIg(s)l < clsl + clsl', s~R \nfor some positive constant C. With h now defined by \nh ={cl.l + Girl + Clul z+ Clvl'}lvl \nwe have h E L~(RN). This enables us to repeat the previous argument. \n(ii) We show that \nsup f {g(u.) -- g(u)} v dx --~ 0 as n -+ + o0. \nt, E H I( I~N),IIt:I[ H I( R N) _<__ 1 I R N \nLet e > O; we assert that there exists Ro > 0 such that \nsup f {g(u,) -- g(u)} v dx -<- e. IIVIIHI(I~N) ~_I [xl~Ro \nIn view of Theorem A.V and its proof above, we will then be finished). Since \nun --> u in H~(RN), and so also in Lt+~(RN), taking subsequences if needed, there \nexist ;TEL~-'(RN), hEL2(B N) such that (cf. [18]) \nluI, 1..I < ~ a.e. in E N, I.I, lu.I < ~ a.e. in R N."
+        },
+        {
+          "page": 33,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 11,
+          "start_offset": 41,
+          "end_offset": 428,
+          "text": "Then, for any R > 0, we have \nsup f {g(u.) -- g(u)} v dx C I/~llv(l~r_~) tJl~ \n-- II F [IH~(RN) ~ 1 \nHence, \nsup f {g(u.) -- g(u)} vdx <= C [l~llL2<txl_~R) + C I[~[l~+a<~x~_~R)\" v~Hl(~N),IIvIIHl(I%N)<l x ~R \n?rE L2(R N) and ~ELt+I(RN), we derive the existence of Ro > 0 such Since \nthat \nI \nsup f {g(Un) -- g(u)} vdx I =< v HI(N)<:I Ixl>Ro I \nThis concludes the proof of Theorem A.VI. \n"
+        },
+        {
+          "page": 30,
+          "role": "statement",
+          "start_line": 30,
+          "end_line": 36,
+          "start_offset": 1608,
+          "end_offset": 1942,
+          "text": "Theorem A.VI. Let N ~ 3 and let g be a continuous function on R satisfying \ng(O) = O, condition (IV.I), and \n[g(s) 1 1 (IV.3) lira ~ ~. + cx~. ,-~o Isl s~-0 \nThen, the functional V(u) == f G(u(x)) dx is well-defined and of class C x on \n7~N \nthe space H~(RN). Moreover \n0v.2') < V'(u), v),_l,,~, = .f g(u(x)) v(x) dx, u, v ~ HI(RN). \n"
+        }
+      ]
+    },
+    {
+      "id": "n0016",
+      "label": "径向齐次 Sobolev 引理",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "N≥3，径向函数",
+      "source_text": "Then (see [44]) by Sobolev's inequality, ~1'2(RN) ~-~ L2*(RN), for N > 3, \nwith 2* = 2N/(N- 2). \nRadial Lemma A.III. Let N ~ 3. Every radial function u in ~I'2(BN) is almost \neverywhere equal to a function U(x), continuous for x 4= O, such that \n(II.2) [U(x)[ =< Cx Ix] (2-N)/= I[u[l~x,2(Ru), Ixl ~ 1, \nwhere CN only depends on N. \n",
+      "source_page": 28,
+      "source_statement": "Then (see [44]) by Sobolev's inequality, ~1'2(RN) ~-~ L2*(RN), for N > 3, \nwith 2* = 2N/(N- 2). \nRadial Lemma A.III. Let N ~ 3. Every radial function u in ~I'2(BN) is almost \neverywhere equal to a function U(x), continuous for x 4= O, such that \n(II.2) [U(x)[ =< Cx Ix] (2-N)/= I[u[l~x,2(Ru), Ixl ~ 1, \nwhere CN only depends on N.",
+      "canonical_statement": "Then (see [44]) by Sobolev's inequality, ~1'2(RN) ~-~ L2*(RN), for N > 3, \nwith 2* = 2N/(N- 2). \nRadial Lemma A.III. Let N ~ 3. Every radial function u in ~I'2(BN) is almost \neverywhere equal to a function U(x), continuous for x 4= O, such that \n(II.2) [U(x)[ =< Cx Ix] (2-N)/= I[u[l~x,2(Ru), Ixl ~ 1, \nwhere CN only depends on N.",
+      "mathematical_statement": "Then (see [44]) by Sobolev's inequality, ~1'2(RN) ~-~ L2*(RN), for N > 3, \nwith 2* = 2N/(N- 2). \nRadial Lemma A.III. Let N ~ 3. Every radial function u in ~I'2(BN) is almost \neverywhere equal to a function U(x), continuous for x 4= O, such that \n(II.2) [U(x)[ =< Cx Ix] (2-N)/= I[u[l~x,2(Ru), Ixl ~ 1, \nwhere CN only depends on N.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "N≥3；u 属于齐次 Sobolev 空间并具有径向代表元。",
+      "source_spans": [
+        {
+          "page": 28,
+          "role": "proof",
+          "start_line": 20,
+          "end_line": 31,
+          "start_offset": 924,
+          "end_offset": 1373,
+          "text": "Proof. As above, it suffices to consider the case when u E ~(RN). Now, \nfollowing a device of COLEMAN, GLAZER and MARTIN [29], we set r = e y and \ndefine \nv(y) = u(r)exp{+(N-- 2) y}. \nAn elementary calculation then shows that \nII U]]L2(RN ) ] (v'(y)) 2 dy + 4 \n-- --oo \n(I sN-1 [ is the area of the unit sphere in RN). Since for any v E Hi(R) one has \ndv \nwe obtain \n]u(r) r(N-2)121 ~ C N II ~TUI[L2(RN ) \nand the desired inequality follows at once."
+        },
+        {
+          "page": 28,
+          "role": "statement",
+          "start_line": 14,
+          "end_line": 19,
+          "start_offset": 592,
+          "end_offset": 924,
+          "text": "Then (see [44]) by Sobolev's inequality, ~1'2(RN) ~-~ L2*(RN), for N > 3, \nwith 2* = 2N/(N- 2). \nRadial Lemma A.III. Let N ~ 3. Every radial function u in ~I'2(BN) is almost \neverywhere equal to a function U(x), continuous for x 4= O, such that \n(II.2) [U(x)[ =< Cx Ix] (2-N)/= I[u[l~x,2(Ru), Ixl ~ 1, \nwhere CN only depends on N. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0017",
+      "label": "正质量下无径向解的论证",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "N=3，球对称解，g 在零点附近为 C²",
+      "source_text": "(a) Hypothesis (1.3) is necessary, for if u is a solution of (*), then by (2.1) \nf a(u) dx > O. \nRN \n",
+      "source_page": 10,
+      "source_statement": "(a) Hypothesis (1.3) is necessary, for if u is a solution of (*), then by (2.1) \nf a(u) dx > O. \nRN",
+      "canonical_statement": "(a) Hypothesis (1.3) is necessary, for if u is a solution of (*), then by (2.1) \nf a(u) dx > O. \nRN",
+      "mathematical_statement": "(a) Hypothesis (1.3) is necessary, for if u is a solution of (*), then by (2.1) \nf a(u) dx > O. \nRN",
+      "dependencies": [
+        "n0019",
+        "n0030"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "假设 u 属于 H^1(R^N) 且球对称；论证取 N=3、g 在 0 附近为 C^2，并令 m=g'(0)。",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "proof",
+          "start_line": 23,
+          "end_line": 38,
+          "start_offset": 1034,
+          "end_offset": 2053,
+          "text": "(c) Consider now hypothesis (1.1). We claim it is \"almost\" necessary in the \nsense that if g'(0) > 0, then (*) has no radial solution. Indeed, if u E HI(R N) \nis spherically symmetric, then by a result of STRAUSS [55] (see Appendix, Radial \nLemma AII) there exists a constant C (= C(N)) > 0 such that \n1t U][HI(RN ) \nlu(x) l =< c IxI<~,-,>/=, \nand actually lu(x)l = o(Ixl -(N-'/=) as Izl-+ +o0. Let m =g'(O) and \nq(r) : m -- g(u(r))/u(r). Then, considering the case N : 3 and assuming g \nis C 2 in the neighborhood of 0, one has q(r) : o(r -~) as r --~ + oo while u \nsatisfies the linear equation \n--Au + q(r) u : mu inR 3. \nBut this is impossible, since it violates a result of KATO [40] which states that the \nlinear Schr6dinger operator --d + q(r) has no positive eigenvalues associated \nwith eigenfunctions in L2(R a) under the condition q(r)= o(r-~). A careful \ndiscussion of equation (9) (in the Introduction) in the case g'(0)> 0 would \nlead to the same conclusion. Thus hypothesis (1.1) is \"almost\" necessary. \n"
+        },
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 5,
+          "end_line": 7,
+          "start_offset": 225,
+          "end_offset": 326,
+          "text": "(a) Hypothesis (1.3) is necessary, for if u is a solution of (*), then by (2.1) \nf a(u) dx > O. \nRN \n"
+        }
+      ]
+    },
+    {
+      "id": "n0018",
+      "label": "正导数情形无径向解",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "N=3，径向 H¹ 解且 g 在 0 附近为 C²",
+      "source_text": "(c) Consider now hypothesis (1.1). We claim it is \"almost\" necessary in the \nsense that if g'(0) > 0, then (*) has no radial solution. Indeed, if u E HI(R N) \nis spherically symmetric, then by a result of STRAUSS [55] (see Appendix, Radial \nLemma AII) there exists a constant C (= C(N)) > 0 such that \n1t U][HI(RN ) \nlu(x) l =< c IxI<~,-,>/=, \nand actually lu(x)l = o(Ixl -(N-'/=) as Izl-+ +o0. Let m =g'(O) and \nq(r) : m -- g(u(r))/u(r). Then, considering the case N : 3 and assuming g \nis C 2 in the neighborhood of 0, one has q(r) : o(r -~) as r --~ + oo while u \nsatisfies the linear equation \n--Au + q(r) u : mu inR 3. \nBut this is impossible, since it violates a result of KATO [40] which states that the \nlinear Schr6dinger operator --d + q(r) has no positive eigenvalues associated \nwith eigenfunctions in L2(R a) under the condition q(r)= o(r-~). A careful \ndiscussion of equation (9) (in the Introduction) in the case g'(0)> 0 would \nlead to the same conclusion. Thus hypothesis (1.1) is \"almost\" necessary. \n",
+      "source_page": 10,
+      "source_statement": "(c) Consider now hypothesis (1.1). We claim it is \"almost\" necessary in the \nsense that if g'(0) > 0, then (*) has no radial solution. Indeed, if u E HI(R N) \nis spherically symmetric, then by a result of STRAUSS [55] (see Appendix, Radial \nLemma AII) there exists a constant C (= C(N)) > 0 such that \n1t U][HI(RN ) \nlu(x) l =< c IxI<~,-,>/=, \nand actually lu(x)l = o(Ixl -(N-'/=) as Izl-+ +o0. Let m =g'(O) and \nq(r) : m -- g(u(r))/u(r). Then, considering the case N : 3 and assuming g \nis C 2 in the neighborhood of 0, one has q(r) : o(r -~) as r --~ + oo while u \nsatisfies the linear equation \n--Au + q(r) u : mu inR 3. \nBut this is impossible, since it violates a result of KATO [40] which states that the \nlinear Schr6dinger operator --d + q(r) has no positive eigenvalues associated \nwith eigenfunctions in L2(R a) under the condition q(r)= o(r-~). A careful \ndiscussion of equation (9) (in the Introduction) in the case g'(0)> 0 would \nlead to the same conclusion. Thus hypothesis (1.1) is \"almost\" necessary.",
+      "canonical_statement": "(c) Consider now hypothesis (1.1). We claim it is \"almost\" necessary in the \nsense that if g'(0) > 0, then (*) has no radial solution. Indeed, if u E HI(R N) \nis spherically symmetric, then by a result of STRAUSS [55] (see Appendix, Radial \nLemma AII) there exists a constant C (= C(N)) > 0 such that \n1t U][HI(RN ) \nlu(x) l =< c IxI<~,-,>/=, \nand actually lu(x)l = o(Ixl -(N-'/=) as Izl-+ +o0. Let m =g'(O) and \nq(r) : m -- g(u(r))/u(r). Then, considering the case N : 3 and assuming g \nis C 2 in the neighborhood of 0, one has q(r) : o(r -~) as r --~ + oo while u \nsatisfies the linear equation \n--Au + q(r) u : mu inR 3. \nBut this is impossible, since it violates a result of KATO [40] which states that the \nlinear Schr6dinger operator --d + q(r) has no positive eigenvalues associated \nwith eigenfunctions in L2(R a) under the condition q(r)= o(r-~). A careful \ndiscussion of equation (9) (in the Introduction) in the case g'(0)> 0 would \nlead to the same conclusion. Thus hypothesis (1.1) is \"almost\" necessary.",
+      "mathematical_statement": "(c) Consider now hypothesis (1.1). We claim it is \"almost\" necessary in the \nsense that if g'(0) > 0, then (*) has no radial solution. Indeed, if u E HI(R N) \nis spherically symmetric, then by a result of STRAUSS [55] (see Appendix, Radial \nLemma AII) there exists a constant C (= C(N)) > 0 such that \n1t U][HI(RN ) \nlu(x) l =< c IxI<~,-,>/=, \nand actually lu(x)l = o(Ixl -(N-'/=) as Izl-+ +o0. Let m =g'(O) and \nq(r) : m -- g(u(r))/u(r). Then, considering the case N : 3 and assuming g \nis C 2 in the neighborhood of 0, one has q(r) : o(r -~) as r --~ + oo while u \nsatisfies the linear equation \n--Au + q(r) u : mu inR 3. \nBut this is impossible, since it violates a result of KATO [40] which states that the \nlinear Schr6dinger operator --d + q(r) has no positive eigenvalues associated \nwith eigenfunctions in L2(R a) under the condition q(r)= o(r-~). A careful \ndiscussion of equation (9) (in the Introduction) in the case g'(0)> 0 would \nlead to the same conclusion. Thus hypothesis (1.1) is \"almost\" necessary.",
+      "dependencies": [
+        "n0019",
+        "n0030"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "\\(N=3\\)，\\(u\\in H^1(\\mathbb R^3)\\) 为径向解，且 \\(g\\) 在 0 的邻域为 \\(C^2\\)；设 \\(m=g'(0)>0\\)。",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "proof",
+          "start_line": 24,
+          "end_line": 38,
+          "start_offset": 1111,
+          "end_offset": 2053,
+          "text": "sense that if g'(0) > 0, then (*) has no radial solution. Indeed, if u E HI(R N) \nis spherically symmetric, then by a result of STRAUSS [55] (see Appendix, Radial \nLemma AII) there exists a constant C (= C(N)) > 0 such that \n1t U][HI(RN ) \nlu(x) l =< c IxI<~,-,>/=, \nand actually lu(x)l = o(Ixl -(N-'/=) as Izl-+ +o0. Let m =g'(O) and \nq(r) : m -- g(u(r))/u(r). Then, considering the case N : 3 and assuming g \nis C 2 in the neighborhood of 0, one has q(r) : o(r -~) as r --~ + oo while u \nsatisfies the linear equation \n--Au + q(r) u : mu inR 3. \nBut this is impossible, since it violates a result of KATO [40] which states that the \nlinear Schr6dinger operator --d + q(r) has no positive eigenvalues associated \nwith eigenfunctions in L2(R a) under the condition q(r)= o(r-~). A careful \ndiscussion of equation (9) (in the Introduction) in the case g'(0)> 0 would \nlead to the same conclusion. Thus hypothesis (1.1) is \"almost\" necessary. \n"
+        },
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 23,
+          "end_line": 38,
+          "start_offset": 1034,
+          "end_offset": 2053,
+          "text": "(c) Consider now hypothesis (1.1). We claim it is \"almost\" necessary in the \nsense that if g'(0) > 0, then (*) has no radial solution. Indeed, if u E HI(R N) \nis spherically symmetric, then by a result of STRAUSS [55] (see Appendix, Radial \nLemma AII) there exists a constant C (= C(N)) > 0 such that \n1t U][HI(RN ) \nlu(x) l =< c IxI<~,-,>/=, \nand actually lu(x)l = o(Ixl -(N-'/=) as Izl-+ +o0. Let m =g'(O) and \nq(r) : m -- g(u(r))/u(r). Then, considering the case N : 3 and assuming g \nis C 2 in the neighborhood of 0, one has q(r) : o(r -~) as r --~ + oo while u \nsatisfies the linear equation \n--Au + q(r) u : mu inR 3. \nBut this is impossible, since it violates a result of KATO [40] which states that the \nlinear Schr6dinger operator --d + q(r) has no positive eigenvalues associated \nwith eigenfunctions in L2(R a) under the condition q(r)= o(r-~). A careful \ndiscussion of equation (9) (in the Introduction) in the case g'(0)> 0 would \nlead to the same conclusion. Thus hypothesis (1.1) is \"almost\" necessary. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0019",
+      "label": "Strauss 径向引理",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "global，N≥2",
+      "source_text": "Radial Lemma A.II. Let N ~ 2; every radial function u E HI(RN) is almost \neverywhere equal to a function U(x), continuous for x =~ 0 and such that \n(II.1) I f(x)l ~- CN [XI (I-N)]2 ][U]IHI(RN ) for Ix[ >= O~N \nwhere CN and 0% depend only on the dimension N.",
+      "source_page": 27,
+      "source_statement": "Radial Lemma A.II. Let N ~ 2; every radial function u E HI(RN) is almost \neverywhere equal to a function U(x), continuous for x =~ 0 and such that \n(II.1) I f(x)l ~- CN [XI (I-N)]2 ][U]IHI(RN ) for Ix[ >= O~N \nwhere CN and 0% depend only on the dimension N.",
+      "canonical_statement": "Radial Lemma A.II. Let N ~ 2; every radial function u E HI(RN) is almost \neverywhere equal to a function U(x), continuous for x =~ 0 and such that \n(II.1) I f(x)l ~- CN [XI (I-N)]2 ][U]IHI(RN ) for Ix[ >= O~N \nwhere CN and 0% depend only on the dimension N.",
+      "mathematical_statement": "Radial Lemma A.II. Let N ~ 2; every radial function u E HI(RN) is almost \neverywhere equal to a function U(x), continuous for x =~ 0 and such that \n(II.1) I f(x)l ~- CN [XI (I-N)]2 ][U]IHI(RN ) for Ix[ >= O~N \nwhere CN and 0% depend only on the dimension N.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "$N\\ge2$；$u$ 为径向 $H^1(\\mathbb{R}^N)$ 函数。",
+      "source_spans": [
+        {
+          "page": 28,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 9,
+          "start_offset": 35,
+          "end_offset": 396,
+          "text": "Proof. Since the first part is classical, we just indicate the way to show (II.1). \nBy a standard density argument, it suffices to consider the case u E ~(RN). Let \nN--1 m----; we have 2 \nd(r2mu2)=2 d [~_~ ]2 dr -~r (r mu) \" r rnu ~ (rmu) -~- (rmu) 2. \nNow if N ~ 3, integrating over [0, r], we obtain \n} 0 [\\dr] + u2 Ou-~ do + mrN-2 u2(r)' \nor \n(1--m) 'u'(r, \n"
+        },
+        {
+          "page": 27,
+          "role": "statement",
+          "start_line": 27,
+          "end_line": 30,
+          "start_offset": 1261,
+          "end_offset": 1518,
+          "text": "Radial Lemma A.II. Let N ~ 2; every radial function u E HI(RN) is almost \neverywhere equal to a function U(x), continuous for x =~ 0 and such that \n(II.1) I f(x)l ~- CN [XI (I-N)]2 ][U]IHI(RN ) for Ix[ >= O~N \nwhere CN and 0% depend only on the dimension N."
+        }
+      ]
+    },
+    {
+      "id": "n0020",
+      "label": "能量的尺度变换与形式驻值计算",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "第2.1节的尺度计算及形式解释",
+      "source_text": "2.1. Pohozaev's identity. Several necessary conditions for the existence of a \nsolution of problem (*) can be derived from an identity which seems to be due to \nS. I. POHOZAEV [5 1 ]1. It asserts that a solution of (*) which, together with its \nfirst derivatives, is sufficiently small at infinity, necessarily satisfies \nN--2 f lVu[2dx=U f G(u) dx (2.1) 2 g ~x \nz \n(G always denotes the function G(z) = f g(s) ds). Before being more precise, let \n0 \nus give a formal argument explaining (2.1). Define the two functionals \nT(u)= flVul2 dx, V(u)= f a(u)dx. I~N ~N \n(By analogy, \u000189 T corresponds to kinetic energy while V corresponds to potential \nenergy. Thus S = ~ T -- V.) Consider a scale change in RN: for a ~ 0 define \nu~(x) = u(x/a). One readily checks that \nT(uo) = o'~-2T(u), V(uo) = o'nV(u). \n(~N-- 2 \nHence S(u~) = T T(u) -- aNV(u). Now, if u is a solution of (*) then at least \nd formally it can be interpreted as a critical point of S. Therefore, one has~- S(u~)ro= 1 \n= 0, which is precisely (2.1). \nThe preceding argument is not rigorous, however, for two reasons at least. \nFirstly, one needs to know that S is a C 1 functional on the space where it is \ndefined (see the Appendix of Part I, for such a result). Then, one also needs \nd to show that ~-~-uo(x)l~=l = --7u(x). x lies in the right integration space. \n",
+      "source_page": 7,
+      "source_statement": "2.1. Pohozaev's identity. Several necessary conditions for the existence of a \nsolution of problem (*) can be derived from an identity which seems to be due to \nS. I. POHOZAEV [5 1 ]1. It asserts that a solution of (*) which, together with its \nfirst derivatives, is sufficiently small at infinity, necessarily satisfies \nN--2 f lVu[2dx=U f G(u) dx (2.1) 2 g ~x \nz \n(G always denotes the function G(z) = f g(s) ds). Before being more precise, let \n0 \nus give a formal argument explaining (2.1). Define the two functionals \nT(u)= flVul2 dx, V(u)= f a(u)dx. I~N ~N \n(By analogy, \u000189 T corresponds to kinetic energy while V corresponds to potential \nenergy. Thus S = ~ T -- V.) Consider a scale change in RN: for a ~ 0 define \nu~(x) = u(x/a). One readily checks that \nT(uo) = o'~-2T(u), V(uo) = o'nV(u). \n(~N-- 2 \nHence S(u~) = T T(u) -- aNV(u). Now, if u is a solution of (*) then at least \nd formally it can be interpreted as a critical point of S. Therefore, one has~- S(u~)ro= 1 \n= 0, which is precisely (2.1). \nThe preceding argument is not rigorous, however, for two reasons at least. \nFirstly, one needs to know that S is a C 1 functional on the space where it is \ndefined (see the Appendix of Part I, for such a result). Then, one also needs \nd to show that ~-~-uo(x)l~=l = --7u(x). x lies in the right integration space.",
+      "canonical_statement": "2.1. Pohozaev's identity. Several necessary conditions for the existence of a \nsolution of problem (*) can be derived from an identity which seems to be due to \nS. I. POHOZAEV [5 1 ]1. It asserts that a solution of (*) which, together with its \nfirst derivatives, is sufficiently small at infinity, necessarily satisfies \nN--2 f lVu[2dx=U f G(u) dx (2.1) 2 g ~x \nz \n(G always denotes the function G(z) = f g(s) ds). Before being more precise, let \n0 \nus give a formal argument explaining (2.1). Define the two functionals \nT(u)= flVul2 dx, V(u)= f a(u)dx. I~N ~N \n(By analogy, \u000189 T corresponds to kinetic energy while V corresponds to potential \nenergy. Thus S = ~ T -- V.) Consider a scale change in RN: for a ~ 0 define \nu~(x) = u(x/a). One readily checks that \nT(uo) = o'~-2T(u), V(uo) = o'nV(u). \n(~N-- 2 \nHence S(u~) = T T(u) -- aNV(u). Now, if u is a solution of (*) then at least \nd formally it can be interpreted as a critical point of S. Therefore, one has~- S(u~)ro= 1 \n= 0, which is precisely (2.1). \nThe preceding argument is not rigorous, however, for two reasons at least. \nFirstly, one needs to know that S is a C 1 functional on the space where it is \ndefined (see the Appendix of Part I, for such a result). Then, one also needs \nd to show that ~-~-uo(x)l~=l = --7u(x). x lies in the right integration space.",
+      "mathematical_statement": "2.1. Pohozaev's identity. Several necessary conditions for the existence of a \nsolution of problem (*) can be derived from an identity which seems to be due to \nS. I. POHOZAEV [5 1 ]1. It asserts that a solution of (*) which, together with its \nfirst derivatives, is sufficiently small at infinity, necessarily satisfies \nN--2 f lVu[2dx=U f G(u) dx (2.1) 2 g ~x \nz \n(G always denotes the function G(z) = f g(s) ds). Before being more precise, let \n0 \nus give a formal argument explaining (2.1). Define the two functionals \nT(u)= flVul2 dx, V(u)= f a(u)dx. I~N ~N \n(By analogy, \u000189 T corresponds to kinetic energy while V corresponds to potential \nenergy. Thus S = ~ T -- V.) Consider a scale change in RN: for a ~ 0 define \nu~(x) = u(x/a). One readily checks that \nT(uo) = o'~-2T(u), V(uo) = o'nV(u). \n(~N-- 2 \nHence S(u~) = T T(u) -- aNV(u). Now, if u is a solution of (*) then at least \nd formally it can be interpreted as a critical point of S. Therefore, one has~- S(u~)ro= 1 \n= 0, which is precisely (2.1). \nThe preceding argument is not rigorous, however, for two reasons at least. \nFirstly, one needs to know that S is a C 1 functional on the space where it is \ndefined (see the Appendix of Part I, for such a result). Then, one also needs \nd to show that ~-~-uo(x)l~=l = --7u(x). x lies in the right integration space.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 为 g 从零起的原函数；T、V 和 S 以及伸缩函数均在此段定义。尺度计算限于相应积分有意义的函数；驻值解释另需泛函可微性及伸缩方向属于适当空间，作者在紧接的文字中明确保留这些问题。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 22,
+          "end_line": 35,
+          "start_offset": 1244,
+          "end_offset": 2121,
+          "text": "us give a formal argument explaining (2.1). Define the two functionals \nT(u)= flVul2 dx, V(u)= f a(u)dx. I~N ~N \n(By analogy, \u000189 T corresponds to kinetic energy while V corresponds to potential \nenergy. Thus S = ~ T -- V.) Consider a scale change in RN: for a ~ 0 define \nu~(x) = u(x/a). One readily checks that \nT(uo) = o'~-2T(u), V(uo) = o'nV(u). \n(~N-- 2 \nHence S(u~) = T T(u) -- aNV(u). Now, if u is a solution of (*) then at least \nd formally it can be interpreted as a critical point of S. Therefore, one has~- S(u~)ro= 1 \n= 0, which is precisely (2.1). \nThe preceding argument is not rigorous, however, for two reasons at least. \nFirstly, one needs to know that S is a C 1 functional on the space where it is \ndefined (see the Appendix of Part I, for such a result). Then, one also needs \nd to show that ~-~-uo(x)l~=l = --7u(x). x lies in the right integration space. \n"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 14,
+          "end_line": 35,
+          "start_offset": 793,
+          "end_offset": 2121,
+          "text": "2.1. Pohozaev's identity. Several necessary conditions for the existence of a \nsolution of problem (*) can be derived from an identity which seems to be due to \nS. I. POHOZAEV [5 1 ]1. It asserts that a solution of (*) which, together with its \nfirst derivatives, is sufficiently small at infinity, necessarily satisfies \nN--2 f lVu[2dx=U f G(u) dx (2.1) 2 g ~x \nz \n(G always denotes the function G(z) = f g(s) ds). Before being more precise, let \n0 \nus give a formal argument explaining (2.1). Define the two functionals \nT(u)= flVul2 dx, V(u)= f a(u)dx. I~N ~N \n(By analogy, \u000189 T corresponds to kinetic energy while V corresponds to potential \nenergy. Thus S = ~ T -- V.) Consider a scale change in RN: for a ~ 0 define \nu~(x) = u(x/a). One readily checks that \nT(uo) = o'~-2T(u), V(uo) = o'nV(u). \n(~N-- 2 \nHence S(u~) = T T(u) -- aNV(u). Now, if u is a solution of (*) then at least \nd formally it can be interpreted as a critical point of S. Therefore, one has~- S(u~)ro= 1 \n= 0, which is precisely (2.1). \nThe preceding argument is not rigorous, however, for two reasons at least. \nFirstly, one needs to know that S is a C 1 functional on the space where it is \ndefined (see the Appendix of Part I, for such a result). Then, one also needs \nd to show that ~-~-uo(x)l~=l = --7u(x). x lies in the right integration space. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0021",
+      "label": "尺度变换下的作用量比较",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理2构造解与任意截断问题 (*) 解",
+      "source_text": "Hence \n1 1 (N-- 2'~ (N-2)12 (4.6) S(v) = -~ T(v) = -~ \\~] [T(v~)] u12 . \nSince h solves the minimization problem (3.1) and V(v~)= 1, \nT(h). \nwe have T(v~) \nUsing this inequality together with (4.5) and (4.6) yields S(v) ~ S(u). \n",
+      "source_page": 20,
+      "source_statement": "The scale change relations yield \nN--2 \nT(u) : O-T- T(u), \nHence from (2.0 we derive \n0 -- -- \nV(u) = 0 NI2 1/(5) = 0 NI2. \nN--2 \n2N T(~).\nLet (r>O be such that V(vo): 1, that is a: V(v) -Ore), or using (2.1), \nIN- 2~ -('m) = \\--~--~-! iT(v)] -<l/N). \nLet us express S(v) in terms of T(v,~). We know (Corollary 2) that S(v) -~ T(v)/N. \nOn the other hand, T(Vo) : a N-2 T(v), so using the preceding expression of a, \n(N- 2~-(N-2)IN T(v~) = \\-T~] [T(~)]~/N\"\nHence \n1 1 (N-- 2'~ (N-2)12 (4.6) S(v) = -~ T(v) = -~ \\~] [T(v~)] u12 . \nSince h solves the minimization problem (3.1) and V(v~)= 1, \nT(h). \nwe have T(v~) \nUsing this inequality together with (4.5) and (4.6) yields S(v) ~ S(u).",
+      "canonical_statement": "The scale change relations yield \nN--2 \nT(u) : O-T- T(u), \nHence from (2.0 we derive \n0 -- -- \nV(u) = 0 NI2 1/(5) = 0 NI2. \nN--2 \n2N T(~).\nLet (r>O be such that V(vo): 1, that is a: V(v) -Ore), or using (2.1), \nIN- 2~ -('m) = \\--~--~-! iT(v)] -<l/N). \nLet us express S(v) in terms of T(v,~). We know (Corollary 2) that S(v) -~ T(v)/N. \nOn the other hand, T(Vo) : a N-2 T(v), so using the preceding expression of a, \n(N- 2~-(N-2)IN T(v~) = \\-T~] [T(~)]~/N\"\nHence \n1 1 (N-- 2'~ (N-2)12 (4.6) S(v) = -~ T(v) = -~ \\~] [T(v~)] u12 . \nSince h solves the minimization problem (3.1) and V(v~)= 1, \nT(h). \nwe have T(v~) \nUsing this inequality together with (4.5) and (4.6) yields S(v) ~ S(u).",
+      "mathematical_statement": "The scale change relations yield \nN--2 \nT(u) : O-T- T(u), \nHence from (2.0 we derive \n0 -- -- \nV(u) = 0 NI2 1/(5) = 0 NI2. \nN--2 \n2N T(~).\nLet (r>O be such that V(vo): 1, that is a: V(v) -Ore), or using (2.1), \nIN- 2~ -('m) = \\--~--~-! iT(v)] -<l/N). \nLet us express S(v) in terms of T(v,~). We know (Corollary 2) that S(v) -~ T(v)/N. \nOn the other hand, T(Vo) : a N-2 T(v), so using the preceding expression of a, \n(N- 2~-(N-2)IN T(v~) = \\-T~] [T(~)]~/N\"\nHence \n1 1 (N-- 2'~ (N-2)12 (4.6) S(v) = -~ T(v) = -~ \\~] [T(v~)] u12 . \nSince h solves the minimization problem (3.1) and V(v~)= 1, \nT(h). \nwe have T(v~) \nUsing this inequality together with (4.5) and (4.6) yields S(v) ~ S(u).",
+      "dependencies": [
+        "n0023",
+        "n0024",
+        "n0005"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "定理3所用的截断问题 (*)；构造解来自定理2，V(h)=1 且 h 在 V=1 的函数中极小化 T。",
+      "source_spans": [
+        {
+          "page": 19,
+          "role": "proof",
+          "start_line": 12,
+          "end_line": 37,
+          "start_offset": 665,
+          "end_offset": 1626,
+          "text": "Let ff be the solution of (3.1) obtained in Theorem 2, so that \nV(~7) = 1 and T(f) ---- min(T(w); wC HI(RU), V(w) = 1}. \nThen, as we have seen, there exists 0 > 0 such that --Aft = Og(ff) in R u, and \nu is defined by u = feb-\" By (2.1), one has \n2N \n(2.1) T(u) -- U -- 2 V(u). \nThe scale change relations yield \nN--2 \nT(u) : O-T- T(u), \nHence from (2.0 we derive \n0 -- -- \nV(u) = 0 NI2 1/(5) = 0 NI2. \nN--2 \n2N T(~). \n1 By Corollary 2, the action for a solution of (*) has the expression S(u) --- -~ T(u). \nThus, \n1 (N- 2\\ (m-2)/2 \n(4.5) S(u) : --~ ~]/ [T(~)] N/2. \nNow, let v denote another solution of (*), so by (2.1) \n2N \nT(v) N -- 2 V(v). \nLet (r>O be such that V(vo): 1, that is a: V(v) -Ore), or using (2.1), \nIN- 2~ -('m) = \\--~--~-! iT(v)] -<l/N). \nLet us express S(v) in terms of T(v,~). We know (Corollary 2) that S(v) -~ T(v)/N. \nOn the other hand, T(Vo) : a N-2 T(v), so using the preceding expression of a, \n(N- 2~-(N-2)IN T(v~) = \\-T~] [T(~)]~/N\""
+        },
+        {
+          "page": 20,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 7,
+          "start_offset": 34,
+          "end_offset": 263,
+          "text": "Hence \n1 1 (N-- 2'~ (N-2)12 (4.6) S(v) = -~ T(v) = -~ \\~] [T(v~)] u12 . \nSince h solves the minimization problem (3.1) and V(v~)= 1, \nT(h). \nwe have T(v~) \nUsing this inequality together with (4.5) and (4.6) yields S(v) ~ S(u). \n"
+        },
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 18,
+          "end_line": 25,
+          "start_offset": 943,
+          "end_offset": 1083,
+          "text": "The scale change relations yield \nN--2 \nT(u) : O-T- T(u), \nHence from (2.0 we derive \n0 -- -- \nV(u) = 0 NI2 1/(5) = 0 NI2. \nN--2 \n2N T(~). \n"
+        },
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 33,
+          "end_line": 37,
+          "start_offset": 1310,
+          "end_offset": 1626,
+          "text": "Let (r>O be such that V(vo): 1, that is a: V(v) -Ore), or using (2.1), \nIN- 2~ -('m) = \\--~--~-! iT(v)] -<l/N). \nLet us express S(v) in terms of T(v,~). We know (Corollary 2) that S(v) -~ T(v)/N. \nOn the other hand, T(Vo) : a N-2 T(v), so using the preceding expression of a, \n(N- 2~-(N-2)IN T(v~) = \\-T~] [T(~)]~/N\""
+        }
+      ]
+    },
+    {
+      "id": "n0022",
+      "label": "零质量情形解存在",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "第5节零质量假设(5.1)–(5.3)",
+      "source_text": "We assume here that g :R+-->R is continuous and satisfies: \ng(s)< N+2 \n(5.1) g(0)=0 and s-+0+lim st =0, where I--N~. \n(5.2) There exists ~\" > 0 such that G(~') > 0. \n(5.3) Let r G(()>0}. If g(s)>O for all s>(0, then \nlim g(s) _ O. s---~ + c~ S l -- \nTheorem 4. Under hypotheses (5.1)-(5.3) there ex&ts a positive, spherically \nsymmetric, and decreasing (with r) solution u of the equation \n--Au = g(u) in R N \nsuch that u C ~I'2(RN). Furthermore, u is a classical solution (i.e. u E C2(RN)). \n",
+      "source_page": 20,
+      "source_statement": "We assume here that g :R+-->R is continuous and satisfies: \ng(s)< N+2 \n(5.1) g(0)=0 and s-+0+lim st =0, where I--N~. \n(5.2) There exists ~\" > 0 such that G(~') > 0. \n(5.3) Let r G(()>0}. If g(s)>O for all s>(0, then \nlim g(s) _ O. s---~ + c~ S l -- \nTheorem 4. Under hypotheses (5.1)-(5.3) there ex&ts a positive, spherically \nsymmetric, and decreasing (with r) solution u of the equation \n--Au = g(u) in R N \nsuch that u C ~I'2(RN). Furthermore, u is a classical solution (i.e. u E C2(RN)).",
+      "canonical_statement": "We assume here that g :R+-->R is continuous and satisfies: \ng(s)< N+2 \n(5.1) g(0)=0 and s-+0+lim st =0, where I--N~. \n(5.2) There exists ~\" > 0 such that G(~') > 0. \n(5.3) Let r G(()>0}. If g(s)>O for all s>(0, then \nlim g(s) _ O. s---~ + c~ S l -- \nTheorem 4. Under hypotheses (5.1)-(5.3) there ex&ts a positive, spherically \nsymmetric, and decreasing (with r) solution u of the equation \n--Au = g(u) in R N \nsuch that u C ~I'2(RN). Furthermore, u is a classical solution (i.e. u E C2(RN)).",
+      "mathematical_statement": "We assume here that g :R+-->R is continuous and satisfies: \ng(s)< N+2 \n(5.1) g(0)=0 and s-+0+lim st =0, where I--N~. \n(5.2) There exists ~\" > 0 such that G(~') > 0. \n(5.3) Let r G(()>0}. If g(s)>O for all s>(0, then \nlim g(s) _ O. s---~ + c~ S l -- \nTheorem 4. Under hypotheses (5.1)-(5.3) there ex&ts a positive, spherically \nsymmetric, and decreasing (with r) solution u of the equation \n--Au = g(u) in R N \nsuch that u C ~I'2(RN). Furthermore, u is a classical solution (i.e. u E C2(RN)).",
+      "dependencies": [
+        "n0025",
+        "n0026",
+        "n0027"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "假设 \\(g:\\mathbb{R}_+\\to\\mathbb{R}\\) 连续，并满足定理4所列(5.1)–(5.3)；\\(G(s)=\\int_0^s g(t)\\,dt\\)。第5节使用截断后的 \\(g\\) 处理变分问题，结论再对应原问题。",
+      "source_spans": [
+        {
+          "page": 21,
+          "role": "proof",
+          "start_line": 8,
+          "end_line": 37,
+          "start_offset": 375,
+          "end_offset": 1865,
+          "text": "5a. Existence of a solution to the minimization problem. By taking the same WR \nas in Step 1 of the Proof of Theorem 2, we see that the set \nA : (w E ~I,2(RN); I G(w) I ~ LI(RN), V(w) = 1} \nis not empty. Let (u,) be a minimizing sequence for (5.4), i.e. u, E A and \nT(un) ~ I : inf {T(w); w E A} as n t + oo. \nWe may always assume, as in Step 2 of the Proof of Theorem 2, that u, is non- \nnegative, sperhically symmetric and nonincreasing. (Indeed if (un) is a minimizing \nsequence, then so is (u*), where u* is the Schwarz symmetrization of u, ; note that \nthere is no difficulty in defining the Schwarz symmetrization on ~l,2(]~/v) ; see \nAppendix A3). \nThus ]l U.I[41.2(RN) and hence 1[ u. []L2*(p~N ) remain bounded. \nAfter truncation of G, from (5.3) it follows that \n(5.3 bis) [g(s)l ~ C+ Is[ t , sER; \nhence for any finite R, there exists a constant C(R) such that \n(5.5) f IG(u,)] dx < C(R). \nB R \nFurthermore, [un(r)[ <= fl(r), where fl(r) is independent of n and lira fl(r) = O. \n(Indeed by the Radial Lemma A III of the Appendix, \nl u.(r)[ =< Cr-~, \nwhere 0~ > 0 depends only on N and C depends only on [IVu, J[L2(RN ), which is \nbounded). Using (5.5) and V(u,) : 1, we see that, for any R > 0 fixed, there \nexists a constant C(R) such that \n(5.6) f a(u.) dx >= --C(R). \nRN--BR \nPut g+=max(g, 0) g-=(--g)+, so that g=g+--g- and g+, g- ~ 0. Also, \nset \na,(z) = f g+(s) ds, a (z) = f g-(s) ds. 0 0 \nFrom (5.6) we deduce that \n(5.7) f G2(u,) dx < C(R) + f G,(u,) dx. \nRN--BR ~N--B R"
+        },
+        {
+          "page": 22,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 36,
+          "start_offset": 34,
+          "end_offset": 1897,
+          "text": "We know that 0 <~ u,(r) ~ fi(R) for r ~ R, n E N, wherefl(R) ~ 0 as R -+ + oo. \nBy (5.1), for R large enough, there exists a constant s(R)~> 0 such that \n0 ~ al(un(r)) ~ g(R) I u.(r)I t+~, r ~ R, n E N. \nFuthermore (by (5.1)) we can suppose s(R)-+ 0 as R-+ + co. Hence \n(5.8) f Ial(un)ldx~e(g) f lUnlt+ldx~fe(R). \nRN--B R I~N--B R \nThis together with (5.5) shows that [GI(U,) I is bounded in L~(RN). \nWe can extract a subsequenee of (u,), again denoted by (u,), such that un ~ u \nweakly in ~1\"Z(RN) and u, --~- u almost everywhere in R u. Note that u is non- \nnegative, radial and nonincreasing. Now, for any R, since u, is bounded in Ha(BR) \nwe have \nf ai(u.) ,Ix-> f G,(u) ,Ix as n -+ + co, \nB R B R \nusing (5.3 bis). Since by (5.8), \nf IG,(u,)[dx-->O as R-++~x~, \n~R N-- B R \nuniformly with respect to n, we then derive that \nf a,(u.) dx -+ f Gl(U ) dx. \n~N RN \nFrom V(u,) = 1, that is \nf al(U.) dx = l + f a2(u.) dx, RN RN \nit follows (using Fatou's Lemma) that G~(u), Gz(u)E LI(R N) and \nf a,(u) dx > 1 + f o~(u) dx, R N RN \nthat is V(u) ~ 1. On the other hand, we know that T(u) <= lira T(u,)~ L ,-++~ \nThus we conclude as in the Proof of Theorem 2 that V(u) = 1, i.e. u E A and \nT(u) = I. Hence u is a solution of the minimization problem (5.4). \n5b. Existence of a Lagrange multiplier 0 ~ O. We now prove that there exists \n0 =~ 0 such that --Au ~ Og(u) in R N. Observe that uE H~(C~) on any region \nc~ =~xERN,~< Ixl < a/e} for 0<s< 1. \nDenoting by ~,z the space of radial functions in ~l,z, we remark that u is also \na solution of the minimization problem \nminimize iT(w); wE ~,z, w = u in ~U -- Ce ' V(w) = 1}, \nThis is a classical problem in the calculus of variations, as T and V are C ~ \nfunctionals on H~(C~). Therefore there exists a constant 0 such that --Au = Og(u) \nin the sense of ~'(C~), for all e > 0. That is, --Au = Og(u) in ~'(R N -- {0))."
+        },
+        {
+          "page": 23,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 22,
+          "start_offset": 41,
+          "end_offset": 1290,
+          "text": "To see that this equation is also satisfied at the origin, we use a result of [21] \nabout the singularities of solutions of semi-linear elliptic problems. Indeed, if \nu E Hi(B1) satisfies \n= Og(u) in -- {0}) \nand g verifies condition (5.3 bis), then the equation also holds at the origin:: \n--Au : Og(u) is satisfied in ~'(Ru). \nThe possibility 0 = 0 is ruled out by V(u) = 1. We can eliminate the case \n0 < 0 too, by using the same argument as in Section 3. Indeed, if w E ~(Ru) , \nis such that fg(u) wdx>O, then for 0<0 and s>0 small enough the \nRN \nfunction v = u + sw would satisfy V(v) > V(u) : 1 and T(v) < T(u). \nBut as we have seen by a simple scale change argument this is impossible. Hence \nu E ~'Z(RN) A H~oc(R N) satisfies --Au = Og(u) in R N, with 0 > 0. \n5c. Regularity of the solution of (*). Using a scale change, we find that u~/b- \nwhich we again denote by u in this section, is a positive, spherically symmetric,. \nand non-increasing solution of (*). Write (*) as \n--Au = q(x) u in ~:~N \n\f9 N/2[llZ~N'~ where q(x) = g(u(x))/u(x). By (5.3 bis), q E ~loc ~ ~- Since u E H~oc(Ru),~ \nwe find from a result of BR~zIs & KATO [19] that u E L~oc(R N) for 1 ~ p < o~. \nA standard bootstrap argument then shows that u E C2(R N) as before. \n"
+        },
+        {
+          "page": 20,
+          "role": "statement",
+          "start_line": 16,
+          "end_line": 25,
+          "start_offset": 858,
+          "end_offset": 1351,
+          "text": "We assume here that g :R+-->R is continuous and satisfies: \ng(s)< N+2 \n(5.1) g(0)=0 and s-+0+lim st =0, where I--N~. \n(5.2) There exists ~\" > 0 such that G(~') > 0. \n(5.3) Let r G(()>0}. If g(s)>O for all s>(0, then \nlim g(s) _ O. s---~ + c~ S l -- \nTheorem 4. Under hypotheses (5.1)-(5.3) there ex&ts a positive, spherically \nsymmetric, and decreasing (with r) solution u of the equation \n--Au = g(u) in R N \nsuch that u C ~I'2(RN). Furthermore, u is a classical solution (i.e. u E C2(RN)). \n"
+        }
+      ]
+    },
+    {
+      "id": "n0023",
+      "label": "构造解的作用量尺度表达式",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理2构造解",
+      "source_text": "The scale change relations yield \nN--2 \nT(u) : O-T- T(u), \nHence from (2.0 we derive \n0 -- -- \nV(u) = 0 NI2 1/(5) = 0 NI2. \nN--2 \n2N T(~). \n1 By Corollary 2, the action for a solution of (*) has the expression S(u) --- -~ T(u). \nThus, \n1 (N- 2\\ (m-2)/2 \n(4.5) S(u) : --~ ~]/ [T(~)] N/2. \n",
+      "source_page": 19,
+      "source_statement": "The scale change relations yield \nN--2 \nT(u) : O-T- T(u), \nHence from (2.0 we derive \n0 -- -- \nV(u) = 0 NI2 1/(5) = 0 NI2. \nN--2 \n2N T(~). \n1 By Corollary 2, the action for a solution of (*) has the expression S(u) --- -~ T(u). \nThus, \n1 (N- 2\\ (m-2)/2 \n(4.5) S(u) : --~ ~]/ [T(~)] N/2.",
+      "canonical_statement": "The scale change relations yield \nN--2 \nT(u) : O-T- T(u), \nHence from (2.0 we derive \n0 -- -- \nV(u) = 0 NI2 1/(5) = 0 NI2. \nN--2 \n2N T(~). \n1 By Corollary 2, the action for a solution of (*) has the expression S(u) --- -~ T(u). \nThus, \n1 (N- 2\\ (m-2)/2 \n(4.5) S(u) : --~ ~]/ [T(~)] N/2.",
+      "mathematical_statement": "The scale change relations yield \nN--2 \nT(u) : O-T- T(u), \nHence from (2.0 we derive \n0 -- -- \nV(u) = 0 NI2 1/(5) = 0 NI2. \nN--2 \n2N T(~). \n1 By Corollary 2, the action for a solution of (*) has the expression S(u) --- -~ T(u). \nThus, \n1 (N- 2\\ (m-2)/2 \n(4.5) S(u) : --~ ~]/ [T(~)] N/2.",
+      "dependencies": [
+        "n0005",
+        "n0014"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "N≥3；u为定理2构造的(*)解，h为对应约束问题(3.1)的极小化解。",
+      "source_spans": [
+        {
+          "page": 19,
+          "role": "proof",
+          "start_line": 12,
+          "end_line": 29,
+          "start_offset": 665,
+          "end_offset": 1231,
+          "text": "Let ff be the solution of (3.1) obtained in Theorem 2, so that \nV(~7) = 1 and T(f) ---- min(T(w); wC HI(RU), V(w) = 1}. \nThen, as we have seen, there exists 0 > 0 such that --Aft = Og(ff) in R u, and \nu is defined by u = feb-\" By (2.1), one has \n2N \n(2.1) T(u) -- U -- 2 V(u). \nThe scale change relations yield \nN--2 \nT(u) : O-T- T(u), \nHence from (2.0 we derive \n0 -- -- \nV(u) = 0 NI2 1/(5) = 0 NI2. \nN--2 \n2N T(~). \n1 By Corollary 2, the action for a solution of (*) has the expression S(u) --- -~ T(u). \nThus, \n1 (N- 2\\ (m-2)/2 \n(4.5) S(u) : --~ ~]/ [T(~)] N/2. \n"
+        },
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 18,
+          "end_line": 29,
+          "start_offset": 943,
+          "end_offset": 1231,
+          "text": "The scale change relations yield \nN--2 \nT(u) : O-T- T(u), \nHence from (2.0 we derive \n0 -- -- \nV(u) = 0 NI2 1/(5) = 0 NI2. \nN--2 \n2N T(~). \n1 By Corollary 2, the action for a solution of (*) has the expression S(u) --- -~ T(u). \nThus, \n1 (N- 2\\ (m-2)/2 \n(4.5) S(u) : --~ ~]/ [T(~)] N/2. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0024",
+      "label": "任意解的作用量尺度表达式",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理3中的任意截断问题 (*) 解",
+      "source_text": "Now, let v denote another solution of (*), so by (2.1) \n2N \nT(v) N -- 2 V(v). \nLet (r>O be such that V(vo): 1, that is a: V(v) -Ore), or using (2.1), \nIN- 2~ -('m) = \\--~--~-! iT(v)] -<l/N). \nLet us express S(v) in terms of T(v,~). We know (Corollary 2) that S(v) -~ T(v)/N. \nOn the other hand, T(Vo) : a N-2 T(v), so using the preceding expression of a, \n(N- 2~-(N-2)IN T(v~) = \\-T~] [T(~)]~/N\"",
+      "source_page": 19,
+      "source_statement": "Now, let v denote another solution of (*), so by (2.1) \n2N \nT(v) N -- 2 V(v). \nLet (r>O be such that V(vo): 1, that is a: V(v) -Ore), or using (2.1), \nIN- 2~ -('m) = \\--~--~-! iT(v)] -<l/N). \nLet us express S(v) in terms of T(v,~). We know (Corollary 2) that S(v) -~ T(v)/N. \nOn the other hand, T(Vo) : a N-2 T(v), so using the preceding expression of a, \n(N- 2~-(N-2)IN T(v~) = \\-T~] [T(~)]~/N\"\nHence \n1 1 (N-- 2'~ (N-2)12 (4.6) S(v) = -~ T(v) = -~ \\~] [T(v~)] u12 .",
+      "canonical_statement": "Now, let v denote another solution of (*), so by (2.1) \n2N \nT(v) N -- 2 V(v). \nLet (r>O be such that V(vo): 1, that is a: V(v) -Ore), or using (2.1), \nIN- 2~ -('m) = \\--~--~-! iT(v)] -<l/N). \nLet us express S(v) in terms of T(v,~). We know (Corollary 2) that S(v) -~ T(v)/N. \nOn the other hand, T(Vo) : a N-2 T(v), so using the preceding expression of a, \n(N- 2~-(N-2)IN T(v~) = \\-T~] [T(~)]~/N\"\nHence \n1 1 (N-- 2'~ (N-2)12 (4.6) S(v) = -~ T(v) = -~ \\~] [T(v~)] u12 .",
+      "mathematical_statement": "Now, let v denote another solution of (*), so by (2.1) \n2N \nT(v) N -- 2 V(v). \nLet (r>O be such that V(vo): 1, that is a: V(v) -Ore), or using (2.1), \nIN- 2~ -('m) = \\--~--~-! iT(v)] -<l/N). \nLet us express S(v) in terms of T(v,~). We know (Corollary 2) that S(v) -~ T(v)/N. \nOn the other hand, T(Vo) : a N-2 T(v), so using the preceding expression of a, \n(N- 2~-(N-2)IN T(v~) = \\-T~] [T(~)]~/N\"\nHence \n1 1 (N-- 2'~ (N-2)12 (4.6) S(v) = -~ T(v) = -~ \\~] [T(v~)] u12 .",
+      "dependencies": [
+        "n0004",
+        "n0014"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "N≥3；(*) 为文中截断后的方程；v 是该问题的任意解，缩放后的 v₀ 满足 V(v₀)=1。",
+      "source_spans": [
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 30,
+          "end_line": 37,
+          "start_offset": 1231,
+          "end_offset": 1626,
+          "text": "Now, let v denote another solution of (*), so by (2.1) \n2N \nT(v) N -- 2 V(v). \nLet (r>O be such that V(vo): 1, that is a: V(v) -Ore), or using (2.1), \nIN- 2~ -('m) = \\--~--~-! iT(v)] -<l/N). \nLet us express S(v) in terms of T(v,~). We know (Corollary 2) that S(v) -~ T(v)/N. \nOn the other hand, T(Vo) : a N-2 T(v), so using the preceding expression of a, \n(N- 2~-(N-2)IN T(v~) = \\-T~] [T(~)]~/N\""
+        },
+        {
+          "page": 20,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 3,
+          "start_offset": 34,
+          "end_offset": 107,
+          "text": "Hence \n1 1 (N-- 2'~ (N-2)12 (4.6) S(v) = -~ T(v) = -~ \\~] [T(v~)] u12 . \n"
+        }
+      ]
+    },
+    {
+      "id": "n0025",
+      "label": "零质量约束问题极小化器存在",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "第5节零质量假设(5.1)–(5.3)及截断后的问题(5.4)",
+      "source_text": "5a. Existence of a solution to the minimization problem. By taking the same WR \nas in Step 1 of the Proof of Theorem 2, we see that the set \nA : (w E ~I,2(RN); I G(w) I ~ LI(RN), V(w) = 1} \nis not empty. Let (u,) be a minimizing sequence for (5.4), i.e. u, E A and \nT(un) ~ I : inf {T(w); w E A} as n t + oo. \nWe may always assume, as in Step 2 of the Proof of Theorem 2, that u, is non- \nnegative, sperhically symmetric and nonincreasing. (Indeed if (un) is a minimizing \nsequence, then so is (u*), where u* is the Schwarz symmetrization of u, ; note that \nthere is no difficulty in defining the Schwarz symmetrization on ~l,2(]~/v) ; see \nAppendix A3). \nThus ]l U.I[41.2(RN) and hence 1[ u. []L2*(p~N ) remain bounded. \nAfter truncation of G, from (5.3) it follows that \n(5.3 bis) [g(s)l ~ C+ Is[ t , sER; \nhence for any finite R, there exists a constant C(R) such that \n(5.5) f IG(u,)] dx < C(R). \nB R \nFurthermore, [un(r)[ <= fl(r), where fl(r) is independent of n and lira fl(r) = O. \n(Indeed by the Radial Lemma A III of the Appendix, \nl u.(r)[ =< Cr-~, \nwhere 0~ > 0 depends only on N and C depends only on [IVu, J[L2(RN ), which is \nbounded). Using (5.5) and V(u,) : 1, we see that, for any R > 0 fixed, there \nexists a constant C(R) such that \n(5.6) f a(u.) dx >= --C(R). \nRN--BR \nPut g+=max(g, 0) g-=(--g)+, so that g=g+--g- and g+, g- ~ 0. Also, \nset \na,(z) = f g+(s) ds, a (z) = f g-(s) ds. 0 0 \nFrom (5.6) we deduce that \n(5.7) f G2(u,) dx < C(R) + f G,(u,) dx. \nRN--BR ~N--B R",
+      "source_page": 21,
+      "source_statement": "5a. Existence of a solution to the minimization problem. By taking the same WR \nas in Step 1 of the Proof of Theorem 2, we see that the set \nA : (w E ~I,2(RN); I G(w) I ~ LI(RN), V(w) = 1} \nis not empty. Let (u,) be a minimizing sequence for (5.4), i.e. u, E A and \nT(un) ~ I : inf {T(w); w E A} as n t + oo. \nWe may always assume, as in Step 2 of the Proof of Theorem 2, that u, is non- \nnegative, sperhically symmetric and nonincreasing. (Indeed if (un) is a minimizing \nsequence, then so is (u*), where u* is the Schwarz symmetrization of u, ; note that \nthere is no difficulty in defining the Schwarz symmetrization on ~l,2(]~/v) ; see \nAppendix A3). \nThus ]l U.I[41.2(RN) and hence 1[ u. []L2*(p~N ) remain bounded. \nAfter truncation of G, from (5.3) it follows that \n(5.3 bis) [g(s)l ~ C+ Is[ t , sER; \nhence for any finite R, there exists a constant C(R) such that \n(5.5) f IG(u,)] dx < C(R). \nB R \nFurthermore, [un(r)[ <= fl(r), where fl(r) is independent of n and lira fl(r) = O. \n(Indeed by the Radial Lemma A III of the Appendix, \nl u.(r)[ =< Cr-~, \nwhere 0~ > 0 depends only on N and C depends only on [IVu, J[L2(RN ), which is \nbounded). Using (5.5) and V(u,) : 1, we see that, for any R > 0 fixed, there \nexists a constant C(R) such that \n(5.6) f a(u.) dx >= --C(R). \nRN--BR \nPut g+=max(g, 0) g-=(--g)+, so that g=g+--g- and g+, g- ~ 0. Also, \nset \na,(z) = f g+(s) ds, a (z) = f g-(s) ds. 0 0 \nFrom (5.6) we deduce that \n(5.7) f G2(u,) dx < C(R) + f G,(u,) dx. \nRN--BR ~N--B R\nWe know that 0 <~ u,(r) ~ fi(R) for r ~ R, n E N, wherefl(R) ~ 0 as R -+ + oo. \nBy (5.1), for R large enough, there exists a constant s(R)~> 0 such that \n0 ~ al(un(r)) ~ g(R) I u.(r)I t+~, r ~ R, n E N. \nFuthermore (by (5.1)) we can suppose s(R)-+ 0 as R-+ + co. Hence \n(5.8) f Ial(un)ldx~e(g) f lUnlt+ldx~fe(R). \nRN--B R I~N--B R \nThis together with (5.5) shows that [GI(U,) I is bounded in L~(RN). \nWe can extract a subsequenee of (u,), again denoted by (u,), such that un ~ u \nweakly in ~1\"Z(RN) and u, --~- u almost everywhere in R u. Note that u is non- \nnegative, radial and nonincreasing. Now, for any R, since u, is bounded in Ha(BR) \nwe have \nf ai(u.) ,Ix-> f G,(u) ,Ix as n -+ + co, \nB R B R \nusing (5.3 bis). Since by (5.8), \nf IG,(u,)[dx-->O as R-++~x~, \n~R N-- B R \nuniformly with respect to n, we then derive that \nf a,(u.) dx -+ f Gl(U ) dx. \n~N RN \nFrom V(u,) = 1, that is \nf al(U.) dx = l + f a2(u.) dx, RN RN \nit follows (using Fatou's Lemma) that G~(u), Gz(u)E LI(R N) and \nf a,(u) dx > 1 + f o~(u) dx, R N RN \nthat is V(u) ~ 1. On the other hand, we know that T(u) <= lira T(u,)~ L ,-++~ \nThus we conclude as in the Proof of Theorem 2 that V(u) = 1, i.e. u E A and \nT(u) = I. Hence u is a solution of the minimization problem (5.4).",
+      "canonical_statement": "5a. Existence of a solution to the minimization problem. By taking the same WR \nas in Step 1 of the Proof of Theorem 2, we see that the set \nA : (w E ~I,2(RN); I G(w) I ~ LI(RN), V(w) = 1} \nis not empty. Let (u,) be a minimizing sequence for (5.4), i.e. u, E A and \nT(un) ~ I : inf {T(w); w E A} as n t + oo. \nWe may always assume, as in Step 2 of the Proof of Theorem 2, that u, is non- \nnegative, sperhically symmetric and nonincreasing. (Indeed if (un) is a minimizing \nsequence, then so is (u*), where u* is the Schwarz symmetrization of u, ; note that \nthere is no difficulty in defining the Schwarz symmetrization on ~l,2(]~/v) ; see \nAppendix A3). \nThus ]l U.I[41.2(RN) and hence 1[ u. []L2*(p~N ) remain bounded. \nAfter truncation of G, from (5.3) it follows that \n(5.3 bis) [g(s)l ~ C+ Is[ t , sER; \nhence for any finite R, there exists a constant C(R) such that \n(5.5) f IG(u,)] dx < C(R). \nB R \nFurthermore, [un(r)[ <= fl(r), where fl(r) is independent of n and lira fl(r) = O. \n(Indeed by the Radial Lemma A III of the Appendix, \nl u.(r)[ =< Cr-~, \nwhere 0~ > 0 depends only on N and C depends only on [IVu, J[L2(RN ), which is \nbounded). Using (5.5) and V(u,) : 1, we see that, for any R > 0 fixed, there \nexists a constant C(R) such that \n(5.6) f a(u.) dx >= --C(R). \nRN--BR \nPut g+=max(g, 0) g-=(--g)+, so that g=g+--g- and g+, g- ~ 0. Also, \nset \na,(z) = f g+(s) ds, a (z) = f g-(s) ds. 0 0 \nFrom (5.6) we deduce that \n(5.7) f G2(u,) dx < C(R) + f G,(u,) dx. \nRN--BR ~N--B R\nWe know that 0 <~ u,(r) ~ fi(R) for r ~ R, n E N, wherefl(R) ~ 0 as R -+ + oo. \nBy (5.1), for R large enough, there exists a constant s(R)~> 0 such that \n0 ~ al(un(r)) ~ g(R) I u.(r)I t+~, r ~ R, n E N. \nFuthermore (by (5.1)) we can suppose s(R)-+ 0 as R-+ + co. Hence \n(5.8) f Ial(un)ldx~e(g) f lUnlt+ldx~fe(R). \nRN--B R I~N--B R \nThis together with (5.5) shows that [GI(U,) I is bounded in L~(RN). \nWe can extract a subsequenee of (u,), again denoted by (u,), such that un ~ u \nweakly in ~1\"Z(RN) and u, --~- u almost everywhere in R u. Note that u is non- \nnegative, radial and nonincreasing. Now, for any R, since u, is bounded in Ha(BR) \nwe have \nf ai(u.) ,Ix-> f G,(u) ,Ix as n -+ + co, \nB R B R \nusing (5.3 bis). Since by (5.8), \nf IG,(u,)[dx-->O as R-++~x~, \n~R N-- B R \nuniformly with respect to n, we then derive that \nf a,(u.) dx -+ f Gl(U ) dx. \n~N RN \nFrom V(u,) = 1, that is \nf al(U.) dx = l + f a2(u.) dx, RN RN \nit follows (using Fatou's Lemma) that G~(u), Gz(u)E LI(R N) and \nf a,(u) dx > 1 + f o~(u) dx, R N RN \nthat is V(u) ~ 1. On the other hand, we know that T(u) <= lira T(u,)~ L ,-++~ \nThus we conclude as in the Proof of Theorem 2 that V(u) = 1, i.e. u E A and \nT(u) = I. Hence u is a solution of the minimization problem (5.4).",
+      "mathematical_statement": "5a. Existence of a solution to the minimization problem. By taking the same WR \nas in Step 1 of the Proof of Theorem 2, we see that the set \nA : (w E ~I,2(RN); I G(w) I ~ LI(RN), V(w) = 1} \nis not empty. Let (u,) be a minimizing sequence for (5.4), i.e. u, E A and \nT(un) ~ I : inf {T(w); w E A} as n t + oo. \nWe may always assume, as in Step 2 of the Proof of Theorem 2, that u, is non- \nnegative, sperhically symmetric and nonincreasing. (Indeed if (un) is a minimizing \nsequence, then so is (u*), where u* is the Schwarz symmetrization of u, ; note that \nthere is no difficulty in defining the Schwarz symmetrization on ~l,2(]~/v) ; see \nAppendix A3). \nThus ]l U.I[41.2(RN) and hence 1[ u. []L2*(p~N ) remain bounded. \nAfter truncation of G, from (5.3) it follows that \n(5.3 bis) [g(s)l ~ C+ Is[ t , sER; \nhence for any finite R, there exists a constant C(R) such that \n(5.5) f IG(u,)] dx < C(R). \nB R \nFurthermore, [un(r)[ <= fl(r), where fl(r) is independent of n and lira fl(r) = O. \n(Indeed by the Radial Lemma A III of the Appendix, \nl u.(r)[ =< Cr-~, \nwhere 0~ > 0 depends only on N and C depends only on [IVu, J[L2(RN ), which is \nbounded). Using (5.5) and V(u,) : 1, we see that, for any R > 0 fixed, there \nexists a constant C(R) such that \n(5.6) f a(u.) dx >= --C(R). \nRN--BR \nPut g+=max(g, 0) g-=(--g)+, so that g=g+--g- and g+, g- ~ 0. Also, \nset \na,(z) = f g+(s) ds, a (z) = f g-(s) ds. 0 0 \nFrom (5.6) we deduce that \n(5.7) f G2(u,) dx < C(R) + f G,(u,) dx. \nRN--BR ~N--B R\nWe know that 0 <~ u,(r) ~ fi(R) for r ~ R, n E N, wherefl(R) ~ 0 as R -+ + oo. \nBy (5.1), for R large enough, there exists a constant s(R)~> 0 such that \n0 ~ al(un(r)) ~ g(R) I u.(r)I t+~, r ~ R, n E N. \nFuthermore (by (5.1)) we can suppose s(R)-+ 0 as R-+ + co. Hence \n(5.8) f Ial(un)ldx~e(g) f lUnlt+ldx~fe(R). \nRN--B R I~N--B R \nThis together with (5.5) shows that [GI(U,) I is bounded in L~(RN). \nWe can extract a subsequenee of (u,), again denoted by (u,), such that un ~ u \nweakly in ~1\"Z(RN) and u, --~- u almost everywhere in R u. Note that u is non- \nnegative, radial and nonincreasing. Now, for any R, since u, is bounded in Ha(BR) \nwe have \nf ai(u.) ,Ix-> f G,(u) ,Ix as n -+ + co, \nB R B R \nusing (5.3 bis). Since by (5.8), \nf IG,(u,)[dx-->O as R-++~x~, \n~R N-- B R \nuniformly with respect to n, we then derive that \nf a,(u.) dx -+ f Gl(U ) dx. \n~N RN \nFrom V(u,) = 1, that is \nf al(U.) dx = l + f a2(u.) dx, RN RN \nit follows (using Fatou's Lemma) that G~(u), Gz(u)E LI(R N) and \nf a,(u) dx > 1 + f o~(u) dx, R N RN \nthat is V(u) ~ 1. On the other hand, we know that T(u) <= lira T(u,)~ L ,-++~ \nThus we conclude as in the Proof of Theorem 2 that V(u) = 1, i.e. u E A and \nT(u) = I. Hence u is a solution of the minimization problem (5.4).",
+      "dependencies": [
+        "n0028"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第5节假设(5.1)–(5.3)，并将非线性截断；约束集为文中(5.4)所定义的集合，且 V(w)=1。",
+      "source_spans": [
+        {
+          "page": 21,
+          "role": "statement",
+          "start_line": 8,
+          "end_line": 37,
+          "start_offset": 375,
+          "end_offset": 1865,
+          "text": "5a. Existence of a solution to the minimization problem. By taking the same WR \nas in Step 1 of the Proof of Theorem 2, we see that the set \nA : (w E ~I,2(RN); I G(w) I ~ LI(RN), V(w) = 1} \nis not empty. Let (u,) be a minimizing sequence for (5.4), i.e. u, E A and \nT(un) ~ I : inf {T(w); w E A} as n t + oo. \nWe may always assume, as in Step 2 of the Proof of Theorem 2, that u, is non- \nnegative, sperhically symmetric and nonincreasing. (Indeed if (un) is a minimizing \nsequence, then so is (u*), where u* is the Schwarz symmetrization of u, ; note that \nthere is no difficulty in defining the Schwarz symmetrization on ~l,2(]~/v) ; see \nAppendix A3). \nThus ]l U.I[41.2(RN) and hence 1[ u. []L2*(p~N ) remain bounded. \nAfter truncation of G, from (5.3) it follows that \n(5.3 bis) [g(s)l ~ C+ Is[ t , sER; \nhence for any finite R, there exists a constant C(R) such that \n(5.5) f IG(u,)] dx < C(R). \nB R \nFurthermore, [un(r)[ <= fl(r), where fl(r) is independent of n and lira fl(r) = O. \n(Indeed by the Radial Lemma A III of the Appendix, \nl u.(r)[ =< Cr-~, \nwhere 0~ > 0 depends only on N and C depends only on [IVu, J[L2(RN ), which is \nbounded). Using (5.5) and V(u,) : 1, we see that, for any R > 0 fixed, there \nexists a constant C(R) such that \n(5.6) f a(u.) dx >= --C(R). \nRN--BR \nPut g+=max(g, 0) g-=(--g)+, so that g=g+--g- and g+, g- ~ 0. Also, \nset \na,(z) = f g+(s) ds, a (z) = f g-(s) ds. 0 0 \nFrom (5.6) we deduce that \n(5.7) f G2(u,) dx < C(R) + f G,(u,) dx. \nRN--BR ~N--B R"
+        },
+        {
+          "page": 22,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 27,
+          "start_offset": 34,
+          "end_offset": 1288,
+          "text": "We know that 0 <~ u,(r) ~ fi(R) for r ~ R, n E N, wherefl(R) ~ 0 as R -+ + oo. \nBy (5.1), for R large enough, there exists a constant s(R)~> 0 such that \n0 ~ al(un(r)) ~ g(R) I u.(r)I t+~, r ~ R, n E N. \nFuthermore (by (5.1)) we can suppose s(R)-+ 0 as R-+ + co. Hence \n(5.8) f Ial(un)ldx~e(g) f lUnlt+ldx~fe(R). \nRN--B R I~N--B R \nThis together with (5.5) shows that [GI(U,) I is bounded in L~(RN). \nWe can extract a subsequenee of (u,), again denoted by (u,), such that un ~ u \nweakly in ~1\"Z(RN) and u, --~- u almost everywhere in R u. Note that u is non- \nnegative, radial and nonincreasing. Now, for any R, since u, is bounded in Ha(BR) \nwe have \nf ai(u.) ,Ix-> f G,(u) ,Ix as n -+ + co, \nB R B R \nusing (5.3 bis). Since by (5.8), \nf IG,(u,)[dx-->O as R-++~x~, \n~R N-- B R \nuniformly with respect to n, we then derive that \nf a,(u.) dx -+ f Gl(U ) dx. \n~N RN \nFrom V(u,) = 1, that is \nf al(U.) dx = l + f a2(u.) dx, RN RN \nit follows (using Fatou's Lemma) that G~(u), Gz(u)E LI(R N) and \nf a,(u) dx > 1 + f o~(u) dx, R N RN \nthat is V(u) ~ 1. On the other hand, we know that T(u) <= lira T(u,)~ L ,-++~ \nThus we conclude as in the Proof of Theorem 2 that V(u) = 1, i.e. u E A and \nT(u) = I. Hence u is a solution of the minimization problem (5.4). \n"
+        }
+      ]
+    },
+    {
+      "id": "n0026",
+      "label": "约束极小化器满足带正乘子的方程",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "第5节约束极小化器",
+      "source_text": "5b. Existence of a Lagrange multiplier 0 ~ O. We now prove that there exists \n0 =~ 0 such that --Au ~ Og(u) in R N. Observe that uE H~(C~) on any region \nc~ =~xERN,~< Ixl < a/e} for 0<s< 1. \nDenoting by ~,z the space of radial functions in ~l,z, we remark that u is also \na solution of the minimization problem \nminimize iT(w); wE ~,z, w = u in ~U -- Ce ' V(w) = 1}, \nThis is a classical problem in the calculus of variations, as T and V are C ~ \nfunctionals on H~(C~). Therefore there exists a constant 0 such that --Au = Og(u) \nin the sense of ~'(C~), for all e > 0. That is, --Au = Og(u) in ~'(R N -- {0)).",
+      "source_page": 22,
+      "source_statement": "5b. Existence of a Lagrange multiplier 0 ~ O. We now prove that there exists \n0 =~ 0 such that --Au ~ Og(u) in R N. Observe that uE H~(C~) on any region \nc~ =~xERN,~< Ixl < a/e} for 0<s< 1. \nDenoting by ~,z the space of radial functions in ~l,z, we remark that u is also \na solution of the minimization problem \nminimize iT(w); wE ~,z, w = u in ~U -- Ce ' V(w) = 1}, \nThis is a classical problem in the calculus of variations, as T and V are C ~ \nfunctionals on H~(C~). Therefore there exists a constant 0 such that --Au = Og(u) \nin the sense of ~'(C~), for all e > 0. That is, --Au = Og(u) in ~'(R N -- {0)).\nTo see that this equation is also satisfied at the origin, we use a result of [21] \nabout the singularities of solutions of semi-linear elliptic problems. Indeed, if \nu E Hi(B1) satisfies \n= Og(u) in -- {0}) \nand g verifies condition (5.3 bis), then the equation also holds at the origin:: \n--Au : Og(u) is satisfied in ~'(Ru). \nThe possibility 0 = 0 is ruled out by V(u) = 1. We can eliminate the case \n0 < 0 too, by using the same argument as in Section 3. Indeed, if w E ~(Ru) , \nis such that fg(u) wdx>O, then for 0<0 and s>0 small enough the \nRN \nfunction v = u + sw would satisfy V(v) > V(u) : 1 and T(v) < T(u). \nBut as we have seen by a simple scale change argument this is impossible. Hence \nu E ~'Z(RN) A H~oc(R N) satisfies --Au = Og(u) in R N, with 0 > 0.",
+      "canonical_statement": "5b. Existence of a Lagrange multiplier 0 ~ O. We now prove that there exists \n0 =~ 0 such that --Au ~ Og(u) in R N. Observe that uE H~(C~) on any region \nc~ =~xERN,~< Ixl < a/e} for 0<s< 1. \nDenoting by ~,z the space of radial functions in ~l,z, we remark that u is also \na solution of the minimization problem \nminimize iT(w); wE ~,z, w = u in ~U -- Ce ' V(w) = 1}, \nThis is a classical problem in the calculus of variations, as T and V are C ~ \nfunctionals on H~(C~). Therefore there exists a constant 0 such that --Au = Og(u) \nin the sense of ~'(C~), for all e > 0. That is, --Au = Og(u) in ~'(R N -- {0)).\nTo see that this equation is also satisfied at the origin, we use a result of [21] \nabout the singularities of solutions of semi-linear elliptic problems. Indeed, if \nu E Hi(B1) satisfies \n= Og(u) in -- {0}) \nand g verifies condition (5.3 bis), then the equation also holds at the origin:: \n--Au : Og(u) is satisfied in ~'(Ru). \nThe possibility 0 = 0 is ruled out by V(u) = 1. We can eliminate the case \n0 < 0 too, by using the same argument as in Section 3. Indeed, if w E ~(Ru) , \nis such that fg(u) wdx>O, then for 0<0 and s>0 small enough the \nRN \nfunction v = u + sw would satisfy V(v) > V(u) : 1 and T(v) < T(u). \nBut as we have seen by a simple scale change argument this is impossible. Hence \nu E ~'Z(RN) A H~oc(R N) satisfies --Au = Og(u) in R N, with 0 > 0.",
+      "mathematical_statement": "5b. Existence of a Lagrange multiplier 0 ~ O. We now prove that there exists \n0 =~ 0 such that --Au ~ Og(u) in R N. Observe that uE H~(C~) on any region \nc~ =~xERN,~< Ixl < a/e} for 0<s< 1. \nDenoting by ~,z the space of radial functions in ~l,z, we remark that u is also \na solution of the minimization problem \nminimize iT(w); wE ~,z, w = u in ~U -- Ce ' V(w) = 1}, \nThis is a classical problem in the calculus of variations, as T and V are C ~ \nfunctionals on H~(C~). Therefore there exists a constant 0 such that --Au = Og(u) \nin the sense of ~'(C~), for all e > 0. That is, --Au = Og(u) in ~'(R N -- {0)).\nTo see that this equation is also satisfied at the origin, we use a result of [21] \nabout the singularities of solutions of semi-linear elliptic problems. Indeed, if \nu E Hi(B1) satisfies \n= Og(u) in -- {0}) \nand g verifies condition (5.3 bis), then the equation also holds at the origin:: \n--Au : Og(u) is satisfied in ~'(Ru). \nThe possibility 0 = 0 is ruled out by V(u) = 1. We can eliminate the case \n0 < 0 too, by using the same argument as in Section 3. Indeed, if w E ~(Ru) , \nis such that fg(u) wdx>O, then for 0<0 and s>0 small enough the \nRN \nfunction v = u + sw would satisfy V(v) > V(u) : 1 and T(v) < T(u). \nBut as we have seen by a simple scale change argument this is impossible. Hence \nu E ~'Z(RN) A H~oc(R N) satisfies --Au = Og(u) in R N, with 0 > 0.",
+      "dependencies": [
+        "n0025"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第5节的零质量假设(5.1)–(5.3)，u为(5.4)的极小化器；方程先在分布意义下成立。",
+      "source_spans": [
+        {
+          "page": 22,
+          "role": "statement",
+          "start_line": 28,
+          "end_line": 36,
+          "start_offset": 1288,
+          "end_offset": 1897,
+          "text": "5b. Existence of a Lagrange multiplier 0 ~ O. We now prove that there exists \n0 =~ 0 such that --Au ~ Og(u) in R N. Observe that uE H~(C~) on any region \nc~ =~xERN,~< Ixl < a/e} for 0<s< 1. \nDenoting by ~,z the space of radial functions in ~l,z, we remark that u is also \na solution of the minimization problem \nminimize iT(w); wE ~,z, w = u in ~U -- Ce ' V(w) = 1}, \nThis is a classical problem in the calculus of variations, as T and V are C ~ \nfunctionals on H~(C~). Therefore there exists a constant 0 such that --Au = Og(u) \nin the sense of ~'(C~), for all e > 0. That is, --Au = Og(u) in ~'(R N -- {0))."
+        },
+        {
+          "page": 23,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 14,
+          "start_offset": 41,
+          "end_offset": 810,
+          "text": "To see that this equation is also satisfied at the origin, we use a result of [21] \nabout the singularities of solutions of semi-linear elliptic problems. Indeed, if \nu E Hi(B1) satisfies \n= Og(u) in -- {0}) \nand g verifies condition (5.3 bis), then the equation also holds at the origin:: \n--Au : Og(u) is satisfied in ~'(Ru). \nThe possibility 0 = 0 is ruled out by V(u) = 1. We can eliminate the case \n0 < 0 too, by using the same argument as in Section 3. Indeed, if w E ~(Ru) , \nis such that fg(u) wdx>O, then for 0<0 and s>0 small enough the \nRN \nfunction v = u + sw would satisfy V(v) > V(u) : 1 and T(v) < T(u). \nBut as we have seen by a simple scale change argument this is impossible. Hence \nu E ~'Z(RN) A H~oc(R N) satisfies --Au = Og(u) in R N, with 0 > 0. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0027",
+      "label": "零质量解的经典正则性",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "零质量情形，第5节定理4的解",
+      "source_text": "5c. Regularity of the solution of (*). Using a scale change, we find that u~/b- \nwhich we again denote by u in this section, is a positive, spherically symmetric,. \nand non-increasing solution of (*). Write (*) as \n--Au = q(x) u in ~:~N \n\f9 N/2[llZ~N'~ where q(x) = g(u(x))/u(x). By (5.3 bis), q E ~loc ~ ~- Since u E H~oc(Ru),~ \nwe find from a result of BR~zIs & KATO [19] that u E L~oc(R N) for 1 ~ p < o~. \nA standard bootstrap argument then shows that u E C2(R N) as before. \n",
+      "source_page": 23,
+      "source_statement": "5c. Regularity of the solution of (*). Using a scale change, we find that u~/b- \nwhich we again denote by u in this section, is a positive, spherically symmetric,. \nand non-increasing solution of (*). Write (*) as \n--Au = q(x) u in ~:~N \n\f9 N/2[llZ~N'~ where q(x) = g(u(x))/u(x). By (5.3 bis), q E ~loc ~ ~- Since u E H~oc(Ru),~ \nwe find from a result of BR~zIs & KATO [19] that u E L~oc(R N) for 1 ~ p < o~. \nA standard bootstrap argument then shows that u E C2(R N) as before.",
+      "canonical_statement": "5c. Regularity of the solution of (*). Using a scale change, we find that u~/b- \nwhich we again denote by u in this section, is a positive, spherically symmetric,. \nand non-increasing solution of (*). Write (*) as \n--Au = q(x) u in ~:~N \n\f9 N/2[llZ~N'~ where q(x) = g(u(x))/u(x). By (5.3 bis), q E ~loc ~ ~- Since u E H~oc(Ru),~ \nwe find from a result of BR~zIs & KATO [19] that u E L~oc(R N) for 1 ~ p < o~. \nA standard bootstrap argument then shows that u E C2(R N) as before.",
+      "mathematical_statement": "5c. Regularity of the solution of (*). Using a scale change, we find that u~/b- \nwhich we again denote by u in this section, is a positive, spherically symmetric,. \nand non-increasing solution of (*). Write (*) as \n--Au = q(x) u in ~:~N \n\f9 N/2[llZ~N'~ where q(x) = g(u(x))/u(x). By (5.3 bis), q E ~loc ~ ~- Since u E H~oc(Ru),~ \nwe find from a result of BR~zIs & KATO [19] that u E L~oc(R N) for 1 ~ p < o~. \nA standard bootstrap argument then shows that u E C2(R N) as before.",
+      "dependencies": [
+        "n0026",
+        "n0028",
+        "n0029"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "第5节假设(5.1)–(5.3)，并采用截断后的非线性；通过尺度变换把正乘子方程归一化为原方程(*)。",
+      "source_spans": [
+        {
+          "page": 23,
+          "role": "statement",
+          "start_line": 15,
+          "end_line": 22,
+          "start_offset": 810,
+          "end_offset": 1290,
+          "text": "5c. Regularity of the solution of (*). Using a scale change, we find that u~/b- \nwhich we again denote by u in this section, is a positive, spherically symmetric,. \nand non-increasing solution of (*). Write (*) as \n--Au = q(x) u in ~:~N \n\f9 N/2[llZ~N'~ where q(x) = g(u(x))/u(x). By (5.3 bis), q E ~loc ~ ~- Since u E H~oc(Ru),~ \nwe find from a result of BR~zIs & KATO [19] that u E L~oc(R N) for 1 ~ p < o~. \nA standard bootstrap argument then shows that u E C2(R N) as before. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0028",
+      "label": "极小化序列势能的全局有界性",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "第5节零质量假设(5.1)–(5.3)及截断后的问题(5.4)",
+      "source_text": "We know that 0 <~ u,(r) ~ fi(R) for r ~ R, n E N, wherefl(R) ~ 0 as R -+ + oo. \nBy (5.1), for R large enough, there exists a constant s(R)~> 0 such that \n0 ~ al(un(r)) ~ g(R) I u.(r)I t+~, r ~ R, n E N. \nFuthermore (by (5.1)) we can suppose s(R)-+ 0 as R-+ + co. Hence \n(5.8) f Ial(un)ldx~e(g) f lUnlt+ldx~fe(R). \nRN--B R I~N--B R \nThis together with (5.5) shows that [GI(U,) I is bounded in L~(RN). \n",
+      "source_page": 22,
+      "source_statement": "Thus ]l U.I[41.2(RN) and hence 1[ u. []L2*(p~N ) remain bounded. \nAfter truncation of G, from (5.3) it follows that \n(5.3 bis) [g(s)l ~ C+ Is[ t , sER; \nhence for any finite R, there exists a constant C(R) such that \n(5.5) f IG(u,)] dx < C(R). \nB R \nFurthermore, [un(r)[ <= fl(r), where fl(r) is independent of n and lira fl(r) = O. \n(Indeed by the Radial Lemma A III of the Appendix, \nl u.(r)[ =< Cr-~, \nwhere 0~ > 0 depends only on N and C depends only on [IVu, J[L2(RN ), which is \nbounded). Using (5.5) and V(u,) : 1, we see that, for any R > 0 fixed, there \nexists a constant C(R) such that \n(5.6) f a(u.) dx >= --C(R).\nWe know that 0 <~ u,(r) ~ fi(R) for r ~ R, n E N, wherefl(R) ~ 0 as R -+ + oo. \nBy (5.1), for R large enough, there exists a constant s(R)~> 0 such that \n0 ~ al(un(r)) ~ g(R) I u.(r)I t+~, r ~ R, n E N. \nFuthermore (by (5.1)) we can suppose s(R)-+ 0 as R-+ + co. Hence \n(5.8) f Ial(un)ldx~e(g) f lUnlt+ldx~fe(R). \nRN--B R I~N--B R \nThis together with (5.5) shows that [GI(U,) I is bounded in L~(RN).",
+      "canonical_statement": "Thus ]l U.I[41.2(RN) and hence 1[ u. []L2*(p~N ) remain bounded. \nAfter truncation of G, from (5.3) it follows that \n(5.3 bis) [g(s)l ~ C+ Is[ t , sER; \nhence for any finite R, there exists a constant C(R) such that \n(5.5) f IG(u,)] dx < C(R). \nB R \nFurthermore, [un(r)[ <= fl(r), where fl(r) is independent of n and lira fl(r) = O. \n(Indeed by the Radial Lemma A III of the Appendix, \nl u.(r)[ =< Cr-~, \nwhere 0~ > 0 depends only on N and C depends only on [IVu, J[L2(RN ), which is \nbounded). Using (5.5) and V(u,) : 1, we see that, for any R > 0 fixed, there \nexists a constant C(R) such that \n(5.6) f a(u.) dx >= --C(R).\nWe know that 0 <~ u,(r) ~ fi(R) for r ~ R, n E N, wherefl(R) ~ 0 as R -+ + oo. \nBy (5.1), for R large enough, there exists a constant s(R)~> 0 such that \n0 ~ al(un(r)) ~ g(R) I u.(r)I t+~, r ~ R, n E N. \nFuthermore (by (5.1)) we can suppose s(R)-+ 0 as R-+ + co. Hence \n(5.8) f Ial(un)ldx~e(g) f lUnlt+ldx~fe(R). \nRN--B R I~N--B R \nThis together with (5.5) shows that [GI(U,) I is bounded in L~(RN).",
+      "mathematical_statement": "Thus ]l U.I[41.2(RN) and hence 1[ u. []L2*(p~N ) remain bounded. \nAfter truncation of G, from (5.3) it follows that \n(5.3 bis) [g(s)l ~ C+ Is[ t , sER; \nhence for any finite R, there exists a constant C(R) such that \n(5.5) f IG(u,)] dx < C(R). \nB R \nFurthermore, [un(r)[ <= fl(r), where fl(r) is independent of n and lira fl(r) = O. \n(Indeed by the Radial Lemma A III of the Appendix, \nl u.(r)[ =< Cr-~, \nwhere 0~ > 0 depends only on N and C depends only on [IVu, J[L2(RN ), which is \nbounded). Using (5.5) and V(u,) : 1, we see that, for any R > 0 fixed, there \nexists a constant C(R) such that \n(5.6) f a(u.) dx >= --C(R).\nWe know that 0 <~ u,(r) ~ fi(R) for r ~ R, n E N, wherefl(R) ~ 0 as R -+ + oo. \nBy (5.1), for R large enough, there exists a constant s(R)~> 0 such that \n0 ~ al(un(r)) ~ g(R) I u.(r)I t+~, r ~ R, n E N. \nFuthermore (by (5.1)) we can suppose s(R)-+ 0 as R-+ + co. Hence \n(5.8) f Ial(un)ldx~e(g) f lUnlt+ldx~fe(R). \nRN--B R I~N--B R \nThis together with (5.5) shows that [GI(U,) I is bounded in L~(RN).",
+      "dependencies": [
+        "n0019"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "零质量假设(5.1)–(5.3)及截断后的问题(5.4)；(u_n)为非负、径向且单调不增的极小化序列。",
+      "source_spans": [
+        {
+          "page": 21,
+          "role": "proof",
+          "start_line": 18,
+          "end_line": 37,
+          "start_offset": 1031,
+          "end_offset": 1865,
+          "text": "Thus ]l U.I[41.2(RN) and hence 1[ u. []L2*(p~N ) remain bounded. \nAfter truncation of G, from (5.3) it follows that \n(5.3 bis) [g(s)l ~ C+ Is[ t , sER; \nhence for any finite R, there exists a constant C(R) such that \n(5.5) f IG(u,)] dx < C(R). \nB R \nFurthermore, [un(r)[ <= fl(r), where fl(r) is independent of n and lira fl(r) = O. \n(Indeed by the Radial Lemma A III of the Appendix, \nl u.(r)[ =< Cr-~, \nwhere 0~ > 0 depends only on N and C depends only on [IVu, J[L2(RN ), which is \nbounded). Using (5.5) and V(u,) : 1, we see that, for any R > 0 fixed, there \nexists a constant C(R) such that \n(5.6) f a(u.) dx >= --C(R). \nRN--BR \nPut g+=max(g, 0) g-=(--g)+, so that g=g+--g- and g+, g- ~ 0. Also, \nset \na,(z) = f g+(s) ds, a (z) = f g-(s) ds. 0 0 \nFrom (5.6) we deduce that \n(5.7) f G2(u,) dx < C(R) + f G,(u,) dx. \nRN--BR ~N--B R"
+        },
+        {
+          "page": 22,
+          "role": "statement",
+          "start_line": 2,
+          "end_line": 8,
+          "start_offset": 34,
+          "end_offset": 435,
+          "text": "We know that 0 <~ u,(r) ~ fi(R) for r ~ R, n E N, wherefl(R) ~ 0 as R -+ + oo. \nBy (5.1), for R large enough, there exists a constant s(R)~> 0 such that \n0 ~ al(un(r)) ~ g(R) I u.(r)I t+~, r ~ R, n E N. \nFuthermore (by (5.1)) we can suppose s(R)-+ 0 as R-+ + co. Hence \n(5.8) f Ial(un)ldx~e(g) f lUnlt+ldx~fe(R). \nRN--B R I~N--B R \nThis together with (5.5) shows that [GI(U,) I is bounded in L~(RN). \n"
+        },
+        {
+          "page": 21,
+          "role": "statement",
+          "start_line": 18,
+          "end_line": 30,
+          "start_offset": 1031,
+          "end_offset": 1657,
+          "text": "Thus ]l U.I[41.2(RN) and hence 1[ u. []L2*(p~N ) remain bounded. \nAfter truncation of G, from (5.3) it follows that \n(5.3 bis) [g(s)l ~ C+ Is[ t , sER; \nhence for any finite R, there exists a constant C(R) such that \n(5.5) f IG(u,)] dx < C(R). \nB R \nFurthermore, [un(r)[ <= fl(r), where fl(r) is independent of n and lira fl(r) = O. \n(Indeed by the Radial Lemma A III of the Appendix, \nl u.(r)[ =< Cr-~, \nwhere 0~ > 0 depends only on N and C depends only on [IVu, J[L2(RN ), which is \nbounded). Using (5.5) and V(u,) : 1, we see that, for any R > 0 fixed, there \nexists a constant C(R) such that \n(5.6) f a(u.) dx >= --C(R). \n"
+        }
+      ]
+    },
+    {
+      "id": "n0029",
+      "label": "Brézis–Kato 局部可积性结论",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "局部椭圆方程的外部正则性结果",
+      "source_text": "9 N/2[llZ~N'~ where q(x) = g(u(x))/u(x). By (5.3 bis), q E ~loc ~ ~- Since u E H~oc(Ru),~ \nwe find from a result of BR~zIs & KATO [19] that u E L~oc(R N) for 1 ~ p < o~. \n",
+      "source_page": 23,
+      "source_statement": "9 N/2[llZ~N'~ where q(x) = g(u(x))/u(x). By (5.3 bis), q E ~loc ~ ~- Since u E H~oc(Ru),~ \nwe find from a result of BR~zIs & KATO [19] that u E L~oc(R N) for 1 ~ p < o~.",
+      "canonical_statement": "9 N/2[llZ~N'~ where q(x) = g(u(x))/u(x). By (5.3 bis), q E ~loc ~ ~- Since u E H~oc(Ru),~ \nwe find from a result of BR~zIs & KATO [19] that u E L~oc(R N) for 1 ~ p < o~.",
+      "mathematical_statement": "9 N/2[llZ~N'~ where q(x) = g(u(x))/u(x). By (5.3 bis), q E ~loc ~ ~- Since u E H~oc(Ru),~ \nwe find from a result of BR~zIs & KATO [19] that u E L~oc(R N) for 1 ~ p < o~.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "用于第5节归一化后的解：方程写作 \\(-\\Delta u=q(x)u\\)，且作者指出 \\(q\\in L^{N/2}_{\\mathrm{loc}}\\)。",
+      "source_spans": [
+        {
+          "page": 23,
+          "role": "statement",
+          "start_line": 20,
+          "end_line": 21,
+          "start_offset": 1049,
+          "end_offset": 1220,
+          "text": "9 N/2[llZ~N'~ where q(x) = g(u(x))/u(x). By (5.3 bis), q E ~loc ~ ~- Since u E H~oc(Ru),~ \nwe find from a result of BR~zIs & KATO [19] that u E L~oc(R N) for 1 ~ p < o~. \n"
+        }
+      ]
+    },
+    {
+      "id": "n0030",
+      "label": "Kato 的正特征值排除结果",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "外部线性 Schrödinger 结果",
+      "source_text": "But this is impossible, since it violates a result of KATO [40] which states that the \nlinear Schr6dinger operator --d + q(r) has no positive eigenvalues associated \nwith eigenfunctions in L2(R a) under the condition q(r)= o(r-~). A careful \n",
+      "source_page": 10,
+      "source_statement": "But this is impossible, since it violates a result of KATO [40] which states that the \nlinear Schr6dinger operator --d + q(r) has no positive eigenvalues associated \nwith eigenfunctions in L2(R a) under the condition q(r)= o(r-~). A careful",
+      "canonical_statement": "But this is impossible, since it violates a result of KATO [40] which states that the \nlinear Schr6dinger operator --d + q(r) has no positive eigenvalues associated \nwith eigenfunctions in L2(R a) under the condition q(r)= o(r-~). A careful",
+      "mathematical_statement": "But this is impossible, since it violates a result of KATO [40] which states that the \nlinear Schr6dinger operator --d + q(r) has no positive eigenvalues associated \nwith eigenfunctions in L2(R a) under the condition q(r)= o(r-~). A careful",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "三维线性 Schrödinger 方程；势函数满足源文所述的无穷远衰减条件。",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 34,
+          "end_line": 36,
+          "start_offset": 1659,
+          "end_offset": 1901,
+          "text": "But this is impossible, since it violates a result of KATO [40] which states that the \nlinear Schr6dinger operator --d + q(r) has no positive eigenvalues associated \nwith eigenfunctions in L2(R a) under the condition q(r)= o(r-~). A careful \n"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_n0001",
+      "inputs": [
+        "n0005",
+        "n0006",
+        "n0007"
+      ],
+      "outputs": [
+        "n0001"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0002",
+      "inputs": [],
+      "outputs": [
+        "n0002"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0003",
+      "inputs": [],
+      "outputs": [
+        "n0003"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 8
+    },
+    {
+      "id": "e_n0004",
+      "inputs": [
+        "n0003",
+        "n0015"
+      ],
+      "outputs": [
+        "n0004"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 9
+    },
+    {
+      "id": "e_n0005",
+      "inputs": [
+        "n0015",
+        "n0016",
+        "n0020"
+      ],
+      "outputs": [
+        "n0005"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 12
+    },
+    {
+      "id": "e_n0006",
+      "inputs": [
+        "n0015"
+      ],
+      "outputs": [
+        "n0006"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 16
+    },
+    {
+      "id": "e_n0007",
+      "inputs": [
+        "n0006"
+      ],
+      "outputs": [
+        "n0007"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 17
+    },
+    {
+      "id": "e_n0008",
+      "inputs": [
+        "n0005",
+        "n0004",
+        "n0014",
+        "n0021",
+        "n0003"
+      ],
+      "outputs": [
+        "n0008"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 19
+    },
+    {
+      "id": "e_n0009",
+      "inputs": [
+        "n0015",
+        "n0016"
+      ],
+      "outputs": [
+        "n0009"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 20
+    },
+    {
+      "id": "e_n0010",
+      "inputs": [],
+      "outputs": [
+        "n0010"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 23
+    },
+    {
+      "id": "e_n0011",
+      "inputs": [
+        "n0012",
+        "n0013"
+      ],
+      "outputs": [
+        "n0011"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 23
+    },
+    {
+      "id": "e_n0012",
+      "inputs": [],
+      "outputs": [
+        "n0012"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 23
+    },
+    {
+      "id": "e_n0013",
+      "inputs": [],
+      "outputs": [
+        "n0013"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 24
+    },
+    {
+      "id": "e_n0014",
+      "inputs": [
+        "n0004"
+      ],
+      "outputs": [
+        "n0014"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 11
+    },
+    {
+      "id": "e_n0015",
+      "inputs": [],
+      "outputs": [
+        "n0015"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 30
+    },
+    {
+      "id": "e_n0016",
+      "inputs": [],
+      "outputs": [
+        "n0016"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 28
+    },
+    {
+      "id": "e_n0017",
+      "inputs": [
+        "n0019",
+        "n0030"
+      ],
+      "outputs": [
+        "n0017"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0018",
+      "inputs": [
+        "n0019",
+        "n0030"
+      ],
+      "outputs": [
+        "n0018"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0019",
+      "inputs": [],
+      "outputs": [
+        "n0019"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 27
+    },
+    {
+      "id": "e_n0020",
+      "inputs": [],
+      "outputs": [
+        "n0020"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0021",
+      "inputs": [
+        "n0023",
+        "n0024",
+        "n0005"
+      ],
+      "outputs": [
+        "n0021"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 20
+    },
+    {
+      "id": "e_n0022",
+      "inputs": [
+        "n0025",
+        "n0026",
+        "n0027"
+      ],
+      "outputs": [
+        "n0022"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 20
+    },
+    {
+      "id": "e_n0023",
+      "inputs": [
+        "n0005",
+        "n0014"
+      ],
+      "outputs": [
+        "n0023"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 19
+    },
+    {
+      "id": "e_n0024",
+      "inputs": [
+        "n0004",
+        "n0014"
+      ],
+      "outputs": [
+        "n0024"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 19
+    },
+    {
+      "id": "e_n0025",
+      "inputs": [
+        "n0028"
+      ],
+      "outputs": [
+        "n0025"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 21
+    },
+    {
+      "id": "e_n0026",
+      "inputs": [
+        "n0025"
+      ],
+      "outputs": [
+        "n0026"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 22
+    },
+    {
+      "id": "e_n0027",
+      "inputs": [
+        "n0026",
+        "n0028",
+        "n0029"
+      ],
+      "outputs": [
+        "n0027"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 23
+    },
+    {
+      "id": "e_n0028",
+      "inputs": [
+        "n0019"
+      ],
+      "outputs": [
+        "n0028"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 22
+    },
+    {
+      "id": "e_n0029",
+      "inputs": [],
+      "outputs": [
+        "n0029"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 23
+    },
+    {
+      "id": "e_n0030",
+      "inputs": [],
+      "outputs": [
+        "n0030"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 10
+    }
+  ]
+}

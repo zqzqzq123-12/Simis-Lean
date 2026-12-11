@@ -1,0 +1,2208 @@
+{
+  "title": "A Critical Point for Random Graphs with a Given Degree Sequence",
+  "nodes": [
+    {
+      "id": "n0001",
+      "label": "良态稀疏度数序列的巨型分支阈值",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Theorem /1 L et D /= d\n/0\n/( n /) /; d\n/1\n/( n /) /; /: /: /: b e a wel l/-b ehave d sp arse asymptotic\nde gr e e se quenc e for which ther e exists /\u000f /> /0 such that for al l n and i /> n\n/1\n/4\n/? /\u000f\n/,\nd\ni\n/( n /) /= /0 /. L et G b e a gr aph with n vertic es/, d\ni\n/( n /) of which have de gr e e i /,\nchosen uniformly at r andom fr om amongst al l such gr aphs/. Then/:\n/(a/) If Q /( D /) /> /0 then ther e exist c onstants /\u0010\n/1\n/; /\u0010\n/2\n/> /0 dep endent on D\nsuch that G a/.s/. has a c omp onent with at le ast /\u0010\n/1\nn vertic es and\n/\u0010\n/2\nn cycles/. F urthermor e/, if Q /( D /) is /\fnite then G a/.s/. has exactly\none c omp onent of size gr e ater than /\r log n for some c onstant /\r\ndep endent on D /.\n/(b/) If Q /( D /) /< /0 and for some function /0 /\u0014 /! /( n /) /\u0014 n\n/1\n/8\n/? /\u000f\n/, d\ni\n/( n /) /= /0\nfor al l i /\u0015 /! /( n /) /, then for some c onstant R dep endent on Q /( D /) /, G\na/.s/. has no c omp onent with at le ast R/! /( n /)\n/2\nlog n vertic es/, and a/.s/.\nhas fewer than /2 R/! /( n /)\n/2\nlog n cycles/. A lso/, a/.s/. no c omp onent of\nG has mor e than one cycle/.\n",
+      "source_page": 6,
+      "source_statement": "Theorem /1 L et D /= d\n/0\n/( n /) /; d\n/1\n/( n /) /; /: /: /: b e a wel l/-b ehave d sp arse asymptotic\nde gr e e se quenc e for which ther e exists /\u000f /> /0 such that for al l n and i /> n\n/1\n/4\n/? /\u000f\n/,\nd\ni\n/( n /) /= /0 /. L et G b e a gr aph with n vertic es/, d\ni\n/( n /) of which have de gr e e i /,\nchosen uniformly at r andom fr om amongst al l such gr aphs/. Then/:\n/(a/) If Q /( D /) /> /0 then ther e exist c onstants /\u0010\n/1\n/; /\u0010\n/2\n/> /0 dep endent on D\nsuch that G a/.s/. has a c omp onent with at le ast /\u0010\n/1\nn vertic es and\n/\u0010\n/2\nn cycles/. F urthermor e/, if Q /( D /) is /\fnite then G a/.s/. has exactly\none c omp onent of size gr e ater than /\r log n for some c onstant /\r\ndep endent on D /.\n/(b/) If Q /( D /) /< /0 and for some function /0 /\u0014 /! /( n /) /\u0014 n\n/1\n/8\n/? /\u000f\n/, d\ni\n/( n /) /= /0\nfor al l i /\u0015 /! /( n /) /, then for some c onstant R dep endent on Q /( D /) /, G\na/.s/. has no c omp onent with at le ast R/! /( n /)\n/2\nlog n vertic es/, and a/.s/.\nhas fewer than /2 R/! /( n /)\n/2\nlog n cycles/. A lso/, a/.s/. no c omp onent of\nG has mor e than one cycle/.",
+      "canonical_statement": "Theorem /1 L et D /= d\n/0\n/( n /) /; d\n/1\n/( n /) /; /: /: /: b e a wel l/-b ehave d sp arse asymptotic\nde gr e e se quenc e for which ther e exists /\u000f /> /0 such that for al l n and i /> n\n/1\n/4\n/? /\u000f\n/,\nd\ni\n/( n /) /= /0 /. L et G b e a gr aph with n vertic es/, d\ni\n/( n /) of which have de gr e e i /,\nchosen uniformly at r andom fr om amongst al l such gr aphs/. Then/:\n/(a/) If Q /( D /) /> /0 then ther e exist c onstants /\u0010\n/1\n/; /\u0010\n/2\n/> /0 dep endent on D\nsuch that G a/.s/. has a c omp onent with at le ast /\u0010\n/1\nn vertic es and\n/\u0010\n/2\nn cycles/. F urthermor e/, if Q /( D /) is /\fnite then G a/.s/. has exactly\none c omp onent of size gr e ater than /\r log n for some c onstant /\r\ndep endent on D /.\n/(b/) If Q /( D /) /< /0 and for some function /0 /\u0014 /! /( n /) /\u0014 n\n/1\n/8\n/? /\u000f\n/, d\ni\n/( n /) /= /0\nfor al l i /\u0015 /! /( n /) /, then for some c onstant R dep endent on Q /( D /) /, G\na/.s/. has no c omp onent with at le ast R/! /( n /)\n/2\nlog n vertic es/, and a/.s/.\nhas fewer than /2 R/! /( n /)\n/2\nlog n cycles/. A lso/, a/.s/. no c omp onent of\nG has mor e than one cycle/.",
+      "mathematical_statement": "Theorem /1 L et D /= d\n/0\n/( n /) /; d\n/1\n/( n /) /; /: /: /: b e a wel l/-b ehave d sp arse asymptotic\nde gr e e se quenc e for which ther e exists /\u000f /> /0 such that for al l n and i /> n\n/1\n/4\n/? /\u000f\n/,\nd\ni\n/( n /) /= /0 /. L et G b e a gr aph with n vertic es/, d\ni\n/( n /) of which have de gr e e i /,\nchosen uniformly at r andom fr om amongst al l such gr aphs/. Then/:\n/(a/) If Q /( D /) /> /0 then ther e exist c onstants /\u0010\n/1\n/; /\u0010\n/2\n/> /0 dep endent on D\nsuch that G a/.s/. has a c omp onent with at le ast /\u0010\n/1\nn vertic es and\n/\u0010\n/2\nn cycles/. F urthermor e/, if Q /( D /) is /\fnite then G a/.s/. has exactly\none c omp onent of size gr e ater than /\r log n for some c onstant /\r\ndep endent on D /.\n/(b/) If Q /( D /) /< /0 and for some function /0 /\u0014 /! /( n /) /\u0014 n\n/1\n/8\n/? /\u000f\n/, d\ni\n/( n /) /= /0\nfor al l i /\u0015 /! /( n /) /, then for some c onstant R dep endent on Q /( D /) /, G\na/.s/. has no c omp onent with at le ast R/! /( n /)\n/2\nlog n vertic es/, and a/.s/.\nhas fewer than /2 R/! /( n /)\n/2\nlog n cycles/. A lso/, a/.s/. no c omp onent of\nG has mor e than one cycle/.",
+      "dependencies": [
+        "n0002",
+        "n0003",
+        "n0006",
+        "n0009",
+        "n0010",
+        "n0011",
+        "n0015",
+        "n0016"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "随机简单图 G 的 n 个顶点具有给定度数序列 D；Q(D) 及良态、稀疏序列条件按正文定义。\n原文沿用的对象：n0031、n0032",
+      "source_spans": [
+        {
+          "page": 15,
+          "role": "proof",
+          "start_line": 86,
+          "end_line": 88,
+          "start_offset": 1798,
+          "end_offset": 1930,
+          "text": "And no w w e can pro v e Theorem /1/(b/)/.\nPro of of Theorem /1/(b/)/:\nThis clearly follo ws from Lemmas /2/, /3/, /5/, and /6/. /2\n"
+        },
+        {
+          "page": 21,
+          "role": "context",
+          "start_line": 35,
+          "end_line": 37,
+          "start_offset": 580,
+          "end_offset": 716,
+          "text": "And no w w e ha v e Theorem /1/(a/)/:\nPro of of Theorem /1/(a/)/:\nThis clearly follo ws from Lemmas /1/, /2/, /7/, /1/1/, and /1/2/. /2\n"
+        },
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 13,
+          "end_line": 58,
+          "start_offset": 291,
+          "end_offset": 1382,
+          "text": "Theorem /1 L et D /= d\n/0\n/( n /) /; d\n/1\n/( n /) /; /: /: /: b e a wel l/-b ehave d sp arse asymptotic\nde gr e e se quenc e for which ther e exists /\u000f /> /0 such that for al l n and i /> n\n/1\n/4\n/? /\u000f\n/,\nd\ni\n/( n /) /= /0 /. L et G b e a gr aph with n vertic es/, d\ni\n/( n /) of which have de gr e e i /,\nchosen uniformly at r andom fr om amongst al l such gr aphs/. Then/:\n/(a/) If Q /( D /) /> /0 then ther e exist c onstants /\u0010\n/1\n/; /\u0010\n/2\n/> /0 dep endent on D\nsuch that G a/.s/. has a c omp onent with at le ast /\u0010\n/1\nn vertic es and\n/\u0010\n/2\nn cycles/. F urthermor e/, if Q /( D /) is /\fnite then G a/.s/. has exactly\none c omp onent of size gr e ater than /\r log n for some c onstant /\r\ndep endent on D /.\n/(b/) If Q /( D /) /< /0 and for some function /0 /\u0014 /! /( n /) /\u0014 n\n/1\n/8\n/? /\u000f\n/, d\ni\n/( n /) /= /0\nfor al l i /\u0015 /! /( n /) /, then for some c onstant R dep endent on Q /( D /) /, G\na/.s/. has no c omp onent with at le ast R/! /( n /)\n/2\nlog n vertic es/, and a/.s/.\nhas fewer than /2 R/! /( n /)\n/2\nlog n cycles/. A lso/, a/.s/. no c omp onent of\nG has mor e than one cycle/.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0031",
+          "quote": "And no w w e ha v e Theorem /1/(a/)/:\nPro of of Theorem /1/(a/)/:\nThis clearly follo ws from Lemmas /1/, /2/, /7/, /1/1/, and /1/2/. /2",
+          "evidence": {
+            "page": 21,
+            "start_line": 35,
+            "end_line": 37
+          }
+        },
+        {
+          "id": "n0032",
+          "quote": "And no w w e ha v e Theorem /1/(a/)/:\nPro of of Theorem /1/(a/)/:\nThis clearly follo ws from Lemmas /1/, /2/, /7/, /1/1/, and /1/2/. /2",
+          "evidence": {
+            "page": 21,
+            "start_line": 35,
+            "end_line": 37
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0002",
+      "label": "配置模型性质转移",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Lemma /1 If a r andom c on/\fgur ation with a given de gr e e se quenc e D\nme eting the c onditions of The or em /1 /(with Q /( D /) p ossibly unb ounde d/) has a\npr op erty P with pr ob ability at le ast /1 /? z\nn\nfor some c onstant z /< /1 /, then a\nr andom gr aph with the same de gr e e se quenc e a/.s/. has P /.\n",
+      "source_page": 7,
+      "source_statement": "Lemma /1 If a r andom c on/\fgur ation with a given de gr e e se quenc e D\nme eting the c onditions of The or em /1 /(with Q /( D /) p ossibly unb ounde d/) has a\npr op erty P with pr ob ability at le ast /1 /? z\nn\nfor some c onstant z /< /1 /, then a\nr andom gr aph with the same de gr e e se quenc e a/.s/. has P /.",
+      "canonical_statement": "Lemma /1 If a r andom c on/\fgur ation with a given de gr e e se quenc e D\nme eting the c onditions of The or em /1 /(with Q /( D /) p ossibly unb ounde d/) has a\npr op erty P with pr ob ability at le ast /1 /? z\nn\nfor some c onstant z /< /1 /, then a\nr andom gr aph with the same de gr e e se quenc e a/.s/. has P /.",
+      "mathematical_statement": "Lemma /1 If a r andom c on/\fgur ation with a given de gr e e se quenc e D\nme eting the c onditions of The or em /1 /(with Q /( D /) p ossibly unb ounde d/) has a\npr op erty P with pr ob ability at le ast /1 /? z\nn\nfor some c onstant z /< /1 /, then a\nr andom gr aph with the same de gr e e se quenc e a/.s/. has P /.",
+      "dependencies": [
+        "n0038",
+        "n0039"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "给定满足定理1条件的度数序列；配置模型的性质概率下界为 \\(1-z^n\\)，其中 \\(z<1\\)。\n原文沿用的对象：n0029",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 28,
+          "end_line": 42,
+          "start_offset": 891,
+          "end_offset": 1467,
+          "text": "Also/, an y simple graph G can b e represen ted b y\nQ\nv /2 V /( G /)\ndeg/( v /)/! con/\fg/-\nurations/, whic h is clearly equal for all graphs on the same degree sequence\nand the same n um b er of v ertices/.\nThis giv es us the follo wing v ery useful lemmas/:\nLemma /1 If a r andom c on/\fgur ation with a given de gr e e se quenc e D\nme eting the c onditions of The or em /1 /(with Q /( D /) p ossibly unb ounde d/) has a\npr op erty P with pr ob ability at le ast /1 /? z\nn\nfor some c onstant z /< /1 /, then a\nr andom gr aph with the same de gr e e se quenc e a/.s/. has P /.\n"
+        },
+        {
+          "page": 7,
+          "role": "context",
+          "start_line": 13,
+          "end_line": 34,
+          "start_offset": 464,
+          "end_offset": 1098,
+          "text": "Using the main result in /[/1/7/] it follo ws that the underlying m ultigraph\nof a random con/\fguration on a degree sequence meeting the conditions of\nTheorem /1 is simple with probabilit y tending to e\n/? /\u0015 /( D /)\n/, for some\n/\u0015 /( D /) /< O /( n\n/1 /= /2 /? /\u000f\n/)/. The condition d\ni\n/( n /) /= /0 for all i /> n\n/1 /= /4 /? /\u000f\nis needed to\napply this result/. If Q /( D /) is /\fnite then /\u0015 /( D /) tends to a constan t/.\nAlso/, an y simple graph G can b e represen ted b y\nQ\nv /2 V /( G /)\ndeg/( v /)/! con/\fg/-\nurations/, whic h is clearly equal for all graphs on the same degree sequence\nand the same n um b er of v ertices/.\n"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 36,
+          "end_line": 42,
+          "start_offset": 1150,
+          "end_offset": 1467,
+          "text": "Lemma /1 If a r andom c on/\fgur ation with a given de gr e e se quenc e D\nme eting the c onditions of The or em /1 /(with Q /( D /) p ossibly unb ounde d/) has a\npr op erty P with pr ob ability at le ast /1 /? z\nn\nfor some c onstant z /< /1 /, then a\nr andom gr aph with the same de gr e e se quenc e a/.s/. has P /.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0029",
+          "quote": "Using the main result in /[/1/7/] it follo ws that the underlying m ultigraph\nof a random con/\nguration on a degree sequence meeting the conditions of\nTheorem /1 is simple with probabilit y tending to e\n/? /\u0015 /( D /)\n/, for some\n/\u0015 /( D /) /< O /( n\n/1 /= /2 /? /\u000f\n/)/. The condition d\ni\n/( n /) /= /0 for all i /> n\n/1 /= /4 /? /\u000f\nis needed to\napply this result/. If Q /( D /) is /\nnite then /\u0015 /( D /) tends to a constan t/.\nAlso/, an y simple graph G can b e represen ted b y\nQ\nv /2 V /( G /)\ndeg/( v /)/! con/\ng/-\nurations/, whic h is clearly equal for all graphs on the same degree sequence\nand the same n um b er of v ertices/.",
+          "evidence": {
+            "page": 7,
+            "start_line": 13,
+            "end_line": 34
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0003",
+      "label": "配置模型性质转移",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Lemma /2 If a r andom c on/\fgur ation with a given de gr e e se quenc e D\nme eting the c onditions of The or em /1 a/.s/. has a pr op erty P /, and if Q /( D /) /< /1 /,\nthen a r andom gr aph with the same de gr e e se quenc e a/.s/. has P /.\n",
+      "source_page": 7,
+      "source_statement": "Lemma /2 If a r andom c on/\fgur ation with a given de gr e e se quenc e D\nme eting the c onditions of The or em /1 a/.s/. has a pr op erty P /, and if Q /( D /) /< /1 /,\nthen a r andom gr aph with the same de gr e e se quenc e a/.s/. has P /.",
+      "canonical_statement": "Lemma /2 If a r andom c on/\fgur ation with a given de gr e e se quenc e D\nme eting the c onditions of The or em /1 a/.s/. has a pr op erty P /, and if Q /( D /) /< /1 /,\nthen a r andom gr aph with the same de gr e e se quenc e a/.s/. has P /.",
+      "mathematical_statement": "Lemma /2 If a r andom c on/\fgur ation with a given de gr e e se quenc e D\nme eting the c onditions of The or em /1 a/.s/. has a pr op erty P /, and if Q /( D /) /< /1 /,\nthen a r andom gr aph with the same de gr e e se quenc e a/.s/. has P /.",
+      "dependencies": [
+        "n0038",
+        "n0039"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "D 满足定理1条件；Q(D)<1；P 是配置模型与同度序列随机图均可表达的图性质。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 13,
+          "end_line": 34,
+          "start_offset": 464,
+          "end_offset": 1098,
+          "text": "Using the main result in /[/1/7/] it follo ws that the underlying m ultigraph\nof a random con/\fguration on a degree sequence meeting the conditions of\nTheorem /1 is simple with probabilit y tending to e\n/? /\u0015 /( D /)\n/, for some\n/\u0015 /( D /) /< O /( n\n/1 /= /2 /? /\u000f\n/)/. The condition d\ni\n/( n /) /= /0 for all i /> n\n/1 /= /4 /? /\u000f\nis needed to\napply this result/. If Q /( D /) is /\fnite then /\u0015 /( D /) tends to a constan t/.\nAlso/, an y simple graph G can b e represen ted b y\nQ\nv /2 V /( G /)\ndeg/( v /)/! con/\fg/-\nurations/, whic h is clearly equal for all graphs on the same degree sequence\nand the same n um b er of v ertices/.\n"
+        },
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 43,
+          "end_line": 46,
+          "start_offset": 1467,
+          "end_offset": 1710,
+          "text": "Lemma /2 If a r andom c on/\fgur ation with a given de gr e e se quenc e D\nme eting the c onditions of The or em /1 a/.s/. has a pr op erty P /, and if Q /( D /) /< /1 /,\nthen a r andom gr aph with the same de gr e e se quenc e a/.s/. has P /.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0006",
+      "label": "负漂移下分量大小上界",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Lemma /3 L et F b e a r andom c on/\fgur ation with n vertic es and de gr e e\nse quenc e D\nn\nme eting the c onditions of The or em /1/. If Q /( D /) /< /0 and if for\nsome function /0 /\u0014 /! /( n /) /\u0014 n\n/1\n/8\n/? /\u000f\nF has no vertic es of de gr e e gr e ater than\n/! /( n /) /, then F a/.s/. has no c omp onents with mor e than /\u000b /= d R/! /( n /)\n/2\nlog n e\nvertic es/.\n",
+      "source_page": 10,
+      "source_statement": "Lemma /3 L et F b e a r andom c on/\fgur ation with n vertic es and de gr e e\nse quenc e D\nn\nme eting the c onditions of The or em /1/. If Q /( D /) /< /0 and if for\nsome function /0 /\u0014 /! /( n /) /\u0014 n\n/1\n/8\n/? /\u000f\nF has no vertic es of de gr e e gr e ater than\n/! /( n /) /, then F a/.s/. has no c omp onents with mor e than /\u000b /= d R/! /( n /)\n/2\nlog n e\nvertic es/.",
+      "canonical_statement": "Lemma /3 L et F b e a r andom c on/\fgur ation with n vertic es and de gr e e\nse quenc e D\nn\nme eting the c onditions of The or em /1/. If Q /( D /) /< /0 and if for\nsome function /0 /\u0014 /! /( n /) /\u0014 n\n/1\n/8\n/? /\u000f\nF has no vertic es of de gr e e gr e ater than\n/! /( n /) /, then F a/.s/. has no c omp onents with mor e than /\u000b /= d R/! /( n /)\n/2\nlog n e\nvertic es/.",
+      "mathematical_statement": "Lemma /3 L et F b e a r andom c on/\fgur ation with n vertic es and de gr e e\nse quenc e D\nn\nme eting the c onditions of The or em /1/. If Q /( D /) /< /0 and if for\nsome function /0 /\u0014 /! /( n /) /\u0014 n\n/1\n/8\n/? /\u000f\nF has no vertic es of de gr e e gr e ater than\n/! /( n /) /, then F a/.s/. has no c omp onents with mor e than /\u000b /= d R/! /( n /)\n/2\nlog n e\nvertic es/.",
+      "dependencies": [
+        "n0007",
+        "n0027",
+        "n0031",
+        "n0030",
+        "n0029",
+        "n0032",
+        "n0028"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "F为有n个顶点、度序列D的随机配置；D满足定理1条件，Q(D)<0，且存在规定范围内的函数控制最大度。",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 57,
+          "end_line": 110,
+          "start_offset": 788,
+          "end_offset": 2183,
+          "text": "In order to pro v e Lemma /3/, w e will analyze the Mark o v pro cess describ ed\nin Section /1/.\nRecall that X\ni\nis the n um b er of op en v ertex/-copies after i pairs of our\ncon/\fguration ha v e b een exp osed/. Similarly /, w e let Y\ni\nb e the n um b er of\nbac k edges formed/, and C\ni\nb e the n um b er of comp onen ts that ha v e b een at\nleast partially exp osed during the /\frst i steps/. W e also de/\fne W\ni\nto b e the\nsum of deg/( v /) /? /2 o v er all v ertices v completely or partially exp osed during\nthe /\frst i steps/. W e note that W\ni\n/= X\ni\n/+ /2 Y\ni\n/? /2 C\ni\n/.\nNo w W\ni\n/\\stalls/\" whenev er a bac k edge is formed/, and only c hanges when/-\nev er a new v ertex is completely or partially exp osed/. F or this reason/, it is\neasier to analyze W\ni\nwhen it is indexed not b y the n um b er of pairs exp osed/,\nbut b y the n um b er of new v ertices exp osed/. Th us w e in tro duce another v ari/-\nable whic h do es exactly this/. W e let Z\nj\nb e the sum of deg/( v /) /? /2 o v er the\n/\frst j new v ertices /(partially or completely/) exp osed/.\nThe reason that w e are in tro ducing Z\nj\nis that it has the same initial\nexp ected increase as X\ni\n/, but b eha v es m uc h more nicely /. In particular/, it\nisn/'t a/\u000bected b y the /\frst and second complications discussed at the end of\nSection /1/. Sp eci/\fcally /, if after the /\frst j v ertices ha v e b een completely or\n/1/1"
+        },
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 33,
+          "end_line": 177,
+          "start_offset": 443,
+          "end_offset": 2418,
+          "text": "Lemma /4 Supp ose that F is as describ e d in L emma /3/. Given any vertex\nv in F /, the pr ob ability that v lies on a c omp onent of size at le ast /\u000b is less\nthan n\n/? /2\n/.\nPro of/:\nHere w e will insist that v is the /\frst v ertex c hosen in Step /2/(a/)/. Therefore\nthe probabilit y that v lies on a comp onen t that large is at most the probabilit y\nthat X\ni\n/> /0 for all /1 /\u0014 i /\u0014 /\u000b /. Th us/, w e will consider the probabilit y of the\nlatter/.\nNote that for an y i /, if C\ni\n/= /1 then W\ni\n/= X\ni\n/+ /2 Y\ni\n/? /2 /\u0015 X\ni\n/? /2/. In fact/, w e\ncan also get Z\ni\n/\u0015 X\ni\n/? /2/. This is b ecause at eac h iteration w e either ha v e a\nbac k edge or exp ose a new v ertex/. Th us in iteration i /, w e ha v e exp osed i /? Y\ni\nnew v ertices/, therefore W\ni\n/= Z\ni /? Y\ni\n/. No w Z\ni\ndecreases b y at most one at eac h\nstep/; therefore Z\ni\n/\u0015 Z\ni /? Y\ni\n/? Y\ni\n/\u0015 W\ni\n/? Y\ni\n/\u0015 X\ni\n/+ Y\ni\n/? /2 /\u0015 X\ni\n/? /2/.\nNo w if X\ni\n/> /0 for all /1 /\u0014 i /\u0014 /\u000b /, then C\n/\u000b\n/= /1/. Therefore/, the probabilit y\nthat X\ni\n/> /0 for all /1 /\u0014 i /\u0014 /\u000b is at most the probabilit y that Z\n/\u000b\n/> /? /2/. W e\nwill concen trate on this probabilit y /, as Z\ni\nb eha v es m uc h more predictably\nthan X\ni\n/.\nInitially the exp ected increase in Z\nj\nis\nP\ni /\u0015 /1\ni /( i /? /2/) d\ni\n/( n /) /=\nP\ni /\u0015 /1\nid\ni\n/( n /) /=\n/? /\u0017 /+ o /(/1/)/. W e claim that for j /\u0014 /\u000b /, the exp ected increase in Z\nj\nis less than\n/?\n/\u0017\n/2\n/.\nThis is true b ecause the exp ected increase of Z\nj\nw ould b e highest if the\n/\frst j v ertex/-copies c hosen w ere all copies of v ertices of degree /1/. If this w ere\nthe case then the exp ected increase in Z\nj\nw ould b e/:\n/? /( d\n/1\n/( n /) /? j /) /+\nP\ni /\u0015 /2\ni /( i /? /2/) d\ni\n/( n /)\n/( d\n/1\n/( n /) /? j /) /+\nP\ni /\u0015 /2\nid\ni\n/( n /)\n/+ o /(/1/) /= /? /\u0017 /+ o /(/1/)\n/\u0014 /?\n/\u0017\n/2\nfor su/\u000ecien tly large n /, as j /= o /( n /) and id\ni\n/( n /) /! /\u0015\ni\nuniformly /.\nTherefore/, the exp ected v alue of Z\n/\u000b\nis less than /?\n/\u0017\n/2\n/\u000b /+ deg /( v /) /< /?\n/\u0017\n/3\n/\u000b /.\n"
+        },
+        {
+          "page": 13,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 144,
+          "start_offset": 0,
+          "end_offset": 1994,
+          "text": "W e will use the corollary of Azuma/'s Inequalit y to sho w that Z\n/\u000b\nis a/.s/.\nv ery close to its exp ected v alue/.\n/\u0006\ni\nwill indicate the c hoice of the i th new v ertex exp osed/, i /= /1 /; /: /: /: /; /\u000b /,\nand f /(/\u0006/) /= Z\n/\u000b\n/. W e need to b ound\nj E /( f /(/\u0006/) j /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /\u0006\ni /+/1\n/) /? E /( f /(/\u0006/) j /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /\u0006\ni\n/) j /:\nSupp ose that w e are c ho osing the /( i /+ /1/)st v ertex to b e partially exp osed/.\nLet /\n b e the set of unexp osed v ertices at this p oin t/. The size of /\n is n /? i /.\nF or eac h x /2 /\n/, de/\fne E\ni /+/1\n/( x /) to b e E /( Z\n/\u000b\nj /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /; /\u0006\ni /+/1\n/) where /\u0006\ni /+/1\nis the ev en t that x is the /( i /+ /1/)st new v ertex exp osed/.\nConsider an y t w o v ertices u/; v /2 /\n/. W e will b ound j E\ni /+/1\n/( u /) /? E\ni /+/1\n/( v /) j /.\nConsider the order that the v ertices in /\n /? f u/; v g are exp osed/. Note that\nthe distribution of this order is una/\u000bected b y the p ositions of u/; v /.\nLet S b e the set of the /\frst /\u000b /? /2 v ertices under this order/, and let w b e the\nnext v ertex/. No w/, Z\n/\u000b\n/= Z\nj /? /1\n/+ /(\nP\nx /2 S\ndeg /( x /) /? /2/) /+ deg /( y\n/1\n/) /? /2 /+ deg /( y\n/2\n/) /? /2/,\nwhere y\n/1\nis the j th v ertex exp osed /(either u or v /) and y\n/2\nis either u/; v /; or\nw /. Therefore/, the most that c ho osing b et w een u/; v can a/\u000bect the conditional\nexp ected v alue of Z\n/\u000b\nis t wice the maxim um degree/, i/.e/. j E\ni /+/1\n/( u /) /? E\ni /+/1\n/( v /) j /\u0014\n/2 /! /( n /)/.\nSince/,\nE /( f /(/\u0006/) j /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /\u0006\ni\n/) /=\nX\nx /2 /\nPr f x is c hosen g /\u0002 E\ni /+/1\n/( x /) /;\nw e ha v e that\nj E /( f /(/\u0006/) j /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /\u0006\ni /+/1\n/) /? E /( f /(/\u0006/) j /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /\u0006\ni\n/) j/\u0014 /2 /! /( n /) /:\nTherefore b y the corollary of Azuma/'s Inequalit y /, the probabilit y that\nZ\n/\u000b\n/> /0 is at most/:\n/2 exp\n/ \n/?\n/(\n/\u0017\n/3\nR/! /( n /)\n/2\nlog n /)\n/2\n/2\nP\n/(/2 /! /( n /)/)\n/2\n/!\n/= /2 n\n/?\n/\u0017\n/2\n/7/2\nR\n/< n\n/? /2\n/:\n"
+        },
+        {
+          "page": 13,
+          "role": "proof",
+          "start_line": 146,
+          "end_line": 147,
+          "start_offset": 1997,
+          "end_offset": 2061,
+          "text": "And no w Lemma /3 follo ws quite easily/:\nPro of of Lemm a /3/:\n"
+        },
+        {
+          "page": 14,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 3,
+          "start_offset": 0,
+          "end_offset": 145,
+          "text": "By Lemma /4/, the exp ected n um b er of v ertices whic h lie on comp onen ts\nof size at least /\u000b is o /(/1/)/. Therefore a/.s/. none exist/. /2\n"
+        },
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 43,
+          "end_line": 57,
+          "start_offset": 1515,
+          "end_offset": 1882,
+          "text": "Lemma /3 L et F b e a r andom c on/\fgur ation with n vertic es and de gr e e\nse quenc e D\nn\nme eting the c onditions of The or em /1/. If Q /( D /) /< /0 and if for\nsome function /0 /\u0014 /! /( n /) /\u0014 n\n/1\n/8\n/? /\u000f\nF has no vertic es of de gr e e gr e ater than\n/! /( n /) /, then F a/.s/. has no c omp onents with mor e than /\u000b /= d R/! /( n /)\n/2\nlog n e\nvertic es/.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0007",
+      "label": "指定顶点落在大分量上的概率界",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Lemma /4 Supp ose that F is as describ e d in L emma /3/. Given any vertex\nv in F /, the pr ob ability that v lies on a c omp onent of size at le ast /\u000b is less\nthan n\n/? /2\n/.\n",
+      "source_page": 12,
+      "source_statement": "Lemma /4 Supp ose that F is as describ e d in L emma /3/. Given any vertex\nv in F /, the pr ob ability that v lies on a c omp onent of size at le ast /\u000b is less\nthan n\n/? /2\n/.",
+      "canonical_statement": "Lemma /4 Supp ose that F is as describ e d in L emma /3/. Given any vertex\nv in F /, the pr ob ability that v lies on a c omp onent of size at le ast /\u000b is less\nthan n\n/? /2\n/.",
+      "mathematical_statement": "Lemma /4 Supp ose that F is as describ e d in L emma /3/. Given any vertex\nv in F /, the pr ob ability that v lies on a c omp onent of size at le ast /\u000b is less\nthan n\n/? /2\n/.",
+      "dependencies": [
+        "n0027",
+        "n0028",
+        "n0029",
+        "n0030",
+        "n0031",
+        "n0032",
+        "n0023"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用引理3的随机配置模型、度数序列、负阈值条件及最大度上界；\\(X_i,Y_i,C_i,W_i,Z_i\\) 是配置暴露过程中的量。",
+      "source_spans": [
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 39,
+          "end_line": 177,
+          "start_offset": 620,
+          "end_offset": 2418,
+          "text": "Pro of/:\nHere w e will insist that v is the /\frst v ertex c hosen in Step /2/(a/)/. Therefore\nthe probabilit y that v lies on a comp onen t that large is at most the probabilit y\nthat X\ni\n/> /0 for all /1 /\u0014 i /\u0014 /\u000b /. Th us/, w e will consider the probabilit y of the\nlatter/.\nNote that for an y i /, if C\ni\n/= /1 then W\ni\n/= X\ni\n/+ /2 Y\ni\n/? /2 /\u0015 X\ni\n/? /2/. In fact/, w e\ncan also get Z\ni\n/\u0015 X\ni\n/? /2/. This is b ecause at eac h iteration w e either ha v e a\nbac k edge or exp ose a new v ertex/. Th us in iteration i /, w e ha v e exp osed i /? Y\ni\nnew v ertices/, therefore W\ni\n/= Z\ni /? Y\ni\n/. No w Z\ni\ndecreases b y at most one at eac h\nstep/; therefore Z\ni\n/\u0015 Z\ni /? Y\ni\n/? Y\ni\n/\u0015 W\ni\n/? Y\ni\n/\u0015 X\ni\n/+ Y\ni\n/? /2 /\u0015 X\ni\n/? /2/.\nNo w if X\ni\n/> /0 for all /1 /\u0014 i /\u0014 /\u000b /, then C\n/\u000b\n/= /1/. Therefore/, the probabilit y\nthat X\ni\n/> /0 for all /1 /\u0014 i /\u0014 /\u000b is at most the probabilit y that Z\n/\u000b\n/> /? /2/. W e\nwill concen trate on this probabilit y /, as Z\ni\nb eha v es m uc h more predictably\nthan X\ni\n/.\nInitially the exp ected increase in Z\nj\nis\nP\ni /\u0015 /1\ni /( i /? /2/) d\ni\n/( n /) /=\nP\ni /\u0015 /1\nid\ni\n/( n /) /=\n/? /\u0017 /+ o /(/1/)/. W e claim that for j /\u0014 /\u000b /, the exp ected increase in Z\nj\nis less than\n/?\n/\u0017\n/2\n/.\nThis is true b ecause the exp ected increase of Z\nj\nw ould b e highest if the\n/\frst j v ertex/-copies c hosen w ere all copies of v ertices of degree /1/. If this w ere\nthe case then the exp ected increase in Z\nj\nw ould b e/:\n/? /( d\n/1\n/( n /) /? j /) /+\nP\ni /\u0015 /2\ni /( i /? /2/) d\ni\n/( n /)\n/( d\n/1\n/( n /) /? j /) /+\nP\ni /\u0015 /2\nid\ni\n/( n /)\n/+ o /(/1/) /= /? /\u0017 /+ o /(/1/)\n/\u0014 /?\n/\u0017\n/2\nfor su/\u000ecien tly large n /, as j /= o /( n /) and id\ni\n/( n /) /! /\u0015\ni\nuniformly /.\nTherefore/, the exp ected v alue of Z\n/\u000b\nis less than /?\n/\u0017\n/2\n/\u000b /+ deg /( v /) /< /?\n/\u0017\n/3\n/\u000b /.\n"
+        },
+        {
+          "page": 13,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 146,
+          "start_offset": 0,
+          "end_offset": 2039,
+          "text": "W e will use the corollary of Azuma/'s Inequalit y to sho w that Z\n/\u000b\nis a/.s/.\nv ery close to its exp ected v alue/.\n/\u0006\ni\nwill indicate the c hoice of the i th new v ertex exp osed/, i /= /1 /; /: /: /: /; /\u000b /,\nand f /(/\u0006/) /= Z\n/\u000b\n/. W e need to b ound\nj E /( f /(/\u0006/) j /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /\u0006\ni /+/1\n/) /? E /( f /(/\u0006/) j /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /\u0006\ni\n/) j /:\nSupp ose that w e are c ho osing the /( i /+ /1/)st v ertex to b e partially exp osed/.\nLet /\n b e the set of unexp osed v ertices at this p oin t/. The size of /\n is n /? i /.\nF or eac h x /2 /\n/, de/\fne E\ni /+/1\n/( x /) to b e E /( Z\n/\u000b\nj /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /; /\u0006\ni /+/1\n/) where /\u0006\ni /+/1\nis the ev en t that x is the /( i /+ /1/)st new v ertex exp osed/.\nConsider an y t w o v ertices u/; v /2 /\n/. W e will b ound j E\ni /+/1\n/( u /) /? E\ni /+/1\n/( v /) j /.\nConsider the order that the v ertices in /\n /? f u/; v g are exp osed/. Note that\nthe distribution of this order is una/\u000bected b y the p ositions of u/; v /.\nLet S b e the set of the /\frst /\u000b /? /2 v ertices under this order/, and let w b e the\nnext v ertex/. No w/, Z\n/\u000b\n/= Z\nj /? /1\n/+ /(\nP\nx /2 S\ndeg /( x /) /? /2/) /+ deg /( y\n/1\n/) /? /2 /+ deg /( y\n/2\n/) /? /2/,\nwhere y\n/1\nis the j th v ertex exp osed /(either u or v /) and y\n/2\nis either u/; v /; or\nw /. Therefore/, the most that c ho osing b et w een u/; v can a/\u000bect the conditional\nexp ected v alue of Z\n/\u000b\nis t wice the maxim um degree/, i/.e/. j E\ni /+/1\n/( u /) /? E\ni /+/1\n/( v /) j /\u0014\n/2 /! /( n /)/.\nSince/,\nE /( f /(/\u0006/) j /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /\u0006\ni\n/) /=\nX\nx /2 /\nPr f x is c hosen g /\u0002 E\ni /+/1\n/( x /) /;\nw e ha v e that\nj E /( f /(/\u0006/) j /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /\u0006\ni /+/1\n/) /? E /( f /(/\u0006/) j /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /\u0006\ni\n/) j/\u0014 /2 /! /( n /) /:\nTherefore b y the corollary of Azuma/'s Inequalit y /, the probabilit y that\nZ\n/\u000b\n/> /0 is at most/:\n/2 exp\n/ \n/?\n/(\n/\u0017\n/3\nR/! /( n /)\n/2\nlog n /)\n/2\n/2\nP\n/(/2 /! /( n /)/)\n/2\n/!\n/= /2 n\n/?\n/\u0017\n/2\n/7/2\nR\n/< n\n/? /2\n/:\n/2\nAnd no w Lemma /3 follo ws quite easily/:\n"
+        },
+        {
+          "page": 12,
+          "role": "statement",
+          "start_line": 33,
+          "end_line": 38,
+          "start_offset": 443,
+          "end_offset": 620,
+          "text": "Lemma /4 Supp ose that F is as describ e d in L emma /3/. Given any vertex\nv in F /, the pr ob ability that v lies on a c omp onent of size at le ast /\u000b is less\nthan n\n/? /2\n/.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0008",
+      "label": "负漂移时开放副本数全程受限",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "引理3条件下的随机配置",
+      "source_text": "W e also get the follo wing Corollary/:\nCorollary /3 Under the same c onditions as L emma /3/, a/.s/. X\ni\n/< /2 /\u000b\nthr oughout the exp osur e of our c on/\fgur ation/.\nPro of/:\nBecause X\ni\ndrops b y at most /2 at eac h step/, if it ev er got that high/, it\nw ould not b e able to reac h /0 within R/! /( n /)\n/2\nlog n steps/. /2\n",
+      "source_page": 14,
+      "source_statement": "W e also get the follo wing Corollary/:\nCorollary /3 Under the same c onditions as L emma /3/, a/.s/. X\ni\n/< /2 /\u000b\nthr oughout the exp osur e of our c on/\fgur ation/.\nPro of/:\nBecause X\ni\ndrops b y at most /2 at eac h step/, if it ev er got that high/, it\nw ould not b e able to reac h /0 within R/! /( n /)\n/2\nlog n steps/. /2",
+      "canonical_statement": "W e also get the follo wing Corollary/:\nCorollary /3 Under the same c onditions as L emma /3/, a/.s/. X\ni\n/< /2 /\u000b\nthr oughout the exp osur e of our c on/\fgur ation/.\nPro of/:\nBecause X\ni\ndrops b y at most /2 at eac h step/, if it ev er got that high/, it\nw ould not b e able to reac h /0 within R/! /( n /)\n/2\nlog n steps/. /2",
+      "mathematical_statement": "W e also get the follo wing Corollary/:\nCorollary /3 Under the same c onditions as L emma /3/, a/.s/. X\ni\n/< /2 /\u000b\nthr oughout the exp osur e of our c on/\fgur ation/.\nPro of/:\nBecause X\ni\ndrops b y at most /2 at eac h step/, if it ev er got that high/, it\nw ould not b e able to reac h /0 within R/! /( n /)\n/2\nlog n steps/. /2",
+      "dependencies": [
+        "n0006"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "随机配置满足引理3的条件，使用该引理中的暴露过程及参数 \\(\\ell,R\\)。",
+      "source_spans": [
+        {
+          "page": 14,
+          "role": "proof",
+          "start_line": 11,
+          "end_line": 17,
+          "start_offset": 312,
+          "end_offset": 473,
+          "text": "Pro of/:\nBecause X\ni\ndrops b y at most /2 at eac h step/, if it ev er got that high/, it\nw ould not b e able to reac h /0 within R/! /( n /)\n/2\nlog n steps/. /2\n"
+        },
+        {
+          "page": 14,
+          "role": "statement",
+          "start_line": 4,
+          "end_line": 17,
+          "start_offset": 145,
+          "end_offset": 473,
+          "text": "W e also get the follo wing Corollary/:\nCorollary /3 Under the same c onditions as L emma /3/, a/.s/. X\ni\n/< /2 /\u000b\nthr oughout the exp osur e of our c on/\fgur ation/.\nPro of/:\nBecause X\ni\ndrops b y at most /2 at eac h step/, if it ev er got that high/, it\nw ould not b e able to reac h /0 within R/! /( n /)\n/2\nlog n steps/. /2\n"
+        }
+      ]
+    },
+    {
+      "id": "n0009",
+      "label": "小分量无多圈",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Lemma /5 L et F b e a r andom c on/\fgur ation me eting the same c onditions\nas in L emma /3/. F a/.s/. has no c omp onent with at le ast /2 cycles/.\n",
+      "source_page": 14,
+      "source_statement": "Lemma /5 L et F b e a r andom c on/\fgur ation me eting the same c onditions\nas in L emma /3/. F a/.s/. has no c omp onent with at le ast /2 cycles/.",
+      "canonical_statement": "Lemma /5 L et F b e a r andom c on/\fgur ation me eting the same c onditions\nas in L emma /3/. F a/.s/. has no c omp onent with at le ast /2 cycles/.",
+      "mathematical_statement": "Lemma /5 L et F b e a r andom c on/\fgur ation me eting the same c onditions\nas in L emma /3/. F a/.s/. has no c omp onent with at le ast /2 cycles/.",
+      "dependencies": [
+        "n0006",
+        "n0025"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "F满足引理3所要求的同一组条件；暴露过程中的开放副本数记为X_i。",
+      "source_spans": [
+        {
+          "page": 14,
+          "role": "proof",
+          "start_line": 23,
+          "end_line": 70,
+          "start_offset": 760,
+          "end_offset": 1568,
+          "text": "Pro of/:\nCho ose an y v ertex v /. Let E\nv\nb e the ev en t that v lies on a comp onen t of\nsize at most /\u000b with more than one cycle/, and that throughout the exp osure\nof this comp onen t/, X\ni\n/< /2 /\u000b /.\nW e will insist that v is the /\frst v ertex examined under Step /2/(a/)/. If the\nsize of the /\frst comp onen t is at most /\u000b then the second bac k edge m ust b e\nc hosen within at most /\u000b /+ /2 steps/. Therefore the probabilit y that E holds is\nless than\n/ \n/\u000b /+ /2\n/2\n/!\n/\u0012\n/2 /\u000b\nM /? /2 /\u000b /? /3\n/\u0013\n/2\n/= o\n/\u0010\nn\n/? /1\n/\u0011\nas /! /( n /) /< n\n/1\n/8\n/? /\u000f\n/.\nTherefore the exp ected n um b er of v ertices for whic h E\nv\nholds is o /(/1/) and\nso the probabilit y that E\nv\nholds for an y v is o /(/1/)/.\nTherefore b y Lemma /3 and Corollary /3 a/.s/. no comp onen ts of F ha v e\nmore than one cycle/. /2\n"
+        },
+        {
+          "page": 14,
+          "role": "statement",
+          "start_line": 20,
+          "end_line": 22,
+          "start_offset": 611,
+          "end_offset": 760,
+          "text": "Lemma /5 L et F b e a r andom c on/\fgur ation me eting the same c onditions\nas in L emma /3/. F a/.s/. has no c omp onent with at le ast /2 cycles/.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0010",
+      "label": "负漂移下循环数对数界",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "引理3条件下的随机配置",
+      "source_text": "Lemma /6 L et F b e a r andom c on/\fgur ation me eting the same c onditions\nas in L emma /3/. F a/.s/. has less than /2 /\u000b log n cycles/.\n",
+      "source_page": 14,
+      "source_statement": "Lemma /6 L et F b e a r andom c on/\fgur ation me eting the same c onditions\nas in L emma /3/. F a/.s/. has less than /2 /\u000b log n cycles/.",
+      "canonical_statement": "Lemma /6 L et F b e a r andom c on/\fgur ation me eting the same c onditions\nas in L emma /3/. F a/.s/. has less than /2 /\u000b log n cycles/.",
+      "mathematical_statement": "Lemma /6 L et F b e a r andom c on/\fgur ation me eting the same c onditions\nas in L emma /3/. F a/.s/. has less than /2 /\u000b log n cycles/.",
+      "dependencies": [
+        "n0009",
+        "n0008"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "随机配置 \\(F\\) 满足引理3的条件；结论针对配置暴露过程及其最终图。",
+      "source_spans": [
+        {
+          "page": 14,
+          "role": "proof",
+          "start_line": 77,
+          "end_line": 82,
+          "start_offset": 1844,
+          "end_offset": 2149,
+          "text": "Pro of/:\nW e will sho w that a/.s/. throughout the exp osure of F /, at most /2 /\u000b log n\nbac k/-edges are formed/. The rest will then follo w/, since b y Lemma /5/, a/.s/. no\ncomp onen t con tains more than one cycle/, and so a/.s/. the n unm b er of cycles\nin F is exactly the n um b er of bac k edges/.\n"
+        },
+        {
+          "page": 15,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 85,
+          "start_offset": 0,
+          "end_offset": 1798,
+          "text": "First w e m ust de/\fne a set B\ni\nof unmatc hed v ertex/-copies/:\nF or eac h i /, if there are more than /2 /\u000b op en v ertex/-copies at the i th itera/-\ntion/, then let B\ni\nconsist of an y /2 /\u000b of them/. Otherwise/, let B\ni\nconsist of the\nop en v ertex/-copies and enough arbitrarily c hosen mem b ers of L to bring the\nsize of B\ni\nup to /\u000b /. Of course if L is to o small to do this/, then w e will just\nadd all of L to B\ni\n/. Let T\ni\nb e the ev en t that a mem b er of B\ni\nis c hosen in step\ni /.\nClearly the n um b er of bac k edges formed is at most the n um b er of suc/-\ncessful T\ni\n/'s/, plus the n um b er of bac k edges formed at times when X\ni\n/> /2 /\u000b /.\nNo w b y Corollary /3/, w e kno w that there are a/.s/. none of the latter t yp e of\nbac k edges/, so w e will concen trate on the n um b er of the former t yp e/.\nNo w the n um b er of v ertex/-copies to c ho ose from is\nP\nj /\u0015 /1\nj d\nj\n/( n /) /? /2 i /+\n/1 /= M /? /2 i /+ /1/. Therefore the probabilit y of T\ni\nholding is\n/2 /\u000b\nM /? /2 i /+/1\n/, for\nM /? /2 i /+ /1 /\u0015 /2 /\u000b and /1 otherwise/.\nTherefore the exp ected v alue of T /, the n um b er of successful T\ni\n/'s is/:\nE /( T /) /= /2 /\u000b /+\n/( M /? /2 /\u000b /) /= /2\nX\ni /=/1\n/2 /\u000b\nM /? /2 i /+ /1\n/= /\u000b log /( M /)/(/1 /+ o /(/1/)/)\nNo w w e will use a second momen t argumen t to sho w that T is a/.s/. not\nm uc h bigger than E /( T /)/.\nE /( T\n/2\n/) /=\nX\ni /6/= j\n/\u000b\n/2\n/( M /? /2 i /+ /1/)/( M /? /2 j /+ /1/)\n/+ E /( T /)\n/= /( E /( T /)\n/2\n/+ E /( T /)/)/(/1 /+ o /(/1/)/)\nTherefore/, b y Cheb yshev/'s inequalit y /, the probabilit y that T /> /1 /: /5 /\u000b log /( M /)\nis at most /1 /= /(/4 E /( T /)/)/(/1 /+ o /(/1/)/) /= o /(/1/)/.\nTherefore/, a/.s/. the n um b er of bac k edges formed is less than /1 /: /5 /\u000b log /( M /) /<\n/2 /\u000b log n /, pro ving the result/. /2\n"
+        },
+        {
+          "page": 14,
+          "role": "statement",
+          "start_line": 73,
+          "end_line": 76,
+          "start_offset": 1706,
+          "end_offset": 1844,
+          "text": "Lemma /6 L et F b e a r andom c on/\fgur ation me eting the same c onditions\nas in L emma /3/. F a/.s/. has less than /2 /\u000b log n cycles/.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0011",
+      "label": "正漂移下存在巨型分量",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Lemma /7 L et F b e a r andom c on/\fgur ation with n vertic es and de gr e e\nse quenc e D\nn\nme eting the c onditions of The or em /1/. If Q /( D /) /> /0 then ther e\nexist c onstants /\u0010\n/1\n/; /\u0010\n/2\n/> /0 dep endent on D such that F a/.s/. has a c omp onent\nwith at le ast /\u0010\n/1\nn vertic es and /\u0010\n/2\nn cycles/. Mor e over/, the pr ob ability of the\nc onverse is at most z\nn\n/, for some /\fxe d /0 /< z /< /1 /.\n",
+      "source_page": 16,
+      "source_statement": "Lemma /7 L et F b e a r andom c on/\fgur ation with n vertic es and de gr e e\nse quenc e D\nn\nme eting the c onditions of The or em /1/. If Q /( D /) /> /0 then ther e\nexist c onstants /\u0010\n/1\n/; /\u0010\n/2\n/> /0 dep endent on D such that F a/.s/. has a c omp onent\nwith at le ast /\u0010\n/1\nn vertic es and /\u0010\n/2\nn cycles/. Mor e over/, the pr ob ability of the\nc onverse is at most z\nn\n/, for some /\fxe d /0 /< z /< /1 /.",
+      "canonical_statement": "Lemma /7 L et F b e a r andom c on/\fgur ation with n vertic es and de gr e e\nse quenc e D\nn\nme eting the c onditions of The or em /1/. If Q /( D /) /> /0 then ther e\nexist c onstants /\u0010\n/1\n/; /\u0010\n/2\n/> /0 dep endent on D such that F a/.s/. has a c omp onent\nwith at le ast /\u0010\n/1\nn vertic es and /\u0010\n/2\nn cycles/. Mor e over/, the pr ob ability of the\nc onverse is at most z\nn\n/, for some /\fxe d /0 /< z /< /1 /.",
+      "mathematical_statement": "Lemma /7 L et F b e a r andom c on/\fgur ation with n vertic es and de gr e e\nse quenc e D\nn\nme eting the c onditions of The or em /1/. If Q /( D /) /> /0 then ther e\nexist c onstants /\u0010\n/1\n/; /\u0010\n/2\n/> /0 dep endent on D such that F a/.s/. has a c omp onent\nwith at le ast /\u0010\n/1\nn vertic es and /\u0010\n/2\nn cycles/. Mor e over/, the pr ob ability of the\nc onverse is at most z\nn\n/, for some /\fxe d /0 /< z /< /1 /.",
+      "dependencies": [
+        "n0014",
+        "n0031"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "F为具有n个顶点、度序列D_n并满足定理1条件的随机配置；Q(D)>0。",
+      "source_spans": [
+        {
+          "page": 19,
+          "role": "proof",
+          "start_line": 62,
+          "end_line": 64,
+          "start_offset": 1361,
+          "end_offset": 1472,
+          "text": "And no w Lemma /7 follo ws quite easily/:\nPro of of Lemm a /7/:\nThis is clearly a corollary of Lemma /1/0/. /2\n"
+        },
+        {
+          "page": 16,
+          "role": "statement",
+          "start_line": 6,
+          "end_line": 24,
+          "start_offset": 272,
+          "end_offset": 682,
+          "text": "Lemma /7 L et F b e a r andom c on/\fgur ation with n vertic es and de gr e e\nse quenc e D\nn\nme eting the c onditions of The or em /1/. If Q /( D /) /> /0 then ther e\nexist c onstants /\u0010\n/1\n/; /\u0010\n/2\n/> /0 dep endent on D such that F a/.s/. has a c omp onent\nwith at le ast /\u0010\n/1\nn vertic es and /\u0010\n/2\nn cycles/. Mor e over/, the pr ob ability of the\nc onverse is at most z\nn\n/, for some /\fxe d /0 /< z /< /1 /.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0012",
+      "label": "正漂移时截断过程线性增长",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "引理7条件下的配置模型探索过程",
+      "source_text": "Lemma /8 Ther e exists /0 /< /\u000f /< /1 /; /0 /< /\u0001 /< min /(\n/1\n/4\n/;\nK\n/4\n/) such that for al l\n/0 /< /\u000e /< /\u0001 a/.s/. Z\nd /\u000e n e\n/> /\u000f/\u000e n /. Mor e over/, the pr ob ability of the c onverse is at\nmost /( z\n/1\n/)\nn\n/, for some /\fxe d /0 /< z\n/1\n/< /1 /.\n",
+      "source_page": 16,
+      "source_statement": "Lemma /8 Ther e exists /0 /< /\u000f /< /1 /; /0 /< /\u0001 /< min /(\n/1\n/4\n/;\nK\n/4\n/) such that for al l\n/0 /< /\u000e /< /\u0001 a/.s/. Z\nd /\u000e n e\n/> /\u000f/\u000e n /. Mor e over/, the pr ob ability of the c onverse is at\nmost /( z\n/1\n/)\nn\n/, for some /\fxe d /0 /< z\n/1\n/< /1 /.",
+      "canonical_statement": "Lemma /8 Ther e exists /0 /< /\u000f /< /1 /; /0 /< /\u0001 /< min /(\n/1\n/4\n/;\nK\n/4\n/) such that for al l\n/0 /< /\u000e /< /\u0001 a/.s/. Z\nd /\u000e n e\n/> /\u000f/\u000e n /. Mor e over/, the pr ob ability of the c onverse is at\nmost /( z\n/1\n/)\nn\n/, for some /\fxe d /0 /< z\n/1\n/< /1 /.",
+      "mathematical_statement": "Lemma /8 Ther e exists /0 /< /\u000f /< /1 /; /0 /< /\u0001 /< min /(\n/1\n/4\n/;\nK\n/4\n/) such that for al l\n/0 /< /\u000e /< /\u0001 a/.s/. Z\nd /\u000e n e\n/> /\u000f/\u000e n /. Mor e over/, the pr ob ability of the c onverse is at\nmost /( z\n/1\n/)\nn\n/, for some /\fxe d /0 /< z\n/1\n/< /1 /.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "假设引理7条件成立；Z_j为暴露过程中的开放副本计数，Z'_j为对高次数顶点作截断修正的随机游走。",
+      "source_spans": [
+        {
+          "page": 16,
+          "role": "proof",
+          "start_line": 50,
+          "end_line": 89,
+          "start_offset": 1204,
+          "end_offset": 2206,
+          "text": "Pro of/:\nF or simplici t y /, w e will assume that /\u000e n is an in teger/.\nInitially /, the probabilit y that a v ertex/-cop y of degree i is c hosen as a\npartner is p\ni\n/( n /) /= id\ni\n/( n /) /=\nP\nj /\u0015 /1\nj d\nj\n/( n /) /= i/\u0015\ni\n/=K /+ o /(/1/)/.\nUnlik e in Section /2/, w e ha v e to consider the b eha viour of our w alk after\n/\u0002/( n /) steps/. Th us w e ha v e to w orry ab out the third complication describ ed\nat the end of Section /2/, i/.e/. that fact that the ratios of unexp osed v ertices of\ndi/\u000beren t degrees are shifting/.\nIt turns out that this problem is m uc h less serious if w e can ignore v ertices\nof high degree/. So what w e will do is sho w that w e can /\fnd a v alue i\n/\u0003\n/, suc h\nthat if w e c hange Z\nj\nsligh tly b y sa ying that ev ery time a v ertex of degree\ni /> i\n/\u0003\nis c hosen/, w e subtract one from Z\nj\ninstead of adding i /? /2 to it/, then\nw e will still ha v e p ositiv e exp ected increase/.\nW e will then sho w that w e can /\fnd a sequence /\u001e\n/1\n/; /: /: /: /; /\u001e\n"
+        },
+        {
+          "page": 17,
+          "role": "proof",
+          "start_line": 18,
+          "end_line": 223,
+          "start_offset": 311,
+          "end_offset": 2054,
+          "text": "More formally /, what w e wish do is c ho ose a sequence /\u001e\n/1\n/: /: /: /; /\u001e\ni\n/\u0003\nsuc h that\n/1/.\nP\n/\u001e\ni\n/= /1/;\n/2/. /0 /< /\u001e\ni\n/< i/\u0015\ni\n/=K /, for /2 /\u0014 i /\u0014 i\n/\u0003\n/, unless /0 /= /\u001e\ni\n/= i/\u0015\ni\n/=K /;\n/3/.\nP\ni /\u0015 /1\ni /( i /? /2/) /\u001e\ni\n/> /0/.\nNote that/:\nX\ni /\u0015 /1\n/( i /? /2/) p\ni\n/( n /) /=\nX\ni /\u0015 /1\n/( i /? /1/) p\ni\n/( n /) /?\nX\ni /\u0015 /1\np\ni\n/( n /)\n/=\nX\ni /\u0015 /2\n/( i /? /1/) p\ni\n/( n /) /? /1 /:\nSet p\ni\n/= i/\u0015\ni\n/=K /.\nSince D is w ell/-b eha v ed and Q /( D /) /> /0/, there exists i\n/\u0003\nsuc h that\nP\ni\n/\u0003\ni /=/2\n/( i /? /1/) p\ni\n/> /1 /+ /\u000f\n/0\n/, for some /\u000f\n/0\n/> /0 and su/\u000ecien tly large n /.\nTherefore/, w e can c ho ose a sequence /\u001e\n/1\n/; /: /: /: /; /\u001e\ni\n/\u0003\nsuc h that for all /2 /\u0014\ni /\u0014 i\n/\u0003\n/, p\ni\n/> /\u001e\ni\n/> /0 unless p\ni\n/= /\u001e\ni\n/= /0/, /\u001e\n/1\n/= /1 /? /\u001e\n/2\n/? /\u001e\n/3\n/? /: /: /: /? /\u001e\ni\n/\u0003\n/, and\nP\ni\n/\u0003\ni /=/2\n/( i /? /1/) /\u001e\ni\n/= /1 /+\n/\u000f\n/0\n/2\n/. It follo ws that\nP\ni /\u0015 /1\n/( i /? /2/) /\u001e\ni\n/=\n/\u000f\n/0\n/2\n/.\nConsider the random v ariable Z\n/\u0003\nj\nwhic h follo ws the follo wing random\nw alk/:\n/\u000f Z\n/\u0003\n/0\n/= /0\n/\u000f Z\n/\u0003\nj /+/1\n/= Z\n/\u0003\nj\n/+ /( i /? /2/) with probabilit y /\u001e\ni\n/, /1 /\u0014 i /\u0014 i\n/\u0003\n/.\nF or i /= /2 /; /: /: /: /; i\n/\u0003\n/, c ho ose an y /\u0001\ni\n/> /0 suc h that\ni/\u0015\ni\n/? /\u0001\ni\nK\n/< /\u0019\ni\n/, and set\n/\u0001 /= min f /\u0001\n/2\n/; /: /: /: /; /\u0001\ni\n/\u0003\n/;\nK\n/4\ng /. Clearly /, after at most /\u0001 iterations/, the probabilit y\nof c ho osing a cop y of a v ertex of degree i /\u0015 /2 is at least /\u001e\ni\n/. Therefore/, for\n/0 /\u0014 j /\u0014 /\u0001 n /, the random v ariable Z\nj\nma jorises Z\n/\u0003\nj\n/; i/.e/. for an y R /:\nPr/[ Z\nj\n/> R /] /\u0015 Pr /[ Z\n/\u0003\nj\n/> R/: /]\nNo w the exp ected increase in Z\n/\u0003\nj\nat an y step is\n/\u000f\n/0\n/2\n/. Th us the lemma\nfollo ws b y letting /\u000f /=\n/\u000f\n/0\n/4\n/, as it is w ell/-kno wn /(see for example /[/9/]/) that Z\n/\u0003\n/\u000e n\n/1/7"
+        },
+        {
+          "page": 18,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 3,
+          "start_offset": 0,
+          "end_offset": 191,
+          "text": "is a/.s/. concen trated around its exp ected v alue whic h is /2 /\u000e /\u000fn /, and that the\nprobabilit y of deviating from the exp ected v alue b y more than /\u0002/( n /) is as lo w\nas claimed/. /2\n"
+        },
+        {
+          "page": 16,
+          "role": "statement",
+          "start_line": 32,
+          "end_line": 49,
+          "start_offset": 951,
+          "end_offset": 1204,
+          "text": "Lemma /8 Ther e exists /0 /< /\u000f /< /1 /; /0 /< /\u0001 /< min /(\n/1\n/4\n/;\nK\n/4\n/) such that for al l\n/0 /< /\u000e /< /\u0001 a/.s/. Z\nd /\u000e n e\n/> /\u000f/\u000e n /. Mor e over/, the pr ob ability of the c onverse is at\nmost /( z\n/1\n/)\nn\n/, for some /\fxe d /0 /< z\n/1\n/< /1 /.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0013",
+      "label": "开放副本数增长推出暴露高度下界",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Lemma /9 Ther e exists /0 /< /\u000e\n/0\n/< /\u0001 such that for any /0 /< /\u000e /\u0014 /\u000e\n/0\nther e\na/.s/. exists some /1 /\u0014 I /\u0014 I\nd /\u000e n e\n/. such that X\nI\n/> /\r n /, wher e /\r /= min /(\n/\u000f/\u000e\n/2\n/;\n/1\n/4\n/) /.\nMor e over/, the pr ob ability of the c onverse is at most /( z\n/2\n/)\nn\nfor some /0 /< z\n/2\n/< /1 /,\ndep endent on /\u000e /.\n",
+      "source_page": 18,
+      "source_statement": "Lemma /9 Ther e exists /0 /< /\u000e\n/0\n/< /\u0001 such that for any /0 /< /\u000e /\u0014 /\u000e\n/0\nther e\na/.s/. exists some /1 /\u0014 I /\u0014 I\nd /\u000e n e\n/. such that X\nI\n/> /\r n /, wher e /\r /= min /(\n/\u000f/\u000e\n/2\n/;\n/1\n/4\n/) /.\nMor e over/, the pr ob ability of the c onverse is at most /( z\n/2\n/)\nn\nfor some /0 /< z\n/2\n/< /1 /,\ndep endent on /\u000e /.",
+      "canonical_statement": "Lemma /9 Ther e exists /0 /< /\u000e\n/0\n/< /\u0001 such that for any /0 /< /\u000e /\u0014 /\u000e\n/0\nther e\na/.s/. exists some /1 /\u0014 I /\u0014 I\nd /\u000e n e\n/. such that X\nI\n/> /\r n /, wher e /\r /= min /(\n/\u000f/\u000e\n/2\n/;\n/1\n/4\n/) /.\nMor e over/, the pr ob ability of the c onverse is at most /( z\n/2\n/)\nn\nfor some /0 /< z\n/2\n/< /1 /,\ndep endent on /\u000e /.",
+      "mathematical_statement": "Lemma /9 Ther e exists /0 /< /\u000e\n/0\n/< /\u0001 such that for any /0 /< /\u000e /\u0014 /\u000e\n/0\nther e\na/.s/. exists some /1 /\u0014 I /\u0014 I\nd /\u000e n e\n/. such that X\nI\n/> /\r n /, wher e /\r /= min /(\n/\u000f/\u000e\n/2\n/;\n/1\n/4\n/) /.\nMor e over/, the pr ob ability of the c onverse is at most /( z\n/2\n/)\nn\nfor some /0 /< z\n/2\n/< /1 /,\ndep endent on /\u000e /.",
+      "dependencies": [
+        "n0012",
+        "n0028",
+        "n0029",
+        "n0030",
+        "n0031",
+        "n0032",
+        "n0023"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "正漂移配置模型的暴露过程中，\\(I_j\\) 是部分暴露第 \\(j\\) 个顶点时已暴露的配对数，且 \\(I_j=j+Y_j\\le j+Z_j/2\\)；\\(X_j\\) 表示暴露高度，\\(Z_j\\) 表示开放副本数。参数满足 \\(0<\\varepsilon<\\varepsilon_0\\)，且 \\(n\\) 充分大。",
+      "source_spans": [
+        {
+          "page": 18,
+          "role": "proof",
+          "start_line": 46,
+          "end_line": 133,
+          "start_offset": 802,
+          "end_offset": 1998,
+          "text": "Pro of/:\nF or simplici t y /, w e will assume that /\u000e n is an in teger/.\nW e will coun t W /, the n um b er of bac k edges formed b efore either X\ni\n/> /\r n\nor I\n/\u000e n\npairs ha v e b een exp osed/. W e claim that w e can c ho ose /\u000e\n/0\nsuc h that\na/.s/. W /<\n/\r\n/2\nn for /\u000e /\u0014 /\u000e\n/0\n/.\nA t an y step i/; /1 /\u0014 i /\u0014 I\n/\u000e n\n/, the probabilit y that an op en v ertex/-cop y is\nc hosen is\nX\ni\nK n /? /2 i\n/+ o /(/1/)/, regardless of the c hoices made previous to that step/.\nNo w I\nj\n/\u0014 j /+ Y\nI\nj\n/\u0014 j /+\nZ\nj\n/2\n/\u0014 /( /\u000e /+ /\u000f/\u000e /) n /.\nTherefore/, at eac h step/, the probabilit y that suc h a bac k edge is formed is\n/0 if X\nj\n/> /\r n and at most\np /=\n/1\n/2\n/\u000e /\u000f\nK /? /2 /\u000e /? /2 /\u000e /\u000f\nif X\nj\n/\u0014 /\r n /.\nTh us the n um b er of suc h copies c hosen is ma jorised b y the binomial\nv ariable BIN/( p/; I\n/\u000e n\n/)/.\nTherefore the lemma follo ws so long as pI\n/\u000e n\n/\u0014 p /( /\u000e /+ /\u000f/\u000e /) n /<\n/\r\n/2\nn /, whic h is\nequiv alen t to /4 /\u000e /+ /4 /\u000e /\u000f /< K /, yielding /\u000e\n/0\n/.\nNo w if X\ni\n/\u0014 /\r n for all /1 /\u0014 i /< I\n/\u000e n\nthen W is equal to Y\nI\n/\u000e n\n/.\nTherefore X\nI\n/\u000e n\n/= Z\n/\u000e n\n/? /2 Y\nI\n/\u000e n\nwhic h with probabilit y at least /1 /? /( z\n/1\n/)\nn\nis\nat least\n/\u000e /\u000f\n/2\nn /, whic h yields our result/. /2\n"
+        },
+        {
+          "page": 18,
+          "role": "statement",
+          "start_line": 20,
+          "end_line": 45,
+          "start_offset": 485,
+          "end_offset": 802,
+          "text": "Lemma /9 Ther e exists /0 /< /\u000e\n/0\n/< /\u0001 such that for any /0 /< /\u000e /\u0014 /\u000e\n/0\nther e\na/.s/. exists some /1 /\u0014 I /\u0014 I\nd /\u000e n e\n/. such that X\nI\n/> /\r n /, wher e /\r /= min /(\n/\u000f/\u000e\n/2\n/;\n/1\n/4\n/) /.\nMor e over/, the pr ob ability of the c onverse is at most /( z\n/2\n/)\nn\nfor some /0 /< z\n/2\n/< /1 /,\ndep endent on /\u000e /.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0014",
+      "label": "正漂移下巨分量含线性多个顶点与圈",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Lemma /1/0 Ther e exists /\u0010\n/1\n/; /\u0010\n/2\n/> /0 such that the c omp onent b eing exp ose d\nat step I /= I\nd /\u000e\n/0\nn e\nwil l a/.s/. have at le ast /\u0010\n/1\nn vertic es and /\u0010\n/2\nn cycles/. Mor e over/,\nthe pr ob ability of the c onverse is at most /( z\n/3\n/)\nn\n/, for some /\fxe d /0 /< z\n/3\n/< /1 /.\n",
+      "source_page": 18,
+      "source_statement": "Lemma /1/0 Ther e exists /\u0010\n/1\n/; /\u0010\n/2\n/> /0 such that the c omp onent b eing exp ose d\nat step I /= I\nd /\u000e\n/0\nn e\nwil l a/.s/. have at le ast /\u0010\n/1\nn vertic es and /\u0010\n/2\nn cycles/. Mor e over/,\nthe pr ob ability of the c onverse is at most /( z\n/3\n/)\nn\n/, for some /\fxe d /0 /< z\n/3\n/< /1 /.",
+      "canonical_statement": "Lemma /1/0 Ther e exists /\u0010\n/1\n/; /\u0010\n/2\n/> /0 such that the c omp onent b eing exp ose d\nat step I /= I\nd /\u000e\n/0\nn e\nwil l a/.s/. have at le ast /\u0010\n/1\nn vertic es and /\u0010\n/2\nn cycles/. Mor e over/,\nthe pr ob ability of the c onverse is at most /( z\n/3\n/)\nn\n/, for some /\fxe d /0 /< z\n/3\n/< /1 /.",
+      "mathematical_statement": "Lemma /1/0 Ther e exists /\u0010\n/1\n/; /\u0010\n/2\n/> /0 such that the c omp onent b eing exp ose d\nat step I /= I\nd /\u000e\n/0\nn e\nwil l a/.s/. have at le ast /\u0010\n/1\nn vertic es and /\u0010\n/2\nn cycles/. Mor e over/,\nthe pr ob ability of the c onverse is at most /( z\n/3\n/)\nn\n/, for some /\fxe d /0 /< z\n/3\n/< /1 /.",
+      "dependencies": [
+        "n0013"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "引理10所述配置模型暴露过程；在步骤 I=I_{d\\varepsilon_0 n} 暴露该分量。",
+      "source_spans": [
+        {
+          "page": 19,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 61,
+          "start_offset": 9,
+          "end_offset": 1361,
+          "text": "Note that at this p oin t there are a/.s/. at least n /? /2 /\u000e\n/0\nn /? /\r n />\nn\n/5\nunexp osed\nv ertices/. F orm a set /\f consisting of exactly one cop y of eac h of them/.\nThere is a set /\u001f of X\nI\nop en v ertex/-copies whose partners m ust b e exp osed\nb efore this comp onen t is en tirely exp osed/. W e will sho w that a/.s/. at least\n/\u0010\n/1\nn of these will b e matc hed with mem b ers of /\f /, and at least /\u0010\n/2\nn of these will\nb e matc hed with other op en v ertex/-copies from /\u001f /. Clearly this will pro v e the\nlemm a/.\nNo w there are M /? /2 I v ertex/-copies a v ailable to b e matc hed/. Our pro/-\ncedure for exp osing F simply generates a random matc hing amongst them\nwhere eac h matc hing is equally probable/. The exp ected n um b er of pairs\ncon taining one v ertex from eac h of /\u001f/; /\f is at least\nn\n/5\n/\u0010\nX\nI\n/2 M /? I\n/\u0011\n/, and the ex/-\np ected n um b er of pairs of op en v ertex/-copies whic h form an edge of F is\n/\u0010\nM\n/2\n/? I\n/\u0011 /\u0010\nX\nI\nM /? /2 I\n/\u0011\n/2\n/.\nThe previous lemm as giv e us a lo w er b ound of /2 /\u0010\n/1\nn/; /2 /\u0010\n/2\nn on these n um/-\nb ers/, and it follo ws from the Cherno/\u000b b ounds that these n um b ers are a/.s/. at\nleast half of their exp ected v alues with the probabilit y of the con v erse as lo w\nas claimed/. Therefore the comp onen t a/.s/. has at least /\u0010\n/1\nn v ertices and at\nleast /\u0010\n/2\nn cycles/. /2\n"
+        },
+        {
+          "page": 18,
+          "role": "statement",
+          "start_line": 138,
+          "end_line": 159,
+          "start_offset": 2129,
+          "end_offset": 2423,
+          "text": "Lemma /1/0 Ther e exists /\u0010\n/1\n/; /\u0010\n/2\n/> /0 such that the c omp onent b eing exp ose d\nat step I /= I\nd /\u000e\n/0\nn e\nwil l a/.s/. have at le ast /\u0010\n/1\nn vertic es and /\u0010\n/2\nn cycles/. Mor e over/,\nthe pr ob ability of the c onverse is at most /( z\n/3\n/)\nn\n/, for some /\fxe d /0 /< z\n/3\n/< /1 /.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0015",
+      "label": "大分支唯一性",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Lemma /1/1 If F is a r andom c on/\fgur ation as describ e d in L emma /7/,\nthen F a/.s/. has exactly one c omp onent on mor e than T log n vertic es/, for\nsome c onstant T dep endent on the de gr e e se quenc e/.\n",
+      "source_page": 19,
+      "source_statement": "Lemma /1/1 If F is a r andom c on/\fgur ation as describ e d in L emma /7/,\nthen F a/.s/. has exactly one c omp onent on mor e than T log n vertic es/, for\nsome c onstant T dep endent on the de gr e e se quenc e/.",
+      "canonical_statement": "Lemma /1/1 If F is a r andom c on/\fgur ation as describ e d in L emma /7/,\nthen F a/.s/. has exactly one c omp onent on mor e than T log n vertic es/, for\nsome c onstant T dep endent on the de gr e e se quenc e/.",
+      "mathematical_statement": "Lemma /1/1 If F is a r andom c on/\fgur ation as describ e d in L emma /7/,\nthen F a/.s/. has exactly one c omp onent on mor e than T log n vertic es/, for\nsome c onstant T dep endent on the de gr e e se quenc e/.",
+      "dependencies": [
+        "n0013",
+        "n0011",
+        "n0028",
+        "n0029",
+        "n0030",
+        "n0031",
+        "n0032",
+        "n0023"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "F 是引理7所述、具有 n 个顶点及相应度数序列的随机配置；T 依赖于度数序列。",
+      "source_spans": [
+        {
+          "page": 19,
+          "role": "proof",
+          "start_line": 70,
+          "end_line": 92,
+          "start_offset": 1750,
+          "end_offset": 2478,
+          "text": "Pro of/:\nW e ha v e already sho wn that F a/.s/. has at least one gian t comp onen t of\nsize at least /\u0010\n/1\nn /. W e will see here that no other comp onen ts of F are large/.\nConsider an y ordered pair of v ertices /( u/; v /)/. W e sa y that /( u/; v /) has pr op/-\nerty A if u and v lie on comp onen ts of size at least /\u0010\n/1\nn and T log n resp ectiv ely /.\nW e will sho w that for an appropriate c hoice of T /, the probabilit y that /( u/; v /)\nhas prop ert y A is o/( n\n/? /2\n/)/, whic h is enough to pro v e the lemma/.\nRecall that w e ma y c ho ose an y v ertex/-cop y w e wish to start the exp osure\nwith/. W e will c ho ose u /.\nBy Lemma /9/, there a/.s/. exists some I /\u0014 I\nd /\u0010\n/1\nn e\n/, suc h that X\nI\n/> /\r n where\n"
+        },
+        {
+          "page": 20,
+          "role": "proof",
+          "start_line": 13,
+          "end_line": 74,
+          "start_offset": 47,
+          "end_offset": 1803,
+          "text": "/)/, and so w e can assume this to b e the case/. Note that if\nafter I steps/, w e are not still exp osing the /\frst comp onen t/, C\n/1\n/, or if w e ha v e\nexp osed a cop y of v /, then /( u/; v /) do es not ha v e prop ert y A/, so w e will assume\nthe con trary /. De/\fne /\u001f to b e the set of op en v ertex/-copies after I steps/.\nHere w e will break from the standard metho d of exp osure/. W e will start\nexp osing v /'s comp onen t/, C\n/2\n/, imme diatel y /, and put o/\u000b the exp osure of the\nrest of C\n/1\nun til later/. W e will see that if C\n/2\ngets to o big/, then it will a/.s/.\ninclude a mem b er of /\u001f /.\nW e exp ose C\n/2\nin the follo wing w a y /. W e start b y pic king an y cop y of\nv /, and exp osing its partner/. W e con tin ue exp osing pairs/, alw a ys c ho osing\na cop y of a partially/-exp osed v ertex whic h is kno wn to b e in C\n/2\n/(if one is\na v ailable/)/, and exp osing its partner/. W e c hec k to see if this partner lies in\n/\u001f /. This w ould imply that v lies in C\n/1\n/. Once C\n/2\nis en tirely exp osed/, if it is\ndisjoin t from C\n/1\nthen w e return to exp osing the rest of C\n/1\nand con tin ue to\nexp ose F in the normal manner/. Note that this is a v alid w a y to exp ose F /.\nA t eac h step/, the probabilit y that a mem b er of /\u001f is c hosen is at least\n/\r\nK\n/.\nAlso/, if v lies on a comp onen t of size greater than T log n /, then it m ust tak e\nat least T log n steps to exp ose this comp onen t/. Therefore/, the probabilit y\nthat v lies on a comp onen t of size greater than T log n whic h is not C\n/1\nis at\nmost/:\n/\u0012\n/1 /?\n/\r\nK\n/\u0013\nT log n\n/= o\n/\u0010\nn\n/? /2\n/\u0011\nfor a suitable v alue of T /.\nTherefore the exp ected n um b er of pairs of v ertices with prop ert y A tends\nto zero as n /! /1 /, so a/.s/. none exist/. /2\n"
+        },
+        {
+          "page": 19,
+          "role": "statement",
+          "start_line": 66,
+          "end_line": 69,
+          "start_offset": 1537,
+          "end_offset": 1750,
+          "text": "Lemma /1/1 If F is a r andom c on/\fgur ation as describ e d in L emma /7/,\nthen F a/.s/. has exactly one c omp onent on mor e than T log n vertic es/, for\nsome c onstant T dep endent on the de gr e e se quenc e/.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0016",
+      "label": "小分量无多圈",
+      "kind": "lemma",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "引理7所述随机配置模型",
+      "source_text": "Lemma /1/2 If F is a r andom c on/\fgur ation as describ e d in L emma /7/,\nthen F a/.s/. has no multi/-cyclic c omp onent on at most T log n vertic es/, for\nany c onstant T /.\n",
+      "source_page": 20,
+      "source_statement": "Lemma /1/2 If F is a r andom c on/\fgur ation as describ e d in L emma /7/,\nthen F a/.s/. has no multi/-cyclic c omp onent on at most T log n vertic es/, for\nany c onstant T /.",
+      "canonical_statement": "Lemma /1/2 If F is a r andom c on/\fgur ation as describ e d in L emma /7/,\nthen F a/.s/. has no multi/-cyclic c omp onent on at most T log n vertic es/, for\nany c onstant T /.",
+      "mathematical_statement": "Lemma /1/2 If F is a r andom c on/\fgur ation as describ e d in L emma /7/,\nthen F a/.s/. has no multi/-cyclic c omp onent on at most T log n vertic es/, for\nany c onstant T /.",
+      "dependencies": [
+        "n0011"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "F 为引理7所述随机配置；使用正文的配置模型暴露过程及其 Step 2(a)。",
+      "source_spans": [
+        {
+          "page": 20,
+          "role": "proof",
+          "start_line": 81,
+          "end_line": 92,
+          "start_offset": 2076,
+          "end_offset": 2438,
+          "text": "Pro of/:\nConsider the probabilit y of some v ertex v lying on suc h a comp onen t/.\nW e will insist that w e exp ose an edge con taining v in the /\frst execution\nof Step /2/(a/)/. No w if this comp onen t con tains at most T log n v ertices/, then\nit is en tirely exp osed after at most o /( n\n/1 /= /4\n/) steps as the maxim um degree is\nn\n/1 /= /4 /? /\u000f\n/.\n/2/0"
+        },
+        {
+          "page": 21,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 34,
+          "start_offset": 0,
+          "end_offset": 580,
+          "text": "A t eac h p oin t during the exp osure w e can assume X\ni\n/< n\n/1 /= /4\n/, as otherwise\nX\ni\nw ouldn/'t b e able to return to zero quic kly enough/.\nTherefore/, at eac h step/, the probabilit y that a bac k edge is formed is at\nmost o /(/1/) n\n/1 /= /4\n/= /( M /? /2 n\n/1 /= /4\n/) /= o /( n\n/? /3 /= /4\n/)/.\nTherefore/, the probabilit y that at least /2 cycles are formed is at most/:\no /(/1/) /\u0002\n/ \nn\n/1 /= /4\n/2\n/!\n/( n\n/? /3 /= /4\n/)\n/2\n/= o\n/\u0010\nn\n/? /1\n/\u0011\nTherefore the exp ected n um b er of v ertices lying on suc h comp onen ts is\no /(/1/)/, and hence a/.s/. none exist/. /2\n"
+        },
+        {
+          "page": 20,
+          "role": "statement",
+          "start_line": 77,
+          "end_line": 80,
+          "start_offset": 1900,
+          "end_offset": 2076,
+          "text": "Lemma /1/2 If F is a r andom c on/\fgur ation as describ e d in L emma /7/,\nthen F a/.s/. has no multi/-cyclic c omp onent on at most T log n vertic es/, for\nany c onstant T /.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0017",
+      "label": "双跳阈值",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Theorem /2 F or c />\n/1\n/2\nG\nn/;M /= cn\na/.s/. has a giant c omp onent/, while for\nc /<\n/1\n/2\n/, G\nn/;M /= cn\na/.s/. do esn /'t have one/.\n",
+      "source_page": 21,
+      "source_statement": "Theorem /2 F or c />\n/1\n/2\nG\nn/;M /= cn\na/.s/. has a giant c omp onent/, while for\nc /<\n/1\n/2\n/, G\nn/;M /= cn\na/.s/. do esn /'t have one/.",
+      "canonical_statement": "Theorem /2 F or c />\n/1\n/2\nG\nn/;M /= cn\na/.s/. has a giant c omp onent/, while for\nc /<\n/1\n/2\n/, G\nn/;M /= cn\na/.s/. do esn /'t have one/.",
+      "mathematical_statement": "Theorem /2 F or c />\n/1\n/2\nG\nn/;M /= cn\na/.s/. has a giant c omp onent/, while for\nc /<\n/1\n/2\n/, G\nn/;M /= cn\na/.s/. do esn /'t have one/.",
+      "dependencies": [
+        "n0001",
+        "n0033"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G_{n,M=cn} 为具有 n 个顶点、M=cn 条边的均匀随机图；结论为渐近几乎必然。\n原文沿用的对象：n0031",
+      "source_spans": [
+        {
+          "page": 21,
+          "role": "proof",
+          "start_line": 60,
+          "end_line": 77,
+          "start_offset": 1384,
+          "end_offset": 1841,
+          "text": "Pro of/:\nIt is w ell kno wn /(see for example /[/7/]/) that suc h a graph a/.s/. has\n/(/2 c /)\ni\ni /!\ne\n/? /2 c\nn /+ o /( n\n/: /5/1\n/)\nv ertices of degree i for eac h i /\u0014 O /(log n/= log log n /)/, and no v ertices of higher\ndegree/.\nNo w exp ose G b y /\frst exp osing its degree sequence/, and then c ho osing a\nrandom graph on that degree sequence/. W e will a/.s/. get a sequence D whic h\nsatis/\fes all the conditions of Theorem /1 and for whic h/:\n/2/1"
+        },
+        {
+          "page": 22,
+          "role": "context",
+          "start_line": 1,
+          "end_line": 16,
+          "start_offset": 0,
+          "end_offset": 136,
+          "text": "Q /( D /) /=\nX\ni /\u0015 /1\ni /( i /? /2/)\n/(/2 c /)\ni\ni /!\ne\n/? /2 c\nwhic h is p ositiv e for c />\n/1\n/2\nand negativ e for c /<\n/1\n/2\n/. /2\n"
+        },
+        {
+          "page": 21,
+          "role": "context",
+          "start_line": 61,
+          "end_line": 77,
+          "start_offset": 1393,
+          "end_offset": 1841,
+          "text": "It is w ell kno wn /(see for example /[/7/]/) that suc h a graph a/.s/. has\n/(/2 c /)\ni\ni /!\ne\n/? /2 c\nn /+ o /( n\n/: /5/1\n/)\nv ertices of degree i for eac h i /\u0014 O /(log n/= log log n /)/, and no v ertices of higher\ndegree/.\nNo w exp ose G b y /\frst exp osing its degree sequence/, and then c ho osing a\nrandom graph on that degree sequence/. W e will a/.s/. get a sequence D whic h\nsatis/\fes all the conditions of Theorem /1 and for whic h/:\n/2/1"
+        },
+        {
+          "page": 21,
+          "role": "statement",
+          "start_line": 48,
+          "end_line": 59,
+          "start_offset": 1245,
+          "end_offset": 1384,
+          "text": "Theorem /2 F or c />\n/1\n/2\nG\nn/;M /= cn\na/.s/. has a giant c omp onent/, while for\nc /<\n/1\n/2\n/, G\nn/;M /= cn\na/.s/. do esn /'t have one/.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0031",
+          "quote": "It is w ell kno wn /(see for example /[/7/]/) that suc h a graph a/.s/. has\n/(/2 c /)\ni\ni /!\ne\n/? /2 c\nn /+ o /( n\n/: /5/1\n/)\nv ertices of degree i for eac h i /\u0014 O /(log n/= log log n /)/, and no v ertices of higher\ndegree/.\nNo w exp ose G b y /\nrst exp osing its degree sequence/, and then c ho osing a\nrandom graph on that degree sequence/. W e will a/.s/. get a sequence D whic h\nsatis/\nes all the conditions of Theorem /1 and for whic h/:\n/2/1",
+          "evidence": {
+            "page": 21,
+            "start_line": 61,
+            "end_line": 77
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0018",
+      "label": "低图定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "De/\fnition If H is a gr aph with minimum de gr e e r /, then the lo w graph\nof H /( L /( H /) /) is the sub gr aph induc e d by the vertic es of de gr e e r /.\n",
+      "source_page": 22,
+      "source_statement": "De/\fnition If H is a gr aph with minimum de gr e e r /, then the lo w graph\nof H /( L /( H /) /) is the sub gr aph induc e d by the vertic es of de gr e e r /.",
+      "canonical_statement": "De/\fnition If H is a gr aph with minimum de gr e e r /, then the lo w graph\nof H /( L /( H /) /) is the sub gr aph induc e d by the vertic es of de gr e e r /.",
+      "mathematical_statement": "De/\fnition If H is a gr aph with minimum de gr e e r /, then the lo w graph\nof H /( L /( H /) /) is the sub gr aph induc e d by the vertic es of de gr e e r /.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "H 为图，r 为其最小度。",
+      "source_spans": [
+        {
+          "page": 22,
+          "role": "statement",
+          "start_line": 47,
+          "end_line": 49,
+          "start_offset": 1224,
+          "end_offset": 1384,
+          "text": "De/\fnition If H is a gr aph with minimum de gr e e r /, then the lo w graph\nof H /( L /( H /) /) is the sub gr aph induc e d by the vertic es of de gr e e r /.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0019",
+      "label": "Gallai 型低图偶圈定理",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "global",
+      "source_text": "Theorem /3 If H is a minimal ly k /-chr omatic gr aph with minimum de gr e e\nk /? /1 /, then L /( H /) has no even cycles whose vertic es do not induc e a clique/.\n",
+      "source_page": 22,
+      "source_statement": "Theorem /3 If H is a minimal ly k /-chr omatic gr aph with minimum de gr e e\nk /? /1 /, then L /( H /) has no even cycles whose vertic es do not induc e a clique/.",
+      "canonical_statement": "Theorem /3 If H is a minimal ly k /-chr omatic gr aph with minimum de gr e e\nk /? /1 /, then L /( H /) has no even cycles whose vertic es do not induc e a clique/.",
+      "mathematical_statement": "Theorem /3 If H is a minimal ly k /-chr omatic gr aph with minimum de gr e e\nk /? /1 /, then L /( H /) has no even cycles whose vertic es do not induc e a clique/.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "H 为最小 k-色图，最小度至少 k−1；低图由度为最小度的顶点诱导。",
+      "source_spans": [
+        {
+          "page": 22,
+          "role": "proof",
+          "start_line": 52,
+          "end_line": 52,
+          "start_offset": 1548,
+          "end_offset": 1590,
+          "text": "W e used this to pro v e the follo wing/:\n"
+        },
+        {
+          "page": 22,
+          "role": "statement",
+          "start_line": 50,
+          "end_line": 51,
+          "start_offset": 1384,
+          "end_offset": 1548,
+          "text": "Theorem /3 If H is a minimal ly k /-chr omatic gr aph with minimum de gr e e\nk /? /1 /, then L /( H /) has no even cycles whose vertic es do not induc e a clique/.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0020",
+      "label": "稀疏随机图非最小4色性",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Theorem /4 L et H b e a r andom gr aph on n vertic es and at most /1 /: /7/9/3 n\ne dges with minimal de gr e e /3/. H is a/.s/. not a minimal ly /4/-chr omatic gr aph/.\nMor e over/, the pr ob ability of failur e is at most z\nn\n/, for some /\fxe d /0 /< z /< /1 /.\n",
+      "source_page": 22,
+      "source_statement": "Theorem /4 L et H b e a r andom gr aph on n vertic es and at most /1 /: /7/9/3 n\ne dges with minimal de gr e e /3/. H is a/.s/. not a minimal ly /4/-chr omatic gr aph/.\nMor e over/, the pr ob ability of failur e is at most z\nn\n/, for some /\fxe d /0 /< z /< /1 /.",
+      "canonical_statement": "Theorem /4 L et H b e a r andom gr aph on n vertic es and at most /1 /: /7/9/3 n\ne dges with minimal de gr e e /3/. H is a/.s/. not a minimal ly /4/-chr omatic gr aph/.\nMor e over/, the pr ob ability of failur e is at most z\nn\n/, for some /\fxe d /0 /< z /< /1 /.",
+      "mathematical_statement": "Theorem /4 L et H b e a r andom gr aph on n vertic es and at most /1 /: /7/9/3 n\ne dges with minimal de gr e e /3/. H is a/.s/. not a minimal ly /4/-chr omatic gr aph/.\nMor e over/, the pr ob ability of failur e is at most z\nn\n/, for some /\fxe d /0 /< z /< /1 /.",
+      "dependencies": [
+        "n0036",
+        "n0019"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "H 是 n 个顶点、边数至多为约 n/1.79、最小度为3的随机图；L(H) 表示低图。\n原文沿用的对象：n0018",
+      "source_spans": [
+        {
+          "page": 22,
+          "role": "proof",
+          "start_line": 59,
+          "end_line": 66,
+          "start_offset": 1853,
+          "end_offset": 2397,
+          "text": "Outline of Pro of/:\nL /( H /) is a graph whose v ertices are all of degree /0 /; /1 /; /2 /; /3/. W e sho w ed\nthat the degree sequence of L /( H /) could b e appro ximately determined b y the\nedge/-densit y of H /, and that all graphs on that degree sequence w ere equally\nlik ely to app ear as L /( H /)/. It then follo w ed from Theorem /1 that if H has\nedge/-densit y at most /1 /: /7/9/3 then L /( H /) a/.s/. has O /( n /) cycles/. W e then sho w ed\nthat a/.s/. at least one of these cycles w as ev en and of length at least /6/, and\n/2/2"
+        },
+        {
+          "page": 23,
+          "role": "context",
+          "start_line": 1,
+          "end_line": 2,
+          "start_offset": 0,
+          "end_offset": 97,
+          "text": "the result follo w ed from the fact that L /( H /) has no cliques on more than /4\nv ertices/. /2\n"
+        },
+        {
+          "page": 22,
+          "role": "context",
+          "start_line": 64,
+          "end_line": 66,
+          "start_offset": 2210,
+          "end_offset": 2397,
+          "text": "edge/-densit y at most /1 /: /7/9/3 then L /( H /) a/.s/. has O /( n /) cycles/. W e then sho w ed\nthat a/.s/. at least one of these cycles w as ev en and of length at least /6/, and\n/2/2"
+        },
+        {
+          "page": 22,
+          "role": "statement",
+          "start_line": 53,
+          "end_line": 58,
+          "start_offset": 1590,
+          "end_offset": 1853,
+          "text": "Theorem /4 L et H b e a r andom gr aph on n vertic es and at most /1 /: /7/9/3 n\ne dges with minimal de gr e e /3/. H is a/.s/. not a minimal ly /4/-chr omatic gr aph/.\nMor e over/, the pr ob ability of failur e is at most z\nn\n/, for some /\fxe d /0 /< z /< /1 /.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0018",
+          "quote": "edge/-densit y at most /1 /: /7/9/3 then L /( H /) a/.s/. has O /( n /) cycles/. W e then sho w ed\nthat a/.s/. at least one of these cycles w as ev en and of length at least /6/, and\n/2/2",
+          "evidence": {
+            "page": 22,
+            "start_line": 64,
+            "end_line": 66
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0021",
+      "label": "稀疏随机图中两类子图数的指数级结论",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Corollary /4 Ther e exists /\u000e /> /0 such that if G is a r andom gr aph on\nn vertic es and /\u000e n e dges/, then the exp e cte d numb er of minimal ly /4/-chr omatic\nsub gr aphs of G is exp onential ly smal l/, while the exp e cte d numb er of sub gr aphs\nof G with minimum de gr e e at le ast /3 is exp onential ly lar ge in n /.\n",
+      "source_page": 23,
+      "source_statement": "Corollary /4 Ther e exists /\u000e /> /0 such that if G is a r andom gr aph on\nn vertic es and /\u000e n e dges/, then the exp e cte d numb er of minimal ly /4/-chr omatic\nsub gr aphs of G is exp onential ly smal l/, while the exp e cte d numb er of sub gr aphs\nof G with minimum de gr e e at le ast /3 is exp onential ly lar ge in n /.",
+      "canonical_statement": "Corollary /4 Ther e exists /\u000e /> /0 such that if G is a r andom gr aph on\nn vertic es and /\u000e n e dges/, then the exp e cte d numb er of minimal ly /4/-chr omatic\nsub gr aphs of G is exp onential ly smal l/, while the exp e cte d numb er of sub gr aphs\nof G with minimum de gr e e at le ast /3 is exp onential ly lar ge in n /.",
+      "mathematical_statement": "Corollary /4 Ther e exists /\u000e /> /0 such that if G is a r andom gr aph on\nn vertic es and /\u000e n e dges/, then the exp e cte d numb er of minimal ly /4/-chr omatic\nsub gr aphs of G is exp onential ly smal l/, while the exp e cte d numb er of sub gr aphs\nof G with minimum de gr e e at le ast /3 is exp onential ly lar ge in n /.",
+      "dependencies": [
+        "n0020",
+        "n0037"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "随机图有 \\(n\\) 个顶点及 \\(\\varepsilon n\\) 条边；指数级大小/小以 \\(n\\) 为渐近参数。",
+      "source_spans": [
+        {
+          "page": 23,
+          "role": "proof",
+          "start_line": 8,
+          "end_line": 15,
+          "start_offset": 455,
+          "end_offset": 790,
+          "text": "Outline of Pro of/:\nIt follo ws from the results of /[/7/] that for c sligh tly larger than c\n/\u0003\n/, the\nexp ected n um b er of suc h subgraphs of G with edge/-densit y at least /1 /: /7/9/3 is\nexp onen tially small/. /2\nThe details to Theorem /4 and Corollary /4 will app ear in a future pap er/,\nand can also b e found in /[/1/8 /]/.\n"
+        },
+        {
+          "page": 23,
+          "role": "statement",
+          "start_line": 4,
+          "end_line": 7,
+          "start_offset": 128,
+          "end_offset": 455,
+          "text": "Corollary /4 Ther e exists /\u000e /> /0 such that if G is a r andom gr aph on\nn vertic es and /\u000e n e dges/, then the exp e cte d numb er of minimal ly /4/-chr omatic\nsub gr aphs of G is exp onential ly smal l/, while the exp e cte d numb er of sub gr aphs\nof G with minimum de gr e e at le ast /3 is exp onential ly lar ge in n /.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0022",
+      "label": "正阈值下随机图的巨型分支",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Theorem /1 L et D /= d\n/0\n/( n /) /; d\n/1\n/( n /) /; /: /: /: b e a wel l/-b ehave d sp arse asymptotic\nde gr e e se quenc e for which ther e exists /\u000f /> /0 such that for al l n and i /> n\n/1\n/4\n/? /\u000f\n/,\nd\ni\n/( n /) /= /0 /. L et G b e a gr aph with n vertic es/, d\ni\n/( n /) of which have de gr e e i /,\nchosen uniformly at r andom fr om amongst al l such gr aphs/. Then/:\n/(a/) If Q /( D /) /> /0 then ther e exist c onstants /\u0010\n/1\n/; /\u0010\n/2\n/> /0 dep endent on D\nsuch that G a/.s/. has a c omp onent with at le ast /\u0010\n/1\nn vertic es and\n/\u0010\n/2\nn cycles/. F urthermor e/, if Q /( D /) is /\fnite then G a/.s/. has exactly\none c omp onent of size gr e ater than /\r log n for some c onstant /\r\ndep endent on D /.\n",
+      "source_page": 6,
+      "source_statement": "Theorem /1 L et D /= d\n/0\n/( n /) /; d\n/1\n/( n /) /; /: /: /: b e a wel l/-b ehave d sp arse asymptotic\nde gr e e se quenc e for which ther e exists /\u000f /> /0 such that for al l n and i /> n\n/1\n/4\n/? /\u000f\n/,\nd\ni\n/( n /) /= /0 /. L et G b e a gr aph with n vertic es/, d\ni\n/( n /) of which have de gr e e i /,\nchosen uniformly at r andom fr om amongst al l such gr aphs/. Then/:\n/(a/) If Q /( D /) /> /0 then ther e exist c onstants /\u0010\n/1\n/; /\u0010\n/2\n/> /0 dep endent on D\nsuch that G a/.s/. has a c omp onent with at le ast /\u0010\n/1\nn vertic es and\n/\u0010\n/2\nn cycles/. F urthermor e/, if Q /( D /) is /\fnite then G a/.s/. has exactly\none c omp onent of size gr e ater than /\r log n for some c onstant /\r\ndep endent on D /.",
+      "canonical_statement": "Theorem /1 L et D /= d\n/0\n/( n /) /; d\n/1\n/( n /) /; /: /: /: b e a wel l/-b ehave d sp arse asymptotic\nde gr e e se quenc e for which ther e exists /\u000f /> /0 such that for al l n and i /> n\n/1\n/4\n/? /\u000f\n/,\nd\ni\n/( n /) /= /0 /. L et G b e a gr aph with n vertic es/, d\ni\n/( n /) of which have de gr e e i /,\nchosen uniformly at r andom fr om amongst al l such gr aphs/. Then/:\n/(a/) If Q /( D /) /> /0 then ther e exist c onstants /\u0010\n/1\n/; /\u0010\n/2\n/> /0 dep endent on D\nsuch that G a/.s/. has a c omp onent with at le ast /\u0010\n/1\nn vertic es and\n/\u0010\n/2\nn cycles/. F urthermor e/, if Q /( D /) is /\fnite then G a/.s/. has exactly\none c omp onent of size gr e ater than /\r log n for some c onstant /\r\ndep endent on D /.",
+      "mathematical_statement": "Theorem /1 L et D /= d\n/0\n/( n /) /; d\n/1\n/( n /) /; /: /: /: b e a wel l/-b ehave d sp arse asymptotic\nde gr e e se quenc e for which ther e exists /\u000f /> /0 such that for al l n and i /> n\n/1\n/4\n/? /\u000f\n/,\nd\ni\n/( n /) /= /0 /. L et G b e a gr aph with n vertic es/, d\ni\n/( n /) of which have de gr e e i /,\nchosen uniformly at r andom fr om amongst al l such gr aphs/. Then/:\n/(a/) If Q /( D /) /> /0 then ther e exist c onstants /\u0010\n/1\n/; /\u0010\n/2\n/> /0 dep endent on D\nsuch that G a/.s/. has a c omp onent with at le ast /\u0010\n/1\nn vertic es and\n/\u0010\n/2\nn cycles/. F urthermor e/, if Q /( D /) is /\fnite then G a/.s/. has exactly\none c omp onent of size gr e ater than /\r log n for some c onstant /\r\ndep endent on D /.",
+      "dependencies": [
+        "n0011",
+        "n0015",
+        "n0016",
+        "n0002",
+        "n0003",
+        "n0031",
+        "n0032"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "D=(d_i(n)) 为良态稀疏渐近度数序列，并满足稀疏条件及正文规定的高次数度数为零条件；G 是具有该度数序列的 n 阶图，在所有此类图中均匀随机选取；Q(D)>0。",
+      "source_spans": [
+        {
+          "page": 16,
+          "role": "proof",
+          "start_line": 2,
+          "end_line": 4,
+          "start_offset": 35,
+          "end_offset": 193,
+          "text": "In this section w e will pro v e the analogue of Theorem /1/(a/) for random con/-\n/\fgurations/. Lemmas /1 and /2 will then imply that Theorem /1/(a/) holds/.\n"
+        },
+        {
+          "page": 21,
+          "role": "proof",
+          "start_line": 35,
+          "end_line": 37,
+          "start_offset": 580,
+          "end_offset": 716,
+          "text": "And no w w e ha v e Theorem /1/(a/)/:\nPro of of Theorem /1/(a/)/:\nThis clearly follo ws from Lemmas /1/, /2/, /7/, /1/1/, and /1/2/. /2\n"
+        },
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 13,
+          "end_line": 43,
+          "start_offset": 291,
+          "end_offset": 1002,
+          "text": "Theorem /1 L et D /= d\n/0\n/( n /) /; d\n/1\n/( n /) /; /: /: /: b e a wel l/-b ehave d sp arse asymptotic\nde gr e e se quenc e for which ther e exists /\u000f /> /0 such that for al l n and i /> n\n/1\n/4\n/? /\u000f\n/,\nd\ni\n/( n /) /= /0 /. L et G b e a gr aph with n vertic es/, d\ni\n/( n /) of which have de gr e e i /,\nchosen uniformly at r andom fr om amongst al l such gr aphs/. Then/:\n/(a/) If Q /( D /) /> /0 then ther e exist c onstants /\u0010\n/1\n/; /\u0010\n/2\n/> /0 dep endent on D\nsuch that G a/.s/. has a c omp onent with at le ast /\u0010\n/1\nn vertic es and\n/\u0010\n/2\nn cycles/. F urthermor e/, if Q /( D /) is /\fnite then G a/.s/. has exactly\none c omp onent of size gr e ater than /\r log n for some c onstant /\r\ndep endent on D /.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0023",
+      "label": "负阈值下无大分量及多圈分量",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Theorem /1 L et D /= d\n/0\n/( n /) /; d\n/1\n/( n /) /; /: /: /: b e a wel l/-b ehave d sp arse asymptotic\nde gr e e se quenc e for which ther e exists /\u000f /> /0 such that for al l n and i /> n\n/1\n/4\n/? /\u000f\n/,\nd\ni\n/( n /) /= /0 /. L et G b e a gr aph with n vertic es/, d\ni\n/( n /) of which have de gr e e i /,\nchosen uniformly at r andom fr om amongst al l such gr aphs/. Then/:\n",
+      "source_page": 6,
+      "source_statement": "Theorem /1 L et D /= d\n/0\n/( n /) /; d\n/1\n/( n /) /; /: /: /: b e a wel l/-b ehave d sp arse asymptotic\nde gr e e se quenc e for which ther e exists /\u000f /> /0 such that for al l n and i /> n\n/1\n/4\n/? /\u000f\n/,\nd\ni\n/( n /) /= /0 /. L et G b e a gr aph with n vertic es/, d\ni\n/( n /) of which have de gr e e i /,\nchosen uniformly at r andom fr om amongst al l such gr aphs/. Then/:\n/(b/) If Q /( D /) /< /0 and for some function /0 /\u0014 /! /( n /) /\u0014 n\n/1\n/8\n/? /\u000f\n/, d\ni\n/( n /) /= /0\nfor al l i /\u0015 /! /( n /) /, then for some c onstant R dep endent on Q /( D /) /, G\na/.s/. has no c omp onent with at le ast R/! /( n /)\n/2\nlog n vertic es/, and a/.s/.\nhas fewer than /2 R/! /( n /)\n/2\nlog n cycles/. A lso/, a/.s/. no c omp onent of\nG has mor e than one cycle/.",
+      "canonical_statement": "Theorem /1 L et D /= d\n/0\n/( n /) /; d\n/1\n/( n /) /; /: /: /: b e a wel l/-b ehave d sp arse asymptotic\nde gr e e se quenc e for which ther e exists /\u000f /> /0 such that for al l n and i /> n\n/1\n/4\n/? /\u000f\n/,\nd\ni\n/( n /) /= /0 /. L et G b e a gr aph with n vertic es/, d\ni\n/( n /) of which have de gr e e i /,\nchosen uniformly at r andom fr om amongst al l such gr aphs/. Then/:\n/(b/) If Q /( D /) /< /0 and for some function /0 /\u0014 /! /( n /) /\u0014 n\n/1\n/8\n/? /\u000f\n/, d\ni\n/( n /) /= /0\nfor al l i /\u0015 /! /( n /) /, then for some c onstant R dep endent on Q /( D /) /, G\na/.s/. has no c omp onent with at le ast R/! /( n /)\n/2\nlog n vertic es/, and a/.s/.\nhas fewer than /2 R/! /( n /)\n/2\nlog n cycles/. A lso/, a/.s/. no c omp onent of\nG has mor e than one cycle/.",
+      "mathematical_statement": "Theorem /1 L et D /= d\n/0\n/( n /) /; d\n/1\n/( n /) /; /: /: /: b e a wel l/-b ehave d sp arse asymptotic\nde gr e e se quenc e for which ther e exists /\u000f /> /0 such that for al l n and i /> n\n/1\n/4\n/? /\u000f\n/,\nd\ni\n/( n /) /= /0 /. L et G b e a gr aph with n vertic es/, d\ni\n/( n /) of which have de gr e e i /,\nchosen uniformly at r andom fr om amongst al l such gr aphs/. Then/:\n/(b/) If Q /( D /) /< /0 and for some function /0 /\u0014 /! /( n /) /\u0014 n\n/1\n/8\n/? /\u000f\n/, d\ni\n/( n /) /= /0\nfor al l i /\u0015 /! /( n /) /, then for some c onstant R dep endent on Q /( D /) /, G\na/.s/. has no c omp onent with at le ast R/! /( n /)\n/2\nlog n vertic es/, and a/.s/.\nhas fewer than /2 R/! /( n /)\n/2\nlog n cycles/. A lso/, a/.s/. no c omp onent of\nG has mor e than one cycle/.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "度序列 D 满足定理1所列良态、稀疏等条件；Q(D)<0；存在满足定理陈述范围的函数 ω(n)，且 d_i(n)=0 对所有 i>ω(n)。结论还使用随机图具有给定度序列这一设定。",
+      "source_spans": [
+        {
+          "page": 10,
+          "role": "proof",
+          "start_line": 29,
+          "end_line": 57,
+          "start_offset": 1069,
+          "end_offset": 1882,
+          "text": "/2 Graphs With No Large Comp onen ts\nIn this section w e will pro v e that the analogue of Theorem /1/(b/) holds for\nrandom con/\fgurations/. Lemma /1 will then imply that it holds for random\ngraphs/. W e will /\frst pro v e that if F is a random con/\fguration meeting\nthe conditions giv en in Theorem /1/(b/)/, then F a/.s/. do es not ha v e an y large\ncomp onen ts/.\nGiv en Q /( D /) /< /0 set /\u0017 /= /? Q /( D /) /=K and set R /=\n/1/5/0\n/\u0017\n/2\n/.\nLemma /3 L et F b e a r andom c on/\fgur ation with n vertic es and de gr e e\nse quenc e D\nn\nme eting the c onditions of The or em /1/. If Q /( D /) /< /0 and if for\nsome function /0 /\u0014 /! /( n /) /\u0014 n\n/1\n/8\n/? /\u000f\nF has no vertic es of de gr e e gr e ater than\n/! /( n /) /, then F a/.s/. has no c omp onents with mor e than /\u000b /= d R/! /( n /)\n/2\nlog n e\nvertic es/.\n"
+        },
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 57,
+          "end_line": 110,
+          "start_offset": 788,
+          "end_offset": 2183,
+          "text": "In order to pro v e Lemma /3/, w e will analyze the Mark o v pro cess describ ed\nin Section /1/.\nRecall that X\ni\nis the n um b er of op en v ertex/-copies after i pairs of our\ncon/\fguration ha v e b een exp osed/. Similarly /, w e let Y\ni\nb e the n um b er of\nbac k edges formed/, and C\ni\nb e the n um b er of comp onen ts that ha v e b een at\nleast partially exp osed during the /\frst i steps/. W e also de/\fne W\ni\nto b e the\nsum of deg/( v /) /? /2 o v er all v ertices v completely or partially exp osed during\nthe /\frst i steps/. W e note that W\ni\n/= X\ni\n/+ /2 Y\ni\n/? /2 C\ni\n/.\nNo w W\ni\n/\\stalls/\" whenev er a bac k edge is formed/, and only c hanges when/-\nev er a new v ertex is completely or partially exp osed/. F or this reason/, it is\neasier to analyze W\ni\nwhen it is indexed not b y the n um b er of pairs exp osed/,\nbut b y the n um b er of new v ertices exp osed/. Th us w e in tro duce another v ari/-\nable whic h do es exactly this/. W e let Z\nj\nb e the sum of deg/( v /) /? /2 o v er the\n/\frst j new v ertices /(partially or completely/) exp osed/.\nThe reason that w e are in tro ducing Z\nj\nis that it has the same initial\nexp ected increase as X\ni\n/, but b eha v es m uc h more nicely /. In particular/, it\nisn/'t a/\u000bected b y the /\frst and second complications discussed at the end of\nSection /1/. Sp eci/\fcally /, if after the /\frst j v ertices ha v e b een completely or\n/1/1"
+        },
+        {
+          "page": 12,
+          "role": "proof",
+          "start_line": 33,
+          "end_line": 111,
+          "start_offset": 443,
+          "end_offset": 1633,
+          "text": "Lemma /4 Supp ose that F is as describ e d in L emma /3/. Given any vertex\nv in F /, the pr ob ability that v lies on a c omp onent of size at le ast /\u000b is less\nthan n\n/? /2\n/.\nPro of/:\nHere w e will insist that v is the /\frst v ertex c hosen in Step /2/(a/)/. Therefore\nthe probabilit y that v lies on a comp onen t that large is at most the probabilit y\nthat X\ni\n/> /0 for all /1 /\u0014 i /\u0014 /\u000b /. Th us/, w e will consider the probabilit y of the\nlatter/.\nNote that for an y i /, if C\ni\n/= /1 then W\ni\n/= X\ni\n/+ /2 Y\ni\n/? /2 /\u0015 X\ni\n/? /2/. In fact/, w e\ncan also get Z\ni\n/\u0015 X\ni\n/? /2/. This is b ecause at eac h iteration w e either ha v e a\nbac k edge or exp ose a new v ertex/. Th us in iteration i /, w e ha v e exp osed i /? Y\ni\nnew v ertices/, therefore W\ni\n/= Z\ni /? Y\ni\n/. No w Z\ni\ndecreases b y at most one at eac h\nstep/; therefore Z\ni\n/\u0015 Z\ni /? Y\ni\n/? Y\ni\n/\u0015 W\ni\n/? Y\ni\n/\u0015 X\ni\n/+ Y\ni\n/? /2 /\u0015 X\ni\n/? /2/.\nNo w if X\ni\n/> /0 for all /1 /\u0014 i /\u0014 /\u000b /, then C\n/\u000b\n/= /1/. Therefore/, the probabilit y\nthat X\ni\n/> /0 for all /1 /\u0014 i /\u0014 /\u000b is at most the probabilit y that Z\n/\u000b\n/> /? /2/. W e\nwill concen trate on this probabilit y /, as Z\ni\nb eha v es m uc h more predictably\nthan X\ni\n/.\n"
+        },
+        {
+          "page": 13,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 145,
+          "start_offset": 0,
+          "end_offset": 1997,
+          "text": "W e will use the corollary of Azuma/'s Inequalit y to sho w that Z\n/\u000b\nis a/.s/.\nv ery close to its exp ected v alue/.\n/\u0006\ni\nwill indicate the c hoice of the i th new v ertex exp osed/, i /= /1 /; /: /: /: /; /\u000b /,\nand f /(/\u0006/) /= Z\n/\u000b\n/. W e need to b ound\nj E /( f /(/\u0006/) j /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /\u0006\ni /+/1\n/) /? E /( f /(/\u0006/) j /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /\u0006\ni\n/) j /:\nSupp ose that w e are c ho osing the /( i /+ /1/)st v ertex to b e partially exp osed/.\nLet /\n b e the set of unexp osed v ertices at this p oin t/. The size of /\n is n /? i /.\nF or eac h x /2 /\n/, de/\fne E\ni /+/1\n/( x /) to b e E /( Z\n/\u000b\nj /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /; /\u0006\ni /+/1\n/) where /\u0006\ni /+/1\nis the ev en t that x is the /( i /+ /1/)st new v ertex exp osed/.\nConsider an y t w o v ertices u/; v /2 /\n/. W e will b ound j E\ni /+/1\n/( u /) /? E\ni /+/1\n/( v /) j /.\nConsider the order that the v ertices in /\n /? f u/; v g are exp osed/. Note that\nthe distribution of this order is una/\u000bected b y the p ositions of u/; v /.\nLet S b e the set of the /\frst /\u000b /? /2 v ertices under this order/, and let w b e the\nnext v ertex/. No w/, Z\n/\u000b\n/= Z\nj /? /1\n/+ /(\nP\nx /2 S\ndeg /( x /) /? /2/) /+ deg /( y\n/1\n/) /? /2 /+ deg /( y\n/2\n/) /? /2/,\nwhere y\n/1\nis the j th v ertex exp osed /(either u or v /) and y\n/2\nis either u/; v /; or\nw /. Therefore/, the most that c ho osing b et w een u/; v can a/\u000bect the conditional\nexp ected v alue of Z\n/\u000b\nis t wice the maxim um degree/, i/.e/. j E\ni /+/1\n/( u /) /? E\ni /+/1\n/( v /) j /\u0014\n/2 /! /( n /)/.\nSince/,\nE /( f /(/\u0006/) j /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /\u0006\ni\n/) /=\nX\nx /2 /\nPr f x is c hosen g /\u0002 E\ni /+/1\n/( x /) /;\nw e ha v e that\nj E /( f /(/\u0006/) j /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /\u0006\ni /+/1\n/) /? E /( f /(/\u0006/) j /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /\u0006\ni\n/) j/\u0014 /2 /! /( n /) /:\nTherefore b y the corollary of Azuma/'s Inequalit y /, the probabilit y that\nZ\n/\u000b\n/> /0 is at most/:\n/2 exp\n/ \n/?\n/(\n/\u0017\n/3\nR/! /( n /)\n/2\nlog n /)\n/2\n/2\nP\n/(/2 /! /( n /)/)\n/2\n/!\n/= /2 n\n/?\n/\u0017\n/2\n/7/2\nR\n/< n\n/? /2\n/:\n/2\n"
+        },
+        {
+          "page": 14,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 83,
+          "start_offset": 0,
+          "end_offset": 2153,
+          "text": "By Lemma /4/, the exp ected n um b er of v ertices whic h lie on comp onen ts\nof size at least /\u000b is o /(/1/)/. Therefore a/.s/. none exist/. /2\nW e also get the follo wing Corollary/:\nCorollary /3 Under the same c onditions as L emma /3/, a/.s/. X\ni\n/< /2 /\u000b\nthr oughout the exp osur e of our c on/\fgur ation/.\nPro of/:\nBecause X\ni\ndrops b y at most /2 at eac h step/, if it ev er got that high/, it\nw ould not b e able to reac h /0 within R/! /( n /)\n/2\nlog n steps/. /2\nW e will no w sho w that F a/.s/. do esn/'t ha v e man y cycles/. First/, w e will\nsee that it a/.s/. has no m ulticycli c comp onen ts/.\nLemma /5 L et F b e a r andom c on/\fgur ation me eting the same c onditions\nas in L emma /3/. F a/.s/. has no c omp onent with at le ast /2 cycles/.\nPro of/:\nCho ose an y v ertex v /. Let E\nv\nb e the ev en t that v lies on a comp onen t of\nsize at most /\u000b with more than one cycle/, and that throughout the exp osure\nof this comp onen t/, X\ni\n/< /2 /\u000b /.\nW e will insist that v is the /\frst v ertex examined under Step /2/(a/)/. If the\nsize of the /\frst comp onen t is at most /\u000b then the second bac k edge m ust b e\nc hosen within at most /\u000b /+ /2 steps/. Therefore the probabilit y that E holds is\nless than\n/ \n/\u000b /+ /2\n/2\n/!\n/\u0012\n/2 /\u000b\nM /? /2 /\u000b /? /3\n/\u0013\n/2\n/= o\n/\u0010\nn\n/? /1\n/\u0011\nas /! /( n /) /< n\n/1\n/8\n/? /\u000f\n/.\nTherefore the exp ected n um b er of v ertices for whic h E\nv\nholds is o /(/1/) and\nso the probabilit y that E\nv\nholds for an y v is o /(/1/)/.\nTherefore b y Lemma /3 and Corollary /3 a/.s/. no comp onen ts of F ha v e\nmore than one cycle/. /2\nW e can no w sho w that F a/.s/. do es not ha v e man y cycles/, b y sho wing\nthat it a/.s/. do es not ha v e man y cyclic comp onen ts/.\nLemma /6 L et F b e a r andom c on/\fgur ation me eting the same c onditions\nas in L emma /3/. F a/.s/. has less than /2 /\u000b log n cycles/.\nPro of/:\nW e will sho w that a/.s/. throughout the exp osure of F /, at most /2 /\u000b log n\nbac k/-edges are formed/. The rest will then follo w/, since b y Lemma /5/, a/.s/. no\ncomp onen t con tains more than one cycle/, and so a/.s/. the n unm b er of cycles\nin F is exactly the n um b er of bac k edges/.\n/1/4"
+        },
+        {
+          "page": 15,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 88,
+          "start_offset": 0,
+          "end_offset": 1930,
+          "text": "First w e m ust de/\fne a set B\ni\nof unmatc hed v ertex/-copies/:\nF or eac h i /, if there are more than /2 /\u000b op en v ertex/-copies at the i th itera/-\ntion/, then let B\ni\nconsist of an y /2 /\u000b of them/. Otherwise/, let B\ni\nconsist of the\nop en v ertex/-copies and enough arbitrarily c hosen mem b ers of L to bring the\nsize of B\ni\nup to /\u000b /. Of course if L is to o small to do this/, then w e will just\nadd all of L to B\ni\n/. Let T\ni\nb e the ev en t that a mem b er of B\ni\nis c hosen in step\ni /.\nClearly the n um b er of bac k edges formed is at most the n um b er of suc/-\ncessful T\ni\n/'s/, plus the n um b er of bac k edges formed at times when X\ni\n/> /2 /\u000b /.\nNo w b y Corollary /3/, w e kno w that there are a/.s/. none of the latter t yp e of\nbac k edges/, so w e will concen trate on the n um b er of the former t yp e/.\nNo w the n um b er of v ertex/-copies to c ho ose from is\nP\nj /\u0015 /1\nj d\nj\n/( n /) /? /2 i /+\n/1 /= M /? /2 i /+ /1/. Therefore the probabilit y of T\ni\nholding is\n/2 /\u000b\nM /? /2 i /+/1\n/, for\nM /? /2 i /+ /1 /\u0015 /2 /\u000b and /1 otherwise/.\nTherefore the exp ected v alue of T /, the n um b er of successful T\ni\n/'s is/:\nE /( T /) /= /2 /\u000b /+\n/( M /? /2 /\u000b /) /= /2\nX\ni /=/1\n/2 /\u000b\nM /? /2 i /+ /1\n/= /\u000b log /( M /)/(/1 /+ o /(/1/)/)\nNo w w e will use a second momen t argumen t to sho w that T is a/.s/. not\nm uc h bigger than E /( T /)/.\nE /( T\n/2\n/) /=\nX\ni /6/= j\n/\u000b\n/2\n/( M /? /2 i /+ /1/)/( M /? /2 j /+ /1/)\n/+ E /( T /)\n/= /( E /( T /)\n/2\n/+ E /( T /)/)/(/1 /+ o /(/1/)/)\nTherefore/, b y Cheb yshev/'s inequalit y /, the probabilit y that T /> /1 /: /5 /\u000b log /( M /)\nis at most /1 /= /(/4 E /( T /)/)/(/1 /+ o /(/1/)/) /= o /(/1/)/.\nTherefore/, a/.s/. the n um b er of bac k edges formed is less than /1 /: /5 /\u000b log /( M /) /<\n/2 /\u000b log n /, pro ving the result/. /2\nAnd no w w e can pro v e Theorem /1/(b/)/.\nPro of of Theorem /1/(b/)/:\nThis clearly follo ws from Lemmas /2/, /3/, /5/, and /6/. /2\n"
+        },
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 13,
+          "end_line": 28,
+          "start_offset": 291,
+          "end_offset": 666,
+          "text": "Theorem /1 L et D /= d\n/0\n/( n /) /; d\n/1\n/( n /) /; /: /: /: b e a wel l/-b ehave d sp arse asymptotic\nde gr e e se quenc e for which ther e exists /\u000f /> /0 such that for al l n and i /> n\n/1\n/4\n/? /\u000f\n/,\nd\ni\n/( n /) /= /0 /. L et G b e a gr aph with n vertic es/, d\ni\n/( n /) of which have de gr e e i /,\nchosen uniformly at r andom fr om amongst al l such gr aphs/. Then/:\n"
+        },
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 44,
+          "end_line": 58,
+          "start_offset": 1002,
+          "end_offset": 1382,
+          "text": "/(b/) If Q /( D /) /< /0 and for some function /0 /\u0014 /! /( n /) /\u0014 n\n/1\n/8\n/? /\u000f\n/, d\ni\n/( n /) /= /0\nfor al l i /\u0015 /! /( n /) /, then for some c onstant R dep endent on Q /( D /) /, G\na/.s/. has no c omp onent with at le ast R/! /( n /)\n/2\nlog n vertic es/, and a/.s/.\nhas fewer than /2 R/! /( n /)\n/2\nlog n cycles/. A lso/, a/.s/. no c omp onent of\nG has mor e than one cycle/.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0025",
+      "label": "负漂移时开放副本数全程受限",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "引理3条件下的随机配置暴露过程",
+      "source_text": "W e also get the follo wing Corollary/:\nCorollary /3 Under the same c onditions as L emma /3/, a/.s/. X\ni\n/< /2 /\u000b\nthr oughout the exp osur e of our c on/\fgur ation/.\n",
+      "source_page": 14,
+      "source_statement": "W e also get the follo wing Corollary/:\nCorollary /3 Under the same c onditions as L emma /3/, a/.s/. X\ni\n/< /2 /\u000b\nthr oughout the exp osur e of our c on/\fgur ation/.",
+      "canonical_statement": "W e also get the follo wing Corollary/:\nCorollary /3 Under the same c onditions as L emma /3/, a/.s/. X\ni\n/< /2 /\u000b\nthr oughout the exp osur e of our c on/\fgur ation/.",
+      "mathematical_statement": "W e also get the follo wing Corollary/:\nCorollary /3 Under the same c onditions as L emma /3/, a/.s/. X\ni\n/< /2 /\u000b\nthr oughout the exp osur e of our c on/\fgur ation/.",
+      "dependencies": [
+        "n0006"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "沿用引理3中的随机配置暴露过程及变量 \\(X_i\\)，满足引理3的条件。",
+      "source_spans": [
+        {
+          "page": 14,
+          "role": "proof",
+          "start_line": 11,
+          "end_line": 17,
+          "start_offset": 312,
+          "end_offset": 473,
+          "text": "Pro of/:\nBecause X\ni\ndrops b y at most /2 at eac h step/, if it ev er got that high/, it\nw ould not b e able to reac h /0 within R/! /( n /)\n/2\nlog n steps/. /2\n"
+        },
+        {
+          "page": 14,
+          "role": "statement",
+          "start_line": 4,
+          "end_line": 10,
+          "start_offset": 145,
+          "end_offset": 312,
+          "text": "W e also get the follo wing Corollary/:\nCorollary /3 Under the same c onditions as L emma /3/, a/.s/. X\ni\n/< /2 /\u000b\nthr oughout the exp osur e of our c on/\fgur ation/.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0027",
+      "label": "Azuma不等式的事件序列推论",
+      "kind": "corollary",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "global",
+      "source_text": "This yields the follo wing v ery useful standard corollary /.\nCorollary L et /\u0006 /= /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /; /\u0006\nn\nb e a se quenc e of r andom events/. L et\nf /(/\u0006/) /= f /(/\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /; /\u0006\nn\n/) b e a r andom variable de/\fne d by these /\u0006\ni\n/. If for\ne ach i /:\nmax j E /( f /(/\u0006/) j /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /\u0006\ni /+/1\n/) /? E /( f /(/\u0006/) j /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /\u0006\ni\n/) j/\u0014 c\ni\nwher e E /( f /) denotes the exp e cte d value of f /, then the pr ob ability that\nj f /? E /( f /) j /> t is at most/:\n/2 exp\n/ \n/? t\n/2\n/2\nP\nc\n/2\ni\n/!\nF or more details on this corollary and an excellen t discussion of martingale\nargumen ts see either /[/1/6 /] or /[/5/]/.\n",
+      "source_page": 11,
+      "source_statement": "This yields the follo wing v ery useful standard corollary /.\nCorollary L et /\u0006 /= /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /; /\u0006\nn\nb e a se quenc e of r andom events/. L et\nf /(/\u0006/) /= f /(/\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /; /\u0006\nn\n/) b e a r andom variable de/\fne d by these /\u0006\ni\n/. If for\ne ach i /:\nmax j E /( f /(/\u0006/) j /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /\u0006\ni /+/1\n/) /? E /( f /(/\u0006/) j /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /\u0006\ni\n/) j/\u0014 c\ni\nwher e E /( f /) denotes the exp e cte d value of f /, then the pr ob ability that\nj f /? E /( f /) j /> t is at most/:\n/2 exp\n/ \n/? t\n/2\n/2\nP\nc\n/2\ni\n/!\nF or more details on this corollary and an excellen t discussion of martingale\nargumen ts see either /[/1/6 /] or /[/5/]/.",
+      "canonical_statement": "This yields the follo wing v ery useful standard corollary /.\nCorollary L et /\u0006 /= /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /; /\u0006\nn\nb e a se quenc e of r andom events/. L et\nf /(/\u0006/) /= f /(/\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /; /\u0006\nn\n/) b e a r andom variable de/\fne d by these /\u0006\ni\n/. If for\ne ach i /:\nmax j E /( f /(/\u0006/) j /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /\u0006\ni /+/1\n/) /? E /( f /(/\u0006/) j /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /\u0006\ni\n/) j/\u0014 c\ni\nwher e E /( f /) denotes the exp e cte d value of f /, then the pr ob ability that\nj f /? E /( f /) j /> t is at most/:\n/2 exp\n/ \n/? t\n/2\n/2\nP\nc\n/2\ni\n/!\nF or more details on this corollary and an excellen t discussion of martingale\nargumen ts see either /[/1/6 /] or /[/5/]/.",
+      "mathematical_statement": "This yields the follo wing v ery useful standard corollary /.\nCorollary L et /\u0006 /= /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /; /\u0006\nn\nb e a se quenc e of r andom events/. L et\nf /(/\u0006/) /= f /(/\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /; /\u0006\nn\n/) b e a r andom variable de/\fne d by these /\u0006\ni\n/. If for\ne ach i /:\nmax j E /( f /(/\u0006/) j /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /\u0006\ni /+/1\n/) /? E /( f /(/\u0006/) j /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /\u0006\ni\n/) j/\u0014 c\ni\nwher e E /( f /) denotes the exp e cte d value of f /, then the pr ob ability that\nj f /? E /( f /) j /> t is at most/:\n/2 exp\n/ \n/? t\n/2\n/2\nP\nc\n/2\ni\n/!\nF or more details on this corollary and an excellen t discussion of martingale\nargumen ts see either /[/1/6 /] or /[/5/]/.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "事件序列及由其确定的随机变量；每步条件期望变化至多为对应的界 c_i。",
+      "source_spans": [
+        {
+          "page": 11,
+          "role": "proof",
+          "start_line": 55,
+          "end_line": 56,
+          "start_offset": 665,
+          "end_offset": 788,
+          "text": "F or more details on this corollary and an excellen t discussion of martingale\nargumen ts see either /[/1/6 /] or /[/5/]/.\n"
+        },
+        {
+          "page": 11,
+          "role": "statement",
+          "start_line": 10,
+          "end_line": 56,
+          "start_offset": 107,
+          "end_offset": 788,
+          "text": "This yields the follo wing v ery useful standard corollary /.\nCorollary L et /\u0006 /= /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /; /\u0006\nn\nb e a se quenc e of r andom events/. L et\nf /(/\u0006/) /= f /(/\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /; /\u0006\nn\n/) b e a r andom variable de/\fne d by these /\u0006\ni\n/. If for\ne ach i /:\nmax j E /( f /(/\u0006/) j /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /\u0006\ni /+/1\n/) /? E /( f /(/\u0006/) j /\u0006\n/1\n/; /\u0006\n/2\n/; /: /: /: /\u0006\ni\n/) j/\u0014 c\ni\nwher e E /( f /) denotes the exp e cte d value of f /, then the pr ob ability that\nj f /? E /( f /) j /> t is at most/:\n/2 exp\n/ \n/? t\n/2\n/2\nP\nc\n/2\ni\n/!\nF or more details on this corollary and an excellen t discussion of martingale\nargumen ts see either /[/1/6 /] or /[/5/]/.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0028",
+      "label": "渐近记号约定",
+      "kind": "postulate",
+      "role": "statement",
+      "paper_role": "postulate",
+      "scope_label": "global",
+      "source_text": "Throughout this pap er/, all asymptotics will b e tak en as n tends to /1\nand w e only claim things to b e true for su/\u000ecien tly large n /.\n",
+      "source_page": 3,
+      "source_statement": "Throughout this pap er/, all asymptotics will b e tak en as n tends to /1\nand w e only claim things to b e true for su/\u000ecien tly large n /.",
+      "canonical_statement": "Throughout this pap er/, all asymptotics will b e tak en as n tends to /1\nand w e only claim things to b e true for su/\u000ecien tly large n /.",
+      "mathematical_statement": "Throughout this pap er/, all asymptotics will b e tak en as n tends to /1\nand w e only claim things to b e true for su/\u000ecien tly large n /.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "适用于全文关于渐近量及充分大 n 的陈述。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 33,
+          "end_line": 34,
+          "start_offset": 707,
+          "end_offset": 847,
+          "text": "Throughout this pap er/, all asymptotics will b e tak en as n tends to /1\nand w e only claim things to b e true for su/\u000ecien tly large n /.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0029",
+      "label": "可行渐近度数序列",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "nition/: A n asymptotic de gr e e se quenc e D is feasible if /\nD\nn\n/6/= /; for\nal l n /\u0015 /1 /.\nIn this pap er/, w e will only discuss feasible degree sequences/.\n",
+      "source_page": 3,
+      "source_statement": "nition/: A n asymptotic de gr e e se quenc e D is feasible if /\nD\nn\n/6/= /; for\nal l n /\u0015 /1 /.\nIn this pap er/, w e will only discuss feasible degree sequences/.",
+      "canonical_statement": "nition/: A n asymptotic de gr e e se quenc e D is feasible if /\nD\nn\n/6/= /; for\nal l n /\u0015 /1 /.\nIn this pap er/, w e will only discuss feasible degree sequences/.",
+      "mathematical_statement": "nition/: A n asymptotic de gr e e se quenc e D is feasible if /\nD\nn\n/6/= /; for\nal l n /\u0015 /1 /.\nIn this pap er/, w e will only discuss feasible degree sequences/.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "D=(D_n) 为渐近度数序列；D_n 是第 n 个度数序列。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 9,
+          "end_line": 14,
+          "start_offset": 116,
+          "end_offset": 279,
+          "text": "nition/: A n asymptotic de gr e e se quenc e D is feasible if /\nD\nn\n/6/= /; for\nal l n /\u0015 /1 /.\nIn this pap er/, w e will only discuss feasible degree sequences/.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0030",
+      "label": "光滑度数序列定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "De/\fnition/: A n asymptotic de gr e e se quenc e D is smo oth if ther e exist\nc onstants /\u0015\ni\nsuch that lim\nn /!/1\nd\ni\n/( n /) /=n /= /\u0015\ni\n/.\n",
+      "source_page": 3,
+      "source_statement": "De/\fnition/: A n asymptotic de gr e e se quenc e D is smo oth if ther e exist\nc onstants /\u0015\ni\nsuch that lim\nn /!/1\nd\ni\n/( n /) /=n /= /\u0015\ni\n/.",
+      "canonical_statement": "De/\fnition/: A n asymptotic de gr e e se quenc e D is smo oth if ther e exist\nc onstants /\u0015\ni\nsuch that lim\nn /!/1\nd\ni\n/( n /) /=n /= /\u0015\ni\n/.",
+      "mathematical_statement": "De/\fnition/: A n asymptotic de gr e e se quenc e D is smo oth if ther e exist\nc onstants /\u0015\ni\nsuch that lim\nn /!/1\nd\ni\n/( n /) /=n /= /\u0015\ni\n/.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "渐近度数序列 \\(D=(D_n)\\)，其中 \\(d_i(n)\\) 表示 \\(D_n\\) 中度为 \\(i\\) 的顶点数。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "statement",
+          "start_line": 22,
+          "end_line": 32,
+          "start_offset": 565,
+          "end_offset": 707,
+          "text": "De/\fnition/: A n asymptotic de gr e e se quenc e D is smo oth if ther e exist\nc onstants /\u0015\ni\nsuch that lim\nn /!/1\nd\ni\n/( n /) /=n /= /\u0015\ni\n/.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0031",
+      "label": "良态度数序列",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "De/\fnition/: A n asymptotic de gr e e se quenc e D is w ell/-b eha v ed if/:\n/1/. D is fe asible and smo oth/.\n/2/. i /( i /? /2/) d\ni\n/( n /) /=n tends uniformly to i /( i /? /2/) /\u0015\ni\n/; i/.e/. for al l /\u000f /> /0 ther e\nexists N such that for al l n /> N and for al l i /\u0015 /0 /:\nj\ni /( i /? /2/) d\ni\n/( n /)\nn\n/? i /( i /? /2/) /\u0015\ni\nj /< /\u000f\n/3/.\nL /( D /) /= lim\nn /!/1\nX\ni /\u0015 /1\ni /( i /? /2/) d\ni\n/( n /) /=n\nexists/, and the sum appr o aches the limit uniformly/, i/.e/./:\n/(a/) If L /( D /) is /\fnite then for al l /\u000f /> /0 /, ther e exists i\n/\u0003\n/; N such that for\nal l n /> N /:\nj\ni\n/\u0003\nX\ni /=/1\ni /( i /? /2/) d\ni\n/( n /) /=n /? L /( D /) j /< /\u000f\n/(b/) If L /( D /) is in/\fnite then for al l T /> /0 /, ther e exists i\n/\u0003\n/; N such that\nfor al l n /> N /:\ni\n/\u0003\nX\ni /=/1\ni /( i /? /2/) d\ni\n/( n /) /=n /> T\n",
+      "source_page": 5,
+      "source_statement": "De/\fnition/: A n asymptotic de gr e e se quenc e D is w ell/-b eha v ed if/:\n/1/. D is fe asible and smo oth/.\n/2/. i /( i /? /2/) d\ni\n/( n /) /=n tends uniformly to i /( i /? /2/) /\u0015\ni\n/; i/.e/. for al l /\u000f /> /0 ther e\nexists N such that for al l n /> N and for al l i /\u0015 /0 /:\nj\ni /( i /? /2/) d\ni\n/( n /)\nn\n/? i /( i /? /2/) /\u0015\ni\nj /< /\u000f\n/3/.\nL /( D /) /= lim\nn /!/1\nX\ni /\u0015 /1\ni /( i /? /2/) d\ni\n/( n /) /=n\nexists/, and the sum appr o aches the limit uniformly/, i/.e/./:\n/(a/) If L /( D /) is /\fnite then for al l /\u000f /> /0 /, ther e exists i\n/\u0003\n/; N such that for\nal l n /> N /:\nj\ni\n/\u0003\nX\ni /=/1\ni /( i /? /2/) d\ni\n/( n /) /=n /? L /( D /) j /< /\u000f\n/(b/) If L /( D /) is in/\fnite then for al l T /> /0 /, ther e exists i\n/\u0003\n/; N such that\nfor al l n /> N /:\ni\n/\u0003\nX\ni /=/1\ni /( i /? /2/) d\ni\n/( n /) /=n /> T",
+      "canonical_statement": "De/\fnition/: A n asymptotic de gr e e se quenc e D is w ell/-b eha v ed if/:\n/1/. D is fe asible and smo oth/.\n/2/. i /( i /? /2/) d\ni\n/( n /) /=n tends uniformly to i /( i /? /2/) /\u0015\ni\n/; i/.e/. for al l /\u000f /> /0 ther e\nexists N such that for al l n /> N and for al l i /\u0015 /0 /:\nj\ni /( i /? /2/) d\ni\n/( n /)\nn\n/? i /( i /? /2/) /\u0015\ni\nj /< /\u000f\n/3/.\nL /( D /) /= lim\nn /!/1\nX\ni /\u0015 /1\ni /( i /? /2/) d\ni\n/( n /) /=n\nexists/, and the sum appr o aches the limit uniformly/, i/.e/./:\n/(a/) If L /( D /) is /\fnite then for al l /\u000f /> /0 /, ther e exists i\n/\u0003\n/; N such that for\nal l n /> N /:\nj\ni\n/\u0003\nX\ni /=/1\ni /( i /? /2/) d\ni\n/( n /) /=n /? L /( D /) j /< /\u000f\n/(b/) If L /( D /) is in/\fnite then for al l T /> /0 /, ther e exists i\n/\u0003\n/; N such that\nfor al l n /> N /:\ni\n/\u0003\nX\ni /=/1\ni /( i /? /2/) d\ni\n/( n /) /=n /> T",
+      "mathematical_statement": "De/\fnition/: A n asymptotic de gr e e se quenc e D is w ell/-b eha v ed if/:\n/1/. D is fe asible and smo oth/.\n/2/. i /( i /? /2/) d\ni\n/( n /) /=n tends uniformly to i /( i /? /2/) /\u0015\ni\n/; i/.e/. for al l /\u000f /> /0 ther e\nexists N such that for al l n /> N and for al l i /\u0015 /0 /:\nj\ni /( i /? /2/) d\ni\n/( n /)\nn\n/? i /( i /? /2/) /\u0015\ni\nj /< /\u000f\n/3/.\nL /( D /) /= lim\nn /!/1\nX\ni /\u0015 /1\ni /( i /? /2/) d\ni\n/( n /) /=n\nexists/, and the sum appr o aches the limit uniformly/, i/.e/./:\n/(a/) If L /( D /) is /\fnite then for al l /\u000f /> /0 /, ther e exists i\n/\u0003\n/; N such that for\nal l n /> N /:\nj\ni\n/\u0003\nX\ni /=/1\ni /( i /? /2/) d\ni\n/( n /) /=n /? L /( D /) j /< /\u000f\n/(b/) If L /( D /) is in/\fnite then for al l T /> /0 /, ther e exists i\n/\u0003\n/; N such that\nfor al l n /> N /:\ni\n/\u0003\nX\ni /=/1\ni /( i /? /2/) d\ni\n/( n /) /=n /> T",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "D为渐近度数序列；d_i(n)表示度数为i的顶点数。",
+      "source_spans": [
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 10,
+          "end_line": 60,
+          "start_offset": 257,
+          "end_offset": 1069,
+          "text": "De/\fnition/: A n asymptotic de gr e e se quenc e D is w ell/-b eha v ed if/:\n/1/. D is fe asible and smo oth/.\n/2/. i /( i /? /2/) d\ni\n/( n /) /=n tends uniformly to i /( i /? /2/) /\u0015\ni\n/; i/.e/. for al l /\u000f /> /0 ther e\nexists N such that for al l n /> N and for al l i /\u0015 /0 /:\nj\ni /( i /? /2/) d\ni\n/( n /)\nn\n/? i /( i /? /2/) /\u0015\ni\nj /< /\u000f\n/3/.\nL /( D /) /= lim\nn /!/1\nX\ni /\u0015 /1\ni /( i /? /2/) d\ni\n/( n /) /=n\nexists/, and the sum appr o aches the limit uniformly/, i/.e/./:\n/(a/) If L /( D /) is /\fnite then for al l /\u000f /> /0 /, ther e exists i\n/\u0003\n/; N such that for\nal l n /> N /:\nj\ni\n/\u0003\nX\ni /=/1\ni /( i /? /2/) d\ni\n/( n /) /=n /? L /( D /) j /< /\u000f\n/(b/) If L /( D /) is in/\fnite then for al l T /> /0 /, ther e exists i\n/\u0003\n/; N such that\nfor al l n /> N /:\ni\n/\u0003\nX\ni /=/1\ni /( i /? /2/) d\ni\n/( n /) /=n /> T\n"
+        }
+      ]
+    },
+    {
+      "id": "n0032",
+      "label": "稀疏渐近度数序列的定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "De/\fnition/: A n asymptotic de gr e e se quenc e D is sparse if\nP\ni /\u0015 /0\nid\ni\n/( n /) /=n /=\nK /+ o /(/1/) for some c onstant K /.\nNote that for a w ell/-b eha v ed asymptotic degree sequence D /, if Q /( D /) is\n/\fnite then D is sparse/.\n",
+      "source_page": 6,
+      "source_statement": "De/\fnition/: A n asymptotic de gr e e se quenc e D is sparse if\nP\ni /\u0015 /0\nid\ni\n/( n /) /=n /=\nK /+ o /(/1/) for some c onstant K /.\nNote that for a w ell/-b eha v ed asymptotic degree sequence D /, if Q /( D /) is\n/\fnite then D is sparse/.",
+      "canonical_statement": "De/\fnition/: A n asymptotic de gr e e se quenc e D is sparse if\nP\ni /\u0015 /0\nid\ni\n/( n /) /=n /=\nK /+ o /(/1/) for some c onstant K /.\nNote that for a w ell/-b eha v ed asymptotic degree sequence D /, if Q /( D /) is\n/\fnite then D is sparse/.",
+      "mathematical_statement": "De/\fnition/: A n asymptotic de gr e e se quenc e D is sparse if\nP\ni /\u0015 /0\nid\ni\n/( n /) /=n /=\nK /+ o /(/1/) for some c onstant K /.\nNote that for a w ell/-b eha v ed asymptotic degree sequence D /, if Q /( D /) is\n/\fnite then D is sparse/.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "用于渐近度数序列 D；定义中的具体条件见原文第6页第2—8行。",
+      "source_spans": [
+        {
+          "page": 6,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 11,
+          "start_offset": 0,
+          "end_offset": 240,
+          "text": "De/\fnition/: A n asymptotic de gr e e se quenc e D is sparse if\nP\ni /\u0015 /0\nid\ni\n/( n /) /=n /=\nK /+ o /(/1/) for some c onstant K /.\nNote that for a w ell/-b eha v ed asymptotic degree sequence D /, if Q /( D /) is\n/\fnite then D is sparse/.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0033",
+      "label": "双跳阈值的 Q(D) 判号",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "双跳阈值应用中的度数序列",
+      "source_text": "Q /( D /) /=\nX\ni /\u0015 /1\ni /( i /? /2/)\n/(/2 c /)\ni\ni /!\ne\n/? /2 c\nwhic h is p ositiv e for c />\n/1\n/2\nand negativ e for c /<\n/1\n/2\n/. /2\n",
+      "source_page": 22,
+      "source_statement": "No w exp ose G b y /\frst exp osing its degree sequence/, and then c ho osing a\nrandom graph on that degree sequence/. W e will a/.s/. get a sequence D whic h\nsatis/\fes all the conditions of Theorem /1 and for whic h/:\n/2/1\nQ /( D /) /=\nX\ni /\u0015 /1\ni /( i /? /2/)\n/(/2 c /)\ni\ni /!\ne\n/? /2 c\nwhic h is p ositiv e for c />\n/1\n/2\nand negativ e for c /<\n/1\n/2\n/. /2",
+      "canonical_statement": "No w exp ose G b y /\frst exp osing its degree sequence/, and then c ho osing a\nrandom graph on that degree sequence/. W e will a/.s/. get a sequence D whic h\nsatis/\fes all the conditions of Theorem /1 and for whic h/:\n/2/1\nQ /( D /) /=\nX\ni /\u0015 /1\ni /( i /? /2/)\n/(/2 c /)\ni\ni /!\ne\n/? /2 c\nwhic h is p ositiv e for c />\n/1\n/2\nand negativ e for c /<\n/1\n/2\n/. /2",
+      "mathematical_statement": "No w exp ose G b y /\frst exp osing its degree sequence/, and then c ho osing a\nrandom graph on that degree sequence/. W e will a/.s/. get a sequence D whic h\nsatis/\fes all the conditions of Theorem /1 and for whic h/:\n/2/1\nQ /( D /) /=\nX\ni /\u0015 /1\ni /( i /? /2/)\n/(/2 c /)\ni\ni /!\ne\n/? /2 c\nwhic h is p ositiv e for c />\n/1\n/2\nand negativ e for c /<\n/1\n/2\n/. /2",
+      "dependencies": [
+        "n0040"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 为有 n 个顶点、cn 条边的均匀随机图；暴露度数序列 D 后，将其代入 Q(D)=\\sum_{i\\ge1}i(i-2)\\zeta_i。",
+      "source_spans": [
+        {
+          "page": 21,
+          "role": "proof",
+          "start_line": 60,
+          "end_line": 76,
+          "start_offset": 1384,
+          "end_offset": 1837,
+          "text": "Pro of/:\nIt is w ell kno wn /(see for example /[/7/]/) that suc h a graph a/.s/. has\n/(/2 c /)\ni\ni /!\ne\n/? /2 c\nn /+ o /( n\n/: /5/1\n/)\nv ertices of degree i for eac h i /\u0014 O /(log n/= log log n /)/, and no v ertices of higher\ndegree/.\nNo w exp ose G b y /\frst exp osing its degree sequence/, and then c ho osing a\nrandom graph on that degree sequence/. W e will a/.s/. get a sequence D whic h\nsatis/\fes all the conditions of Theorem /1 and for whic h/:\n"
+        },
+        {
+          "page": 22,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 16,
+          "start_offset": 0,
+          "end_offset": 136,
+          "text": "Q /( D /) /=\nX\ni /\u0015 /1\ni /( i /? /2/)\n/(/2 c /)\ni\ni /!\ne\n/? /2 c\nwhic h is p ositiv e for c />\n/1\n/2\nand negativ e for c /<\n/1\n/2\n/. /2\n"
+        },
+        {
+          "page": 21,
+          "role": "statement",
+          "start_line": 72,
+          "end_line": 77,
+          "start_offset": 1619,
+          "end_offset": 1841,
+          "text": "No w exp ose G b y /\frst exp osing its degree sequence/, and then c ho osing a\nrandom graph on that degree sequence/. W e will a/.s/. get a sequence D whic h\nsatis/\fes all the conditions of Theorem /1 and for whic h/:\n/2/1"
+        }
+      ]
+    },
+    {
+      "id": "n0034",
+      "label": "低图中存在长偶圈",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理4证明中的随机低图",
+      "source_text": "L /( H /) is a graph whose v ertices are all of degree /0 /; /1 /; /2 /; /3/. W e sho w ed\nthat the degree sequence of L /( H /) could b e appro ximately determined b y the\nedge/-densit y of H /, and that all graphs on that degree sequence w ere equally\nlik ely to app ear as L /( H /)/. It then follo w ed from Theorem /1 that if H has\n",
+      "source_page": 22,
+      "source_statement": "L /( H /) is a graph whose v ertices are all of degree /0 /; /1 /; /2 /; /3/. W e sho w ed\nthat the degree sequence of L /( H /) could b e appro ximately determined b y the\nedge/-densit y of H /, and that all graphs on that degree sequence w ere equally\nlik ely to app ear as L /( H /)/. It then follo w ed from Theorem /1 that if H has",
+      "canonical_statement": "L /( H /) is a graph whose v ertices are all of degree /0 /; /1 /; /2 /; /3/. W e sho w ed\nthat the degree sequence of L /( H /) could b e appro ximately determined b y the\nedge/-densit y of H /, and that all graphs on that degree sequence w ere equally\nlik ely to app ear as L /( H /)/. It then follo w ed from Theorem /1 that if H has",
+      "mathematical_statement": "L /( H /) is a graph whose v ertices are all of degree /0 /; /1 /; /2 /; /3/. W e sho w ed\nthat the degree sequence of L /( H /) could b e appro ximately determined b y the\nedge/-densit y of H /, and that all graphs on that degree sequence w ere equally\nlik ely to app ear as L /( H /)/. It then follo w ed from Theorem /1 that if H has",
+      "dependencies": [
+        "n0035"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "定理4中的随机图H满足边数至多约为1.793n且最小度为3；L(H)由H中度数为0、1、2、3的顶点诱导。\n原文沿用的对象：n0018",
+      "source_spans": [
+        {
+          "page": 22,
+          "role": "context",
+          "start_line": 64,
+          "end_line": 66,
+          "start_offset": 2210,
+          "end_offset": 2397,
+          "text": "edge/-densit y at most /1 /: /7/9/3 then L /( H /) a/.s/. has O /( n /) cycles/. W e then sho w ed\nthat a/.s/. at least one of these cycles w as ev en and of length at least /6/, and\n/2/2"
+        },
+        {
+          "page": 23,
+          "role": "context",
+          "start_line": 1,
+          "end_line": 2,
+          "start_offset": 0,
+          "end_offset": 97,
+          "text": "the result follo w ed from the fact that L /( H /) has no cliques on more than /4\nv ertices/. /2\n"
+        },
+        {
+          "page": 22,
+          "role": "statement",
+          "start_line": 60,
+          "end_line": 63,
+          "start_offset": 1873,
+          "end_offset": 2210,
+          "text": "L /( H /) is a graph whose v ertices are all of degree /0 /; /1 /; /2 /; /3/. W e sho w ed\nthat the degree sequence of L /( H /) could b e appro ximately determined b y the\nedge/-densit y of H /, and that all graphs on that degree sequence w ere equally\nlik ely to app ear as L /( H /)/. It then follo w ed from Theorem /1 that if H has\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0018",
+          "quote": "edge/-densit y at most /1 /: /7/9/3 then L /( H /) a/.s/. has O /( n /) cycles/. W e then sho w ed\nthat a/.s/. at least one of these cycles w as ev en and of length at least /6/, and\n/2/2",
+          "evidence": {
+            "page": 22,
+            "start_line": 64,
+            "end_line": 66
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0035",
+      "label": "低图圈数界与长偶圈",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理4证明中的随机低图",
+      "source_text": "L /( H /) is a graph whose v ertices are all of degree /0 /; /1 /; /2 /; /3/. W e sho w ed\nthat the degree sequence of L /( H /) could b e appro ximately determined b y the\nedge/-densit y of H /, and that all graphs on that degree sequence w ere equally\nlik ely to app ear as L /( H /)/. It then follo w ed from Theorem /1 that if H has\nedge/-densit y at most /1 /: /7/9/3 then L /( H /) a/.s/. has O /( n /) cycles/. W e then sho w ed\nthat a/.s/. at least one of these cycles w as ev en and of length at least /6/, and\n/2/2",
+      "source_page": 22,
+      "source_statement": "L /( H /) is a graph whose v ertices are all of degree /0 /; /1 /; /2 /; /3/. W e sho w ed\nthat the degree sequence of L /( H /) could b e appro ximately determined b y the\nedge/-densit y of H /, and that all graphs on that degree sequence w ere equally\nlik ely to app ear as L /( H /)/. It then follo w ed from Theorem /1 that if H has\nedge/-densit y at most /1 /: /7/9/3 then L /( H /) a/.s/. has O /( n /) cycles/. W e then sho w ed\nthat a/.s/. at least one of these cycles w as ev en and of length at least /6/, and\n/2/2\nthe result follo w ed from the fact that L /( H /) has no cliques on more than /4\nv ertices/. /2",
+      "canonical_statement": "L /( H /) is a graph whose v ertices are all of degree /0 /; /1 /; /2 /; /3/. W e sho w ed\nthat the degree sequence of L /( H /) could b e appro ximately determined b y the\nedge/-densit y of H /, and that all graphs on that degree sequence w ere equally\nlik ely to app ear as L /( H /)/. It then follo w ed from Theorem /1 that if H has\nedge/-densit y at most /1 /: /7/9/3 then L /( H /) a/.s/. has O /( n /) cycles/. W e then sho w ed\nthat a/.s/. at least one of these cycles w as ev en and of length at least /6/, and\n/2/2\nthe result follo w ed from the fact that L /( H /) has no cliques on more than /4\nv ertices/. /2",
+      "mathematical_statement": "L /( H /) is a graph whose v ertices are all of degree /0 /; /1 /; /2 /; /3/. W e sho w ed\nthat the degree sequence of L /( H /) could b e appro ximately determined b y the\nedge/-densit y of H /, and that all graphs on that degree sequence w ere equally\nlik ely to app ear as L /( H /)/. It then follo w ed from Theorem /1 that if H has\nedge/-densit y at most /1 /: /7/9/3 then L /( H /) a/.s/. has O /( n /) cycles/. W e then sho w ed\nthat a/.s/. at least one of these cycles w as ev en and of length at least /6/, and\n/2/2\nthe result follo w ed from the fact that L /( H /) has no cliques on more than /4\nv ertices/. /2",
+      "dependencies": [
+        "n0001"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "H为边数至多(1/793)n且最小度为3的随机图；L(H)为其低图。\n原文沿用的对象：n0018",
+      "source_spans": [
+        {
+          "page": 22,
+          "role": "statement",
+          "start_line": 60,
+          "end_line": 66,
+          "start_offset": 1873,
+          "end_offset": 2397,
+          "text": "L /( H /) is a graph whose v ertices are all of degree /0 /; /1 /; /2 /; /3/. W e sho w ed\nthat the degree sequence of L /( H /) could b e appro ximately determined b y the\nedge/-densit y of H /, and that all graphs on that degree sequence w ere equally\nlik ely to app ear as L /( H /)/. It then follo w ed from Theorem /1 that if H has\nedge/-densit y at most /1 /: /7/9/3 then L /( H /) a/.s/. has O /( n /) cycles/. W e then sho w ed\nthat a/.s/. at least one of these cycles w as ev en and of length at least /6/, and\n/2/2"
+        },
+        {
+          "page": 23,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 2,
+          "start_offset": 0,
+          "end_offset": 97,
+          "text": "the result follo w ed from the fact that L /( H /) has no cliques on more than /4\nv ertices/. /2\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0018",
+          "quote": "L /( H /) is a graph whose v ertices are all of degree /0 /; /1 /; /2 /; /3/. W e sho w ed\nthat the degree sequence of L /( H /) could b e appro ximately determined b y the\nedge/-densit y of H /, and that all graphs on that degree sequence w ere equally\nlik ely to app ear as L /( H /)/. It then follo w ed from Theorem /1 that if H has\nedge/-densit y at most /1 /: /7/9/3 then L /( H /) a/.s/. has O /( n /) cycles/. W e then sho w ed\nthat a/.s/. at least one of these cycles w as ev en and of length at least /6/, and\n/2/2",
+          "evidence": {
+            "page": 22,
+            "start_line": 60,
+            "end_line": 66
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0036",
+      "label": "低圖圈數界及偶圈推論",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "定理4證明中的隨機低圖",
+      "source_text": "edge/-densit y at most /1 /: /7/9/3 then L /( H /) a/.s/. has O /( n /) cycles/. W e then sho w ed\nthat a/.s/. at least one of these cycles w as ev en and of length at least /6/, and\n/2/2",
+      "source_page": 22,
+      "source_statement": "edge/-densit y at most /1 /: /7/9/3 then L /( H /) a/.s/. has O /( n /) cycles/. W e then sho w ed\nthat a/.s/. at least one of these cycles w as ev en and of length at least /6/, and\n/2/2",
+      "canonical_statement": "edge/-densit y at most /1 /: /7/9/3 then L /( H /) a/.s/. has O /( n /) cycles/. W e then sho w ed\nthat a/.s/. at least one of these cycles w as ev en and of length at least /6/, and\n/2/2",
+      "mathematical_statement": "edge/-densit y at most /1 /: /7/9/3 then L /( H /) a/.s/. has O /( n /) cycles/. W e then sho w ed\nthat a/.s/. at least one of these cycles w as ev en and of length at least /6/, and\n/2/2",
+      "dependencies": [
+        "n0034",
+        "n0001"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "H 為定理4所考察的隨機圖，L(H) 為其低圖；幾乎必然與 O(n) 依原文漸近約定理解。\n原文沿用的对象：n0018",
+      "source_spans": [
+        {
+          "page": 22,
+          "role": "proof",
+          "start_line": 59,
+          "end_line": 66,
+          "start_offset": 1853,
+          "end_offset": 2397,
+          "text": "Outline of Pro of/:\nL /( H /) is a graph whose v ertices are all of degree /0 /; /1 /; /2 /; /3/. W e sho w ed\nthat the degree sequence of L /( H /) could b e appro ximately determined b y the\nedge/-densit y of H /, and that all graphs on that degree sequence w ere equally\nlik ely to app ear as L /( H /)/. It then follo w ed from Theorem /1 that if H has\nedge/-densit y at most /1 /: /7/9/3 then L /( H /) a/.s/. has O /( n /) cycles/. W e then sho w ed\nthat a/.s/. at least one of these cycles w as ev en and of length at least /6/, and\n/2/2"
+        },
+        {
+          "page": 22,
+          "role": "context",
+          "start_line": 60,
+          "end_line": 64,
+          "start_offset": 1873,
+          "end_offset": 2309,
+          "text": "L /( H /) is a graph whose v ertices are all of degree /0 /; /1 /; /2 /; /3/. W e sho w ed\nthat the degree sequence of L /( H /) could b e appro ximately determined b y the\nedge/-densit y of H /, and that all graphs on that degree sequence w ere equally\nlik ely to app ear as L /( H /)/. It then follo w ed from Theorem /1 that if H has\nedge/-densit y at most /1 /: /7/9/3 then L /( H /) a/.s/. has O /( n /) cycles/. W e then sho w ed\n"
+        },
+        {
+          "page": 22,
+          "role": "statement",
+          "start_line": 64,
+          "end_line": 66,
+          "start_offset": 2210,
+          "end_offset": 2397,
+          "text": "edge/-densit y at most /1 /: /7/9/3 then L /( H /) a/.s/. has O /( n /) cycles/. W e then sho w ed\nthat a/.s/. at least one of these cycles w as ev en and of length at least /6/, and\n/2/2"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0018",
+          "quote": "L /( H /) is a graph whose v ertices are all of degree /0 /; /1 /; /2 /; /3/. W e sho w ed\nthat the degree sequence of L /( H /) could b e appro ximately determined b y the\nedge/-densit y of H /, and that all graphs on that degree sequence w ere equally\nlik ely to app ear as L /( H /)/. It then follo w ed from Theorem /1 that if H has\nedge/-densit y at most /1 /: /7/9/3 then L /( H /) a/.s/. has O /( n /) cycles/. W e then sho w ed",
+          "evidence": {
+            "page": 22,
+            "start_line": 60,
+            "end_line": 64
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0037",
+      "label": "最小度至少为3的子图计数阈值",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "global",
+      "source_text": "Ch v at/\u0013 al /[/7 /] sho w ed that if G is a random graph on n v ertices and cn\nedges/, then for c /< c\n/\u0003\n/= /1 /: /4/4/2 /: /: /: /, the exp ected n um b er of subgraphs of G\nwith minim um degree at least /3 tends to /0 with n /, while for c /> c\n/\u0003\n/, the\nexp ected n um b er of suc h subgraphs is exp onen tially large in n /.\n",
+      "source_page": 22,
+      "source_statement": "Ch v at/\u0013 al /[/7 /] sho w ed that if G is a random graph on n v ertices and cn\nedges/, then for c /< c\n/\u0003\n/= /1 /: /4/4/2 /: /: /: /, the exp ected n um b er of subgraphs of G\nwith minim um degree at least /3 tends to /0 with n /, while for c /> c\n/\u0003\n/, the\nexp ected n um b er of suc h subgraphs is exp onen tially large in n /.\nIt follo ws from the results of /[/7/] that for c sligh tly larger than c\n/\u0003\n/, the\nexp ected n um b er of suc h subgraphs of G with edge/-densit y at least /1 /: /7/9/3 is\nexp onen tially small/. /2",
+      "canonical_statement": "Ch v at/\u0013 al /[/7 /] sho w ed that if G is a random graph on n v ertices and cn\nedges/, then for c /< c\n/\u0003\n/= /1 /: /4/4/2 /: /: /: /, the exp ected n um b er of subgraphs of G\nwith minim um degree at least /3 tends to /0 with n /, while for c /> c\n/\u0003\n/, the\nexp ected n um b er of suc h subgraphs is exp onen tially large in n /.\nIt follo ws from the results of /[/7/] that for c sligh tly larger than c\n/\u0003\n/, the\nexp ected n um b er of suc h subgraphs of G with edge/-densit y at least /1 /: /7/9/3 is\nexp onen tially small/. /2",
+      "mathematical_statement": "Ch v at/\u0013 al /[/7 /] sho w ed that if G is a random graph on n v ertices and cn\nedges/, then for c /< c\n/\u0003\n/= /1 /: /4/4/2 /: /: /: /, the exp ected n um b er of subgraphs of G\nwith minim um degree at least /3 tends to /0 with n /, while for c /> c\n/\u0003\n/, the\nexp ected n um b er of suc h subgraphs is exp onen tially large in n /.\nIt follo ws from the results of /[/7/] that for c sligh tly larger than c\n/\u0003\n/, the\nexp ected n um b er of suc h subgraphs of G with edge/-densit y at least /1 /: /7/9/3 is\nexp onen tially small/. /2",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G 是有 n 个顶点、cn 条边的随机图；阈值为正文所记的 c_0。",
+      "source_spans": [
+        {
+          "page": 22,
+          "role": "statement",
+          "start_line": 35,
+          "end_line": 42,
+          "start_offset": 725,
+          "end_offset": 1056,
+          "text": "Ch v at/\u0013 al /[/7 /] sho w ed that if G is a random graph on n v ertices and cn\nedges/, then for c /< c\n/\u0003\n/= /1 /: /4/4/2 /: /: /: /, the exp ected n um b er of subgraphs of G\nwith minim um degree at least /3 tends to /0 with n /, while for c /> c\n/\u0003\n/, the\nexp ected n um b er of suc h subgraphs is exp onen tially large in n /.\n"
+        },
+        {
+          "page": 23,
+          "role": "statement",
+          "start_line": 9,
+          "end_line": 13,
+          "start_offset": 475,
+          "end_offset": 675,
+          "text": "It follo ws from the results of /[/7/] that for c sligh tly larger than c\n/\u0003\n/, the\nexp ected n um b er of suc h subgraphs of G with edge/-densit y at least /1 /: /7/9/3 is\nexp onen tially small/. /2\n"
+        }
+      ]
+    },
+    {
+      "id": "n0038",
+      "label": "随机配置为简单图的概率",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "定理1条件下的随机配置",
+      "source_text": "Using the main result in /[/1/7/] it follo ws that the underlying m ultigraph\nof a random con/\fguration on a degree sequence meeting the conditions of\nTheorem /1 is simple with probabilit y tending to e\n/? /\u0015 /( D /)\n/, for some\n/\u0015 /( D /) /< O /( n\n/1 /= /2 /? /\u000f\n/)/. The condition d\ni\n/( n /) /= /0 for all i /> n\n/1 /= /4 /? /\u000f\nis needed to\napply this result/. If Q /( D /) is /\fnite then /\u0015 /( D /) tends to a constan t/.\n",
+      "source_page": 7,
+      "source_statement": "Using the main result in /[/1/7/] it follo ws that the underlying m ultigraph\nof a random con/\fguration on a degree sequence meeting the conditions of\nTheorem /1 is simple with probabilit y tending to e\n/? /\u0015 /( D /)\n/, for some\n/\u0015 /( D /) /< O /( n\n/1 /= /2 /? /\u000f\n/)/. The condition d\ni\n/( n /) /= /0 for all i /> n\n/1 /= /4 /? /\u000f\nis needed to\napply this result/. If Q /( D /) is /\fnite then /\u0015 /( D /) tends to a constan t/.",
+      "canonical_statement": "Using the main result in /[/1/7/] it follo ws that the underlying m ultigraph\nof a random con/\fguration on a degree sequence meeting the conditions of\nTheorem /1 is simple with probabilit y tending to e\n/? /\u0015 /( D /)\n/, for some\n/\u0015 /( D /) /< O /( n\n/1 /= /2 /? /\u000f\n/)/. The condition d\ni\n/( n /) /= /0 for all i /> n\n/1 /= /4 /? /\u000f\nis needed to\napply this result/. If Q /( D /) is /\fnite then /\u0015 /( D /) tends to a constan t/.",
+      "mathematical_statement": "Using the main result in /[/1/7/] it follo ws that the underlying m ultigraph\nof a random con/\fguration on a degree sequence meeting the conditions of\nTheorem /1 is simple with probabilit y tending to e\n/? /\u0015 /( D /)\n/, for some\n/\u0015 /( D /) /< O /( n\n/1 /= /2 /? /\u000f\n/)/. The condition d\ni\n/( n /) /= /0 for all i /> n\n/1 /= /4 /? /\u000f\nis needed to\napply this result/. If Q /( D /) is /\fnite then /\u0015 /( D /) tends to a constan t/.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "度数序列满足定理1条件；若 Q(D) 有限，所述概率趋于常数。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 13,
+          "end_line": 27,
+          "start_offset": 464,
+          "end_offset": 891,
+          "text": "Using the main result in /[/1/7/] it follo ws that the underlying m ultigraph\nof a random con/\fguration on a degree sequence meeting the conditions of\nTheorem /1 is simple with probabilit y tending to e\n/? /\u0015 /( D /)\n/, for some\n/\u0015 /( D /) /< O /( n\n/1 /= /2 /? /\u000f\n/)/. The condition d\ni\n/( n /) /= /0 for all i /> n\n/1 /= /4 /? /\u000f\nis needed to\napply this result/. If Q /( D /) is /\fnite then /\u0015 /( D /) tends to a constan t/.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0039",
+      "label": "固定度数序列图的配置数恒定",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "固定度数序列和顶点数",
+      "source_text": "Also/, an y simple graph G can b e represen ted b y\nQ\nv /2 V /( G /)\ndeg/( v /)/! con/\fg/-\nurations/, whic h is clearly equal for all graphs on the same degree sequence\nand the same n um b er of v ertices/.\n",
+      "source_page": 7,
+      "source_statement": "Also/, an y simple graph G can b e represen ted b y\nQ\nv /2 V /( G /)\ndeg/( v /)/! con/\fg/-\nurations/, whic h is clearly equal for all graphs on the same degree sequence\nand the same n um b er of v ertices/.",
+      "canonical_statement": "Also/, an y simple graph G can b e represen ted b y\nQ\nv /2 V /( G /)\ndeg/( v /)/! con/\fg/-\nurations/, whic h is clearly equal for all graphs on the same degree sequence\nand the same n um b er of v ertices/.",
+      "mathematical_statement": "Also/, an y simple graph G can b e represen ted b y\nQ\nv /2 V /( G /)\ndeg/( v /)/! con/\fg/-\nurations/, whic h is clearly equal for all graphs on the same degree sequence\nand the same n um b er of v ertices/.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "简单图 G，顶点集 V(G)，度数序列固定，顶点数 n 固定。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 28,
+          "end_line": 34,
+          "start_offset": 891,
+          "end_offset": 1098,
+          "text": "Also/, an y simple graph G can b e represen ted b y\nQ\nv /2 V /( G /)\ndeg/( v /)/! con/\fg/-\nurations/, whic h is clearly equal for all graphs on the same degree sequence\nand the same n um b er of v ertices/.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0040",
+      "label": "双跳阈值的度数序列判号",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "双跳阈值应用中的度数序列",
+      "source_text": "It is w ell kno wn /(see for example /[/7/]/) that suc h a graph a/.s/. has\n/(/2 c /)\ni\ni /!\ne\n/? /2 c\nn /+ o /( n\n/: /5/1\n/)\nv ertices of degree i for eac h i /\u0014 O /(log n/= log log n /)/, and no v ertices of higher\ndegree/.\nNo w exp ose G b y /\frst exp osing its degree sequence/, and then c ho osing a\nrandom graph on that degree sequence/. W e will a/.s/. get a sequence D whic h\nsatis/\fes all the conditions of Theorem /1 and for whic h/:\n",
+      "source_page": 21,
+      "source_statement": "It is w ell kno wn /(see for example /[/7/]/) that suc h a graph a/.s/. has\n/(/2 c /)\ni\ni /!\ne\n/? /2 c\nn /+ o /( n\n/: /5/1\n/)\nv ertices of degree i for eac h i /\u0014 O /(log n/= log log n /)/, and no v ertices of higher\ndegree/.\nNo w exp ose G b y /\frst exp osing its degree sequence/, and then c ho osing a\nrandom graph on that degree sequence/. W e will a/.s/. get a sequence D whic h\nsatis/\fes all the conditions of Theorem /1 and for whic h/:",
+      "canonical_statement": "It is w ell kno wn /(see for example /[/7/]/) that suc h a graph a/.s/. has\n/(/2 c /)\ni\ni /!\ne\n/? /2 c\nn /+ o /( n\n/: /5/1\n/)\nv ertices of degree i for eac h i /\u0014 O /(log n/= log log n /)/, and no v ertices of higher\ndegree/.\nNo w exp ose G b y /\frst exp osing its degree sequence/, and then c ho osing a\nrandom graph on that degree sequence/. W e will a/.s/. get a sequence D whic h\nsatis/\fes all the conditions of Theorem /1 and for whic h/:",
+      "mathematical_statement": "It is w ell kno wn /(see for example /[/7/]/) that suc h a graph a/.s/. has\n/(/2 c /)\ni\ni /!\ne\n/? /2 c\nn /+ o /( n\n/: /5/1\n/)\nv ertices of degree i for eac h i /\u0014 O /(log n/= log log n /)/, and no v ertices of higher\ndegree/.\nNo w exp ose G b y /\frst exp osing its degree sequence/, and then c ho osing a\nrandom graph on that degree sequence/. W e will a/.s/. get a sequence D whic h\nsatis/\fes all the conditions of Theorem /1 and for whic h/:",
+      "dependencies": [
+        "n0041"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "随机图 G(n,c/n)；先随机暴露度数序列 D，再在该度数序列上选取随机图。",
+      "source_spans": [
+        {
+          "page": 21,
+          "role": "statement",
+          "start_line": 61,
+          "end_line": 76,
+          "start_offset": 1393,
+          "end_offset": 1837,
+          "text": "It is w ell kno wn /(see for example /[/7/]/) that suc h a graph a/.s/. has\n/(/2 c /)\ni\ni /!\ne\n/? /2 c\nn /+ o /( n\n/: /5/1\n/)\nv ertices of degree i for eac h i /\u0014 O /(log n/= log log n /)/, and no v ertices of higher\ndegree/.\nNo w exp ose G b y /\frst exp osing its degree sequence/, and then c ho osing a\nrandom graph on that degree sequence/. W e will a/.s/. get a sequence D whic h\nsatis/\fes all the conditions of Theorem /1 and for whic h/:\n"
+        },
+        {
+          "page": 22,
+          "role": "proof",
+          "start_line": 1,
+          "end_line": 16,
+          "start_offset": 0,
+          "end_offset": 136,
+          "text": "Q /( D /) /=\nX\ni /\u0015 /1\ni /( i /? /2/)\n/(/2 c /)\ni\ni /!\ne\n/? /2 c\nwhic h is p ositiv e for c />\n/1\n/2\nand negativ e for c /<\n/1\n/2\n/. /2\n"
+        }
+      ]
+    },
+    {
+      "id": "n0041",
+      "label": "双跳阈值所用的度数分布",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "external_reference",
+      "scope_label": "双跳阈值应用中的随机图",
+      "source_text": "It is w ell kno wn /(see for example /[/7/]/) that suc h a graph a/.s/. has\n/(/2 c /)\ni\ni /!\ne\n/? /2 c\nn /+ o /( n\n/: /5/1\n/)\nv ertices of degree i for eac h i /\u0014 O /(log n/= log log n /)/, and no v ertices of higher\ndegree/.\n",
+      "source_page": 21,
+      "source_statement": "It is w ell kno wn /(see for example /[/7/]/) that suc h a graph a/.s/. has\n/(/2 c /)\ni\ni /!\ne\n/? /2 c\nn /+ o /( n\n/: /5/1\n/)\nv ertices of degree i for eac h i /\u0014 O /(log n/= log log n /)/, and no v ertices of higher\ndegree/.",
+      "canonical_statement": "It is w ell kno wn /(see for example /[/7/]/) that suc h a graph a/.s/. has\n/(/2 c /)\ni\ni /!\ne\n/? /2 c\nn /+ o /( n\n/: /5/1\n/)\nv ertices of degree i for eac h i /\u0014 O /(log n/= log log n /)/, and no v ertices of higher\ndegree/.",
+      "mathematical_statement": "It is w ell kno wn /(see for example /[/7/]/) that suc h a graph a/.s/. has\n/(/2 c /)\ni\ni /!\ne\n/? /2 c\nn /+ o /( n\n/: /5/1\n/)\nv ertices of degree i for eac h i /\u0014 O /(log n/= log log n /)/, and no v ertices of higher\ndegree/.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "随机图 \\(G_{n,cn}\\)，其中 \\(c\\) 固定；度数估计对所述范围内的 \\(i\\) 成立。",
+      "source_spans": [
+        {
+          "page": 21,
+          "role": "statement",
+          "start_line": 61,
+          "end_line": 71,
+          "start_offset": 1393,
+          "end_offset": 1619,
+          "text": "It is w ell kno wn /(see for example /[/7/]/) that suc h a graph a/.s/. has\n/(/2 c /)\ni\ni /!\ne\n/? /2 c\nn /+ o /( n\n/: /5/1\n/)\nv ertices of degree i for eac h i /\u0014 O /(log n/= log log n /)/, and no v ertices of higher\ndegree/.\n"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_n0001",
+      "inputs": [
+        "n0002",
+        "n0003",
+        "n0006",
+        "n0009",
+        "n0010",
+        "n0011",
+        "n0015",
+        "n0016"
+      ],
+      "outputs": [
+        "n0001"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0002",
+      "inputs": [
+        "n0038",
+        "n0039"
+      ],
+      "outputs": [
+        "n0002"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0003",
+      "inputs": [
+        "n0038",
+        "n0039"
+      ],
+      "outputs": [
+        "n0003"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0006",
+      "inputs": [
+        "n0007",
+        "n0027",
+        "n0031",
+        "n0030",
+        "n0029",
+        "n0032",
+        "n0028"
+      ],
+      "outputs": [
+        "n0006"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0007",
+      "inputs": [
+        "n0027",
+        "n0028",
+        "n0029",
+        "n0030",
+        "n0031",
+        "n0032",
+        "n0023"
+      ],
+      "outputs": [
+        "n0007"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 12
+    },
+    {
+      "id": "e_n0008",
+      "inputs": [
+        "n0006"
+      ],
+      "outputs": [
+        "n0008"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 14
+    },
+    {
+      "id": "e_n0009",
+      "inputs": [
+        "n0006",
+        "n0025"
+      ],
+      "outputs": [
+        "n0009"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 14
+    },
+    {
+      "id": "e_n0010",
+      "inputs": [
+        "n0009",
+        "n0008"
+      ],
+      "outputs": [
+        "n0010"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 14
+    },
+    {
+      "id": "e_n0011",
+      "inputs": [
+        "n0014",
+        "n0031"
+      ],
+      "outputs": [
+        "n0011"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 16
+    },
+    {
+      "id": "e_n0012",
+      "inputs": [],
+      "outputs": [
+        "n0012"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 16
+    },
+    {
+      "id": "e_n0013",
+      "inputs": [
+        "n0012",
+        "n0028",
+        "n0029",
+        "n0030",
+        "n0031",
+        "n0032",
+        "n0023"
+      ],
+      "outputs": [
+        "n0013"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 18
+    },
+    {
+      "id": "e_n0014",
+      "inputs": [
+        "n0013"
+      ],
+      "outputs": [
+        "n0014"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 18
+    },
+    {
+      "id": "e_n0015",
+      "inputs": [
+        "n0013",
+        "n0011",
+        "n0028",
+        "n0029",
+        "n0030",
+        "n0031",
+        "n0032",
+        "n0023"
+      ],
+      "outputs": [
+        "n0015"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 19
+    },
+    {
+      "id": "e_n0016",
+      "inputs": [
+        "n0011"
+      ],
+      "outputs": [
+        "n0016"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 20
+    },
+    {
+      "id": "e_n0017",
+      "inputs": [
+        "n0001",
+        "n0033"
+      ],
+      "outputs": [
+        "n0017"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 21
+    },
+    {
+      "id": "e_n0018",
+      "inputs": [],
+      "outputs": [
+        "n0018"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 22
+    },
+    {
+      "id": "e_n0019",
+      "inputs": [],
+      "outputs": [
+        "n0019"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 22
+    },
+    {
+      "id": "e_n0020",
+      "inputs": [
+        "n0036",
+        "n0019"
+      ],
+      "outputs": [
+        "n0020"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 22
+    },
+    {
+      "id": "e_n0021",
+      "inputs": [
+        "n0020",
+        "n0037"
+      ],
+      "outputs": [
+        "n0021"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 23
+    },
+    {
+      "id": "e_n0022",
+      "inputs": [
+        "n0011",
+        "n0015",
+        "n0016",
+        "n0002",
+        "n0003",
+        "n0031",
+        "n0032"
+      ],
+      "outputs": [
+        "n0022"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0023",
+      "inputs": [],
+      "outputs": [
+        "n0023"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0025",
+      "inputs": [
+        "n0006"
+      ],
+      "outputs": [
+        "n0025"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 14
+    },
+    {
+      "id": "e_n0027",
+      "inputs": [],
+      "outputs": [
+        "n0027"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 11
+    },
+    {
+      "id": "e_n0028",
+      "inputs": [],
+      "outputs": [
+        "n0028"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0029",
+      "inputs": [],
+      "outputs": [
+        "n0029"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0030",
+      "inputs": [],
+      "outputs": [
+        "n0030"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 3
+    },
+    {
+      "id": "e_n0031",
+      "inputs": [],
+      "outputs": [
+        "n0031"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0032",
+      "inputs": [],
+      "outputs": [
+        "n0032"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 6
+    },
+    {
+      "id": "e_n0033",
+      "inputs": [
+        "n0040"
+      ],
+      "outputs": [
+        "n0033"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 22
+    },
+    {
+      "id": "e_n0034",
+      "inputs": [
+        "n0035"
+      ],
+      "outputs": [
+        "n0034"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 22
+    },
+    {
+      "id": "e_n0035",
+      "inputs": [
+        "n0001"
+      ],
+      "outputs": [
+        "n0035"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 22
+    },
+    {
+      "id": "e_n0036",
+      "inputs": [
+        "n0034",
+        "n0001"
+      ],
+      "outputs": [
+        "n0036"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 22
+    },
+    {
+      "id": "e_n0037",
+      "inputs": [],
+      "outputs": [
+        "n0037"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 22
+    },
+    {
+      "id": "e_n0038",
+      "inputs": [],
+      "outputs": [
+        "n0038"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0039",
+      "inputs": [],
+      "outputs": [
+        "n0039"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0040",
+      "inputs": [
+        "n0041"
+      ],
+      "outputs": [
+        "n0040"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 21
+    },
+    {
+      "id": "e_n0041",
+      "inputs": [],
+      "outputs": [
+        "n0041"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 21
+    }
+  ]
+}

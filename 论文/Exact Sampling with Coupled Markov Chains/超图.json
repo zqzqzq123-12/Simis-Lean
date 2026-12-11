@@ -1,0 +1,573 @@
+{
+  "title": "Exact Sampling with Coupled Markov Chains",
+  "nodes": [
+    {
+      "id": "n0001",
+      "label": "从过去耦合的精确抽样定理",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Theorem /1 With pr ob ability /1 the c oupling/-fr om/-the/-p ast pr oto c ol r eturns a value/, and this value\nis distribute d ac c or ding to the stationary distribution of the Markov chain/.\n",
+      "source_page": 5,
+      "source_statement": "Theorem /1 With pr ob ability /1 the c oupling/-fr om/-the/-p ast pr oto c ol r eturns a value/, and this value\nis distribute d ac c or ding to the stationary distribution of the Markov chain/.",
+      "canonical_statement": "Theorem /1 With pr ob ability /1 the c oupling/-fr om/-the/-p ast pr oto c ol r eturns a value/, and this value\nis distribute d ac c or ding to the stationary distribution of the Markov chain/.",
+      "mathematical_statement": "Theorem /1 With pr ob ability /1 the c oupling/-fr om/-the/-p ast pr oto c ol r eturns a value/, and this value\nis distribute d ac c or ding to the stationary distribution of the Markov chain/.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "有限状态空间，状态数为n；马尔可夫链不可约且非周期，转移由每次调用相互独立的随机转移子程序实现，平稳分布记为π。",
+      "source_spans": [
+        {
+          "page": 3,
+          "role": "proof",
+          "start_line": 29,
+          "end_line": 46,
+          "start_offset": 2476,
+          "end_offset": 3871,
+          "text": "Supp ose that w e ha v e an ergo dic /(irreducible and ap erio dic/) Mark o v c hain with n states/, n um b ered\n/1 through n /, where the probabilit y of going from state i to state j is p\ni/;j\n/. Ergo dicit y implies that\nthere is a unique stationary probabilit y distribution /\u0019 /, with the prop ert y that if w e start the Mark o v\nc hain in some state and run the c hain for a long time/, the probabilit y that it ends up in state i\ncon v erges to /\u0019 /( i /)/. W e ha v e access to a randomized subroutine M ar k ov /(/) whic h giv en some state\ni as input pro duces some state j as output/, where the probabilit y of observing M ar k ov /( i /) /= j is\nequal to p\ni/;j\n/; w e will assume that the outcome of a call to M ar k ov /(/) is indep enden t of ev erything\nthat precedes the call/. This subroutine giv es us a metho d for appro ximate sampling from the\nprobabilit y distribution /\u0019 /, in whic h our Mark o v/-transition oracle M ar k ov /(/) is iterated M times\n/(with M large/) and then the resulting state is output/. F or con v enience/, w e assume that the start\nand /\fnish of the sim ulation are designated as time /? M and time /0/; of course this notion of time is\nin ternal to the sim ulation b eing p erformed/, and has nothing to do with the external time/-frame in\nwhic h the computations are taking place/. T o start the c hain/, w e use an arbitrarily c hosen initial\n"
+        },
+        {
+          "page": 4,
+          "role": "proof",
+          "start_line": 34,
+          "end_line": 141,
+          "start_offset": 1435,
+          "end_offset": 3968,
+          "text": "T o run /\fxed/-time sim ulation bac kw ards/, w e start b y running the c hain from time /? /1 to time\n/0/. Since the state of the c hain at time /? /1 is determined b y the history of the c hain from time /? M\nto time /? /1/, that state is unkno wn to us when w e b egin our bac kw ards sim ulation/; hence/, w e m ust\nrun the c hain from time /? /1 to time /0 not just once but n times/, once for eac h of the n states of the\nc hain that migh t o ccur at time /? /1/. That is/, w e can de/\fne a map f\n/? /1\nfrom the state space to itself/,\nb y putting f\n/? /1\n/( i /) /= M ar k ov /( i /) for i /= /1 /; /: /: /: /; n /. Similarly /, for all times t with /? M /\u0014 t /< /? /1/, w e\ncan de/\fne a random map f\nt\nb y putting f\nt\n/( i /) /= M ar k ov /( i /) /(using separate calls to M ar k ov /(/) for\neac h time t /)/; in fact/, w e can suppress the details of the construction of the f\nt\n/'s and imagine that\neac h successiv e f\nt\nis obtained b y calling a randomized subroutine RandomM ap /(/) whose values are\nactually functions from the state space to itself/. The output of /\fxed/-time sim ulation is giv en b y\nF\n/0\n/? M\n/( i\n/\u0003\n/)/, where F\nt\n/2\nt\n/1\nis de/\fned as the comp osition f\nt\n/2\n/? /1\n/\u000e f\nt\n/2\n/? /2\n/\u000e /\u0001 /\u0001 /\u0001 /\u000e f\nt\n/1\n/+/1\n/\u000e f\nt\n/1\n/.\nIf this w ere all there w ere to sa y ab out bac kw ard sim ulation/, w e w ould ha v e incurred a substan/-\ntial computational o v erhead /(vis/-a/-vis forw ard sim ulation/) for no go o d reason/. Note/, ho w ev er/, that\nunder bac kw ard sim ulation there is no need to k eep trac k of all the maps f\nt\nindividuall y/; rather/, one\nneed only k eep trac k of the comp ositions F\n/0\nt\n/, whic h can b e up dated via the rule F\n/0\nt\n/= F\n/0\nt /+/1\n/\u000e f\nt\n/. More\nto the p oin t is the observ ation that if the map F\n/0\nt\nev er b ecomes a constan t map/, with F\n/0\nt\n/( i /) /= F\n/0\nt\n/( i\n/0\n/)\nfor all i/; i\n/0\n/, then this will remain true from that p oin t on w ard /(that is/, for all earlier t /'s/)/, and the\nv alue of F\n/0\n/? M\n/( i\n/\u0003\n/) m ust equal the common v alue of F\n/0\nt\n/( i /) /(/1 /\u0014 i /\u0014 n /)/; there is no need to go bac k to\ntime /? M once the comp osed map F\n/0\nt\nhas b ecome a constan t map/. When the map F\n/0\nt\nis a constan t\nmap/, w e sa y coalescence o ccurs from time t to time /0/, or more brie/\ry that coalescence o ccurs from\ntime t /. Bac kw ards sim ulation is the pro cedure of w orking bac kw ard un til /? t is su/\u000ecien tly large\nthat F\n/0\nt\nis a constan t map/, and then returning the unique v alue in the range of this constan t map/; if\n"
+        },
+        {
+          "page": 5,
+          "role": "proof",
+          "start_line": 41,
+          "end_line": 81,
+          "start_offset": 984,
+          "end_offset": 2201,
+          "text": "Theorem /1 With pr ob ability /1 the c oupling/-fr om/-the/-p ast pr oto c ol r eturns a value/, and this value\nis distribute d ac c or ding to the stationary distribution of the Markov chain/.\nPro of/: Since the c hain is ergo dic/, there is an L suc h that for all states i and j /, there is a\np ositiv e c hance of going from i to j in L steps/. Hence for eac h t /, F\nt\nt /? L\n/( /\u0001 /) has a p ositiv e c hance\nof b eing constan t/. Since eac h of the maps F\n/0\n/? L\n/( /\u0001 /) /; F\n/? L\n/? /2 L\n/( /\u0001 /) /; /: /: /: has some p ositiv e probabilit y /\" /> /0\nof b eing constan t/, and since these ev en ts are indep enden t/, it will happ en with probabilit y /1 that\none of these maps is constan t/, in whic h case F\n/0\n/? M\nis constan t for all su/\u000ecien tly large M /. When\nthe algorithm reac hes bac k M steps in to the past/, it will terminate and return a v alue that w e will\ncall F\n/0\n/?/1\n/. Note that F\n/0\n/?/1\nis obtained from F\n/? /1\n/?/1\nb y running the Mark o v c hain one step/, and that\nF\n/0\n/?/1\nand F\n/? /1\n/?/1\nha v e the same probabilit y distribution/. T ogether these last t w o assertions imply\nthat the output F\n/0\n/?/1\nis distributed according to the unique stationary distribution /\u0019 /. /\u0003\n"
+        },
+        {
+          "page": 5,
+          "role": "statement",
+          "start_line": 41,
+          "end_line": 42,
+          "start_offset": 984,
+          "end_offset": 1178,
+          "text": "Theorem /1 With pr ob ability /1 the c oupling/-fr om/-the/-p ast pr oto c ol r eturns a value/, and this value\nis distribute d ac c or ding to the stationary distribution of the Markov chain/.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0004",
+      "label": "吸引自旋系统热浴精确抽样",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "吸引自旋系统及其热浴更新",
+      "source_text": "Theorem /4 If one runs the he at b ath for an attr active spin/-system under the c oupling/-fr om/-the/-\np ast pr oto c ol/, one wil l gener ate states of the system that ar e exactly governe d by the tar get distri/-\nbution /\u0019 /.\n",
+      "source_page": 10,
+      "source_statement": "Theorem /4 If one runs the he at b ath for an attr active spin/-system under the c oupling/-fr om/-the/-\np ast pr oto c ol/, one wil l gener ate states of the system that ar e exactly governe d by the tar get distri/-\nbution /\u0019 /.",
+      "canonical_statement": "Theorem /4 If one runs the he at b ath for an attr active spin/-system under the c oupling/-fr om/-the/-\np ast pr oto c ol/, one wil l gener ate states of the system that ar e exactly governe d by the tar get distri/-\nbution /\u0019 /.",
+      "mathematical_statement": "Theorem /4 If one runs the he at b ath for an attr active spin/-system under the c oupling/-fr om/-the/-\np ast pr oto c ol/, one wil l gener ate states of the system that ar e exactly governe d by the tar get distri/-\nbution /\u0019 /.",
+      "dependencies": [
+        "n0016",
+        "n0014",
+        "n0001"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "自旋系统的配置按逐点自旋序排列；热浴算法按保证每个顶点无限次被选中的规则更新，并使用独立均匀随机数。",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "proof",
+          "start_line": 141,
+          "end_line": 171,
+          "start_offset": 4159,
+          "end_offset": 4662,
+          "text": "ha v e the prop ert y that /\b\n/0\n/? T\n/(\n/^\n/0 /; u /) /= /\b\n/0\n/? T\n/(\n/^\n/1 /; u /)/, then the\nmonotonicit y prop ert y assures us that /\b\n/0\n/? T\n/( x/; u /) tak es on their common v alue for all x /2 S /. This\nfrees us from the need to consider tra jectories starting in all j S j p ossible states/; t w o states will\nsu/\u000ece/. Indeed/, the smallest T for whic h /\b\n/0\n/? T\n/( /\u0001 /; u /) is constan t is equal to the smallest T for whic h\n/\b\n/0\n/? T\n/(\n/^\n/0 /; u /) /= /\b\n/0\n/? T\n/(\n/^\n/1 /; u /)/.\n"
+        },
+        {
+          "page": 9,
+          "role": "proof",
+          "start_line": 80,
+          "end_line": 137,
+          "start_offset": 2953,
+          "end_offset": 4085,
+          "text": "A he at b ath algorithm on a spin/-system is a pro cedure whereb y one cycles through the v ertices\ni /(using an y mixture of randomness and determinacy that guaran tees that eac h i almost surely\ngets c hosen in/\fnitely often/) and up dates the v alue at site i in accordance with the conditional\nprobabilit y for /\u0019 /. One ma y concretely realize this up date rule b y putting\nf\nt\n/( /\u001b /; u\nt\n/) /=\n/(\n/\u001b\n/#\nif u\nt\n/< /\u0019 /( /\u001b\n/#\n/) /= /( /\u0019 /( /\u001b\n/#\n/) /+ /\u0019 /( /\u001b\n/\"\n/)/)\n/\u001b\n/\"\nif u\nt\n/\u0015 /\u0019 /( /\u001b\n/#\n/) /= /( /\u0019 /( /\u001b\n/#\n/) /+ /\u0019 /( /\u001b\n/\"\n/)/)\nwhere t is the time/, u\nt\nis some random v ariable distributed uniformly in /[/0 /; /1/] /(with all the u\nt\n/'s\nindep enden t of eac h other/)/, and /\u001b is some con/\fguration of the system/. If /\u0019 is attractiv e/, then this\nrealization of /\u0019 giv es rise to a coupling/-sc heme that preserv es the ordering /(just use the same u\nt\n/'s\nin all copies of the c hain/)/. T o see wh y this is true/, notice that if /\u001b /< /\u001c /, then the u\nt\n/-threshold for /\u001b\nis higher than for /\u001c /, so that the ev en t f\nt\n/( /\u001b /; u\nt\n/)/( i /) /= /\" /, f\nt\n/( /\u001c /; u\nt\n/)/( i /) /= /# is imp ossible/.\n"
+        },
+        {
+          "page": 10,
+          "role": "statement",
+          "start_line": 1,
+          "end_line": 3,
+          "start_offset": 0,
+          "end_offset": 231,
+          "text": "Theorem /4 If one runs the he at b ath for an attr active spin/-system under the c oupling/-fr om/-the/-\np ast pr oto c ol/, one wil l gener ate states of the system that ar e exactly governe d by the tar get distri/-\nbution /\u0019 /.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0005",
+      "label": "偏序链长控制耦合时间与总变差距离",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "全局单调有限状态马尔可夫链",
+      "source_text": "Theorem /5 L et l b e the length of the longest chain /(total ly or der e d subset/) in the p artial ly or der e d\nstate/-sp ac e S /. Then\nProb /[ T\n/\u0003\n/> k /]\nl\n/\u0014 d /( k /) /\u0014 Prob/[ T\n/\u0003\n/> k /] /:\n",
+      "source_page": 21,
+      "source_statement": "Theorem /5 L et l b e the length of the longest chain /(total ly or der e d subset/) in the p artial ly or der e d\nstate/-sp ac e S /. Then\nProb /[ T\n/\u0003\n/> k /]\nl\n/\u0014 d /( k /) /\u0014 Prob/[ T\n/\u0003\n/> k /] /:",
+      "canonical_statement": "Theorem /5 L et l b e the length of the longest chain /(total ly or der e d subset/) in the p artial ly or der e d\nstate/-sp ac e S /. Then\nProb /[ T\n/\u0003\n/> k /]\nl\n/\u0014 d /( k /) /\u0014 Prob/[ T\n/\u0003\n/> k /] /:",
+      "mathematical_statement": "Theorem /5 L et l b e the length of the longest chain /(total ly or der e d subset/) in the p artial ly or der e d\nstate/-sp ac e S /. Then\nProb /[ T\n/\u0003\n/> k /]\nl\n/\u0014 d /( k /) /\u0014 Prob/[ T\n/\u0003\n/> k /] /:",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "单调马尔可夫链，状态空间 S 为偏序集，最小、最大状态分别为 0̂、1̂；T′ 为从这两个端点出发的耦合时间，d(k) 为第 k 步分布的最大总变差距离，l 为最长链长。\n原文沿用的对象：n0015",
+      "source_spans": [
+        {
+          "page": 21,
+          "role": "proof",
+          "start_line": 99,
+          "end_line": 211,
+          "start_offset": 2222,
+          "end_offset": 3559,
+          "text": "Pro of/: If x is an elemen t of the ordered state/-space S /, let h /( x /) denote the length of the longest\nc hain whose top elemen t is x /. Let the random v ariables X\nk\n/0\nand X\nk\n/1\ndenote the states of /(the t w o\ncopies of /) the Mark o v c hain after k steps when started in states\n/^\n/0 and\n/^\n/1 /, resp ectiv ely /. If X\nk\n/0\n/6/= X\nk\n/1\nthen h /( X\nk\n/0\n/) /+ /1 /\u0014 h /( X\nk\n/1\n/) /(and if X\nk\n/0\n/= X\nk\n/1\nthen h /( X\nk\n/0\n/) /= h /( X\nk\n/1\n/)/)/. This yields\nProb/[ T\n/\u0003\n/> k /] /= Prob/[ X\nk\n/0\n/6/= X\nk\n/1\n/]\n/\u0014 E /[ h /( X\nk\n/1\n/) /? h /( X\nk\n/0\n/)/]\n/=\n/\f\n/\f\n/\f\nE\n/\u001a\nk\n/1\n/[ h /( X /)/] /? E\n/\u001a\nk\n/0\n/[ h /( X /)/]\n/\f\n/\f\n/\f\n/\u0014 k /\u001a\nk\n/1\n/? /\u001a\nk\n/0\nk\nh\nmax\nx\nh /( x /) /? min\nx\nh /( x /)\ni\n/\u0014 d /( k /) l /;\npro ving the /\frst inequalit y /. T o pro v e the second/, consider a coupling in whic h one cop y of the\nc hain starts in some distribution /\u0016\n/1\nand the other starts in distribution /\u0016\n/2\n/. By the monotonicit y of\nthe coupling/, the probabilit y that the t w o copies coalesce within k steps is at least Prob/[ T\n/\u0003\n/\u0014 k /]/.\nHence our coupling ac hiev es a joining of /\u0016\nk\n/1\nand /\u0016\nk\n/2\nsuc h that the t w o states disagree only on an\nev en t of probabilit y at most Prob/[ T\n/\u0003\n/> k /]/. It follo ws that the total v ariation distance b et w een the\nt w o distributions is at most Prob/[ T\n/\u0003\n/> k /]/. /\u0003\n"
+        },
+        {
+          "page": 21,
+          "role": "context",
+          "start_line": 59,
+          "end_line": 211,
+          "start_offset": 1442,
+          "end_offset": 3559,
+          "text": "In order to relate the coupling time to the mixing time/, w e will consider three measures of\nprogress to w ards the steady state distribution /\u0019 /: Exp /[ T\n/\u0003\n/]/, Prob/[ T\n/\u0003\n/> K /] for particular or random\nK /, and d /( k /) /= max\n/\u0016\n/1\n/;/\u0016\n/2\nk /\u0016\nk\n/1\n/? /\u0016\nk\n/2\nk for particular k /, where /\u0016\nk\nis the distribution go v erning the\nMark o v c hain at time k when started at time /0 in a random state go v erned b y the distribution\n/\u0016 /. Let /\u001a\n/0\nand /\u001a\n/1\nb e the distributions on the state space S that assign probabilit y /1 to\n/^\n/0 and\n/^\n/1 /,\nresp ectiv ely /.\nTheorem /5 L et l b e the length of the longest chain /(total ly or der e d subset/) in the p artial ly or der e d\nstate/-sp ac e S /. Then\nProb /[ T\n/\u0003\n/> k /]\nl\n/\u0014 d /( k /) /\u0014 Prob/[ T\n/\u0003\n/> k /] /:\nPro of/: If x is an elemen t of the ordered state/-space S /, let h /( x /) denote the length of the longest\nc hain whose top elemen t is x /. Let the random v ariables X\nk\n/0\nand X\nk\n/1\ndenote the states of /(the t w o\ncopies of /) the Mark o v c hain after k steps when started in states\n/^\n/0 and\n/^\n/1 /, resp ectiv ely /. If X\nk\n/0\n/6/= X\nk\n/1\nthen h /( X\nk\n/0\n/) /+ /1 /\u0014 h /( X\nk\n/1\n/) /(and if X\nk\n/0\n/= X\nk\n/1\nthen h /( X\nk\n/0\n/) /= h /( X\nk\n/1\n/)/)/. This yields\nProb/[ T\n/\u0003\n/> k /] /= Prob/[ X\nk\n/0\n/6/= X\nk\n/1\n/]\n/\u0014 E /[ h /( X\nk\n/1\n/) /? h /( X\nk\n/0\n/)/]\n/=\n/\f\n/\f\n/\f\nE\n/\u001a\nk\n/1\n/[ h /( X /)/] /? E\n/\u001a\nk\n/0\n/[ h /( X /)/]\n/\f\n/\f\n/\f\n/\u0014 k /\u001a\nk\n/1\n/? /\u001a\nk\n/0\nk\nh\nmax\nx\nh /( x /) /? min\nx\nh /( x /)\ni\n/\u0014 d /( k /) l /;\npro ving the /\frst inequalit y /. T o pro v e the second/, consider a coupling in whic h one cop y of the\nc hain starts in some distribution /\u0016\n/1\nand the other starts in distribution /\u0016\n/2\n/. By the monotonicit y of\nthe coupling/, the probabilit y that the t w o copies coalesce within k steps is at least Prob/[ T\n/\u0003\n/\u0014 k /]/.\nHence our coupling ac hiev es a joining of /\u0016\nk\n/1\nand /\u0016\nk\n/2\nsuc h that the t w o states disagree only on an\nev en t of probabilit y at most Prob/[ T\n/\u0003\n/> k /]/. It follo ws that the total v ariation distance b et w een the\nt w o distributions is at most Prob/[ T\n/\u0003\n/> k /]/. /\u0003\n"
+        },
+        {
+          "page": 21,
+          "role": "statement",
+          "start_line": 90,
+          "end_line": 98,
+          "start_offset": 2020,
+          "end_offset": 2222,
+          "text": "Theorem /5 L et l b e the length of the longest chain /(total ly or der e d subset/) in the p artial ly or der e d\nstate/-sp ac e S /. Then\nProb /[ T\n/\u0003\n/> k /]\nl\n/\u0014 d /( k /) /\u0014 Prob/[ T\n/\u0003\n/> k /] /:\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0015",
+          "quote": "In order to relate the coupling time to the mixing time/, w e will consider three measures of\nprogress to w ards the steady state distribution /\u0019 /: Exp /[ T\n/\u0003\n/]/, Prob/[ T\n/\u0003\n/> K /] for particular or random\nK /, and d /( k /) /= max\n/\u0016\n/1\n/;/\u0016\n/2\nk /\u0016\nk\n/1\n/? /\u0016\nk\n/2\nk for particular k /, where /\u0016\nk\nis the distribution go v erning the\nMark o v c hain at time k when started at time /0 in a random state go v erned b y the distribution\n/\u0016 /. Let /\u001a\n/0\nand /\u001a\n/1\nb e the distributions on the state space S that assign probabilit y /1 to\n/^\n/0 and\n/^\n/1 /,\nresp ectiv ely /.",
+          "evidence": {
+            "page": 21,
+            "start_line": 59,
+            "end_line": 89
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0008",
+      "label": "独立耦合时间最大值的尾界",
+      "kind": "theorem",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "Theorem /8 L et T\n/1\n/; /: /: /: /; T\nm\nand T\n/\u0003\nb e indep endent samples of the c oupling time/. Then\nProb /[ T\n/\u0003\n/> j max/( T\n/1\n/; /: /: /: /; T\nm\n/)/] /\u0014\nj /! m /!\n/( j /+ m /)/!\n/:\n",
+      "source_page": 22,
+      "source_statement": "Theorem /8 L et T\n/1\n/; /: /: /: /; T\nm\nand T\n/\u0003\nb e indep endent samples of the c oupling time/. Then\nProb /[ T\n/\u0003\n/> j max/( T\n/1\n/; /: /: /: /; T\nm\n/)/] /\u0014\nj /! m /!\n/( j /+ m /)/!\n/:",
+      "canonical_statement": "Theorem /8 L et T\n/1\n/; /: /: /: /; T\nm\nand T\n/\u0003\nb e indep endent samples of the c oupling time/. Then\nProb /[ T\n/\u0003\n/> j max/( T\n/1\n/; /: /: /: /; T\nm\n/)/] /\u0014\nj /! m /!\n/( j /+ m /)/!\n/:",
+      "mathematical_statement": "Theorem /8 L et T\n/1\n/; /: /: /: /; T\nm\nand T\n/\u0003\nb e indep endent samples of the c oupling time/. Then\nProb /[ T\n/\u0003\n/> j max/( T\n/1\n/; /: /: /: /; T\nm\n/)/] /\u0014\nj /! m /!\n/( j /+ m /)/!\n/:",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "T_1,...,T_m,T' 为相互独立、同分布的耦合时间样本；T_max=max(T_1,...,T_m)。\n原文沿用的对象：n0015",
+      "source_spans": [
+        {
+          "page": 23,
+          "role": "context",
+          "start_line": 1,
+          "end_line": 89,
+          "start_offset": 0,
+          "end_offset": 1228,
+          "text": "Pro of/: Let T\nmax\ndenote max /( T\n/1\n/; /: /: /: /; T\nm\n/)/. W e will construct coupling times S\n/1\n/; /: /: /: /; S\nj\nand\nT\n/\u0003\nsuc h that T\n/\u0003\n/; T\n/1\n/; /: /: /: /; T\nm\nare m utually indep enden t and T\n/1\n/; /: /: /: /; T\nm\n/; S\n/1\n/; /: /: /: /; S\nj\nare m utually\nindep enden t/, but S\n/1\n/; /: /: /: /; S\nj\nand T\n/\u0003\nare dep enden t/. Eac h coupling time is determined b y the\nrandom v ariables /(earlier called U\nt\n/) that are used in sim ulating the Mark o v c hain/; call these random\nv ariables /\\mo v es/\"/. Let the /\frst T\nmax\nof the mo v es for the time S\ni\nb e used for mo v es /( i /? /1/) T\nmax\nthrough iT\nmax\n/? /1 of time T\n/\u0003\n/, and let the remaining random mo v es for S\ni\nb e indep enden t of the\nother random mo v es/. If for an y i w e ha v e S\ni\n/\u0014 T\nmax\n/, then mo v es /( i /? /1/) T\nmax\nthrough iT\nmax\n/? /1\nof time T\n/\u0003\nare coalescing/, whence T\n/\u0003\n/\u0014 j T\nmax\n/. Th us/, Prob/[ T\n/\u0003\n/> j T\nmax\n/] /\u0014 Prob/[ S\ni\n/> T\nmax\n/; i /=\n/1 /; /: /: /: /; j /] /= Prob/[ S\ni\n/> T\nk\n/; i /= /1 /; /: /: /: /; j/; k /= /1 /; /: /: /: /; m /]/. But if w e ha v e j /+ m i/.i/.d/. random v ariables/,\nthe probabilit y that the last j are strictly larger than the /\frst /\frst m is at most /1 /=\n/?\nj /+ m\nj\n/\u0001\n/. /\u0003\n"
+        },
+        {
+          "page": 22,
+          "role": "statement",
+          "start_line": 154,
+          "end_line": 170,
+          "start_offset": 3712,
+          "end_offset": 3899,
+          "text": "Theorem /8 L et T\n/1\n/; /: /: /: /; T\nm\nand T\n/\u0003\nb e indep endent samples of the c oupling time/. Then\nProb /[ T\n/\u0003\n/> j max/( T\n/1\n/; /: /: /: /; T\nm\n/)/] /\u0014\nj /! m /!\n/( j /+ m /)/!\n/:\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0015",
+          "quote": "Pro of/: Let T\nmax\ndenote max /( T\n/1\n/; /: /: /: /; T\nm\n/)/. W e will construct coupling times S\n/1\n/; /: /: /: /; S\nj\nand\nT\n/\u0003\nsuc h that T\n/\u0003\n/; T\n/1\n/; /: /: /: /; T\nm\nare m utually indep enden t and T\n/1\n/; /: /: /: /; T\nm\n/; S\n/1\n/; /: /: /: /; S\nj\nare m utually\nindep enden t/, but S\n/1\n/; /: /: /: /; S\nj\nand T\n/\u0003\nare dep enden t/. Eac h coupling time is determined b y the\nrandom v ariables /(earlier called U\nt\n/) that are used in sim ulating the Mark o v c hain/; call these random\nv ariables /\\mo v es/\"/. Let the /\nrst T\nmax\nof the mo v es for the time S\ni\nb e used for mo v es /( i /? /1/) T\nmax\nthrough iT\nmax\n/? /1 of time T\n/\u0003\n/, and let the remaining random mo v es for S\ni\nb e indep enden t of the\nother random mo v es/. If for an y i w e ha v e S\ni\n/\u0014 T\nmax\n/, then mo v es /( i /? /1/) T\nmax\nthrough iT\nmax\n/? /1\nof time T\n/\u0003\nare coalescing/, whence T\n/\u0003\n/\u0014 j T\nmax\n/. Th us/, Prob/[ T\n/\u0003\n/> j T\nmax\n/] /\u0014 Prob/[ S\ni\n/> T\nmax\n/; i /=\n/1 /; /: /: /: /; j /] /= Prob/[ S\ni\n/> T\nk\n/; i /= /1 /; /: /: /: /; j/; k /= /1 /; /: /: /: /; m /]/. But if w e ha v e j /+ m i/.i/.d/. random v ariables/,\nthe probabilit y that the last j are strictly larger than the /\nrst /\nrst m is at most /1 /=\n/?\nj /+ m\nj\n/\u0001\n/. /\u0003",
+          "evidence": {
+            "page": 23,
+            "start_line": 1,
+            "end_line": 89
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0012",
+      "label": "二分图独立集均匀抽样",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "有限二分图",
+      "source_text": "ideas to get empirical estimates of the mixing time/. Ho w ev er/, in the case where G is bipartite/, a\nprett y tric k of Kim/, Shor/, and Winkler /[/3/8 /] p ermits us to apply our metho ds/. Sp eci/\fcally /, let us\nsupp ose that the v ertices of G ha v e b een classi/\fed as white and blac k/, so that ev ery edge joins\nv ertices of opp osite color/. If w e write the indep enden t set I as I\nwhite\n/[ I\nblac k\n/, then the set of\nindep enden t sets b ecomes a distributiv e lattice if one de/\fnes the meet of I and I\n/0\nas /( I\nwhite\n/\\\nI\n/0\nwhite\n/) /[ /( I\nblac k\n/[ I\n/0\nblac k\n/) and their join as /( I\nwhite\n/[ I\n/0\nwhite\n/) /[ /( I\nblac k\n/\\ I\n/0\nblac k\n/)/. Hence one can sample\nfrom the uniform distribution on the set of indep enden t sets in an y /\fnite bipartite graph/.\n",
+      "source_page": 13,
+      "source_statement": "ideas to get empirical estimates of the mixing time/. Ho w ev er/, in the case where G is bipartite/, a\nprett y tric k of Kim/, Shor/, and Winkler /[/3/8 /] p ermits us to apply our metho ds/. Sp eci/\fcally /, let us\nsupp ose that the v ertices of G ha v e b een classi/\fed as white and blac k/, so that ev ery edge joins\nv ertices of opp osite color/. If w e write the indep enden t set I as I\nwhite\n/[ I\nblac k\n/, then the set of\nindep enden t sets b ecomes a distributiv e lattice if one de/\fnes the meet of I and I\n/0\nas /( I\nwhite\n/\\\nI\n/0\nwhite\n/) /[ /( I\nblac k\n/[ I\n/0\nblac k\n/) and their join as /( I\nwhite\n/[ I\n/0\nwhite\n/) /[ /( I\nblac k\n/\\ I\n/0\nblac k\n/)/. Hence one can sample\nfrom the uniform distribution on the set of indep enden t sets in an y /\fnite bipartite graph/.",
+      "canonical_statement": "ideas to get empirical estimates of the mixing time/. Ho w ev er/, in the case where G is bipartite/, a\nprett y tric k of Kim/, Shor/, and Winkler /[/3/8 /] p ermits us to apply our metho ds/. Sp eci/\fcally /, let us\nsupp ose that the v ertices of G ha v e b een classi/\fed as white and blac k/, so that ev ery edge joins\nv ertices of opp osite color/. If w e write the indep enden t set I as I\nwhite\n/[ I\nblac k\n/, then the set of\nindep enden t sets b ecomes a distributiv e lattice if one de/\fnes the meet of I and I\n/0\nas /( I\nwhite\n/\\\nI\n/0\nwhite\n/) /[ /( I\nblac k\n/[ I\n/0\nblac k\n/) and their join as /( I\nwhite\n/[ I\n/0\nwhite\n/) /[ /( I\nblac k\n/\\ I\n/0\nblac k\n/)/. Hence one can sample\nfrom the uniform distribution on the set of indep enden t sets in an y /\fnite bipartite graph/.",
+      "mathematical_statement": "ideas to get empirical estimates of the mixing time/. Ho w ev er/, in the case where G is bipartite/, a\nprett y tric k of Kim/, Shor/, and Winkler /[/3/8 /] p ermits us to apply our metho ds/. Sp eci/\fcally /, let us\nsupp ose that the v ertices of G ha v e b een classi/\fed as white and blac k/, so that ev ery edge joins\nv ertices of opp osite color/. If w e write the indep enden t set I as I\nwhite\n/[ I\nblac k\n/, then the set of\nindep enden t sets b ecomes a distributiv e lattice if one de/\fnes the meet of I and I\n/0\nas /( I\nwhite\n/\\\nI\n/0\nwhite\n/) /[ /( I\nblac k\n/[ I\n/0\nblac k\n/) and their join as /( I\nwhite\n/[ I\n/0\nwhite\n/) /[ /( I\nblac k\n/\\ I\n/0\nblac k\n/)/. Hence one can sample\nfrom the uniform distribution on the set of indep enden t sets in an y /\fnite bipartite graph/.",
+      "dependencies": [
+        "n0001",
+        "n0017"
+      ],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G为有限二分图；将独立集I写成白色与黑色顶点部分，并按正文给定的meet、join定义偏序格结构。",
+      "source_spans": [
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 8,
+          "end_line": 44,
+          "start_offset": 625,
+          "end_offset": 1409,
+          "text": "ideas to get empirical estimates of the mixing time/. Ho w ev er/, in the case where G is bipartite/, a\nprett y tric k of Kim/, Shor/, and Winkler /[/3/8 /] p ermits us to apply our metho ds/. Sp eci/\fcally /, let us\nsupp ose that the v ertices of G ha v e b een classi/\fed as white and blac k/, so that ev ery edge joins\nv ertices of opp osite color/. If w e write the indep enden t set I as I\nwhite\n/[ I\nblac k\n/, then the set of\nindep enden t sets b ecomes a distributiv e lattice if one de/\fnes the meet of I and I\n/0\nas /( I\nwhite\n/\\\nI\n/0\nwhite\n/) /[ /( I\nblac k\n/[ I\n/0\nblac k\n/) and their join as /( I\nwhite\n/[ I\n/0\nwhite\n/) /[ /( I\nblac k\n/\\ I\n/0\nblac k\n/)/. Hence one can sample\nfrom the uniform distribution on the set of indep enden t sets in an y /\fnite bipartite graph/.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0014",
+      "label": "单调性下端点相遇即全空间合并",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "ha v e the prop ert y that /\b\n/0\n/? T\n/(\n/^\n/0 /; u /) /= /\b\n/0\n/? T\n/(\n/^\n/1 /; u /)/, then the\nmonotonicit y prop ert y assures us that /\b\n/0\n/? T\n/( x/; u /) tak es on their common v alue for all x /2 S /. This\nfrees us from the need to consider tra jectories starting in all j S j p ossible states/; t w o states will\nsu/\u000ece/. Indeed/, the smallest T for whic h /\b\n/0\n/? T\n/( /\u0001 /; u /) is constan t is equal to the smallest T for whic h\n/\b\n/0\n/? T\n/(\n/^\n/0 /; u /) /= /\b\n/0\n/? T\n/(\n/^\n/1 /; u /)/.\n",
+      "source_page": 7,
+      "source_statement": "ha v e the prop ert y that /\b\n/0\n/? T\n/(\n/^\n/0 /; u /) /= /\b\n/0\n/? T\n/(\n/^\n/1 /; u /)/, then the\nmonotonicit y prop ert y assures us that /\b\n/0\n/? T\n/( x/; u /) tak es on their common v alue for all x /2 S /. This\nfrees us from the need to consider tra jectories starting in all j S j p ossible states/; t w o states will\nsu/\u000ece/. Indeed/, the smallest T for whic h /\b\n/0\n/? T\n/( /\u0001 /; u /) is constan t is equal to the smallest T for whic h\n/\b\n/0\n/? T\n/(\n/^\n/0 /; u /) /= /\b\n/0\n/? T\n/(\n/^\n/1 /; u /)/.",
+      "canonical_statement": "ha v e the prop ert y that /\b\n/0\n/? T\n/(\n/^\n/0 /; u /) /= /\b\n/0\n/? T\n/(\n/^\n/1 /; u /)/, then the\nmonotonicit y prop ert y assures us that /\b\n/0\n/? T\n/( x/; u /) tak es on their common v alue for all x /2 S /. This\nfrees us from the need to consider tra jectories starting in all j S j p ossible states/; t w o states will\nsu/\u000ece/. Indeed/, the smallest T for whic h /\b\n/0\n/? T\n/( /\u0001 /; u /) is constan t is equal to the smallest T for whic h\n/\b\n/0\n/? T\n/(\n/^\n/0 /; u /) /= /\b\n/0\n/? T\n/(\n/^\n/1 /; u /)/.",
+      "mathematical_statement": "ha v e the prop ert y that /\b\n/0\n/? T\n/(\n/^\n/0 /; u /) /= /\b\n/0\n/? T\n/(\n/^\n/1 /; u /)/, then the\nmonotonicit y prop ert y assures us that /\b\n/0\n/? T\n/( x/; u /) tak es on their common v alue for all x /2 S /. This\nfrees us from the need to consider tra jectories starting in all j S j p ossible states/; t w o states will\nsu/\u000ece/. Indeed/, the smallest T for whic h /\b\n/0\n/? T\n/( /\u0001 /; u /) is constan t is equal to the smallest T for whic h\n/\b\n/0\n/? T\n/(\n/^\n/0 /; u /) /= /\b\n/0\n/? T\n/(\n/^\n/1 /; u /)/.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "",
+      "source_spans": [
+        {
+          "page": 7,
+          "role": "statement",
+          "start_line": 141,
+          "end_line": 171,
+          "start_offset": 4159,
+          "end_offset": 4662,
+          "text": "ha v e the prop ert y that /\b\n/0\n/? T\n/(\n/^\n/0 /; u /) /= /\b\n/0\n/? T\n/(\n/^\n/1 /; u /)/, then the\nmonotonicit y prop ert y assures us that /\b\n/0\n/? T\n/( x/; u /) tak es on their common v alue for all x /2 S /. This\nfrees us from the need to consider tra jectories starting in all j S j p ossible states/; t w o states will\nsu/\u000ece/. Indeed/, the smallest T for whic h /\b\n/0\n/? T\n/( /\u0001 /; u /) is constan t is equal to the smallest T for whic h\n/\b\n/0\n/? T\n/(\n/^\n/0 /; u /) /= /\b\n/0\n/? T\n/(\n/^\n/1 /; u /)/.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0015",
+      "label": "合并时间的定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "global",
+      "source_text": "ne T\n/\u0003\n/,\nthe time to coalescence/, to b e the smallest t suc h that F\nt\n/0\n/(\n/^\n/0/) /= F\nt\n/0\n/(\n/^\n/1 /)/. Note that Pr/[ T\n/\u0003\n/> t /]/, the\nprobabilit y that F\n/0\n/? t\n/( /\u0001 /) is not constan t/, equals the probabilit y that F\nt\n/0\n/( /\u0001 /) is not constan t/, Pr/[ T\n/\u0003\n/> t /]/.\n",
+      "source_page": 21,
+      "source_statement": "ne T\n/\u0003\n/,\nthe time to coalescence/, to b e the smallest t suc h that F\nt\n/0\n/(\n/^\n/0/) /= F\nt\n/0\n/(\n/^\n/1 /)/. Note that Pr/[ T\n/\u0003\n/> t /]/, the\nprobabilit y that F\n/0\n/? t\n/( /\u0001 /) is not constan t/, equals the probabilit y that F\nt\n/0\n/( /\u0001 /) is not constan t/, Pr/[ T\n/\u0003\n/> t /]/.",
+      "canonical_statement": "ne T\n/\u0003\n/,\nthe time to coalescence/, to b e the smallest t suc h that F\nt\n/0\n/(\n/^\n/0/) /= F\nt\n/0\n/(\n/^\n/1 /)/. Note that Pr/[ T\n/\u0003\n/> t /]/, the\nprobabilit y that F\n/0\n/? t\n/( /\u0001 /) is not constan t/, equals the probabilit y that F\nt\n/0\n/( /\u0001 /) is not constan t/, Pr/[ T\n/\u0003\n/> t /]/.",
+      "mathematical_statement": "ne T\n/\u0003\n/,\nthe time to coalescence/, to b e the smallest t suc h that F\nt\n/0\n/(\n/^\n/0/) /= F\nt\n/0\n/(\n/^\n/1 /)/. Note that Pr/[ T\n/\u0003\n/> t /]/, the\nprobabilit y that F\n/0\n/? t\n/( /\u0001 /) is not constan t/, equals the probabilit y that F\nt\n/0\n/( /\u0001 /) is not constan t/, Pr/[ T\n/\u0003\n/> t /]/.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "单调马尔可夫链及其从极端状态出发的耦合；\\(T_c\\) 表示两条链相遇的时间。",
+      "source_spans": [
+        {
+          "page": 21,
+          "role": "statement",
+          "start_line": 24,
+          "end_line": 48,
+          "start_offset": 958,
+          "end_offset": 1244,
+          "text": "ne T\n/\u0003\n/,\nthe time to coalescence/, to b e the smallest t suc h that F\nt\n/0\n/(\n/^\n/0/) /= F\nt\n/0\n/(\n/^\n/1 /)/. Note that Pr/[ T\n/\u0003\n/> t /]/, the\nprobabilit y that F\n/0\n/? t\n/( /\u0001 /) is not constan t/, equals the probabilit y that F\nt\n/0\n/( /\u0001 /) is not constan t/, Pr/[ T\n/\u0003\n/> t /]/.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0016",
+      "label": "吸引热浴更新保持偏序",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "吸引自旋系统的共同随机数热浴更新",
+      "source_text": "A he at b ath algorithm on a spin/-system is a pro cedure whereb y one cycles through the v ertices\ni /(using an y mixture of randomness and determinacy that guaran tees that eac h i almost surely\ngets c hosen in/\fnitely often/) and up dates the v alue at site i in accordance with the conditional\nprobabilit y for /\u0019 /. One ma y concretely realize this up date rule b y putting\nf\nt\n/( /\u001b /; u\nt\n/) /=\n/(\n/\u001b\n/#\nif u\nt\n/< /\u0019 /( /\u001b\n/#\n/) /= /( /\u0019 /( /\u001b\n/#\n/) /+ /\u0019 /( /\u001b\n/\"\n/)/)\n/\u001b\n/\"\nif u\nt\n/\u0015 /\u0019 /( /\u001b\n/#\n/) /= /( /\u0019 /( /\u001b\n/#\n/) /+ /\u0019 /( /\u001b\n/\"\n/)/)\nwhere t is the time/, u\nt\nis some random v ariable distributed uniformly in /[/0 /; /1/] /(with all the u\nt\n/'s\nindep enden t of eac h other/)/, and /\u001b is some con/\fguration of the system/. If /\u0019 is attractiv e/, then this\nrealization of /\u0019 giv es rise to a coupling/-sc heme that preserv es the ordering /(just use the same u\nt\n/'s\nin all copies of the c hain/)/. T o see wh y this is true/, notice that if /\u001b /< /\u001c /, then the u\nt\n/-threshold for /\u001b\nis higher than for /\u001c /, so that the ev en t f\nt\n/( /\u001b /; u\nt\n/)/( i /) /= /\" /, f\nt\n/( /\u001c /; u\nt\n/)/( i /) /= /# is imp ossible/.\n",
+      "source_page": 9,
+      "source_statement": "A he at b ath algorithm on a spin/-system is a pro cedure whereb y one cycles through the v ertices\ni /(using an y mixture of randomness and determinacy that guaran tees that eac h i almost surely\ngets c hosen in/\fnitely often/) and up dates the v alue at site i in accordance with the conditional\nprobabilit y for /\u0019 /. One ma y concretely realize this up date rule b y putting\nf\nt\n/( /\u001b /; u\nt\n/) /=\n/(\n/\u001b\n/#\nif u\nt\n/< /\u0019 /( /\u001b\n/#\n/) /= /( /\u0019 /( /\u001b\n/#\n/) /+ /\u0019 /( /\u001b\n/\"\n/)/)\n/\u001b\n/\"\nif u\nt\n/\u0015 /\u0019 /( /\u001b\n/#\n/) /= /( /\u0019 /( /\u001b\n/#\n/) /+ /\u0019 /( /\u001b\n/\"\n/)/)\nwhere t is the time/, u\nt\nis some random v ariable distributed uniformly in /[/0 /; /1/] /(with all the u\nt\n/'s\nindep enden t of eac h other/)/, and /\u001b is some con/\fguration of the system/. If /\u0019 is attractiv e/, then this\nrealization of /\u0019 giv es rise to a coupling/-sc heme that preserv es the ordering /(just use the same u\nt\n/'s\nin all copies of the c hain/)/. T o see wh y this is true/, notice that if /\u001b /< /\u001c /, then the u\nt\n/-threshold for /\u001b\nis higher than for /\u001c /, so that the ev en t f\nt\n/( /\u001b /; u\nt\n/)/( i /) /= /\" /, f\nt\n/( /\u001c /; u\nt\n/)/( i /) /= /# is imp ossible/.",
+      "canonical_statement": "A he at b ath algorithm on a spin/-system is a pro cedure whereb y one cycles through the v ertices\ni /(using an y mixture of randomness and determinacy that guaran tees that eac h i almost surely\ngets c hosen in/\fnitely often/) and up dates the v alue at site i in accordance with the conditional\nprobabilit y for /\u0019 /. One ma y concretely realize this up date rule b y putting\nf\nt\n/( /\u001b /; u\nt\n/) /=\n/(\n/\u001b\n/#\nif u\nt\n/< /\u0019 /( /\u001b\n/#\n/) /= /( /\u0019 /( /\u001b\n/#\n/) /+ /\u0019 /( /\u001b\n/\"\n/)/)\n/\u001b\n/\"\nif u\nt\n/\u0015 /\u0019 /( /\u001b\n/#\n/) /= /( /\u0019 /( /\u001b\n/#\n/) /+ /\u0019 /( /\u001b\n/\"\n/)/)\nwhere t is the time/, u\nt\nis some random v ariable distributed uniformly in /[/0 /; /1/] /(with all the u\nt\n/'s\nindep enden t of eac h other/)/, and /\u001b is some con/\fguration of the system/. If /\u0019 is attractiv e/, then this\nrealization of /\u0019 giv es rise to a coupling/-sc heme that preserv es the ordering /(just use the same u\nt\n/'s\nin all copies of the c hain/)/. T o see wh y this is true/, notice that if /\u001b /< /\u001c /, then the u\nt\n/-threshold for /\u001b\nis higher than for /\u001c /, so that the ev en t f\nt\n/( /\u001b /; u\nt\n/)/( i /) /= /\" /, f\nt\n/( /\u001c /; u\nt\n/)/( i /) /= /# is imp ossible/.",
+      "mathematical_statement": "A he at b ath algorithm on a spin/-system is a pro cedure whereb y one cycles through the v ertices\ni /(using an y mixture of randomness and determinacy that guaran tees that eac h i almost surely\ngets c hosen in/\fnitely often/) and up dates the v alue at site i in accordance with the conditional\nprobabilit y for /\u0019 /. One ma y concretely realize this up date rule b y putting\nf\nt\n/( /\u001b /; u\nt\n/) /=\n/(\n/\u001b\n/#\nif u\nt\n/< /\u0019 /( /\u001b\n/#\n/) /= /( /\u0019 /( /\u001b\n/#\n/) /+ /\u0019 /( /\u001b\n/\"\n/)/)\n/\u001b\n/\"\nif u\nt\n/\u0015 /\u0019 /( /\u001b\n/#\n/) /= /( /\u0019 /( /\u001b\n/#\n/) /+ /\u0019 /( /\u001b\n/\"\n/)/)\nwhere t is the time/, u\nt\nis some random v ariable distributed uniformly in /[/0 /; /1/] /(with all the u\nt\n/'s\nindep enden t of eac h other/)/, and /\u001b is some con/\fguration of the system/. If /\u0019 is attractiv e/, then this\nrealization of /\u0019 giv es rise to a coupling/-sc heme that preserv es the ordering /(just use the same u\nt\n/'s\nin all copies of the c hain/)/. T o see wh y this is true/, notice that if /\u001b /< /\u001c /, then the u\nt\n/-threshold for /\u001b\nis higher than for /\u001c /, so that the ev en t f\nt\n/( /\u001b /; u\nt\n/)/( i /) /= /\" /, f\nt\n/( /\u001c /; u\nt\n/)/( i /) /= /# is imp ossible/.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "采用逐点自旋偏序及吸引性定义；各副本更新同一位置并共享当时的均匀随机数，各时刻随机数独立。热浴调度保证每个位置几乎必然被选择无穷多次。吸引性是本命题的条件。\n原文沿用的对象：n0018、n0019",
+      "source_spans": [
+        {
+          "page": 9,
+          "role": "context",
+          "start_line": 119,
+          "end_line": 137,
+          "start_offset": 3667,
+          "end_offset": 4085,
+          "text": "guration of the system/. If /\u0019 is attractiv e/, then this\nrealization of /\u0019 giv es rise to a coupling/-sc heme that preserv es the ordering /(just use the same u\nt\n/'s\nin all copies of the c hain/)/. T o see wh y this is true/, notice that if /\u001b /< /\u001c /, then the u\nt\n/-threshold for /\u001b\nis higher than for /\u001c /, so that the ev en t f\nt\n/( /\u001b /; u\nt\n/)/( i /) /= /\" /, f\nt\n/( /\u001c /; u\nt\n/)/( i /) /= /# is imp ossible/.\n"
+        },
+        {
+          "page": 9,
+          "role": "statement",
+          "start_line": 80,
+          "end_line": 137,
+          "start_offset": 2953,
+          "end_offset": 4085,
+          "text": "A he at b ath algorithm on a spin/-system is a pro cedure whereb y one cycles through the v ertices\ni /(using an y mixture of randomness and determinacy that guaran tees that eac h i almost surely\ngets c hosen in/\fnitely often/) and up dates the v alue at site i in accordance with the conditional\nprobabilit y for /\u0019 /. One ma y concretely realize this up date rule b y putting\nf\nt\n/( /\u001b /; u\nt\n/) /=\n/(\n/\u001b\n/#\nif u\nt\n/< /\u0019 /( /\u001b\n/#\n/) /= /( /\u0019 /( /\u001b\n/#\n/) /+ /\u0019 /( /\u001b\n/\"\n/)/)\n/\u001b\n/\"\nif u\nt\n/\u0015 /\u0019 /( /\u001b\n/#\n/) /= /( /\u0019 /( /\u001b\n/#\n/) /+ /\u0019 /( /\u001b\n/\"\n/)/)\nwhere t is the time/, u\nt\nis some random v ariable distributed uniformly in /[/0 /; /1/] /(with all the u\nt\n/'s\nindep enden t of eac h other/)/, and /\u001b is some con/\fguration of the system/. If /\u0019 is attractiv e/, then this\nrealization of /\u0019 giv es rise to a coupling/-sc heme that preserv es the ordering /(just use the same u\nt\n/'s\nin all copies of the c hain/)/. T o see wh y this is true/, notice that if /\u001b /< /\u001c /, then the u\nt\n/-threshold for /\u001b\nis higher than for /\u001c /, so that the ev en t f\nt\n/( /\u001b /; u\nt\n/)/( i /) /= /\" /, f\nt\n/( /\u001c /; u\nt\n/)/( i /) /= /# is imp ossible/.\n"
+        }
+      ],
+      "definition_context_refs": [
+        {
+          "id": "n0018",
+          "quote": "guration of the system/. If /\u0019 is attractiv e/, then this\nrealization of /\u0019 giv es rise to a coupling/-sc heme that preserv es the ordering /(just use the same u\nt\n/'s\nin all copies of the c hain/)/. T o see wh y this is true/, notice that if /\u001b /< /\n /, then the u\nt\n/-threshold for /\u001b\nis higher than for /\n /, so that the ev en t f\nt\n/( /\u001b /; u\nt\n/)/( i /) /= /\" /, f\nt\n/( /\n /; u\nt\n/)/( i /) /= /# is imp ossible/.",
+          "evidence": {
+            "page": 9,
+            "start_line": 119,
+            "end_line": 137
+          }
+        },
+        {
+          "id": "n0019",
+          "quote": "guration of the system/. If /\u0019 is attractiv e/, then this\nrealization of /\u0019 giv es rise to a coupling/-sc heme that preserv es the ordering /(just use the same u\nt\n/'s\nin all copies of the c hain/)/. T o see wh y this is true/, notice that if /\u001b /< /\n /, then the u\nt\n/-threshold for /\u001b\nis higher than for /\n /, so that the ev en t f\nt\n/( /\u001b /; u\nt\n/)/( i /) /= /\" /, f\nt\n/( /\n /; u\nt\n/)/( i /) /= /# is imp ossible/.",
+          "evidence": {
+            "page": 9,
+            "start_line": 119,
+            "end_line": 137
+          }
+        }
+      ]
+    },
+    {
+      "id": "n0017",
+      "label": "二分图独立集的分配格结构",
+      "kind": "proposition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "给定二分图的独立集族",
+      "source_text": "supp ose that the v ertices of G ha v e b een classi/\fed as white and blac k/, so that ev ery edge joins\nv ertices of opp osite color/. If w e write the indep enden t set I as I\nwhite\n/[ I\nblac k\n/, then the set of\nindep enden t sets b ecomes a distributiv e lattice if one de/\fnes the meet of I and I\n/0\nas /( I\nwhite\n/\\\nI\n/0\nwhite\n/) /[ /( I\nblac k\n/[ I\n/0\nblac k\n/) and their join as /( I\nwhite\n/[ I\n/0\nwhite\n/) /[ /( I\nblac k\n/\\ I\n/0\nblac k\n/)/. Hence one can sample\n",
+      "source_page": 13,
+      "source_statement": "supp ose that the v ertices of G ha v e b een classi/\fed as white and blac k/, so that ev ery edge joins\nv ertices of opp osite color/. If w e write the indep enden t set I as I\nwhite\n/[ I\nblac k\n/, then the set of\nindep enden t sets b ecomes a distributiv e lattice if one de/\fnes the meet of I and I\n/0\nas /( I\nwhite\n/\\\nI\n/0\nwhite\n/) /[ /( I\nblac k\n/[ I\n/0\nblac k\n/) and their join as /( I\nwhite\n/[ I\n/0\nwhite\n/) /[ /( I\nblac k\n/\\ I\n/0\nblac k\n/)/. Hence one can sample",
+      "canonical_statement": "supp ose that the v ertices of G ha v e b een classi/\fed as white and blac k/, so that ev ery edge joins\nv ertices of opp osite color/. If w e write the indep enden t set I as I\nwhite\n/[ I\nblac k\n/, then the set of\nindep enden t sets b ecomes a distributiv e lattice if one de/\fnes the meet of I and I\n/0\nas /( I\nwhite\n/\\\nI\n/0\nwhite\n/) /[ /( I\nblac k\n/[ I\n/0\nblac k\n/) and their join as /( I\nwhite\n/[ I\n/0\nwhite\n/) /[ /( I\nblac k\n/\\ I\n/0\nblac k\n/)/. Hence one can sample",
+      "mathematical_statement": "supp ose that the v ertices of G ha v e b een classi/\fed as white and blac k/, so that ev ery edge joins\nv ertices of opp osite color/. If w e write the indep enden t set I as I\nwhite\n/[ I\nblac k\n/, then the set of\nindep enden t sets b ecomes a distributiv e lattice if one de/\fnes the meet of I and I\n/0\nas /( I\nwhite\n/\\\nI\n/0\nwhite\n/) /[ /( I\nblac k\n/[ I\n/0\nblac k\n/) and their join as /( I\nwhite\n/[ I\n/0\nwhite\n/) /[ /( I\nblac k\n/\\ I\n/0\nblac k\n/)/. Hence one can sample",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "G为二分图，顶点分为白、黑两部，每条边连接异色顶点；I及I′为独立集，分别按颜色分解。交与并的精确定义保留在原文第13页第19—42行。",
+      "source_spans": [
+        {
+          "page": 13,
+          "role": "statement",
+          "start_line": 11,
+          "end_line": 42,
+          "start_offset": 842,
+          "end_offset": 1313,
+          "text": "supp ose that the v ertices of G ha v e b een classi/\fed as white and blac k/, so that ev ery edge joins\nv ertices of opp osite color/. If w e write the indep enden t set I as I\nwhite\n/[ I\nblac k\n/, then the set of\nindep enden t sets b ecomes a distributiv e lattice if one de/\fnes the meet of I and I\n/0\nas /( I\nwhite\n/\\\nI\n/0\nwhite\n/) /[ /( I\nblac k\n/[ I\n/0\nblac k\n/) and their join as /( I\nwhite\n/[ I\n/0\nwhite\n/) /[ /( I\nblac k\n/\\ I\n/0\nblac k\n/)/. Hence one can sample\n"
+        }
+      ]
+    },
+    {
+      "id": "n0018",
+      "label": "自旋系统、吸引性与单调性定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "自旋系统",
+      "source_text": "De/\fne a spin system on a v ertex set V as the set of all w a ys of assigning a spin /\u001b /( i /) /(/\\up/\" or\n/\\do wn/\"/) to eac h of the v ertices i /2 V /, together with a probabilit y distribution /\u0019 on the set of suc h\nassignmen ts /\u001b /( /\u0001 /)/. W e order the set of con/\fgurations b y putting /\u001b /\u0015 /\u001c i/\u000b /\u001b /( i /) /\u0015 /\u001c /( i /) for all i /2 V\n/(where /\" /> /# /)/, and w e sa y that /\u0019 is attr active if the conditional probabilit y of the ev en t /\u001b /( i /) /= /\" is a\nmonotone increasing function of the v alues of /\u001b /( j /) for j /6/= i /. /(In the case of the Ising mo del/, this\ncorresp onds to the ferromagnetic situation/./)\nMore formally /, giv en i /2 V and con/\fgurations /\u001b /; /\u001c with /\u001b /( j /) /\u0014 /\u001c /( j /) for all j /6/= i /, de/\fne\ncon/\fgurations /\u001b\n/\"\n/, /\u001b\n/#\n/, /\u001c\n/\"\n/, and /\u001c\n/#\nb y putting /\u001b\n/\"\n/( i /) /= /\" /, /\u001b\n/\"\n/( j /) /= /\u001b /( j /) for all j /6/= i /, and so on/. W e sa y\n/\u0019 is monotone i/\u000b /\u0019 /( /\u001b\n/#\n/) /=/\u0019 /( /\u001b\n/\"\n/) /\u0015 /\u0019 /( /\u001c\n/#\n/) /=/\u0019 /( /\u001c\n/\"\n/)/, or rather/, if /\u0019 /( /\u001b\n/#\n/) /\u0019 /( /\u001c\n/\"\n/) /\u0015 /\u0019 /( /\u001b\n/\"\n/) /\u0019 /( /\u001c\n/#\n/)/, for all /\u001b /\u0014 /\u001c\nand all i /2 V /.\n",
+      "source_page": 9,
+      "source_statement": "De/\fne a spin system on a v ertex set V as the set of all w a ys of assigning a spin /\u001b /( i /) /(/\\up/\" or\n/\\do wn/\"/) to eac h of the v ertices i /2 V /, together with a probabilit y distribution /\u0019 on the set of suc h\nassignmen ts /\u001b /( /\u0001 /)/. W e order the set of con/\fgurations b y putting /\u001b /\u0015 /\u001c i/\u000b /\u001b /( i /) /\u0015 /\u001c /( i /) for all i /2 V\n/(where /\" /> /# /)/, and w e sa y that /\u0019 is attr active if the conditional probabilit y of the ev en t /\u001b /( i /) /= /\" is a\nmonotone increasing function of the v alues of /\u001b /( j /) for j /6/= i /. /(In the case of the Ising mo del/, this\ncorresp onds to the ferromagnetic situation/./)\nMore formally /, giv en i /2 V and con/\fgurations /\u001b /; /\u001c with /\u001b /( j /) /\u0014 /\u001c /( j /) for all j /6/= i /, de/\fne\ncon/\fgurations /\u001b\n/\"\n/, /\u001b\n/#\n/, /\u001c\n/\"\n/, and /\u001c\n/#\nb y putting /\u001b\n/\"\n/( i /) /= /\" /, /\u001b\n/\"\n/( j /) /= /\u001b /( j /) for all j /6/= i /, and so on/. W e sa y\n/\u0019 is monotone i/\u000b /\u0019 /( /\u001b\n/#\n/) /=/\u0019 /( /\u001b\n/\"\n/) /\u0015 /\u0019 /( /\u001c\n/#\n/) /=/\u0019 /( /\u001c\n/\"\n/)/, or rather/, if /\u0019 /( /\u001b\n/#\n/) /\u0019 /( /\u001c\n/\"\n/) /\u0015 /\u0019 /( /\u001b\n/\"\n/) /\u0019 /( /\u001c\n/#\n/)/, for all /\u001b /\u0014 /\u001c\nand all i /2 V /.",
+      "canonical_statement": "De/\fne a spin system on a v ertex set V as the set of all w a ys of assigning a spin /\u001b /( i /) /(/\\up/\" or\n/\\do wn/\"/) to eac h of the v ertices i /2 V /, together with a probabilit y distribution /\u0019 on the set of suc h\nassignmen ts /\u001b /( /\u0001 /)/. W e order the set of con/\fgurations b y putting /\u001b /\u0015 /\u001c i/\u000b /\u001b /( i /) /\u0015 /\u001c /( i /) for all i /2 V\n/(where /\" /> /# /)/, and w e sa y that /\u0019 is attr active if the conditional probabilit y of the ev en t /\u001b /( i /) /= /\" is a\nmonotone increasing function of the v alues of /\u001b /( j /) for j /6/= i /. /(In the case of the Ising mo del/, this\ncorresp onds to the ferromagnetic situation/./)\nMore formally /, giv en i /2 V and con/\fgurations /\u001b /; /\u001c with /\u001b /( j /) /\u0014 /\u001c /( j /) for all j /6/= i /, de/\fne\ncon/\fgurations /\u001b\n/\"\n/, /\u001b\n/#\n/, /\u001c\n/\"\n/, and /\u001c\n/#\nb y putting /\u001b\n/\"\n/( i /) /= /\" /, /\u001b\n/\"\n/( j /) /= /\u001b /( j /) for all j /6/= i /, and so on/. W e sa y\n/\u0019 is monotone i/\u000b /\u0019 /( /\u001b\n/#\n/) /=/\u0019 /( /\u001b\n/\"\n/) /\u0015 /\u0019 /( /\u001c\n/#\n/) /=/\u0019 /( /\u001c\n/\"\n/)/, or rather/, if /\u0019 /( /\u001b\n/#\n/) /\u0019 /( /\u001c\n/\"\n/) /\u0015 /\u0019 /( /\u001b\n/\"\n/) /\u0019 /( /\u001c\n/#\n/)/, for all /\u001b /\u0014 /\u001c\nand all i /2 V /.",
+      "mathematical_statement": "De/\fne a spin system on a v ertex set V as the set of all w a ys of assigning a spin /\u001b /( i /) /(/\\up/\" or\n/\\do wn/\"/) to eac h of the v ertices i /2 V /, together with a probabilit y distribution /\u0019 on the set of suc h\nassignmen ts /\u001b /( /\u0001 /)/. W e order the set of con/\fgurations b y putting /\u001b /\u0015 /\u001c i/\u000b /\u001b /( i /) /\u0015 /\u001c /( i /) for all i /2 V\n/(where /\" /> /# /)/, and w e sa y that /\u0019 is attr active if the conditional probabilit y of the ev en t /\u001b /( i /) /= /\" is a\nmonotone increasing function of the v alues of /\u001b /( j /) for j /6/= i /. /(In the case of the Ising mo del/, this\ncorresp onds to the ferromagnetic situation/./)\nMore formally /, giv en i /2 V and con/\fgurations /\u001b /; /\u001c with /\u001b /( j /) /\u0014 /\u001c /( j /) for all j /6/= i /, de/\fne\ncon/\fgurations /\u001b\n/\"\n/, /\u001b\n/#\n/, /\u001c\n/\"\n/, and /\u001c\n/#\nb y putting /\u001b\n/\"\n/( i /) /= /\" /, /\u001b\n/\"\n/( j /) /= /\u001b /( j /) for all j /6/= i /, and so on/. W e sa y\n/\u0019 is monotone i/\u000b /\u0019 /( /\u001b\n/#\n/) /=/\u0019 /( /\u001b\n/\"\n/) /\u0015 /\u0019 /( /\u001c\n/#\n/) /=/\u0019 /( /\u001c\n/\"\n/)/, or rather/, if /\u0019 /( /\u001b\n/#\n/) /\u0019 /( /\u001c\n/\"\n/) /\u0015 /\u0019 /( /\u001b\n/\"\n/) /\u0019 /( /\u001c\n/#\n/)/, for all /\u001b /\u0014 /\u001c\nand all i /2 V /.",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "顶点集V上的二态自旋构型及其概率分布；构型按逐点偏序比较。",
+      "source_spans": [
+        {
+          "page": 9,
+          "role": "statement",
+          "start_line": 24,
+          "end_line": 79,
+          "start_offset": 1839,
+          "end_offset": 2953,
+          "text": "De/\fne a spin system on a v ertex set V as the set of all w a ys of assigning a spin /\u001b /( i /) /(/\\up/\" or\n/\\do wn/\"/) to eac h of the v ertices i /2 V /, together with a probabilit y distribution /\u0019 on the set of suc h\nassignmen ts /\u001b /( /\u0001 /)/. W e order the set of con/\fgurations b y putting /\u001b /\u0015 /\u001c i/\u000b /\u001b /( i /) /\u0015 /\u001c /( i /) for all i /2 V\n/(where /\" /> /# /)/, and w e sa y that /\u0019 is attr active if the conditional probabilit y of the ev en t /\u001b /( i /) /= /\" is a\nmonotone increasing function of the v alues of /\u001b /( j /) for j /6/= i /. /(In the case of the Ising mo del/, this\ncorresp onds to the ferromagnetic situation/./)\nMore formally /, giv en i /2 V and con/\fgurations /\u001b /; /\u001c with /\u001b /( j /) /\u0014 /\u001c /( j /) for all j /6/= i /, de/\fne\ncon/\fgurations /\u001b\n/\"\n/, /\u001b\n/#\n/, /\u001c\n/\"\n/, and /\u001c\n/#\nb y putting /\u001b\n/\"\n/( i /) /= /\" /, /\u001b\n/\"\n/( j /) /= /\u001b /( j /) for all j /6/= i /, and so on/. W e sa y\n/\u0019 is monotone i/\u000b /\u0019 /( /\u001b\n/#\n/) /=/\u0019 /( /\u001b\n/\"\n/) /\u0015 /\u0019 /( /\u001c\n/#\n/) /=/\u0019 /( /\u001c\n/\"\n/)/, or rather/, if /\u0019 /( /\u001b\n/#\n/) /\u0019 /( /\u001c\n/\"\n/) /\u0015 /\u0019 /( /\u001b\n/\"\n/) /\u0019 /( /\u001c\n/#\n/)/, for all /\u001b /\u0014 /\u001c\nand all i /2 V /.\n"
+        }
+      ]
+    },
+    {
+      "id": "n0019",
+      "label": "热浴算法与阈值更新定义",
+      "kind": "definition",
+      "role": "statement",
+      "paper_role": "target",
+      "scope_label": "吸引自旋系统及其热浴更新",
+      "source_text": "A he at b ath algorithm on a spin/-system is a pro cedure whereb y one cycles through the v ertices\ni /(using an y mixture of randomness and determinacy that guaran tees that eac h i almost surely\ngets c hosen in/\fnitely often/) and up dates the v alue at site i in accordance with the conditional\nprobabilit y for /\u0019 /. One ma y concretely realize this up date rule b y putting\nf\nt\n/( /\u001b /; u\nt\n/) /=\n/(\n/\u001b\n/#\nif u\nt\n/< /\u0019 /( /\u001b\n/#\n/) /= /( /\u0019 /( /\u001b\n/#\n/) /+ /\u0019 /( /\u001b\n/\"\n/)/)\n/\u001b\n/\"\nif u\nt\n/\u0015 /\u0019 /( /\u001b\n/#\n/) /= /( /\u0019 /( /\u001b\n/#\n/) /+ /\u0019 /( /\u001b\n/\"\n/)/)\nwhere t is the time/, u\nt\nis some random v ariable distributed uniformly in /[/0 /; /1/] /(with all the u\nt\n/'s\nindep enden t of eac h other/)/, and /\u001b is some con/\fguration of the system/. If /\u0019 is attractiv e/, then this\n",
+      "source_page": 9,
+      "source_statement": "A he at b ath algorithm on a spin/-system is a pro cedure whereb y one cycles through the v ertices\ni /(using an y mixture of randomness and determinacy that guaran tees that eac h i almost surely\ngets c hosen in/\fnitely often/) and up dates the v alue at site i in accordance with the conditional\nprobabilit y for /\u0019 /. One ma y concretely realize this up date rule b y putting\nf\nt\n/( /\u001b /; u\nt\n/) /=\n/(\n/\u001b\n/#\nif u\nt\n/< /\u0019 /( /\u001b\n/#\n/) /= /( /\u0019 /( /\u001b\n/#\n/) /+ /\u0019 /( /\u001b\n/\"\n/)/)\n/\u001b\n/\"\nif u\nt\n/\u0015 /\u0019 /( /\u001b\n/#\n/) /= /( /\u0019 /( /\u001b\n/#\n/) /+ /\u0019 /( /\u001b\n/\"\n/)/)\nwhere t is the time/, u\nt\nis some random v ariable distributed uniformly in /[/0 /; /1/] /(with all the u\nt\n/'s\nindep enden t of eac h other/)/, and /\u001b is some con/\fguration of the system/. If /\u0019 is attractiv e/, then this",
+      "canonical_statement": "A he at b ath algorithm on a spin/-system is a pro cedure whereb y one cycles through the v ertices\ni /(using an y mixture of randomness and determinacy that guaran tees that eac h i almost surely\ngets c hosen in/\fnitely often/) and up dates the v alue at site i in accordance with the conditional\nprobabilit y for /\u0019 /. One ma y concretely realize this up date rule b y putting\nf\nt\n/( /\u001b /; u\nt\n/) /=\n/(\n/\u001b\n/#\nif u\nt\n/< /\u0019 /( /\u001b\n/#\n/) /= /( /\u0019 /( /\u001b\n/#\n/) /+ /\u0019 /( /\u001b\n/\"\n/)/)\n/\u001b\n/\"\nif u\nt\n/\u0015 /\u0019 /( /\u001b\n/#\n/) /= /( /\u0019 /( /\u001b\n/#\n/) /+ /\u0019 /( /\u001b\n/\"\n/)/)\nwhere t is the time/, u\nt\nis some random v ariable distributed uniformly in /[/0 /; /1/] /(with all the u\nt\n/'s\nindep enden t of eac h other/)/, and /\u001b is some con/\fguration of the system/. If /\u0019 is attractiv e/, then this",
+      "mathematical_statement": "A he at b ath algorithm on a spin/-system is a pro cedure whereb y one cycles through the v ertices\ni /(using an y mixture of randomness and determinacy that guaran tees that eac h i almost surely\ngets c hosen in/\fnitely often/) and up dates the v alue at site i in accordance with the conditional\nprobabilit y for /\u0019 /. One ma y concretely realize this up date rule b y putting\nf\nt\n/( /\u001b /; u\nt\n/) /=\n/(\n/\u001b\n/#\nif u\nt\n/< /\u0019 /( /\u001b\n/#\n/) /= /( /\u0019 /( /\u001b\n/#\n/) /+ /\u0019 /( /\u001b\n/\"\n/)/)\n/\u001b\n/\"\nif u\nt\n/\u0015 /\u0019 /( /\u001b\n/#\n/) /= /( /\u0019 /( /\u001b\n/#\n/) /+ /\u0019 /( /\u001b\n/\"\n/)/)\nwhere t is the time/, u\nt\nis some random v ariable distributed uniformly in /[/0 /; /1/] /(with all the u\nt\n/'s\nindep enden t of eac h other/)/, and /\u001b is some con/\fguration of the system/. If /\u0019 is attractiv e/, then this",
+      "dependencies": [],
+      "parent_id": null,
+      "children": [],
+      "depth": 0,
+      "context": "自旋配置空间及其偏序；每个顶点被无限次选取；更新随机变量独立且服从[0,1]上的均匀分布。",
+      "source_spans": [
+        {
+          "page": 9,
+          "role": "statement",
+          "start_line": 80,
+          "end_line": 119,
+          "start_offset": 2953,
+          "end_offset": 3725,
+          "text": "A he at b ath algorithm on a spin/-system is a pro cedure whereb y one cycles through the v ertices\ni /(using an y mixture of randomness and determinacy that guaran tees that eac h i almost surely\ngets c hosen in/\fnitely often/) and up dates the v alue at site i in accordance with the conditional\nprobabilit y for /\u0019 /. One ma y concretely realize this up date rule b y putting\nf\nt\n/( /\u001b /; u\nt\n/) /=\n/(\n/\u001b\n/#\nif u\nt\n/< /\u0019 /( /\u001b\n/#\n/) /= /( /\u0019 /( /\u001b\n/#\n/) /+ /\u0019 /( /\u001b\n/\"\n/)/)\n/\u001b\n/\"\nif u\nt\n/\u0015 /\u0019 /( /\u001b\n/#\n/) /= /( /\u0019 /( /\u001b\n/#\n/) /+ /\u0019 /( /\u001b\n/\"\n/)/)\nwhere t is the time/, u\nt\nis some random v ariable distributed uniformly in /[/0 /; /1/] /(with all the u\nt\n/'s\nindep enden t of eac h other/)/, and /\u001b is some con/\fguration of the system/. If /\u0019 is attractiv e/, then this\n"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_n0001",
+      "inputs": [],
+      "outputs": [
+        "n0001"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 5
+    },
+    {
+      "id": "e_n0004",
+      "inputs": [
+        "n0016",
+        "n0014",
+        "n0001"
+      ],
+      "outputs": [
+        "n0004"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 10
+    },
+    {
+      "id": "e_n0005",
+      "inputs": [],
+      "outputs": [
+        "n0005"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 21
+    },
+    {
+      "id": "e_n0008",
+      "inputs": [],
+      "outputs": [
+        "n0008"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 22
+    },
+    {
+      "id": "e_n0012",
+      "inputs": [
+        "n0001",
+        "n0017"
+      ],
+      "outputs": [
+        "n0012"
+      ],
+      "label": "共同前提",
+      "kind": "inference",
+      "source_page": 13
+    },
+    {
+      "id": "e_n0014",
+      "inputs": [],
+      "outputs": [
+        "n0014"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 7
+    },
+    {
+      "id": "e_n0015",
+      "inputs": [],
+      "outputs": [
+        "n0015"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 21
+    },
+    {
+      "id": "e_n0016",
+      "inputs": [],
+      "outputs": [
+        "n0016"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 9
+    },
+    {
+      "id": "e_n0017",
+      "inputs": [],
+      "outputs": [
+        "n0017"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 13
+    },
+    {
+      "id": "e_n0018",
+      "inputs": [],
+      "outputs": [
+        "n0018"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 9
+    },
+    {
+      "id": "e_n0019",
+      "inputs": [],
+      "outputs": [
+        "n0019"
+      ],
+      "label": "推理片段",
+      "kind": "inference",
+      "source_page": 9
+    }
+  ]
+}
